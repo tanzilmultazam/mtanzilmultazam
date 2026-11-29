@@ -1,0 +1,79 @@
+# Grants, contracts and awards. Add amount only if you are happy to publish it.
+grants:
+  - id: grant-2023-aml-blockchain
+    title: Money laundering patterns in the blockchain ecosystem, supporting the MBKM programme in the Information Technology Crime course
+    funder: Universitas Muhammadiyah Sidoarjo
+    start: 2023-01
+    end: 2024-01
+    type: grant
+    sources: [orcid]
+  - id: grant-2022-blockchain-audit
+    title: Legal audit of blockchain-based businesses, supporting problem-based learning in the Cyber Law course
+    funder: Universitas Muhammadiyah Sidoarjo
+    start: 2022-01
+    end: 2022-05
+    type: grant
+    sources: [orcid]
+  - id: grant-2017-bumdes
+    title: Legal construction of village-owned enterprises (BUMDes) to improve village welfare
+    funder: Directorate General of Higher Education
+    start: 2017-04
+    end: 2017-11
+    type: contract
+    sources: [orcid]
+  - id: grant-2017-ibm-kerupuk
+    title: Community service for fish-cracker producers, Sawohan Village (IbM)
+    funder: Directorate General of Higher Education
+    start: 2017-04
+    end: 2017-11
+    type: contract
+    sources: [orcid]
+  - id: grant-2016-rechtsidee
+    title: "Electronic journal governance assistance: Rechtsidee"
+    funder: Ministry of Research, Technology and Higher Education
+    start: 2016-05
+    end: 2016-12
+    type: contract
+    sources: [orcid]
+  - id: grant-2016-verlijden
+    title: Verlijden in the making of notarial deeds in Sidoarjo Regency
+    funder: Ministry of Research, Technology and Higher Education
+    start: 2016-03
+    end: 2016-11
+    type: grant
+    sources: [orcid]
+  - id: grant-2015-village-autonomy
+    title: The shifting of the village autonomy concept in Indonesia
+    funder: Universitas Muhammadiyah Sidoarjo
+    start: 2015-12
+    end: 2016-02
+    type: grant
+    sources: [orcid]
+  - id: grant-2015-bnpt
+    title: Potential for radicalism and terrorism in East Java Province
+    funder: National Counter Terrorism Agency (BNPT)
+    start: 2015-05
+    end: 2015-12
+    type: contract
+    sources: [orcid]
+
+awards:
+  - id: honor-2026-esil
+    title: Honorary Professor
+    org: Esil University, Astana, Kazakhstan
+    year: 2026
+    date: 2026-10
+    note: Conferred by decision of the Academic Council, 1 October 2026 (Minutes No. 2).
+    sources: [diploma]
+  - id: honor-2026-eagi
+    title: Honorary Professor
+    org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
+    year: 2026
+    date: 2026-09
+    note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
+    sources: [attestat]
+  - id: award-2018-best-lecturer
+    title: Best Lecturer, university level
+    org: Universitas Muhammadiyah Sidoarjo
+    year: 2018
+    sources: [orcid]

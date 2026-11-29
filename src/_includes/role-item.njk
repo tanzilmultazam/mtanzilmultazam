@@ -1,0 +1,8 @@
+<li class="role{% if r | isCurrent %} is-current{% endif %}">
+  <p class="role-period">{{ r.start | default(null) | period(r.end) or "Ongoing" }}</p>
+  <div>
+    <p class="role-title">{{ r.role or r.title or r.degree }}</p>
+    <p class="role-org">{% if r.url %}<a href="{{ r.url }}">{{ r.org }}</a>{% else %}{{ r.org }}{% endif %}{% if r.location %}, {{ r.location }}{% endif %}</p>
+    {%- if r.summary or r.note %}<p class="role-note">{{ r.summary or r.note }}</p>{% endif %}
+  </div>
+</li>

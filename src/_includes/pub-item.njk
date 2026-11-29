@@ -1,0 +1,15 @@
+<li class="pub" data-type="{{ p.type }}" data-field="{{ p.field }}">
+  <p class="pub-cite">
+    {{ p.authors | apaAuthors | safe }} ({{ p.year }}).
+    <span class="pub-title">{{ p.title }}</span>{% if p.title_en %} <span class="pub-trans">[{{ p.title_en }}]</span>{% endif %}.
+    {%- if p.type == "book" %} {{ p.container }}.
+    {%- else %} <em>{{ p.container }}</em>{% if p.volume %}, <em>{{ p.volume }}</em>{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.
+    {%- endif %}
+    {%- if p.status != "published" %} <span class="pub-status">{{ p.status }}</span>{% endif %}
+  </p>
+  <p class="pub-meta">
+    <span>{{ p.type | typeLabel }}</span>
+    {%- if p.doi %} <a class="pid" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>
+    {%- elif p.url %} <a class="pid" href="{{ p.url }}">Journal site</a>{% endif %}
+  </p>
+</li>

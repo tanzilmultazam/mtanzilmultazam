@@ -1,0 +1,105 @@
+---
+layout: base.njk
+pageClass: home
+---
+{%- set lawPubs = publications | where("field", "law") -%}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 class="hero-name">{{ profile.name }}</h1>
+      <ul class="hero-roles">
+        {%- for r in profile.roles %}<li>{{ r }}</li>{% endfor %}
+      </ul>
+      <p class="hero-intro">{{ profile.intro }}</p>
+      <p class="hero-actions">
+        <a class="btn" href="/publications/">Read the publications</a>
+        <a class="btn btn-quiet" href="mailto:{{ profile.email }}">Email me</a>
+      </p>
+    </div>
+    <figure class="hero-portrait">
+      <div class="arch"><img src="{{ profile.portrait }}" alt="{{ profile.portrait_alt }}" width="436" height="558"></div>
+    </figure>
+  </div>
+  <div class="wrap">
+    <dl class="pid-strip" aria-label="Researcher identifiers">
+      {%- for id in profile.identifiers %}
+      <div><dt>{{ id.label }}</dt><dd><a href="{{ id.url }}" rel="me">{{ id.value }}</a></dd></div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="cols-3">
+      {%- for f in profile.research_focus %}
+      <article class="focus">
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap split">
+    <div>
+      <h2>Current work</h2>
+      {%- for c in profile.current_projects %}
+      <h3>{{ c.title }}</h3>
+      <p>{{ c.text }}</p>
+      {%- endfor %}
+    </div>
+    <div>
+      <h2>Teaching</h2>
+      <ul class="tags">
+        {%- for t in profile.teaching %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+      <h2 class="mt">In numbers</h2>
+      <ul class="metrics">
+        {%- for m in metrics %}
+        <li><span class="metric-value">{{ m.value }}</span> {{ m.label }}<br><span class="metric-src">{{ m.source }}, {{ m.retrieved | date }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Recent work in law and technology</h2>
+      <a href="/publications/">All {{ publications.length }} publications</a>
+    </div>
+    <ol class="pub-list">
+      {%- for p in lawPubs | limit(5) %}{% include "pub-item.njk" %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Recent talks</h2>
+      <a href="/talks/">All talks and workshops</a>
+    </div>
+    <ol class="act-list">
+      {%- for a in activities | sortByDate | limit(5) %}{% include "activity-item.njk" %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Current roles</h2>
+      <a href="/experience/">Full experience</a>
+    </div>
+    <ol class="role-list">
+      {%- for r in positions | sortByStart %}{% if r | isCurrent %}{% include "role-item.njk" %}{% endif %}{% endfor %}
+      {%- for r in service.governance | sortByStart %}{% if r | isCurrent %}{% include "role-item.njk" %}{% endif %}{% endfor %}
+    </ol>
+  </div>
+</section>

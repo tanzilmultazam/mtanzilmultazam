@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: Talks and workshops
+permalink: /talks/
+description: Invited talks, guest lectures and workshops by Mochammad Tanzil Multazam on blockchain law, open access and scholarly publishing.
+---
+{%- set intl = activities | where("scope", "international") -%}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>Talks and workshops</h1>
+    <p class="lede">{{ activities.length }} recorded engagements, {{ intl.length }} of them international. Slides are linked where they are deposited with a DOI.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {%- for group in activities | sortByDate | groupByYear("date") %}
+    <div class="year-group">
+      <h2 class="year">{{ group[0] }}</h2>
+      <ol class="act-list">
+        {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
+      </ol>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

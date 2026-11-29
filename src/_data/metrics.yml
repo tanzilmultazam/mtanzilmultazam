@@ -1,0 +1,17 @@
+# Metric snapshots. Never edit a number without updating source and retrieved.
+# The website shows the source and date next to every number.
+- id: met-scopus-docs
+  label: documents indexed in Scopus
+  value: 27
+  source: Scopus author export (author ID 57200559335)
+  retrieved: 2026-11
+- id: met-scopus-citations
+  label: citations in Scopus
+  value: 73
+  source: Scopus author export, sum of "Cited by"
+  retrieved: 2026-11
+- id: met-scopus-h
+  label: h-index, Scopus
+  value: 5
+  source: Computed from the Scopus author export
+  retrieved: 2026-11

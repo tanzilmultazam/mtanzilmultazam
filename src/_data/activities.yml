@@ -1,0 +1,169 @@
+# Talks, keynotes, workshops and training. One entry per event.
+# type: keynote | invited-talk | presentation | workshop | lecture
+# scope: international | national
+# date: YYYY-MM or YYYY-MM-DD. doi/url: slides or recording, if public.
+- id: act-2026-04-gls
+  type: presentation
+  scope: national
+  title: "Grant Linking System: Menghubungkan artikel, pendanaan riset, dan akuntabilitas ilmiah"
+  title_en: "Grant Linking System: Connecting articles, research funding and scholarly accountability"
+  date: 2026-04
+  doi: 10.5281/zenodo.19751227
+  sources: [orcid]
+- id: act-2026-03-crypto-halal
+  type: presentation
+  scope: national
+  title: "Kehalalan kripto menurut Muhammadiyah: Penjelasan dan penerapannya untuk praktisi Web3"
+  title_en: "Crypto permissibility according to Muhammadiyah: An explanation for Web3 practitioners"
+  host: Universitas Muhammadiyah Sidoarjo
+  date: 2026-03
+  doi: 10.5281/zenodo.18934673
+  sources: [orcid]
+- id: act-2026-02-diamond-oa
+  type: invited-talk
+  scope: international
+  title: Building a sustainable, high-integrity, article-centric diamond open access ecosystem
+  event: Global Summit on Diamond Open Access
+  place: Bengaluru, India
+  date: 2026-02
+  doi: 10.5281/zenodo.19411540
+  sources: [orcid, resume]
+- id: act-2026-01-charleston
+  type: invited-talk
+  scope: international
+  title: The importance of metadata for Asian scholarship
+  event: Charleston Conference Asia
+  place: Bangkok, Thailand
+  date: 2026-01
+  sources: [resume]
+- id: act-2025-11-eagi-ai
+  type: lecture
+  scope: international
+  title: AI usage in college
+  host: EAGI Institute
+  place: Kazakhstan
+  date: 2025-11
+  sources: [resume]
+- id: act-2025-07-eagi-defi
+  type: invited-talk
+  scope: international
+  title: "DeFi in Kazakhstan: New development strategy"
+  host: EAGI Institute
+  place: Kazakhstan
+  date: 2025-07
+  sources: [resume]
+- id: act-2025-07-doaj-tashkent
+  type: workshop
+  scope: international
+  title: DOAJ workshop
+  host: Tashkent State University of Economics
+  place: Tashkent, Uzbekistan
+  date: 2025-07
+  sources: [resume]
+- id: act-2025-07-rsc
+  type: invited-talk
+  scope: international
+  title: Royal Society of Chemistry Forum, IUPAC Open Knowledge
+  date: 2025-07
+  sources: [resume]
+- id: act-2024-11-nobel-fest
+  type: invited-talk
+  scope: international
+  title: Global Knowledge Week, Nobel Fest
+  host: Nazarbayev University
+  place: Astana, Kazakhstan
+  date: 2024-11
+  sources: [resume]
+- id: act-2024-11-eagi-writing
+  type: lecture
+  scope: international
+  title: Academic writing lecture
+  host: EAGI Institute
+  place: Kazakhstan
+  date: 2024-11
+  sources: [resume]
+- id: act-2024-11-doaj-uinsa
+  type: workshop
+  scope: national
+  title: DOAJ workshop
+  host: UIN Sunan Ampel Surabaya
+  place: Surabaya, Indonesia
+  date: 2024-11
+  sources: [resume]
+- id: act-2024-09-mk-genai
+  type: invited-talk
+  scope: national
+  title: Generative AI in library and journal management
+  host: Constitutional Court of the Republic of Indonesia
+  date: 2024-09
+  sources: [resume]
+- id: act-2024-09-apjhi-ethics
+  type: workshop
+  scope: national
+  title: Ethics in legal journal publishing
+  host: APJHI
+  date: 2024-09
+  sources: [resume]
+- id: act-2024-07-cyberlaw-data
+  type: lecture
+  scope: national
+  title: Cyber law and personal data
+  host: Universitas Muhammadiyah Sidoarjo
+  place: Sidoarjo, Indonesia
+  date: 2024-07
+  sources: [resume]
+- id: act-2024-06-umgo-ai-writing
+  type: workshop
+  scope: national
+  title: AI and legal article writing
+  host: Universitas Muhammadiyah Gorontalo
+  place: Gorontalo, Indonesia
+  date: 2024-06
+  sources: [resume]
+- id: act-2024-06-cope-cse
+  type: workshop
+  scope: national
+  title: COPE and CSE standards for journals
+  host: APJHI and Universitas Negeri Gorontalo
+  place: Gorontalo, Indonesia
+  date: 2024-06
+  sources: [resume]
+- id: act-2024-06-apjhi-ai
+  type: workshop
+  scope: national
+  title: AI and journal publishing
+  host: APJHI
+  date: 2024-06
+  sources: [resume]
+- id: act-2024-04-aiu
+  type: invited-talk
+  scope: international
+  title: AIU 2024
+  host: Astana International University
+  place: Astana, Kazakhstan
+  date: 2024-04
+  sources: [resume]
+- id: act-2023-10-uaem
+  type: invited-talk
+  scope: international
+  title: Diamond Open Access Conference
+  host: Universidad Autónoma del Estado de Morelos (UAEM)
+  place: Mexico
+  date: 2023-10
+  sources: [resume]
+- id: act-2021-retraction
+  type: workshop
+  scope: national
+  title: "Mekanisme retraction, corrigendum, dan erratum pada jurnal ilmiah"
+  title_en: Retraction, corrigendum and erratum procedures for scholarly journals
+  date: 2021
+  doi: 10.5281/zenodo.5527534
+  sources: [orcid]
+- id: act-2021-doi-ojs
+  type: workshop
+  scope: national
+  title: "Pemaparan fungsi DOI dan ragam identifier, serta implementasinya di OJS"
+  title_en: DOIs and other persistent identifiers, and how to implement them in OJS
+  date: 2021
+  doi: 10.5281/zenodo.5765744
+  sources: [orcid]

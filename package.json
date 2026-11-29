@@ -1,0 +1,15 @@
+{
+  "name": "mtanzilmultazam-site",
+  "private": true,
+  "type": "module",
+  "description": "Personal academic website of Mochammad Tanzil Multazam, generated from YAML data files.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "npm run validate && eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "js-yaml": "4.1.0"
+  }
+}

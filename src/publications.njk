@@ -1,0 +1,67 @@
+---
+layout: base.njk
+title: Publications
+permalink: /publications/
+description: Journal articles, conference papers and books by Mochammad Tanzil Multazam, with DOIs.
+jsonldWorks: true
+---
+<section class="band page-head">
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p class="lede">Newest first, in APA 7 style. Each entry links to its DOI where one exists. For citation counts, see the
+      {% for id in profile.identifiers %}{% if id.label == "Scopus Author ID" %}<a href="{{ id.url }}">Scopus profile</a>{% endif %}{% endfor %} or
+      {% for id in profile.identifiers %}{% if id.label == "Google Scholar" %}<a href="{{ id.url }}">Google Scholar</a>{% endif %}{% endfor %}.</p>
+
+    <form class="filters" aria-label="Filter publications">
+      <fieldset>
+        <legend>Type</legend>
+        <label><input type="radio" name="type" value="all" checked> All ({{ publications.length }})</label>
+        <label><input type="radio" name="type" value="journal-article"> Journal articles ({{ publications | count("type", "journal-article") }})</label>
+        <label><input type="radio" name="type" value="conference-paper"> Conference papers ({{ publications | count("type", "conference-paper") }})</label>
+        <label><input type="radio" name="type" value="book"> Books ({{ publications | count("type", "book") }})</label>
+      </fieldset>
+      <fieldset>
+        <legend>Area</legend>
+        <label><input type="radio" name="field" value="all" checked> All areas</label>
+        <label><input type="radio" name="field" value="law"> Law and technology</label>
+        <label><input type="radio" name="field" value="scholarly-communication"> Scholarly communication</label>
+        <label><input type="radio" name="field" value="interdisciplinary"> Interdisciplinary collaborations</label>
+      </fieldset>
+    </form>
+    <p class="filter-status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    {%- for group in publications | groupByYear %}
+    <div class="year-group">
+      <h2 class="year">{{ group[0] }}</h2>
+      <ol class="pub-list">
+        {%- for p in group[1] %}{% include "pub-item.njk" %}{% endfor %}
+      </ol>
+    </div>
+    {%- endfor %}
+    <p class="note">Preprints on the UMSIDA Preprints server, teaching materials and slides are listed on the
+      {% for id in profile.identifiers %}{% if id.label == "ORCID" %}<a href="{{ id.url }}">ORCID record</a>{% endif %}{% endfor %}.</p>
+  </div>
+</section>
+
+<script>
+(() => {
+  const form = document.querySelector(".filters");
+  const status = document.querySelector(".filter-status");
+  const items = [...document.querySelectorAll(".pub")];
+  const groups = [...document.querySelectorAll(".year-group")];
+  form.addEventListener("change", () => {
+    const type = form.elements.type.value, field = form.elements.field.value;
+    let shown = 0;
+    for (const li of items) {
+      const ok = (type === "all" || li.dataset.type === type) && (field === "all" || li.dataset.field === field);
+      li.hidden = !ok; if (ok) shown++;
+    }
+    for (const g of groups) g.hidden = !g.querySelector(".pub:not([hidden])");
+    status.textContent = `Showing ${shown} of ${items.length} publications.`;
+  });
+})();
+</script>
