@@ -128,7 +128,7 @@ identifiers:
 # web app (code and steps in tools/testimonial-sheet/Code.gs). Paste the /exec URL below.
 # When set, this is used instead of the Google Form option.
 testimonial_sheet:
-  endpoint: ""
+  endpoint: "https://script.google.com/macros/s/AKfycbx2cB7YVztW5AYI80FQ4Khqb8-WC-CgP6StWpG0ExDR2HviIJRUgS76vi-Nia9mYcIS/exec"
 
 # Google Form that receives testimonials sent from the website's own form.
 # Fill in form_id and the entry numbers from the form's pre-filled link (see README).
