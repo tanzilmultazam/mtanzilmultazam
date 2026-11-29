@@ -190,3 +190,5 @@ undated: { en: "Date not recorded", id: "Tanggal belum tercatat" }
 source_link: { en: "Report", id: "Berita" }
 national_local: { en: "National and local", id: "Nasional dan lokal" }
 cv_places: { en: "{t} talks recorded, with forums held in {k} cities across {c} countries (online and hybrid forums excluded):", id: "{t} kegiatan tercatat, dengan forum di {k} kota pada {c} negara (forum daring dan hibrida tidak dihitung):" }
+cartouche_title: { en: "Countries visited", id: "Negara yang dikunjungi" }
+map_visit_short: { en: "visits", id: "kunjungan" }
