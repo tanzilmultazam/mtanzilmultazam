@@ -431,3 +431,24 @@ p { margin: 0 0 0.9em; }
 .tf-done h2 { margin: 0.6rem 0 0.4rem; }
 .tf-done p { color: var(--muted); max-width: 26rem; margin: 0 auto 1.2rem; }
 .tf-done .btn { border: 0; cursor: pointer; font-family: var(--sans); }
+
+/* Side panels on wide screens: a Samarkand star-and-cross tile field in the empty margins,
+   edged like a tiled pilaster. Decoration only. */
+@media (min-width: 78rem) {
+  body::before, body::after {
+    content: ""; position: fixed; top: 0; bottom: 0; z-index: 1; pointer-events: none;
+    width: calc((100vw - var(--wrap)) / 2 - 1.75rem);
+    background: url("../img/girih.svg") repeat center top / 64px 64px;
+    opacity: 0.42;
+  }
+  body::before {
+    left: 0; border-right: 4px double var(--tile);
+  }
+  body::after {
+    right: 0; border-left: 4px double var(--tile);
+  }
+}
+@media (min-width: 78rem) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body::before, :root:not([data-theme="light"]) body::after { background-image: url("../img/girih-dark.svg"); opacity: 0.22; }
+}
+@media print { body::before, body::after { display: none !important; } }
