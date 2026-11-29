@@ -104,7 +104,7 @@
 
 - id: testi-2026-sobirov
   name: Bobur Sobirov
-  role: Professor, Tashkent State University of Economics, Samarkand; co-founder, Silkroad Research Network
+  role: Professor, Tashkent State University of Economics (TSUE), Samarkand
   country: UZ
   source: LinkedIn recommendation, March 2026
   source_id: Rekomendasi LinkedIn, Maret 2026
@@ -123,6 +123,42 @@
     dan berkontribusi pada inisiatif ilmiah menjadikannya mitra penting dalam kerja sama akademik
     internasional.
   consent: Public LinkedIn recommendation, visible to all LinkedIn members
+  verified: true
+
+- id: testi-2024-meiramova
+  name: Saltanat Meiramova
+  role: Astana International University (2024); now at A.K. Kussayinov Eurasian Humanities Institute
+  country: KZ
+  source: Email after the AIU-2024 conference, April 2024
+  source_id: Email setelah konferensi AIU-2024, April 2024
+  date: '2024-04'
+  lang: en
+  quote: >-
+    Please accept our sincere appreciation for your commendable efforts in holding the workshops on
+    Academic writing. We are inspired to put your ideas into practice and are confident that your
+    contributions will have a lasting impact.
+  quote_id: >-
+    Terimalah penghargaan tulus kami atas upaya Anda yang patut dipuji dalam menyelenggarakan
+    lokakarya penulisan akademik. Kami terinspirasi untuk menerapkan gagasan Anda dan yakin
+    kontribusi Anda akan berdampak jangka panjang.
+  consent: Writer agreed to publication (confirmed by Tanzil, 29 November 2026)
+  verified: true
+
+- id: testi-2025-urazbayeva
+  name: Urazbayeva Gulnara
+  role: Auezov University
+  country: KZ
+  source: Email after the International Winter School 2025
+  source_id: Email setelah International Winter School 2025
+  date: '2025-12'
+  lang: en
+  quote: >-
+    We truly appreciate your cooperation, high professionalism, and significant contribution to the
+    development of international scientific and educational collaboration.
+  quote_id: >-
+    Kami sangat menghargai kerja sama, profesionalisme yang tinggi, dan kontribusi besar Anda bagi
+    pengembangan kolaborasi ilmiah dan pendidikan internasional.
+  consent: Writer agreed to publication (confirmed by Tanzil, 29 November 2026)
   verified: true
 
 - id: testi-2022-soedarmono
