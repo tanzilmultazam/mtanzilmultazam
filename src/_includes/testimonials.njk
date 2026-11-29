@@ -1,5 +1,6 @@
 {#- Testimonial carousel. Shows only verified entries; with none, shows an invitation. -#}
-{%- set items = testimonials | where("verified", true) -%}
+{#- Approved rows from the Google Sheet come first (newest), then the curated testimonials.yml. -#}
+{%- set items = (sheetTestimonials | reverse).concat(testimonials | where("verified", true)) -%}
 {%- set writeHref = "mailto:" + profile.email + "?subject=" + (i18n.testi_mail_subject[lang] | urlencode) + "&body=" + i18n.testi_mail_body[lang] -%}
 <section class="band testi-band" id="testimonials" aria-labelledby="testi-heading">
   <div class="wrap">

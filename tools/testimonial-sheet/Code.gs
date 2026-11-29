@@ -7,13 +7,26 @@
  * 3. Deploy > New deployment > type "Web app".
  *    Execute as: Me. Who has access: Anyone. Deploy and authorise.
  * 4. Copy the Web app URL (ends in /exec) into profile.yml > testimonial_sheet.endpoint.
+ * 5. Run the function setup() once (Run button): it adds the Status dropdown.
  *
- * Nothing here publishes a testimonial. New rows arrive with Status "Menunggu verifikasi";
- * a testimonial appears on the website only after it is copied into testimonials.yml.
+ * Approving: change Status to "Disetujui". The website reads approved rows when it is rebuilt:
+ * automatically once a day, or at once through the "Situs web" menu > "Terbitkan sekarang".
+ * Only rows with Status "Disetujui" are ever shared, and never the email column.
+ *
+ * "Terbitkan sekarang" needs a GitHub token (optional):
+ * GitHub > Settings > Developer settings > Fine-grained tokens > Generate new token.
+ * Repository access: only tanzilmultazam/mtanzilmultazam. Permissions: Actions = Read and write.
+ * Then in Apps Script: Project Settings > Script Properties > add GITHUB_TOKEN = the token.
+ *
+ * After changing this file, update the deployment: Deploy > Manage deployments > edit (pencil)
+ * > Version: New version > Deploy. The /exec URL stays the same.
  */
 const SHEET_NAME = ""; // empty = first tab
 const MAX = { name: 120, email: 160, role: 200, country: 80, context: 200, quote: 600, consent: 300, lang: 5 };
 const HOURLY_LIMIT = 30; // rows per hour, a guard against floods
+const STATUS = { pending: "Menunggu verifikasi", approved: "Disetujui", rejected: "Ditolak" };
+const REPO = "tanzilmultazam/mtanzilmultazam";
+const WORKFLOW = "pages.yml";
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
@@ -32,18 +45,71 @@ function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
-    const sheet = SHEET_NAME ? ss.getSheetByName(SHEET_NAME) : ss.getSheets()[0];
-    sheet.appendRow([new Date(), v.name, v.email, v.role, v.country, v.context, v.quote, v.consent, v.lang, "Menunggu verifikasi"]);
+    sheet_().appendRow([new Date(), v.name, v.email, v.role, v.country, v.context, v.quote, v.consent, v.lang, STATUS.pending]);
   } finally {
     lock.releaseLock();
   }
   return reply_(true);
 }
 
-// Opening the /exec URL in a browser shows that the endpoint is alive.
-function doGet() {
-  return reply_(true, "ready");
+// /exec shows that the endpoint is alive; /exec?list=approved returns approved testimonials
+// (no email addresses) for the website build.
+function doGet(e) {
+  if (!(e && e.parameter && e.parameter.list === "approved")) return reply_(true, "ready");
+  const rows = sheet_().getDataRange().getValues();
+  const head = rows.shift().map(String);
+  const col = (name) => head.indexOf(name);
+  const c = {
+    time: col("Waktu"), name: col("Nama"), role: col("Jabatan dan institusi"), country: col("Negara"),
+    context: col("Konteks kerja sama"), quote: col("Testimoni"), consent: col("Persetujuan"),
+    lang: col("Bahasa halaman"), status: col("Status"),
+  };
+  const out = [];
+  rows.forEach((r, i) => {
+    if (String(r[c.status]).trim() !== STATUS.approved || !String(r[c.consent]).trim()) return;
+    const t = r[c.time] instanceof Date ? r[c.time] : new Date(r[c.time]);
+    out.push({
+      row: i + 2,
+      date: isNaN(t) ? "" : Utilities.formatDate(t, "Asia/Jakarta", "yyyy-MM"),
+      name: String(r[c.name]), role: String(r[c.role]), country: String(r[c.country]),
+      context: String(r[c.context]), quote: String(r[c.quote]), lang: String(r[c.lang] || ""),
+      consent: String(r[c.consent]),
+    });
+  });
+  return ContentService.createTextOutput(JSON.stringify({ ok: true, items: out })).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Run once: dropdown for Status, existing empty statuses set to pending.
+function setup() {
+  const sh = sheet_();
+  const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
+  const col = head.indexOf("Status") + 1;
+  const rule = SpreadsheetApp.newDataValidation().requireValueInList([STATUS.pending, STATUS.approved, STATUS.rejected], true).build();
+  sh.getRange(2, col, sh.getMaxRows() - 1, 1).setDataValidation(rule);
+  sh.setFrozenRows(1);
+}
+
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu("Situs web").addItem("Terbitkan sekarang", "publishNow").addToUi();
+}
+
+// Starts the website build on GitHub, so newly approved testimonials appear in a few minutes.
+function publishNow() {
+  const ui = SpreadsheetApp.getUi();
+  const token = PropertiesService.getScriptProperties().getProperty("GITHUB_TOKEN");
+  if (!token) { ui.alert("GITHUB_TOKEN belum diisi di Script Properties. Situs tetap diperbarui otomatis sekali sehari."); return; }
+  const res = UrlFetchApp.fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+    method: "post", contentType: "application/json", muteHttpExceptions: true,
+    headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+    payload: JSON.stringify({ ref: "main" }),
+  });
+  const ok = res.getResponseCode() === 204;
+  ui.alert(ok ? "Pembaruan situs dimulai. Testimoni yang disetujui tampil dalam 2–3 menit." : "Gagal (" + res.getResponseCode() + "): " + res.getContentText().slice(0, 200));
+}
+
+function sheet_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  return SHEET_NAME ? ss.getSheetByName(SHEET_NAME) : ss.getSheets()[0];
 }
 
 // Trim, cut to length, and stop spreadsheet formula injection.
