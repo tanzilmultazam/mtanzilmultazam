@@ -124,9 +124,25 @@ identifiers:
     value: A-2135-2016
     url: http://www.researcherid.com/rid/A-2135-2016
 
-# Link to the form where colleagues can submit a testimonial (for example a Google Form).
-# Leave empty to use an email link instead.
-testimonial_form: ""
+# Google Sheet that receives testimonials from the website's own form, through an Apps Script
+# web app (code and steps in tools/testimonial-sheet/Code.gs). Paste the /exec URL below.
+# When set, this is used instead of the Google Form option.
+testimonial_sheet:
+  endpoint: "https://script.google.com/macros/s/AKfycbx2cB7YVztW5AYI80FQ4Khqb8-WC-CgP6StWpG0ExDR2HviIJRUgS76vi-Nia9mYcIS/exec"
+
+# Google Form that receives testimonials sent from the website's own form.
+# Fill in form_id and the entry numbers from the form's pre-filled link (see README).
+# While both endpoint and form_id are empty, the website form opens the visitor's email app instead.
+testimonial_gform:
+  form_id: ""
+  entries:
+    name: ""
+    email: ""
+    role: ""
+    country: ""
+    context: ""
+    quote: ""
+    consent: ""
 
 links:
   - label: LinkedIn

@@ -13,6 +13,7 @@
       <div><dt>{{ i18n.stat_cities[lang] }}</dt><dd>{{ t.citiesSpoken }}</dd></div>
       <div><dt>{{ i18n.stat_talks[lang] }}</dt><dd>{{ t.talks }}</dd></div>
       <div class="map-stats-minor"><dt>{{ i18n.stat_visited[lang] | fmt({ n: t.countriesVisited - t.countriesSpoken }) }}</dt><dd>{{ t.countriesVisited }}</dd></div>
+      <div class="map-stats-minor"><dt>{{ i18n.stat_cities_visited[lang] }}</dt><dd>{{ t.citiesVisited }}</dd></div>
     </dl>
 
     <div class="vmap" data-map>
@@ -40,7 +41,7 @@
               <li>
                 <img class="flag" src="/assets/flags/{{ r.code | lower }}.svg" alt="" width="20" height="15">
                 <span class="vf-name">{{ r[lang] }}</span>
-                <span class="vf-count">{% if r.talks > 0 %}{{ i18n.country_cities_one[lang] if r.talkCities.length == 1 else i18n.country_cities[lang] | fmt({ n: r.talkCities.length }) }}{% else %}{{ i18n.map_visit_short[lang] }}{% endif %}</span>
+                <span class="vf-count">{% if r.citiesVisited %}{{ i18n.country_cities_one[lang] if r.citiesVisited == 1 else i18n.country_cities[lang] | fmt({ n: r.citiesVisited }) }}{% else %}{{ i18n.country_talks_one[lang] if r.talks == 1 else i18n.country_talks[lang] | fmt({ n: r.talks }) }}{% endif %}</span>
               </li>
               {%- endfor %}
             </ul>

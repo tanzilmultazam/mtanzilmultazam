@@ -49,16 +49,38 @@ Beranda menampilkan peta (Dunia, Asia, Indonesia) dan statistik negara serta kot
 
 ## Testimoni
 
-Beranda memuat bagian **Kata kolega**. Isinya carousel yang bergeser otomatis setiap 6 detik, berhenti saat disentuh atau dipilih, dan bisa dijeda.
+Beranda memuat bagian **Kata kolega**: carousel testimoni terverifikasi yang bergeser otomatis setiap 6 detik.
 
-Alurnya:
-1. Pengunjung menekan **Tulis testimoni**. Tombol ini membuka formulir yang alamatnya diisi di `testimonial_form` pada `profile.yml`, misalnya Google Form. Kalau kosong, tombol membuka email berisi templat isian.
-2. Anda memeriksa isian dan memastikan penulis setuju testimoninya ditampilkan.
-3. Salin isian ke `src/_data/testimonials.yml` dengan `verified: true` dan isi `consent` dengan catatan persetujuannya.
+**Formulir di dalam situs.** Tombol **Tulis testimoni** membuka jendela formulir tanpa berpindah halaman. Isiannya: nama, email (tidak ditampilkan), jabatan dan institusi, negara, bentuk kerja sama, testimoni, dan persetujuan publikasi.
 
-Hanya testimoni `verified: true` yang tampil. Kalau belum ada, bagian ini hanya berisi ajakan menulis testimoni. Testimoni ditulis dalam bahasa aslinya; terjemahan Inggris bisa ditambahkan di `quote_en`.
+Ke mana isian dikirim ditentukan `profile.yml`, dengan urutan prioritas:
 
-**Isi Google Form yang disarankan:** nama, jabatan dan institusi, negara, bentuk kerja sama atau kegiatan yang diikuti, testimoni (maksimal 60 kata), dan kotak centang persetujuan publikasi.
+1. `testimonial_sheet.endpoint` terisi: isian langsung menjadi baris baru di Google Sheet (tanpa Google Form).
+2. `testimonial_gform.form_id` terisi: isian masuk ke Google Form.
+3. Keduanya kosong: formulir membuka aplikasi email pengunjung dengan isian yang sudah terisi.
+
+**Menghubungkan langsung ke Google Sheet (disarankan)**
+
+Sheet penampung sudah dibuat di Google Drive dengan nama *Testimoni Website — Mochammad Tanzil Multazam*, berisi kolom Waktu, Nama, Email, Jabatan dan institusi, Negara, Konteks kerja sama, Testimoni, Persetujuan, Bahasa halaman, Status.
+
+1. Buka Sheet itu, lalu **Ekstensi → Apps Script**.
+2. Hapus isi editor, tempel seluruh isi `tools/testimonial-sheet/Code.gs`, lalu simpan.
+3. **Terapkan → Deployment baru**, jenis **Aplikasi web**. *Jalankan sebagai*: Saya. *Yang memiliki akses*: **Siapa saja**. Klik Terapkan dan berikan izin.
+4. Salin URL aplikasi web (berakhiran `/exec`) ke `testimonial_sheet.endpoint` di `profile.yml`, atau kirim ke Claude.
+5. Uji: buka URL `/exec` di browser; harus tampil `{"ok":true,"note":"ready"}`.
+
+Catatan: bila pilihan *Siapa saja* tidak muncul (hanya "Siapa saja di umsida.ac.id"), admin Google Workspace kampus membatasi aplikasi web. Pakai akun Gmail pribadi untuk Sheet dan skripnya, atau minta admin membuka izin itu. Kode menolak isian bot (kolom jebakan), membatasi 30 isian per jam, dan menetralkan teks yang diawali `=`, `+`, `-`, atau `@` agar tidak dijalankan sebagai rumus. Setiap baris baru berstatus *Menunggu verifikasi*; tidak ada yang tampil di situs sebelum Anda menyalinnya ke `testimonials.yml`.
+
+**Menghubungkan ke Google Form (alternatif)**
+
+1. Buat Google Form dengan 7 pertanyaan, berurutan: Nama lengkap (jawaban singkat), Email (jawaban singkat), Jabatan dan institusi (jawaban singkat), Negara (jawaban singkat), Bentuk kerja sama atau kegiatan (jawaban singkat), Testimoni (paragraf), Persetujuan publikasi (kotak centang dengan satu pilihan, teksnya persis `Persetujuan publikasi: ya`; tambahkan pilihan kedua `Consent to publish: yes` untuk pengunjung versi Inggris).
+2. Di Setelan, matikan "Batasi ke pengguna di organisasi Anda" dan "Kumpulkan alamat email". Jangan wajibkan login.
+3. Menu ⋮ → **Dapatkan link pra-isi**. Isi setiap kolom dengan teks apa saja, klik **Dapatkan link**, lalu salin.
+4. Kirim link itu ke Claude, atau isi sendiri: angka setelah `/forms/d/e/` adalah `form_id`, dan setiap `entry.123456789` adalah nomor untuk kolom yang sesuai.
+
+Setelah testimoni masuk dan dikonfirmasi, salin ke `src/_data/testimonials.yml` dengan `verified: true` dan catatan `consent`. Kutipan ditulis kata demi kata; potongan ditandai "…".
+
+**Salin email.** Tombol **Email me** dan alamat email di footer menyalin alamat ke clipboard dan menampilkan notifikasi, dengan tautan untuk membuka aplikasi email.
 
 ## Dua bahasa
 

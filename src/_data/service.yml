@@ -182,13 +182,21 @@ advisory:
     end: 2024
     sources: [resume, orcid]
   - id: adv-journal-assessor
-    role: Journal accreditation assessor
-    role_id: Asesor akreditasi jurnal ilmiah
+    role: Journal accreditation assessor (e-journal management)
+    role_id: Asesor akreditasi jurnal ilmiah (bidang manajemen e-journal)
     org: Ministry of Research, Technology and Higher Education
     org_id: Kementerian Riset, Teknologi, dan Pendidikan Tinggi
-    start: 2017
+    start: 2018
     end: 2020
-    sources: [orcid, library]
+    sources: [orcid, library, undangan-asesor-2018-2020]
+  - id: adv-sinta-verifier
+    role: Member, SINTA verification team
+    role_id: Anggota tim verifikasi SINTA
+    org: Directorate General of Research and Development Strengthening, Ministry of Research, Technology and Higher Education
+    org_id: Direktorat Jenderal Penguatan Riset dan Pengembangan, Kementerian Riset, Teknologi, dan Pendidikan Tinggi
+    start: 2017
+    end: 2017
+    sources: [sertifikat-verifikator-sinta-2017]
   - id: adv-notary-supervisor
     role: Member, Regional Supervisory Council of Notaries
     role_id: Anggota Majelis Pengawas Daerah Notaris
