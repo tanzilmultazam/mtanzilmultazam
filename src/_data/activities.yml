@@ -1482,3 +1482,25 @@
   countries: [ID]
   mode: null
   sources: [undangan-putm-2026]
+- id: act-2026-11-eagi-lecture
+  type: lecture
+  scope: international
+  title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
+  event: Guest lecture during an academic visit, 16–22 November 2026
+  host: A.K. Kussayinov Eurasian Humanities Institute
+  date: '2026-11'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  sources: [sertifikat-eagi-2026]
+- id: act-2026-11-eagi-roundtable
+  type: presentation
+  scope: international
+  title: 'When AI Does Business: Who Is Legally Responsible?'
+  event: 'Round table "Education Without Borders: A Dialogue Between the Universities of Kazakhstan, China, and Indonesia"'
+  host: A.K. Kussayinov Eurasian Humanities Institute
+  date: '2026-11'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  sources: [sertifikat-eagi-2026]
