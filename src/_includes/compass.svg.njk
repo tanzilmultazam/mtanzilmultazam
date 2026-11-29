@@ -1,0 +1,27 @@
+<svg class="vmap-compass" viewBox="-60 -60 120 120" aria-hidden="true" focusable="false">
+  <g class="cp">
+    <circle r="52" class="cp-ring"/>
+    <circle r="47" class="cp-ring-thin"/>
+    <circle r="31" class="cp-ring-thin"/>
+    {#- degree ticks every 10°, longer every 30° #}
+    {%- for i in range(0, 36) %}
+    <line x1="0" y1="-47" x2="0" y2="{{ -43 if i % 3 else -40 }}" transform="rotate({{ i * 10 }})" class="cp-tick"/>
+    {%- endfor %}
+    {#- 8 minor points (intercardinal + secondary) #}
+    {%- for a in [22.5, 67.5, 112.5, 157.5, 202.5, 247.5, 292.5, 337.5] %}
+    <path d="M0 -30 L3.2 -4 L0 0 L-3.2 -4 Z" transform="rotate({{ a }})" class="cp-minor"/>
+    {%- endfor %}
+    {%- for a in [45, 135, 225, 315] %}
+    <path d="M0 -36 L5 -5 L0 0 Z" transform="rotate({{ a }})" class="cp-mid-a"/>
+    <path d="M0 -36 L-5 -5 L0 0 Z" transform="rotate({{ a }})" class="cp-mid-b"/>
+    {%- endfor %}
+    {#- 4 cardinal points, half dark half light #}
+    {%- for a in [0, 90, 180, 270] %}
+    <path d="M0 -46 L7 -7 L0 0 Z" transform="rotate({{ a }})" class="cp-main-a"/>
+    <path d="M0 -46 L-7 -7 L0 0 Z" transform="rotate({{ a }})" class="cp-main-b"/>
+    {%- endfor %}
+    <circle r="4.5" class="cp-hub"/>
+    <circle r="1.8" class="cp-hub-dot"/>
+    <text y="-52.5" class="cp-n" text-anchor="middle">N</text>
+  </g>
+</svg>

@@ -1,57 +1,71 @@
 # Grants, contracts and awards. Add amount only if you are happy to publish it.
+# Grant titles stay in their original language (title); title_en is the English
+# translation, shown only on the English site.
 grants:
   - id: grant-2023-aml-blockchain
-    title: Money laundering patterns in the blockchain ecosystem, supporting the MBKM programme in the Information Technology Crime course
+    title: Pola pencucian uang pada ekosistem blockchain sebagai penunjang Program MBKM di Mata Kuliah Kejahatan Teknologi Informasi
+    title_en: Money laundering patterns in the blockchain ecosystem, supporting the MBKM programme in the Information Technology Crime course
     funder: Universitas Muhammadiyah Sidoarjo
     start: 2023-01
     end: 2024-01
     type: grant
     sources: [orcid]
   - id: grant-2022-blockchain-audit
-    title: Legal audit of blockchain-based businesses, supporting problem-based learning in the Cyber Law course
+    title: Audit hukum pada usaha berbasis blockchain sebagai pendukung Problem Based Learning pada Program Merdeka Belajar-Kampus Merdeka di Mata Kuliah Hukum Cyber
+    title_en: Legal audit of blockchain-based businesses, supporting problem-based learning in the Cyber Law course
     funder: Universitas Muhammadiyah Sidoarjo
     start: 2022-01
     end: 2022-05
     type: grant
     sources: [orcid]
   - id: grant-2017-bumdes
-    title: Legal construction of village-owned enterprises (BUMDes) to improve village welfare
+    title: Konstruksi hukum Badan Usaha Milik Desa di Indonesia untuk meningkatkan kesejahteraan masyarakat desa
+    title_en: Legal construction of village-owned enterprises (BUMDes) to improve village welfare
     funder: Directorate General of Higher Education
+    funder_id: Direktorat Jenderal Pendidikan Tinggi
     start: 2017-04
     end: 2017-11
     type: contract
     sources: [orcid]
   - id: grant-2017-ibm-kerupuk
-    title: Community service for fish-cracker producers, Sawohan Village (IbM)
+    title: IbM Pengrajin Kerupuk Ikan Desa Sawohan
+    title_en: Community service for fish-cracker producers, Sawohan Village
     funder: Directorate General of Higher Education
+    funder_id: Direktorat Jenderal Pendidikan Tinggi
     start: 2017-04
     end: 2017-11
     type: contract
     sources: [orcid]
   - id: grant-2016-rechtsidee
-    title: "Electronic journal governance assistance: Rechtsidee"
+    title: "Bantuan Tata Kelola Jurnal Elektronik: Rechtsidee Journal"
+    title_en: "Electronic journal governance assistance: Rechtsidee"
     funder: Ministry of Research, Technology and Higher Education
+    funder_id: Kementerian Riset, Teknologi, dan Pendidikan Tinggi
     start: 2016-05
     end: 2016-12
     type: contract
     sources: [orcid]
   - id: grant-2016-verlijden
-    title: Verlijden in the making of notarial deeds in Sidoarjo Regency
+    title: Verlijden dalam pembuatan akta notaris di Kabupaten Sidoarjo
+    title_en: Verlijden in the making of notarial deeds in Sidoarjo Regency
     funder: Ministry of Research, Technology and Higher Education
+    funder_id: Kementerian Riset, Teknologi, dan Pendidikan Tinggi
     start: 2016-03
     end: 2016-11
     type: grant
     sources: [orcid]
   - id: grant-2015-village-autonomy
-    title: The shifting of the village autonomy concept in Indonesia
+    title: The shifting of village autonomy concept in Indonesia
     funder: Universitas Muhammadiyah Sidoarjo
     start: 2015-12
     end: 2016-02
     type: grant
     sources: [orcid]
   - id: grant-2015-bnpt
-    title: Potential for radicalism and terrorism in East Java Province
+    title: Potensi radikal terorisme di Provinsi Jawa Timur
+    title_en: Potential for radicalism and terrorism in East Java Province
     funder: National Counter Terrorism Agency (BNPT)
+    funder_id: Badan Nasional Penanggulangan Terorisme (BNPT)
     start: 2015-05
     end: 2015-12
     type: contract
@@ -60,20 +74,34 @@ grants:
 awards:
   - id: honor-2026-esil
     title: Honorary Professor
+    title_id: Honorary Professor (gelar kehormatan)
     org: Esil University, Astana, Kazakhstan
     year: 2026
     date: 2026-10
     note: Conferred by decision of the Academic Council, 1 October 2026 (Minutes No. 2).
+    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 Oktober 2026 (Risalah No. 2).
     sources: [diploma]
   - id: honor-2026-eagi
     title: Honorary Professor
+    title_id: Honorary Professor (gelar kehormatan)
     org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
     year: 2026
     date: 2026-09
     note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
+    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 September 2026 (Protokol No. 1).
     sources: [attestat]
+  - id: award-2022-hsbc-psf-recognition
+    title: Letter of Recognition, HSBC-PSF Project
+    title_id: Surat Pengakuan (Letter of Recognition), HSBC-PSF Project
+    org: HSBC Indonesia, Putera Sampoerna Foundation and Sampoerna University
+    year: 2022
+    date: 2022-07
+    note: Issued by the project manager for contributions to the HSBC-PSF higher education and SME programmes in Indonesia, 2017–2020.
+    note_id: Diterbitkan oleh manajer proyek atas kontribusi pada program pendidikan tinggi dan UMKM HSBC-PSF di Indonesia, 2017–2020.
+    sources: [letter-of-recognition-hsbc-psf-2022]
   - id: award-2018-best-lecturer
     title: Best Lecturer, university level
+    title_id: Dosen Terbaik Tingkat Universitas
     org: Universitas Muhammadiyah Sidoarjo
     year: 2018
     sources: [orcid]

@@ -2,16 +2,22 @@
 # The website shows the source and date next to every number.
 - id: met-scopus-docs
   label: documents indexed in Scopus
+  label_id: dokumen terindeks Scopus
   value: 27
   source: Scopus author export (author ID 57200559335)
+  source_id: Ekspor profil penulis Scopus (ID 57200559335)
   retrieved: 2026-11
 - id: met-scopus-citations
   label: citations in Scopus
+  label_id: sitasi di Scopus
   value: 73
   source: Scopus author export, sum of "Cited by"
+  source_id: Ekspor profil penulis Scopus, jumlah kolom "Cited by"
   retrieved: 2026-11
 - id: met-scopus-h
   label: h-index, Scopus
+  label_id: indeks-h Scopus
   value: 5
   source: Computed from the Scopus author export
+  source_id: Dihitung dari ekspor profil penulis Scopus
   retrieved: 2026-11

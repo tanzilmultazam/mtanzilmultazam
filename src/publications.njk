@@ -1,34 +1,51 @@
 ---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/publications/"
 layout: base.njk
-title: Publications
-permalink: /publications/
-description: Journal articles, conference papers and books by Mochammad Tanzil Multazam, with DOIs.
 jsonldWorks: true
+eleventyComputed:
+  title: "{{ i18n.pubs_title[lang] }}"
+  description: "{{ i18n.pubs_desc[lang] }}"
 ---
+{%- set scopus = profile.identifiers | where("label", "Scopus Author ID") | first -%}
+{%- set scholar = profile.identifiers | where("label", "Google Scholar") | first -%}
+{%- set orcid = profile.identifiers | where("label", "ORCID") | first -%}
 <section class="band page-head">
   <div class="wrap">
-    <h1>Publications</h1>
-    <p class="lede">Newest first, in APA 7 style. Each entry links to its DOI where one exists. For citation counts, see the
-      {% for id in profile.identifiers %}{% if id.label == "Scopus Author ID" %}<a href="{{ id.url }}">Scopus profile</a>{% endif %}{% endfor %} or
-      {% for id in profile.identifiers %}{% if id.label == "Google Scholar" %}<a href="{{ id.url }}">Google Scholar</a>{% endif %}{% endfor %}.</p>
+    <h1>{{ i18n.pubs_title[lang] }}</h1>
+    <p class="lede">{{ i18n.pubs_lede[lang] }} <a href="{{ scopus.url }}">{{ i18n.scopus_profile[lang] }}</a> {{ i18n.footer_or[lang] }} <a href="{{ scholar.url }}">Google Scholar</a>.</p>
 
-    <form class="filters" aria-label="Filter publications">
+    <div class="export" aria-labelledby="export-title">
+      <h2 id="export-title" class="export-title">{{ i18n.export_title[lang] }}</h2>
+      <p class="export-links">
+        <a href="/publications.bib" download>BibTeX</a>
+        <a href="/publications.ris" download>RIS</a>
+        <a href="/publications.json" download>CSL-JSON</a>
+        <a href="/publications.csv" download>CSV</a>
+      </p>
+      <p class="export-note">{{ i18n.export_lede[lang] }}</p>
+    </div>
+
+    <form class="filters" aria-label="{{ i18n.filter_label[lang] }}">
       <fieldset>
-        <legend>Type</legend>
-        <label><input type="radio" name="type" value="all" checked> All ({{ publications.length }})</label>
-        <label><input type="radio" name="type" value="journal-article"> Journal articles ({{ publications | count("type", "journal-article") }})</label>
-        <label><input type="radio" name="type" value="conference-paper"> Conference papers ({{ publications | count("type", "conference-paper") }})</label>
-        <label><input type="radio" name="type" value="book"> Books ({{ publications | count("type", "book") }})</label>
+        <legend>{{ i18n.filter_type[lang] }}</legend>
+        <label><input type="radio" name="type" value="all" checked> {{ i18n.filter_all[lang] }} ({{ publications.length }})</label>
+        {%- for t in ["journal-article", "conference-paper", "book"] %}
+        <label><input type="radio" name="type" value="{{ t }}"> {{ i18n.types_plural[t][lang] }} ({{ publications | count("type", t) }})</label>
+        {%- endfor %}
       </fieldset>
       <fieldset>
-        <legend>Area</legend>
-        <label><input type="radio" name="field" value="all" checked> All areas</label>
-        <label><input type="radio" name="field" value="law"> Law and technology</label>
-        <label><input type="radio" name="field" value="scholarly-communication"> Scholarly communication</label>
-        <label><input type="radio" name="field" value="interdisciplinary"> Interdisciplinary collaborations</label>
+        <legend>{{ i18n.filter_area[lang] }}</legend>
+        <label><input type="radio" name="field" value="all" checked> {{ i18n.filter_all_areas[lang] }}</label>
+        <label><input type="radio" name="field" value="law"> {{ i18n.area_law[lang] }}</label>
+        <label><input type="radio" name="field" value="scholarly-communication"> {{ i18n.area_schol[lang] }}</label>
+        <label><input type="radio" name="field" value="interdisciplinary"> {{ i18n.area_inter[lang] }}</label>
       </fieldset>
     </form>
-    <p class="filter-status" aria-live="polite"></p>
+    <p class="filter-status" aria-live="polite" data-template="{{ i18n.filter_status[lang] }}"></p>
   </div>
 </section>
 
@@ -42,8 +59,7 @@ jsonldWorks: true
       </ol>
     </div>
     {%- endfor %}
-    <p class="note">Preprints on the UMSIDA Preprints server, teaching materials and slides are listed on the
-      {% for id in profile.identifiers %}{% if id.label == "ORCID" %}<a href="{{ id.url }}">ORCID record</a>{% endif %}{% endfor %}.</p>
+    <p class="note">{{ i18n.pubs_note[lang] }} <a href="{{ orcid.url }}">{{ i18n.orcid_record[lang] }}</a>.</p>
   </div>
 </section>
 
@@ -61,7 +77,7 @@ jsonldWorks: true
       li.hidden = !ok; if (ok) shown++;
     }
     for (const g of groups) g.hidden = !g.querySelector(".pub:not([hidden])");
-    status.textContent = `Showing ${shown} of ${items.length} publications.`;
+    status.textContent = status.dataset.template.replace("{n}", shown).replace("{t}", items.length);
   });
 })();
 </script>

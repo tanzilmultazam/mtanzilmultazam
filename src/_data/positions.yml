@@ -1,16 +1,20 @@
 # Employment and appointed positions. end: null means the position is current.
 # Dates are YYYY or YYYY-MM. Only mark a position current if it still is.
+# Indonesian text goes in the fields ending in _id.
 - id: pos-rank-lektor-kepala
   title: Lektor Kepala (Associate Professor) in Business and Technology Law
+  title_id: Lektor Kepala, ranting ilmu Hukum Bisnis dan Teknologi
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2025-10
   end: null
   summary: Academic rank conferred by the Minister of Higher Education, Science and Technology, after passing the national competency assessment for Lektor Kepala in September 2025.
+  summary_id: Jabatan akademik yang ditetapkan oleh Menteri Pendidikan Tinggi, Sains, dan Teknologi setelah lulus uji kompetensi kenaikan jabatan Lektor Kepala pada September 2025.
   sources: [sk-kenaikan-jabatan, sertifikat-ujikom]
 
 - id: pos-rank-lektor
   title: Lektor (Assistant Professor)
+  title_id: Lektor
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2023-03
@@ -19,60 +23,75 @@
 
 - id: pos-umsida-lecturer
   title: Lecturer, Department of Law
+  title_id: Dosen Program Studi Hukum
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2013-06
   end: null
   summary: Teaches corporate law, corporate crime, cybercrime and IT law, blockchain and cyber law, research methods and digital forensics.
+  summary_id: Mengampu Hukum Perusahaan, Kejahatan Korporasi, Kejahatan Siber dan Hukum Teknologi Informasi, Hukum Blockchain dan Siber, Metode Penelitian, serta Forensik Digital.
   sources: [orcid, resume, library]
 
 - id: pos-umsida-library-director
   title: Director of the University Library
+  title_id: Direktur Perpustakaan
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2023-03
   end: null
   summary: Leads information, digital and academic literacy services and supports the university's scholarly publications, journals and international seminars.
+  summary_id: Memimpin layanan literasi informasi, digital, dan akademik, serta mendukung publikasi ilmiah, jurnal, dan seminar internasional universitas.
   sources: [orcid, resume, library]
 
 - id: pos-silkroad-director
   title: Founder and Director
+  title_id: Pendiri dan Direktur
   org: Silkroad Research Network
   location: Sidoarjo, Indonesia, and Samarkand, Uzbekistan
+  location_id: Sidoarjo, Indonesia, dan Samarkand, Uzbekistan
   start: 2023-10
   end: null
   summary: Connects Indonesian journal managers with universities in Central Asia and the Silk Road region for training, joint research and community service.
+  summary_id: Menghubungkan pengelola jurnal Indonesia dengan universitas di Asia Tengah dan kawasan Jalur Sutra untuk pelatihan, riset bersama, dan pengabdian masyarakat.
   sources: [orcid, resume, library]
 
 - id: pos-muhammadiyah-tarjih-advisor
   title: Expert Advisor on the crypto-asset fatwa
+  title_id: Tenaga Ahli penyusunan fatwa aset kripto
   org: Majelis Tarjih dan Tajdid, Muhammadiyah
   location: Yogyakarta, Indonesia
   start: 2025-01
   end: null
   summary: Provides legal and regulatory input on the ownership, trading and use of crypto assets for Muhammadiyah's religious guidance.
+  summary_id: Memberikan masukan hukum dan regulasi tentang kepemilikan, perdagangan, dan pemanfaatan aset kripto untuk tuntunan keagamaan Muhammadiyah.
   sources: [resume]
 
 - id: pos-crossref-gls-consultant
   title: Consultant, Grant Linking System (Asia)
+  title_id: Konsultan Grant Linking System (Asia)
   org: Crossref
   location: Remote
+  location_id: Jarak jauh
   start: 2026-03
   end: 2026-10
   summary: Engagement with research funders in Asia on registering grants and linking them to publications.
+  summary_id: Pendampingan lembaga pendana riset di Asia untuk mendaftarkan hibah dan menautkannya ke publikasi.
   sources: [orcid, library]
 
 - id: pos-umsida-publication-center
   title: Head of the Scientific Publication Center
+  title_id: Kepala Pusat Publikasi Ilmiah
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2016
   end: 2023-03
   summary: Managed the university's journals, academic books and international seminars. All UMSIDA journals gained national accreditation during this period.
+  summary_id: Mengelola jurnal, buku ilmiah, dan seminar internasional universitas. Seluruh jurnal UMSIDA memperoleh akreditasi nasional pada periode ini.
   sources: [resume, library, orcid]
 
 - id: pos-rechtsidee-eic
   title: Editor-in-Chief, Rechtsidee
+  title_id: Ketua Dewan Redaksi, Rechtsidee
   org: Universitas Muhammadiyah Sidoarjo
   location: Sidoarjo, Indonesia
   start: 2014
@@ -81,9 +100,12 @@
 
 - id: pos-fkpt-researcher
   title: Researcher
+  title_id: Peneliti
   org: Forum Koordinasi Penanggulangan Terorisme, East Java (affiliated with BNPT)
+  org_id: Forum Koordinasi Penanggulangan Terorisme Jawa Timur (mitra BNPT)
   location: Surabaya, Indonesia
   start: 2014-06
   end: 2016-12
   summary: Outreach and research on the causes of radicalisation and terrorism in East Java.
+  summary_id: Sosialisasi dan riset tentang faktor penyebab radikalisme dan terorisme di Jawa Timur.
   sources: [resume]

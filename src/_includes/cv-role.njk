@@ -1,0 +1,5 @@
+<li class="cv-row">
+  <span class="cv-when">{{ r.start | default(null) | period(r.end, lang) or i18n.current[lang] }}</span>
+  {%- set loc = r | tr("location", lang) %}{% set note = r | tr("note", lang) %}
+  <span class="cv-what"><strong>{{ (r | tr("role", lang)) or (r | tr("title", lang)) or (r | tr("degree", lang)) }}</strong>, {{ r | tr("org", lang) }}{% if loc %}, {{ loc }}{% endif %}.{% if note %} {{ note }}{% endif %}</span>
+</li>

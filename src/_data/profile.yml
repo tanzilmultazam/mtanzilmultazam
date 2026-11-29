@@ -1,58 +1,111 @@
 # Identity and front-page text. Edit freely; keep the standard name and affiliation.
+# Bilingual text: write `{ en: ..., id: ... }`, or a field plus the same field with `_id`
+# (for example `title` and `title_id`). If the Indonesian text is missing, the English shows.
 name: Mochammad Tanzil Multazam
 name_short: Tanzil Multazam
 aliases: [M. Tanzil Multazam, M T Multazam, Mochamad Tanzil Multazam, Muhammad Tanzil Multazam]
 credentials: S.H., M.Kn.
-affiliation: Faculty of Law, Universitas Muhammadiyah Sidoarjo, Sidoarjo, Indonesia
+affiliation:
+  en: Faculty of Law, Universitas Muhammadiyah Sidoarjo, Sidoarjo, Indonesia
+  id: Fakultas Hukum, Universitas Muhammadiyah Sidoarjo, Sidoarjo, Indonesia
 email: tanzilmultazam@umsida.ac.id
 portrait: /assets/img/portrait.jpg
-portrait_alt: Mochammad Tanzil Multazam outdoors in winter, wearing a black peci and scarf
+portrait_alt:
+  en: Mochammad Tanzil Multazam outdoors in winter, wearing a black peci and scarf
+  id: Mochammad Tanzil Multazam di luar ruangan saat musim dingin, mengenakan peci hitam dan syal
 
 roles:
-  - Associate Professor (Lektor Kepala) of Business and Technology Law, Faculty of Law, Universitas Muhammadiyah Sidoarjo
-  - Director of the University Library, Universitas Muhammadiyah Sidoarjo
-  - Doctoral candidate in Law, Universitas Brawijaya
-  - Honorary Professor, Esil University and A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan
+  - en: Associate Professor (Lektor Kepala) of Business and Technology Law, Faculty of Law, Universitas Muhammadiyah Sidoarjo
+    id: Lektor Kepala bidang Hukum Bisnis dan Teknologi, Fakultas Hukum, Universitas Muhammadiyah Sidoarjo
+  - en: Director of the University Library, Universitas Muhammadiyah Sidoarjo
+    id: Direktur Perpustakaan, Universitas Muhammadiyah Sidoarjo
+  - en: Doctoral candidate in Law, Universitas Brawijaya
+    id: Kandidat Doktor Ilmu Hukum, Universitas Brawijaya
+  - en: Honorary Professor, Esil University and A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan
+    id: Honorary Professor (gelar kehormatan), Esil University dan A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan
 
-intro: >-
-  I study how law keeps up with code: the legal status of decentralized exchanges,
-  smart contracts, NFTs and virtual land, and the due diligence that blockchain
-  enterprises owe their users. I also work on the plumbing of scholarship itself,
-  helping Indonesian and Central Asian journals register DOIs, adopt persistent
-  identifiers and publish in open access.
+intro:
+  en: >-
+    I study how law keeps up with code: the legal status of decentralized exchanges,
+    smart contracts, NFTs and virtual land, and the due diligence that blockchain
+    enterprises owe their users. I also work on the plumbing of scholarship itself,
+    helping Indonesian and Central Asian journals register DOIs, adopt persistent
+    identifiers and publish in open access.
+  id: >-
+    Saya meneliti bagaimana hukum mengikuti perkembangan kode: status hukum bursa
+    terdesentralisasi, kontrak pintar, NFT dan tanah virtual, serta uji tuntas yang wajib
+    dilakukan perusahaan blockchain terhadap penggunanya. Saya juga bekerja pada
+    infrastruktur ilmu pengetahuan itu sendiri, membantu jurnal di Indonesia dan Asia Tengah
+    mendaftarkan DOI, menerapkan pengenal persisten, dan terbit secara akses terbuka.
+
+# Neutral third-person summary used on the CV (the intro above is first person, for the website).
+cv_summary:
+  en: >-
+    Legal scholar in business and technology law whose research covers the regulation of
+    decentralized finance, smart contracts, NFTs and virtual land, legal due diligence for
+    blockchain enterprises, and cybercrime. Director of the University Library at
+    Universitas Muhammadiyah Sidoarjo and co-founder of Relawan Jurnal Indonesia. His work
+    on scholarly publishing, from journal editing since 2014 to DOIs, persistent identifiers,
+    open access and publication ethics, spans Indonesia and Central Asia.
+  id: >-
+    Akademisi hukum bisnis dan teknologi dengan fokus riset pada regulasi keuangan
+    terdesentralisasi, kontrak pintar, NFT dan tanah virtual, uji tuntas hukum bagi perusahaan
+    blockchain, serta kejahatan siber. Direktur Perpustakaan Universitas Muhammadiyah Sidoarjo
+    dan salah satu pendiri Relawan Jurnal Indonesia. Kiprahnya dalam publikasi ilmiah, mulai dari
+    pengelolaan jurnal sejak 2014 hingga DOI, pengenal persisten, akses terbuka, dan etika
+    publikasi, menjangkau Indonesia dan Asia Tengah.
 
 research_focus:
   - title: Blockchain and digital-asset regulation
+    title_id: Regulasi blockchain dan aset digital
     text: >-
       Legal certainty for DeFi liquidity providers, smart-contract standard clauses,
       NFT ownership and virtual land, and legal due diligence for blockchain enterprises.
+    text_id: >-
+      Kepastian hukum bagi penyedia likuiditas DeFi, klausula baku dalam kontrak pintar,
+      kepemilikan NFT dan tanah virtual, serta uji tuntas hukum bagi perusahaan blockchain.
   - title: Cybercrime and digital evidence
+    title_id: Kejahatan siber dan bukti digital
     text: >-
       Personal data protection, cyberstalking, deepfakes and money laundering patterns
       in blockchain ecosystems, taught through cybercrime and digital forensics courses.
+    text_id: >-
+      Pelindungan data pribadi, cyberstalking, deepfake, dan pola pencucian uang dalam
+      ekosistem blockchain, yang diajarkan melalui mata kuliah kejahatan siber dan forensik digital.
   - title: Scholarly communication infrastructure
+    title_id: Infrastruktur komunikasi ilmiah
     text: >-
       DOIs, ORCID, grant identifiers and open access policy for journals in Indonesia
       and along the Silk Road, from editorial ethics to metadata quality.
+    text_id: >-
+      DOI, ORCID, pengenal hibah, dan kebijakan akses terbuka bagi jurnal di Indonesia
+      dan kawasan Jalur Sutra, dari etika editorial hingga kualitas metadata.
 
 current_projects:
   - title: Money laundering patterns in blockchain ecosystems
+    title_id: Pola pencucian uang dalam ekosistem blockchain
     text: >-
       Research on how laundering moves through DeFi protocols, to inform Indonesian
       regulatory frameworks and the teaching of information-technology crime.
+    text_id: >-
+      Riset tentang alur pencucian uang melalui protokol DeFi, sebagai masukan bagi kerangka
+      regulasi Indonesia dan pengajaran kejahatan teknologi informasi.
   - title: Silkroad Research Network
     text: >-
       A network linking journal editors and research offices in Indonesia with
       universities in Uzbekistan, Kazakhstan and the wider Silk Road region.
+    text_id: >-
+      Jejaring yang menghubungkan editor jurnal dan pengelola riset di Indonesia dengan
+      universitas di Uzbekistan, Kazakhstan, dan kawasan Jalur Sutra.
 
 teaching:
-  - Corporate Law
-  - Corporate Crime, including money laundering
-  - Cybercrime and IT Law
-  - Blockchain and Cyber Law
-  - Business Law
-  - Research Methods
-  - Digital Forensics
+  - { en: Corporate Law, id: Hukum Perusahaan }
+  - { en: "Corporate Crime, including money laundering", id: "Kejahatan Korporasi, termasuk pencucian uang" }
+  - { en: Cybercrime and IT Law, id: Kejahatan Siber dan Hukum Teknologi Informasi }
+  - { en: Blockchain and Cyber Law, id: Hukum Blockchain dan Siber }
+  - { en: Business Law, id: Hukum Bisnis }
+  - { en: Research Methods, id: Metode Penelitian }
+  - { en: Digital Forensics, id: Forensik Digital }
 
 identifiers:
   - label: ORCID
@@ -63,7 +116,7 @@ identifiers:
     url: https://www.scopus.com/authid/detail.uri?authorId=57200559335
   - label: SINTA
     value: "255752"
-    url: https://sinta.kemdikbud.go.id/authors/profile/255752
+    url: https://sinta.kemdiktisaintek.go.id/authors/profile/255752
   - label: Google Scholar
     value: -prqKvMAAAAJ
     url: https://scholar.google.com/citations?user=-prqKvMAAAAJ
@@ -75,6 +128,7 @@ links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/mochammad-tanzil-multazam-34b6b5104/
   - label: Library profile
+    label_id: Profil di Perpustakaan
     url: https://library.umsida.ac.id/kepala-perpustakaan/
   - label: Silkroad Research Network
     url: https://silkroadrn.org/

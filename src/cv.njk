@@ -1,0 +1,145 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/cv/"
+eleventyExcludeFromCollections: true
+---
+{%- set rank = positions | where("id", "pos-rank-lektor-kepala") | first -%}
+{%- set journals = publications | where("type", "journal-article") -%}
+{%- set confs = publications | where("type", "conference-paper") -%}
+{%- set books = publications | where("type", "book") -%}
+{%- set intl = activities | sortByDate | where("scope", "international") -%}
+{%- set natl = activities | sortByDate | whereIn("scope", ["national", "local"]) -%}
+{%- set mDocs = metrics | where("id", "met-scopus-docs") | first -%}
+{%- set mCit = metrics | where("id", "met-scopus-citations") | first -%}
+{%- set mH = metrics | where("id", "met-scopus-h") | first -%}
+{%- set home = site.url + ("/" | lurl(lang) | url) -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ i18n.cv_title[lang] }} | {{ profile.name }}</title>
+  <meta name="description" content="{{ i18n.cv_title[lang] }}: {{ profile.name }}">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/cv.css">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body data-footer="{{ profile.name }}: {{ i18n.cv_footer[lang] }}">
+  <nav class="cv-toolbar" aria-label="CV">
+    <a href="{{ '/' | lurl(lang) }}">{{ i18n.cv_back[lang] }}</a>
+    <span class="cv-toolbar-right">
+      <a href="{{ page.url | otherLang }}" hreflang="{{ 'id' if lang == 'en' else 'en' }}">{{ i18n.switch_to[lang] }}</a>
+      <a class="cv-download" href="{{ '/cv.pdf' if lang == 'en' else '/cv-id.pdf' }}" download>{{ i18n.cv_download[lang] }}</a>
+    </span>
+  </nav>
+
+  <article class="cv">
+    <header class="cv-head">
+      <div class="cv-id">
+        <h1>{{ profile.name }}{% if profile.credentials %}, {{ profile.credentials }}{% endif %}</h1>
+        <p class="cv-rank">{{ rank | tr("title", lang) }}<br>{{ profile.affiliation | L(lang) }}</p>
+        <p class="cv-contact">
+          <span>{{ profile.email }}</span>
+          <span>{{ home }}</span>
+          {%- for id in profile.identifiers %}{% if id.label in ["ORCID", "Scopus Author ID", "SINTA"] %}
+          <span>{{ id.label }} {{ id.value }}</span>{% endif %}{% endfor %}
+        </p>
+      </div>
+      <img class="cv-photo" src="{{ profile.portrait }}" alt="{{ profile.portrait_alt | L(lang) }}" width="436" height="558">
+    </header>
+
+    <section>
+      <h2>{{ i18n.cv_profile[lang] }}</h2>
+      <p>{{ profile.cv_summary | L(lang) }}</p>
+      <p class="cv-areas"><strong>{{ i18n.cv_areas[lang] }}:</strong> {% for f in profile.research_focus %}{{ f | tr("title", lang) }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+    </section>
+
+    <section>
+      <h2>{{ i18n.positions_cv[lang] }}</h2>
+      <ul class="cv-list">{% for r in positions | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+    </section>
+
+    <section>
+      <h2>{{ i18n.education[lang] }}</h2>
+      <ul class="cv-list">{% for r in education | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+    </section>
+
+    <section>
+      <h2>{{ i18n.honours[lang] }}</h2>
+      <ul class="cv-list">
+        {%- for a in funding.awards %}{% set n = a | tr("note", lang) %}
+        <li class="cv-row"><span class="cv-when">{{ (a.date or a.year) | date(lang) }}</span><span class="cv-what"><strong>{{ a | tr("title", lang) }}</strong>, {{ a.org }}.{% if n %} {{ n }}{% endif %}</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ i18n.pubs_title[lang] }}</h2>
+      <p class="cv-note">{{ i18n.cv_pubs_note[lang] | fmt({ n: publications.length }) }} {{ i18n.cv_scopus[lang] | fmt({ d: mDocs.retrieved | date(lang), docs: mDocs.value, cit: mCit.value, h: mH.value }) }}</p>
+      <h3>{{ i18n.types_plural["journal-article"][lang] }} ({{ journals.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in journals %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+      <h3>{{ i18n.types_plural["conference-paper"][lang] }} ({{ confs.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in confs %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+      <h3>{{ i18n.types_plural["book"][lang] }} ({{ books.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in books %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+    </section>
+
+    <section>
+      <h2>{{ i18n.grants[lang] }}</h2>
+      <ul class="cv-list">
+        {%- for g in funding.grants | sortByStart %}
+        <li class="cv-row"><span class="cv-when">{{ g.start | period(g.end, lang) }}</span><span class="cv-what">{{ g.title }}{% if lang == "en" and g.title_en %} [{{ g.title_en }}]{% endif %}. {{ g | tr("funder", lang) }}.</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ i18n.cv_talks[lang] }}</h2>
+      <p class="cv-note">{{ i18n.cv_places[lang] | fmt({ t: geo.totals.talks, c: geo.totals.countriesSpoken, k: geo.totals.citiesSpoken }) }} {% for r in geo.countries | selectattr("talks") %}{{ r[lang] }} ({{ r.talks }}){% if not loop.last %}, {% endif %}{% endfor %}.</p>
+      <h3>{{ i18n.international[lang] }} ({{ intl.length }})</h3>
+      <ul class="cv-list">
+        {%- for a in intl %}
+        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host and a.host != a.event %}, {{ a | tr("host", lang) }}{% endif %}{% if a.city %}, {{ a.city }}{% endif %}{% for code in a.countries or [] %}, {{ countries[code][lang] }}{% endfor %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}.</span></li>
+        {%- endfor %}
+      </ul>
+      <h3>{{ i18n.national_local[lang] }} ({{ natl.length }})</h3>
+      <ul class="cv-list">
+        {%- for a in natl %}
+        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host and a.host != a.event %}, {{ a | tr("host", lang) }}{% endif %}{% if a.city %}, {{ a.city }}{% endif %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}.</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ i18n.service_cv[lang] }}</h2>
+      <h3>{{ i18n.governance[lang] }}</h3>
+      <ul class="cv-list">{% for r in service.governance | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>{{ i18n.community[lang] }}</h3>
+      <ul class="cv-list">{% for r in service.community | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>{{ i18n.editorial[lang] }}</h3>
+      <ul class="cv-list">{% for r in service.editorial | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>{{ i18n.reviewer[lang] }}</h3>
+      <p>{% for j in service.reviewer %}{{ j.name }} ({{ i18n.since[lang] }} {{ j.since }}){% if not loop.last %}; {% endif %}{% endfor %}.</p>
+      <h3>{{ i18n.proceedings[lang] }} ({{ service.proceedings.length }})</h3>
+      <p>{% for p in service.proceedings | sortByDate("year") %}{{ p.name }} ({{ p.publisher }}, {{ p.year }}){% if not loop.last %}; {% endif %}{% endfor %}.</p>
+      <h3>{{ i18n.advisory[lang] }}</h3>
+      <ul class="cv-list">{% for r in service.advisory | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>{{ i18n.memberships[lang] }}</h3>
+      <p>{% for m in service.memberships %}{{ m | L(lang) }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+    </section>
+
+    <section>
+      <h2>{{ i18n.teaching[lang] }}</h2>
+      <p>{% for t in profile.teaching %}{{ t | L(lang) }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+    </section>
+
+    <p class="cv-gen">{{ i18n.cv_gen[lang] | fmt({ d: site.built, u: home }) }}</p>
+  </article>
+</body>
+</html>

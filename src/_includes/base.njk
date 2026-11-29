@@ -1,17 +1,21 @@
 <!doctype html>
-<html lang="{{ site.lang }}">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- set pageDesc = description or (profile.intro | L(lang)) | striptags | truncate(155) %}
   <title>{% if title %}{{ title }} | {% endif %}{{ profile.name }}</title>
-  <meta name="description" content="{{ description or profile.intro | striptags | truncate(155) }}">
+  <meta name="description" content="{{ pageDesc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | url }}">
-  <meta property="og:type" content="{{ 'profile' if page.url == '/' else 'website' }}">
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ page.url | url }}">
+  <link rel="alternate" hreflang="{{ 'id' if lang == 'en' else 'en' }}" href="{{ site.url }}{{ page.url | otherLang | url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ (page.url if lang == 'en' else page.url | otherLang) | url }}">
+  <meta property="og:type" content="{{ 'profile' if page.url == '/' or page.url == '/id/' else 'website' }}">
   <meta property="og:title" content="{{ title or profile.name }}">
-  <meta property="og:description" content="{{ description or profile.intro | striptags | truncate(155) }}">
+  <meta property="og:description" content="{{ pageDesc }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url | url }}">
   <meta property="og:image" content="{{ site.url }}{{ profile.portrait | url }}">
-  <meta name="citation_author" content="{{ profile.name }}">
+  <meta property="og:locale" content="{{ 'en_US' if lang == 'en' else 'id_ID' }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
@@ -20,15 +24,16 @@
   {% include "jsonld.njk" %}
 </head>
 <body class="page-{{ pageClass or 'inner' }}">
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">{{ i18n.skip[lang] }}</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="/">{{ profile.name_short }}</a>
-      <nav aria-label="Main">
+      <nav aria-label="{{ i18n.nav_main[lang] }}">
         <ul>
           {%- for item in site.nav %}
-          <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- set href = item.url | lurl(lang) %}
+          <li><a href="{{ href }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ i18n.nav[item.key][lang] }}</a></li>
           {%- endfor %}
+          <li class="lang-switch"><a href="{{ page.url | otherLang }}" hreflang="{{ 'id' if lang == 'en' else 'en' }}" lang="{{ 'id' if lang == 'en' else 'en' }}" title="{{ i18n.switch_to[lang] }}"><span aria-hidden="true">{{ i18n.switch_short[lang] }}</span><span class="sr-only">{{ i18n.switch_to[lang] }}</span></a></li>
         </ul>
       </nav>
     </div>
@@ -42,23 +47,24 @@
     <div class="wrap footer-grid">
       <div>
         <h2 class="footer-name">{{ profile.name }}</h2>
-        <p>{{ profile.affiliation }}</p>
+        <p>{{ profile.affiliation | L(lang) }}</p>
         <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+        <p><a href="{{ ('/cv.pdf' if lang == 'en' else '/cv-id.pdf') }}" download>{{ i18n.footer_cv[lang] }}</a> {{ i18n.footer_or[lang] }} <a href="{{ '/cv/' | lurl(lang) }}">{{ i18n.footer_cv_online[lang] }}</a></p>
       </div>
       <div>
-        <h2 class="footer-head">Profiles</h2>
+        <h2 class="footer-head">{{ i18n.footer_profiles[lang] }}</h2>
         <ul class="plain">
           {%- for id in profile.identifiers %}
           <li><a href="{{ id.url }}" rel="me">{{ id.label }}</a></li>
           {%- endfor %}
           {%- for l in profile.links %}
-          <li><a href="{{ l.url }}" rel="me">{{ l.label }}</a></li>
+          <li><a href="{{ l.url }}" rel="me">{{ l | tr("label", lang) }}</a></li>
           {%- endfor %}
         </ul>
       </div>
       <div class="footer-note">
-        <p>Every entry on this site comes from a version-controlled data file and links to its DOI or source where one exists.</p>
-        <p>Last built {{ site.built }}.</p>
+        <p>{{ i18n.footer_note[lang] }}</p>
+        <p>{{ i18n.footer_built[lang] }} {{ site.built }}.</p>
       </div>
     </div>
   </footer>

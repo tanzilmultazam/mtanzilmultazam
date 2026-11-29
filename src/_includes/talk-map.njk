@@ -1,0 +1,128 @@
+{#- Vintage map of talk locations with statistics. Needs: geo, lang, i18n, countries. -#}
+{%- set t = geo.totals -%}
+<section class="band band-map" id="map" aria-labelledby="map-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="map-heading">{{ i18n.map_heading[lang] }}</h2>
+      <a href="{{ '/talks/' | lurl(lang) }}">{{ i18n.all_talks[lang] }}</a>
+    </div>
+    <p class="lede">{{ i18n.map_lede[lang] }}</p>
+
+    <dl class="map-stats">
+      <div><dt>{{ i18n.stat_countries[lang] }}</dt><dd>{{ t.countriesSpoken }}</dd></div>
+      <div><dt>{{ i18n.stat_cities[lang] }}</dt><dd>{{ t.citiesSpoken }}</dd></div>
+      <div><dt>{{ i18n.stat_talks[lang] }}</dt><dd>{{ t.talks }}</dd></div>
+      <div class="map-stats-minor"><dt>{{ i18n.stat_visited[lang] | fmt({ n: t.countriesVisited - t.countriesSpoken }) }}</dt><dd>{{ t.countriesVisited }}</dd></div>
+    </dl>
+
+    <div class="vmap" data-map>
+      <div class="vmap-frame">
+        <div class="vmap-sheet">
+          <div class="vmap-views" role="group" aria-label="{{ i18n.map_views[lang] }}">
+            {%- for v in ["world", "asia", "indonesia"] %}
+            <button type="button" data-view-btn="{{ v }}" aria-pressed="{{ 'true' if v == 'world' else 'false' }}">{{ i18n["view_" + v][lang] }}</button>
+            {%- endfor %}
+          </div>
+
+          {%- for v in ["world", "asia", "indonesia"] %}
+          <div class="map-view" data-view="{{ v }}"{% if v != "world" %} hidden{% endif %}>{% worldMap geo, v, lang %}</div>
+          {%- endfor %}
+
+          {% include "compass.svg.njk" %}
+
+          <aside class="vmap-cartouche" aria-labelledby="cartouche-title">
+            <button type="button" class="vmap-cartouche-toggle" aria-expanded="true" aria-controls="cartouche-list">
+              <span id="cartouche-title">{{ i18n.cartouche_title[lang] }}</span>
+              <span class="vmap-chev" aria-hidden="true"></span>
+            </button>
+            <ul id="cartouche-list" class="vmap-flags">
+              {%- for r in geo.countries %}
+              <li>
+                <img class="flag" src="/assets/flags/{{ r.code | lower }}.svg" alt="" width="20" height="15">
+                <span class="vf-name">{{ r[lang] }}</span>
+                <span class="vf-count">{% if r.talks > 0 %}{{ i18n.country_cities_one[lang] if r.talkCities.length == 1 else i18n.country_cities[lang] | fmt({ n: r.talkCities.length }) }}{% else %}{{ i18n.map_visit_short[lang] }}{% endif %}</span>
+              </li>
+              {%- endfor %}
+            </ul>
+          </aside>
+
+          <div class="vmap-card" aria-live="polite" hidden>
+            <button type="button" class="vmap-card-close" aria-label="{{ i18n.panel_close[lang] }}">&times;</button>
+            {%- for c in geo.cities %}
+            {%- set ctry = countries[c.country] %}
+            <div class="city-panel" data-city-panel="{{ c.name }}" hidden>
+              <h3><img class="flag" src="/assets/flags/{{ c.country | lower }}.svg" alt="" width="20" height="15"> {{ c.name_en if (lang == "en" and c.name_en) else c.name }}<span class="cp-country">, {{ ctry[lang] }}</span></h3>
+              <p class="city-sum">{% if c.count %}{{ i18n.map_talk_one[lang] if c.count == 1 else i18n.map_talks[lang] | fmt({ n: c.count }) }}{% endif %}{% if c.remote.length %}{% if c.count %}, {% endif %}{{ c.remote.length }} {{ i18n.online[lang] | lower }}{% endif %}{% if c.visits.length %}{% if c.count or c.remote.length %}, {% endif %}{{ i18n.map_visit[lang] }}{% endif %}</p>
+              <ul class="city-items">
+                {%- for a in (c.talks.concat(c.remote)) | sortByDate %}
+                <li><span class="ci-date">{{ a.date | date(lang) }}</span><span class="ci-title">{{ a.title }}{% if lang == "en" and a.title_en %} <span class="pub-trans">[{{ a.title_en }}]</span>{% endif %}</span>
+                  <span class="ci-meta">{{ i18n.activity_types[a.type][lang] }}{% if a.host %}, {{ a | tr("host", lang) }}{% endif %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}</span></li>
+                {%- endfor %}
+                {%- for v in c.visits %}
+                <li class="ci-visit"><span class="ci-date">{{ (v.date | date(lang)) or "—" }}</span><span class="ci-title">{{ v | tr("title", lang) }}</span>
+                  <span class="ci-meta">{{ i18n.map_visit[lang] | capitalize }}{% if v.url %}. <a href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</span></li>
+                {%- endfor %}
+              </ul>
+            </div>
+            {%- endfor %}
+          </div>
+        </div>
+        <ul class="vmap-legend">
+          <li><span class="lg lg-talk" aria-hidden="true"></span>{{ i18n.legend_talk[lang] }}</li>
+          <li><span class="lg lg-remote" aria-hidden="true"></span>{{ i18n.legend_remote[lang] }}</li>
+          <li><span class="lg lg-visit" aria-hidden="true"></span>{{ i18n.legend_visit[lang] }}</li>
+          <li class="vmap-hint">{{ i18n.panel_hint[lang] }}</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">{{ i18n.stat_rule[lang] }}</p>
+  </div>
+</section>
+<script>
+(() => {
+  const root = document.querySelector("#map [data-map]");
+  if (!root) return;
+  const views = root.querySelectorAll("[data-view]");
+  const btns = root.querySelectorAll("[data-view-btn]");
+  const card = root.querySelector(".vmap-card");
+  const panels = card.querySelectorAll("[data-city-panel]");
+  const toggle = root.querySelector(".vmap-cartouche-toggle");
+  const flags = root.querySelector(".vmap-flags");
+  let userSet = false;
+  const setFlags = (open) => { toggle.setAttribute("aria-expanded", String(open)); flags.hidden = !open; };
+  const show = (name) => {
+    btns.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.viewBtn === name)));
+    views.forEach((v) => { v.hidden = v.dataset.view !== name; });
+    // The Indonesia sheet is short and the flag list would cover Java and Sumatra.
+    if (!userSet) setFlags(name !== "indonesia");
+  };
+  btns.forEach((b) => b.addEventListener("click", () => show(b.dataset.viewBtn)));
+  if (matchMedia("(max-width: 40rem)").matches) show("asia");
+
+  let lastMarker = null;
+  const select = (name, marker) => {
+    panels.forEach((p) => { p.hidden = p.dataset.cityPanel !== name; });
+    card.hidden = false;
+    card.scrollTop = 0;
+    root.querySelectorAll(".marker").forEach((m) => m.classList.toggle("is-selected", m.dataset.city === name));
+    lastMarker = marker;
+  };
+  const close = () => {
+    card.hidden = true;
+    root.querySelectorAll(".marker.is-selected").forEach((m) => m.classList.remove("is-selected"));
+    if (lastMarker) lastMarker.focus();
+  };
+  root.addEventListener("click", (e) => { const m = e.target.closest(".marker"); if (m) select(m.dataset.city, m); });
+  root.addEventListener("keydown", (e) => {
+    const m = e.target.closest(".marker");
+    if (m && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(m.dataset.city, m); }
+    if (e.key === "Escape" && !card.hidden) close();
+  });
+  card.querySelector(".vmap-card-close").addEventListener("click", close);
+
+  toggle.addEventListener("click", () => {
+    userSet = true;
+    setFlags(toggle.getAttribute("aria-expanded") !== "true");
+  });
+})();
+</script>

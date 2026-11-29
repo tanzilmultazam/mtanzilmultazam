@@ -1,0 +1,12 @@
+# Country names for the map and statistics, keyed by ISO 3166-1 alpha-2 code.
+# iso_n3 links the country to the world map outline.
+ID: { en: Indonesia, id: Indonesia, iso_n3: "360" }
+IN: { en: India, id: India, iso_n3: "356" }
+KG: { en: Kyrgyzstan, id: Kirgizstan, iso_n3: "417" }
+KZ: { en: Kazakhstan, id: Kazakhstan, iso_n3: "398" }
+MX: { en: Mexico, id: Meksiko, iso_n3: "484" }
+MY: { en: Malaysia, id: Malaysia, iso_n3: "458" }
+SG: { en: Singapore, id: Singapura, iso_n3: "702" }
+TH: { en: Thailand, id: Thailand, iso_n3: "764" }
+TJ: { en: Tajikistan, id: Tajikistan, iso_n3: "762" }
+UZ: { en: Uzbekistan, id: Uzbekistan, iso_n3: "860" }

@@ -1,8 +1,14 @@
+{%- set ctry = countries[a.countries[0]] if a.countries and a.countries.length else null -%}
 <li class="act">
-  <p class="act-date">{{ a.date | date }}</p>
+  <p class="act-date">{{ a.date | date(lang) }}</p>
   <div>
-    <p class="act-title">{{ a.title }}{% if a.title_en %} <span class="pub-trans">[{{ a.title_en }}]</span>{% endif %}</p>
-    <p class="act-meta">{{ a.type | activityLabel }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host %}, {{ a.host }}{% endif %}{% if a.place %}, {{ a.place }}{% endif %}
-    {%- if a.doi %} <a class="pid" href="https://doi.org/{{ a.doi }}">Slides</a>{% elif a.url %} <a class="pid" href="{{ a.url }}">Link</a>{% endif %}</p>
+    <p class="act-title">{{ a.title }}{% if lang == "en" and a.title_en %} <span class="pub-trans">[{{ a.title_en }}]</span>{% endif %}</p>
+    {%- set ev = [a.event, (a | tr("host", lang)) if a.host != a.event else ""] | select | join(", ") %}
+    {%- if ev %}<p class="act-meta">{{ ev }}</p>{% endif %}
+    <p class="act-place"><span class="type-tag">{{ i18n.activity_types[a.type][lang] }}</span>
+      {%- for code in a.countries or [] %}<img class="flag" src="/assets/flags/{{ code | lower }}.svg" alt="" width="20" height="15"> {% endfor -%}
+      {%- if a.city %}{{ a.city }}, {% endif %}{% for code in a.countries or [] %}{{ countries[code][lang] }}{% if not loop.last %}, {% endif %}{% endfor %}
+      {%- if a.mode %} <span class="badge">{{ i18n[a.mode][lang] }}</span>{% endif %}
+      {%- if a.doi %} <a class="pid" href="https://doi.org/{{ a.doi }}">{{ i18n.slides[lang] }}</a>{% elif a.url %} <a class="pid" href="{{ a.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
   </div>
 </li>

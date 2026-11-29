@@ -4,45 +4,55 @@
 governance:
   - id: svc-crossref-board
     role: Member of the Board of Directors (elected)
+    role_id: Anggota Dewan Direksi (terpilih)
     org: Crossref
     start: 2027
     end: 2029
     note: Elected for the 2027 to 2029 term; the term has not started yet.
+    note_id: Terpilih untuk masa jabatan 2027–2029; masa jabatan belum dimulai.
     sources: [chat, library]
   - id: svc-rji-supervisory
     role: Co-founder and member of the Supervisory Board
+    role_id: Pendiri dan anggota Dewan Pengawas
     org: Relawan Jurnal Indonesia (RJI)
     start: 2017
     end: null
     note: RJI provides Crossref DOI services to Indonesian journals and publishers.
+    note_id: RJI menyediakan layanan DOI Crossref bagi jurnal dan penerbit di Indonesia.
     sources: [resume, library, orcid]
   - id: svc-rji-supervisory-chair
     role: Chair of the Supervisory Board
+    role_id: Ketua Dewan Pengawas
     org: Relawan Jurnal Indonesia (RJI)
     start: 2017
     end: 2022
     sources: [library]
   - id: svc-rji-product
     role: Head of Product Development
+    role_id: Kepala Bidang Pengembangan Produk
     org: Relawan Jurnal Indonesia (RJI)
     start: 2019
     end: null
     sources: [library]
   - id: svc-apjhi-certification
     role: Co-founder and Head of Certification
+    role_id: Pendiri dan Ketua Bidang Sertifikasi
     org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
     start: 2020
     end: null
     sources: [orcid, library]
   - id: svc-apjhi-vice
     role: Vice Chair
+    role_id: Wakil Ketua
     org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
     start: 2016
     end: 2020
     sources: [orcid, library]
   - id: svc-fpptma-vice
     role: Vice Chair
+    role_id: Wakil Ketua
     org: Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah, East Java
+    org_id: Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah Jawa Timur
     start: 2023
     end: 2025
     sources: [library]
@@ -50,18 +60,21 @@ governance:
 community:
   - id: svc-doaj-ambassador
     role: DOAJ Ambassador for Indonesia
+    role_id: Duta DOAJ untuk Indonesia
     org: Directory of Open Access Journals
     start: 2018
     end: 2026
     sources: [orcid, library]
   - id: svc-crossref-ambassador
     role: Crossref Ambassador for Indonesia
+    role_id: Duta Crossref untuk Indonesia
     org: Crossref
     start: 2018
     end: 2022
     sources: [orcid]
   - id: svc-orcid-ambassador
     role: ORCID Ambassador, Asia-Pacific
+    role_id: Duta ORCID, Asia-Pasifik
     org: ORCID
     start: 2017
     end: 2020
@@ -105,17 +118,18 @@ editorial:
     sources: [library]
   - id: ed-umsida-managing
     role: Managing Editor
+    role_id: Redaktur Pelaksana (Managing Editor)
     org: IJINS, IJLER, IJCCD and Academia Open, Universitas Muhammadiyah Sidoarjo
     start: 2019
     end: null
     sources: [orcid]
 
 reviewer:
-  - Hasanuddin Law Review (from 2017)
-  - Media Hukum (from 2018)
-  - "Al-Ihkam: Jurnal Hukum dan Pranata Sosial (from 2018)"
-  - Journal of Indonesian Legal Studies (from 2020)
-  - Padjadjaran Jurnal Ilmu Hukum (from 2022)
+  - { name: Hasanuddin Law Review, since: 2017 }
+  - { name: Media Hukum, since: 2018 }
+  - { name: "Al-Ihkam: Jurnal Hukum dan Pranata Sosial", since: 2018 }
+  - { name: Journal of Indonesian Legal Studies, since: 2020 }
+  - { name: Padjadjaran Jurnal Ilmu Hukum, since: 2022 }
 
 # Editor of international conference proceedings (from the library profile and Scopus).
 proceedings:
@@ -140,40 +154,71 @@ proceedings:
   - { name: ICSSET 2024, publisher: AIP Publishing, year: 2026, url: "https://doi.org/10.1063/12.0039913" }
 
 advisory:
+  - id: adv-hsbc-psf-consultant
+    role: Program consultant, higher education and SME capacity-building programmes
+    role_id: Konsultan program, peningkatan kapasitas pendidikan tinggi dan UMKM
+    org: HSBC Indonesia and Putera Sampoerna Foundation (HSBC-PSF Project), with Sampoerna University
+    org_id: HSBC Indonesia dan Putera Sampoerna Foundation (HSBC-PSF Project), bersama Sampoerna University
+    start: 2017
+    end: 2020
+    note: The programmes reached more than 2,500 lecturers, 3,000 students and 1,000 local business owners. Also expert on SME market intelligence for more than 550 entrepreneurs in six cities (2019–2020).
+    note_id: Program menjangkau lebih dari 2.500 dosen, 3.000 mahasiswa, dan 1.000 pelaku usaha lokal. Juga menjadi pakar intelijen pasar UMKM bagi lebih dari 550 wirausaha di enam kota (2019–2020).
+    sources: [letter-of-recognition-hsbc-psf-2022]
+  - id: adv-hsbc-psf-publishing
+    role: Lead of the Relawan Jurnal Indonesia expert team and invited speaker, Publishing Scientific Findings in Reputed International and National Journals Program
+    role_id: Pemimpin tim pakar Relawan Jurnal Indonesia dan narasumber, Publishing Scientific Findings in Reputed International and National Journals Program
+    org: HSBC-PSF Project
+    start: 2017
+    end: 2019
+    note: More than 1,100 lecturers from 15 cities took part.
+    note_id: Diikuti lebih dari 1.100 dosen dari 15 kota.
+    sources: [letter-of-recognition-hsbc-psf-2022]
   - id: adv-mk
     role: Adviser and speaker on AI in legal information systems and library development
+    role_id: Narasumber dan pendamping tentang AI dalam sistem informasi hukum dan pengembangan perpustakaan
     org: Constitutional Court of the Republic of Indonesia
+    org_id: Mahkamah Konstitusi Republik Indonesia
     start: 2023
     end: 2024
     sources: [resume, orcid]
   - id: adv-journal-assessor
     role: Journal accreditation assessor
+    role_id: Asesor akreditasi jurnal ilmiah
     org: Ministry of Research, Technology and Higher Education
+    org_id: Kementerian Riset, Teknologi, dan Pendidikan Tinggi
     start: 2017
     end: 2020
     sources: [orcid, library]
   - id: adv-notary-supervisor
     role: Member, Regional Supervisory Council of Notaries
+    role_id: Anggota Majelis Pengawas Daerah Notaris
     org: Majelis Pengawas Daerah Notaris, Sidoarjo
     start: 2016
     end: 2020
     sources: [orcid]
   - id: adv-lsp-pustaka
     role: Competency assessor
+    role_id: Asesor kompetensi
     org: LSP Pustaka Ilmiah Elektronik
     start: 2026
     end: null
     sources: [library]
   - id: adv-lsp-penulis
     role: Competency assessor
+    role_id: Asesor kompetensi
     org: LSP Penulis dan Editor Profesional
     start: 2018
     end: 2026
     sources: [library]
 
 memberships:
-  - Committee on Publication Ethics (COPE), through the organisational membership of Relawan Jurnal Indonesia
-  - Council of Asian Science Editors (CASE), from 2018
-  - Indonesia Cyber Law Community (ICLC), from 2018
-  - Majelis Hukum dan HAM, Muhammadiyah East Java and Sidoarjo
-  - Penulis Profesional, from 2018
+  - en: Committee on Publication Ethics (COPE), through the organisational membership of Relawan Jurnal Indonesia
+    id: Committee on Publication Ethics (COPE), melalui keanggotaan lembaga Relawan Jurnal Indonesia
+  - en: Council of Asian Science Editors (CASE), from 2018
+    id: Council of Asian Science Editors (CASE), sejak 2018
+  - en: Indonesia Cyber Law Community (ICLC), from 2018
+    id: Indonesia Cyber Law Community (ICLC), sejak 2018
+  - en: Majelis Hukum dan HAM, Muhammadiyah East Java and Sidoarjo
+    id: Majelis Hukum dan HAM, Pimpinan Wilayah Muhammadiyah Jawa Timur dan Pimpinan Daerah Muhammadiyah Sidoarjo
+  - en: Penulis Profesional, from 2018
+    id: Penulis Profesional, sejak 2018
