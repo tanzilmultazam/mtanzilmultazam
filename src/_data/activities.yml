@@ -838,6 +838,110 @@
   url: https://malukuexpress.com/pusat-manajemen-publikasi-universitas-pattimura-menggelar-webtalk-seri-2/pendidikan/
   sources:
   - arsip-peta-2026
+- id: act-2019-hsbc-educenter-denpasar
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Mahasaraswati Denpasar (UNMAS)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Mahasaraswati Denpasar (UNMAS)
+  date: '2019-11-25'
+  city: Denpasar
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-hsbc-educenter-makassar
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Institut Bisnis dan Keuangan Nitro (IBK Nitro)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Institut Bisnis dan Keuangan Nitro (IBK Nitro)
+  date: '2019-10-28'
+  city: Makassar
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-hsbc-educenter-sidoarjo
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Muhammadiyah Sidoarjo (UMSIDA)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Muhammadiyah Sidoarjo (UMSIDA)
+  date: '2019-09-30'
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-hsbc-educenter-balikpapan
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Balikpapan (UNIBA)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Balikpapan (UNIBA)
+  date: '2019-08-26'
+  city: Balikpapan
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-hsbc-educenter-batam
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Riau Kepulauan (UNRIKA)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Riau Kepulauan (UNRIKA)
+  date: '2019-07-29'
+  city: Batam
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-hsbc-educenter-medan
+  type: workshop
+  scope: national
+  title: Market Intelligence for Local Market Needs
+  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Sumatera Utara (USU)
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Sumatera Utara (USU)
+  date: '2019-06-24'
+  city: Medan
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-educenter-2019
+  - letter-of-recognition-hsbc-psf-2022
+- id: act-2019-02-ut-pendampingan
+  type: workshop
+  scope: national
+  title: Pendampingan Penulisan Artikel Ilmiah Bereputasi
+  title_en: Mentoring for writing articles in reputable journals
+  event: Pendampingan Penulisan Artikel untuk Jurnal Bereputasi bagi dosen Universitas Terbuka (tahap I)
+  host: LPPM Universitas Terbuka
+  date: '2019-02-13'
+  city: Bogor
+  countries:
+  - ID
+  mode: null
+  sources:
+  - undangan-lppm-ut-7132-2019
 - id: act-arsip-t02
   archive_id: T02
   type: workshop

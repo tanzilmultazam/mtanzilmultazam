@@ -154,6 +154,25 @@ proceedings:
   - { name: ICSSET 2024, publisher: AIP Publishing, year: 2026, url: "https://doi.org/10.1063/12.0039913" }
 
 advisory:
+  - id: adv-hsbc-psf-consultant
+    role: Program consultant, higher education and SME capacity-building programmes
+    role_id: Konsultan program, peningkatan kapasitas pendidikan tinggi dan UMKM
+    org: HSBC Indonesia and Putera Sampoerna Foundation (HSBC-PSF Project), with Sampoerna University
+    org_id: HSBC Indonesia dan Putera Sampoerna Foundation (HSBC-PSF Project), bersama Sampoerna University
+    start: 2017
+    end: 2020
+    note: The programmes reached more than 2,500 lecturers, 3,000 students and 1,000 local business owners. Also expert on SME market intelligence for more than 550 entrepreneurs in six cities (2019–2020).
+    note_id: Program menjangkau lebih dari 2.500 dosen, 3.000 mahasiswa, dan 1.000 pelaku usaha lokal. Juga menjadi pakar intelijen pasar UMKM bagi lebih dari 550 wirausaha di enam kota (2019–2020).
+    sources: [letter-of-recognition-hsbc-psf-2022]
+  - id: adv-hsbc-psf-publishing
+    role: Lead of the Relawan Jurnal Indonesia expert team and invited speaker, Publishing Scientific Findings in Reputed International and National Journals Program
+    role_id: Pemimpin tim pakar Relawan Jurnal Indonesia dan narasumber, Publishing Scientific Findings in Reputed International and National Journals Program
+    org: HSBC-PSF Project
+    start: 2017
+    end: 2019
+    note: More than 1,100 lecturers from 15 cities took part.
+    note_id: Diikuti lebih dari 1.100 dosen dari 15 kota.
+    sources: [letter-of-recognition-hsbc-psf-2022]
   - id: adv-mk
     role: Adviser and speaker on AI in legal information systems and library development
     role_id: Narasumber dan pendamping tentang AI dalam sistem informasi hukum dan pengembangan perpustakaan
