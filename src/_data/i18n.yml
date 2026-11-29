@@ -213,3 +213,6 @@ testi_label: { en: "Testimonials", id: "Testimoni" }
 testi_of: { en: "{i} of {n}", id: "{i} dari {n}" }
 testi_mail_subject: { en: "Testimonial for Mochammad Tanzil Multazam", id: "Testimoni untuk Mochammad Tanzil Multazam" }
 testi_mail_body: { en: "Name:%0D%0APosition and institution:%0D%0ACountry:%0D%0AHow we worked together or which talk you attended:%0D%0A%0D%0ATestimonial:%0D%0A%0D%0A%0D%0AI agree that this testimonial, my name and my position may be published on Mochammad Tanzil Multazam's website: yes / no", id: "Nama:%0D%0AJabatan dan institusi:%0D%0ANegara:%0D%0ABentuk kerja sama atau kegiatan yang diikuti:%0D%0A%0D%0ATestimoni:%0D%0A%0D%0A%0D%0ASaya setuju testimoni, nama, dan jabatan saya ditampilkan di situs Mochammad Tanzil Multazam: ya / tidak" }
+translation: { en: "Translation", id: "Terjemahan" }
+show_translation: { en: "Show translation", id: "Lihat terjemahan" }
+testi_note_shown: { en: "Quotations are word-for-word excerpts from letters of recommendation and public LinkedIn recommendations; … marks a cut. New testimonials appear after I confirm them with the writer.", id: "Kutipan diambil kata demi kata dari surat rekomendasi dan rekomendasi LinkedIn yang bersifat publik; tanda … menandai bagian yang dipotong. Testimoni baru ditampilkan setelah saya konfirmasi dengan penulisnya." }

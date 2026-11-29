@@ -1,20 +1,143 @@
 # Testimonials from colleagues and talk participants.
-# Only entries with verified: true appear on the website. Keep a record of the
-# person's written consent to publish (the form answer or their email) before
-# setting verified to true. Write the quote in the language it was given in.
+# Only entries with verified: true appear on the website.
+# quote is a word-for-word excerpt from the source, in its original language.
+# "…" marks a cut. Never reword a quote; to shorten it, cut whole sentences.
+# quote_id / quote_en hold a translation, shown on the other-language site.
+# consent records why publishing is allowed (public post, letter to third
+# parties, or the writer's written agreement).
 #
-# Example (copy, fill in, then set verified: true):
+# Template:
 # - id: testi-2026-nama-singkat
 #   name: Full Name
 #   role: Position, Institution
-#   country: KZ                    # country code from countries.yml (optional)
-#   context: Event where they met you or heard your talk (optional)
+#   country: KZ                    # code from countries.yml (optional)
+#   source: Letter of recommendation, 2026
+#   source_id: Surat rekomendasi, 2026
 #   date: '2026-11'
-#   lang: en                       # en or id: language of the quote
+#   lang: en
 #   quote: >-
-#     The testimonial text.
-#   quote_en: ""                   # optional English translation for an Indonesian quote
-#   consent: form-2026-11-30       # where the consent to publish is recorded
+#     Word-for-word excerpt.
+#   quote_id: >-
+#     Indonesian translation (optional).
+#   consent: where the consent is recorded
 #   verified: false
 
-[]
+- id: testi-2026-lammey
+  name: Rachael Lammey
+  role: Senior Project Manager, One Big Circle Ltd; formerly at Crossref
+  source: LinkedIn recommendation, March 2026
+  source_id: Rekomendasi LinkedIn, Maret 2026
+  date: '2026-03'
+  lang: en
+  quote: >-
+    Tanzil played a pivotal role in helping establish a thriving Crossref sponsoring organisation
+    through RJI and was a key organiser of the highly successful Crossref LIVE event. … Tanzil is
+    proactive, collaborative, responsive and extremely well organised. He is a trusted partner and a
+    fantastic advocate for strengthening the research infrastructure community in Indonesia.
+  quote_id: >-
+    Tanzil berperan penting dalam membangun organisasi sponsor Crossref yang berkembang pesat melalui
+    RJI dan menjadi salah satu penyelenggara utama acara Crossref LIVE yang sangat sukses. … Tanzil
+    proaktif, kolaboratif, tanggap, dan sangat terorganisasi. Ia mitra tepercaya dan pembela yang
+    luar biasa bagi penguatan komunitas infrastruktur riset di Indonesia.
+  consent: Public LinkedIn recommendation, visible to all LinkedIn members
+  verified: true
+
+- id: testi-2018-meadows
+  name: Alice Meadows
+  role: Director, Community Engagement and Support, ORCID (2018)
+  source: Letter of recommendation, April 2018
+  source_id: Surat rekomendasi, April 2018
+  date: '2018-04'
+  lang: en
+  quote: >-
+    His presentation clearly explained why researchers need ORCID iDs, and why and how
+    institutions/journals should adopt ORCID. … Mochammad's level of commitment to ORCID and to the
+    Indonesian research community is exemplary, and we are very grateful to him for his help in
+    establishing our presence there.
+  quote_id: >-
+    Presentasinya menjelaskan dengan jernih mengapa peneliti memerlukan ORCID iD, serta mengapa dan
+    bagaimana institusi dan jurnal sebaiknya mengadopsi ORCID. … Komitmen Mochammad terhadap ORCID
+    dan komunitas riset Indonesia patut diteladani, dan kami sangat berterima kasih atas bantuannya
+    dalam membangun kehadiran kami di sana.
+  consent: Signed letter addressed "To Whom It May Concern", 20 April 2018
+  verified: true
+
+- id: testi-2022-crossref
+  name: Susan Collins and Vanessa Fairhurst
+  role: Community Outreach Managers (Sponsor and Ambassador Programs), Crossref (2022)
+  source: Letter of recommendation, July 2022
+  source_id: Surat rekomendasi, Juli 2022
+  date: '2022-07'
+  lang: en
+  quote: >-
+    Since 2017, Mochammad Tanzil Multazam has been a key advocate in Indonesia for Crossref, through
+    his contributions as a Crossref Sponsor and Ambassador. … Tanzil has organized multiple training
+    webinars and in-person workshops for organizations throughout Indonesia who use Crossref
+    services.
+  quote_id: >-
+    Sejak 2017, Mochammad Tanzil Multazam menjadi pendukung utama Crossref di Indonesia melalui
+    kontribusinya sebagai Sponsor dan Ambassador Crossref. … Tanzil telah menyelenggarakan banyak
+    webinar pelatihan dan lokakarya tatap muka bagi organisasi di seluruh Indonesia yang menggunakan
+    layanan Crossref.
+  consent: Letter addressed "To whom it may concern", 7 July 2022
+  verified: true
+
+- id: testi-2026-cheng
+  name: Chieh-Chih Estelle Cheng
+  role: Engagement Manager, ORCID
+  source: LinkedIn recommendation, August 2026
+  source_id: Rekomendasi LinkedIn, Agustus 2026
+  date: '2026-08'
+  lang: en
+  quote: >-
+    I've had the privilege of working with Tanzil, whose enthusiasm and expertise in advancing open
+    scholarly publishing—particularly in Indonesia—are remarkable. Through his work with Relawan
+    Jurnal Indonesia (RJI) and initiatives like the Silkroad Research Network, he helps journals and
+    institutions reach global standards while fostering collaboration.
+  quote_id: >-
+    Saya mendapat kehormatan bekerja bersama Tanzil, yang antusiasme dan keahliannya dalam memajukan
+    penerbitan ilmiah terbuka, khususnya di Indonesia, sungguh luar biasa. Melalui kiprahnya di
+    Relawan Jurnal Indonesia (RJI) dan inisiatif seperti Silkroad Research Network, ia membantu jurnal
+    dan institusi mencapai standar global sambil membangun kolaborasi.
+  consent: Public LinkedIn recommendation, visible to all LinkedIn members
+  verified: true
+
+- id: testi-2026-sobirov
+  name: Bobur Sobirov
+  role: Professor, Tashkent State University of Economics, Samarkand; co-founder, Silkroad Research Network
+  country: UZ
+  source: LinkedIn recommendation, March 2026
+  source_id: Rekomendasi LinkedIn, Maret 2026
+  date: '2026-03'
+  lang: en
+  quote: >-
+    Throughout our collaboration, Mochammad Tanzil Multazam has consistently demonstrated strong
+    leadership, academic responsibility, and dedication to developing sustainable research
+    partnerships. His ability to coordinate research activities, build institutional collaborations,
+    and contribute to scholarly initiatives makes him an important partner in international academic
+    cooperation.
+  quote_id: >-
+    Sepanjang kerja sama kami, Mochammad Tanzil Multazam secara konsisten menunjukkan kepemimpinan
+    yang kuat, tanggung jawab akademik, dan dedikasi dalam membangun kemitraan riset yang
+    berkelanjutan. Kemampuannya mengoordinasikan kegiatan riset, membangun kolaborasi antarlembaga,
+    dan berkontribusi pada inisiatif ilmiah menjadikannya mitra penting dalam kerja sama akademik
+    internasional.
+  consent: Public LinkedIn recommendation, visible to all LinkedIn members
+  verified: true
+
+- id: testi-2022-soedarmono
+  name: Dr. Wahyoe Soedarmono
+  role: Project Manager, HSBC–PSF Project, Sampoerna University (2022)
+  country: ID
+  source: Letter of recognition, July 2022
+  source_id: Surat pengakuan, Juli 2022
+  date: '2022-07'
+  lang: en
+  quote: >-
+    Mochammad's commitment and contribution to the HSBC-PSF Project are exemplary, and we are very
+    grateful to him for his help impacting our programs there.
+  quote_id: >-
+    Komitmen dan kontribusi Mochammad dalam HSBC-PSF Project patut diteladani, dan kami sangat
+    berterima kasih atas bantuannya yang memberi dampak pada program-program kami di sana.
+  consent: Signed letter addressed "To Whom It May Concern", 4 July 2022
+  verified: true

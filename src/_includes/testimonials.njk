@@ -16,10 +16,12 @@
         {%- for t in items %}
         <figure class="testi-card" role="group" aria-roledescription="slide" aria-label="{{ i18n.testi_of[lang] | fmt({ i: loop.index, n: items.length }) }}" lang="{{ t.lang or 'en' }}">
           <svg class="testi-mark" viewBox="0 0 48 36" aria-hidden="true" focusable="false"><path d="M0 36V22C0 9 7 2 19 0l2 5c-7 2-10 7-10 13h9v18zm27 0V22C27 9 34 2 46 0l2 5c-7 2-10 7-10 13h9v18z"/></svg>
-          <blockquote><p>{{ t.quote }}</p>{% if lang == "en" and t.quote_en %}<p class="testi-trans" lang="en">[{{ t.quote_en }}]</p>{% endif %}</blockquote>
+          <blockquote><p>{{ t.quote }}</p>
+            {%- if lang == "en" and t.quote_en and t.lang != "en" %}<details class="testi-trans" lang="en"><summary>{{ i18n.show_translation[lang] }}</summary><p>{{ t.quote_en }}</p></details>{% endif %}
+            {%- if lang == "id" and t.quote_id and t.lang != "id" %}<details class="testi-trans" lang="id"><summary>{{ i18n.show_translation[lang] }}</summary><p>{{ t.quote_id }}</p></details>{% endif %}</blockquote>
           <figcaption>
             {%- if t.country %}<img class="flag" src="/assets/flags/{{ t.country | lower }}.svg" alt="" width="20" height="15">{% endif %}
-            <span><strong>{{ t.name }}</strong><br>{{ t.role }}{% if t.context %}<br><span class="testi-ctx">{{ t.context }}</span>{% endif %}</span>
+            <span><strong>{{ t.name }}</strong><br>{{ t.role }}{% set src = t | tr("source", lang) %}{% if src %}<br><span class="testi-ctx">{{ src }}</span>{% endif %}</span>
           </figcaption>
         </figure>
         {%- endfor %}
@@ -35,7 +37,7 @@
       </div>
       {%- endif %}
     </div>
-    <p class="note">{{ i18n.testi_note[lang] }}</p>
+    <p class="note">{{ i18n.testi_note_shown[lang] }}</p>
     {%- else %}
     <p class="lede">{{ i18n.testi_empty[lang] }} {{ i18n.testi_note[lang] }}</p>
     {%- endif %}
