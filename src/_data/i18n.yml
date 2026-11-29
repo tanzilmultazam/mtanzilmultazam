@@ -166,6 +166,7 @@ legend_visit: { en: "Academic visit without a talk", id: "Kunjungan akademik tan
 stat_countries: { en: "countries where I have spoken", id: "negara tempat saya berceramah" }
 stat_cities: { en: "cities where I have spoken", id: "kota tempat saya berceramah" }
 stat_talks: { en: "talks, lectures and workshops recorded", id: "ceramah, kuliah, dan lokakarya tercatat" }
+stat_cities_visited: { en: "cities visited, counting talks and academic visits", id: "kota dikunjungi, termasuk ceramah dan kunjungan akademik" }
 stat_visited: { en: "countries visited, including {n} for academic visits only", id: "negara dikunjungi, termasuk {n} khusus kunjungan akademik" }
 stat_rule:
   en: "Counts use the city where each forum took place. Online and hybrid forums are shown on the map but not counted as visits."

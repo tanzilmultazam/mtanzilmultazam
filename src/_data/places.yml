@@ -142,3 +142,76 @@
   country: ID
   lat: -6.92
   lon: 107.61
+- name: Kediri
+  country: ID
+  lat: -7.82
+  lon: 112.01
+- name: Semarang
+  country: ID
+  lat: -6.99
+  lon: 110.42
+- name: Jember
+  country: ID
+  lat: -8.17
+  lon: 113.7
+- name: Surakarta
+  country: ID
+  lat: -7.57
+  lon: 110.82
+- name: Padang Panjang
+  country: ID
+  lat: -0.46
+  lon: 100.41
+- name: Padang
+  country: ID
+  lat: -0.95
+  lon: 100.35
+- name: Jambi
+  country: ID
+  lat: -1.61
+  lon: 103.61
+- name: Mataram
+  country: ID
+  lat: -8.58
+  lon: 116.12
+- name: Pangkalpinang
+  country: ID
+  lat: -2.13
+  lon: 106.11
+- name: Ponorogo
+  country: ID
+  lat: -7.87
+  lon: 111.46
+- name: Jombang
+  country: ID
+  lat: -7.55
+  lon: 112.23
+- name: Meulaboh
+  country: ID
+  lat: 4.14
+  lon: 96.13
+- name: Waingapu
+  country: ID
+  lat: -9.66
+  lon: 120.26
+- name: Jayapura
+  country: ID
+  lat: -2.54
+  lon: 140.7
+- name: Bekasi
+  country: ID
+  lat: -6.24
+  lon: 106.99
+- name: Banyuwangi
+  country: ID
+  lat: -8.22
+  lon: 114.37
+- name: Karawang
+  country: ID
+  lat: -6.32
+  lon: 107.34
+- name: Kota Meksiko
+  name_en: Mexico City
+  country: MX
+  lat: 19.43
+  lon: -99.13

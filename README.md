@@ -53,10 +53,25 @@ Beranda memuat bagian **Kata kolega**: carousel testimoni terverifikasi yang ber
 
 **Formulir di dalam situs.** Tombol **Tulis testimoni** membuka jendela formulir tanpa berpindah halaman. Isiannya: nama, email (tidak ditampilkan), jabatan dan institusi, negara, bentuk kerja sama, testimoni, dan persetujuan publikasi.
 
-- Selama `testimonial_gform.form_id` di `profile.yml` masih kosong, formulir membuka aplikasi email pengunjung dengan isian yang sudah terisi.
-- Setelah diisi, jawaban langsung masuk ke Google Form Anda.
+Ke mana isian dikirim ditentukan `profile.yml`, dengan urutan prioritas:
 
-**Menghubungkan ke Google Form**
+1. `testimonial_sheet.endpoint` terisi: isian langsung menjadi baris baru di Google Sheet (tanpa Google Form).
+2. `testimonial_gform.form_id` terisi: isian masuk ke Google Form.
+3. Keduanya kosong: formulir membuka aplikasi email pengunjung dengan isian yang sudah terisi.
+
+**Menghubungkan langsung ke Google Sheet (disarankan)**
+
+Sheet penampung sudah dibuat di Google Drive dengan nama *Testimoni Website — Mochammad Tanzil Multazam*, berisi kolom Waktu, Nama, Email, Jabatan dan institusi, Negara, Konteks kerja sama, Testimoni, Persetujuan, Bahasa halaman, Status.
+
+1. Buka Sheet itu, lalu **Ekstensi → Apps Script**.
+2. Hapus isi editor, tempel seluruh isi `tools/testimonial-sheet/Code.gs`, lalu simpan.
+3. **Terapkan → Deployment baru**, jenis **Aplikasi web**. *Jalankan sebagai*: Saya. *Yang memiliki akses*: **Siapa saja**. Klik Terapkan dan berikan izin.
+4. Salin URL aplikasi web (berakhiran `/exec`) ke `testimonial_sheet.endpoint` di `profile.yml`, atau kirim ke Claude.
+5. Uji: buka URL `/exec` di browser; harus tampil `{"ok":true,"note":"ready"}`.
+
+Catatan: bila pilihan *Siapa saja* tidak muncul (hanya "Siapa saja di umsida.ac.id"), admin Google Workspace kampus membatasi aplikasi web. Pakai akun Gmail pribadi untuk Sheet dan skripnya, atau minta admin membuka izin itu. Kode menolak isian bot (kolom jebakan), membatasi 30 isian per jam, dan menetralkan teks yang diawali `=`, `+`, `-`, atau `@` agar tidak dijalankan sebagai rumus. Setiap baris baru berstatus *Menunggu verifikasi*; tidak ada yang tampil di situs sebelum Anda menyalinnya ke `testimonials.yml`.
+
+**Menghubungkan ke Google Form (alternatif)**
 
 1. Buat Google Form dengan 7 pertanyaan, berurutan: Nama lengkap (jawaban singkat), Email (jawaban singkat), Jabatan dan institusi (jawaban singkat), Negara (jawaban singkat), Bentuk kerja sama atau kegiatan (jawaban singkat), Testimoni (paragraf), Persetujuan publikasi (kotak centang dengan satu pilihan, teksnya persis `Persetujuan publikasi: ya`; tambahkan pilihan kedua `Consent to publish: yes` untuk pengunjung versi Inggris).
 2. Di Setelan, matikan "Batasi ke pengguna di organisasi Anda" dan "Kumpulkan alamat email". Jangan wajibkan login.

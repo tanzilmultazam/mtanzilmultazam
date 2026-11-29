@@ -76,6 +76,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-ojk-2026
 - id: act-arsip-4
   archive_id: '4'
   type: workshop
@@ -91,6 +92,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-ub-scopus-2026
 - id: act-arsip-5
   archive_id: '5'
   type: invited-talk
@@ -214,12 +216,14 @@
   event: Rapat Pleno dan Kajian Ketarjihan Aset Kripto
   host: Majelis Tarjih dan Tajdid PP Muhammadiyah
   date: '2025-12-14'
+  city: Yogyakarta
   countries:
   - ID
   mode: null
   doi: 10.5281/zenodo.17970008
   sources:
   - arsip-peta-2026
+  - undangan-majelis-tarjih-2025
 - id: act-arsip-12
   archive_id: '12'
   type: workshop
@@ -259,9 +263,10 @@
   date: '2025-12-04'
   countries:
   - ID
-  mode: null
+  mode: online
   sources:
   - arsip-peta-2026
+  - undangan-bimas-hindu-2025
 - id: act-arsip-15
   archive_id: '15'
   type: invited-talk
@@ -301,11 +306,13 @@
   event: Pendidikan Khusus Profesi Advokat (PKPA) kerja sama Umsida dengan DPN PERADI dan DPC PERADI Surabaya
   host: Umsida dengan DPN PERADI dan DPC PERADI Surabaya
   date: '2025-10-04'
+  city: Sidoarjo
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-pkpa-2025
 - id: act-arsip-18
   archive_id: '18'
   type: workshop
@@ -347,6 +354,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-sbtsue-2025
 - id: act-arsip-21
   archive_id: '21'
   type: invited-talk
@@ -419,6 +427,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-eagi-2024
 - id: act-arsip-t12
   archive_id: T12
   type: invited-talk
@@ -443,12 +452,13 @@
   event: Pendampingan Indexing Jurnal (DOAJ/Scopus) bagi Pengelola Jurnal UIN Sunan Ampel Surabaya
   host: UIN Sunan Ampel Surabaya
   date: '2024-11-07'
-  city: Surabaya
+  city: Sidoarjo
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-uinsa-2024
 - id: act-arsip-25
   archive_id: '25'
   type: workshop
@@ -458,11 +468,13 @@
   event: Workshop Pengembangan Digital Court Library dan Optimalisasi Manajemen Jurnal Pasca Terindeks Scopus Tahun 2024
   host: Mahkamah Konstitusi
   date: '2024-09-06'
+  city: Bekasi
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-mkri-2024
 - id: act-arsip-26
   archive_id: '26'
   type: invited-talk
@@ -472,11 +484,13 @@
   event: Etika Publikasi dan Kualitas Artikel Jurnal Hukum Indonesia
   host: Asosiasi Pengelola Jurnal Hukum Indonesia
   date: '2024-09-05'
+  city: Yogyakarta
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-apjhi-yogyakarta-2024
 - id: act-arsip-t06
   archive_id: T06
   type: workshop
@@ -521,6 +535,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-apjhi-munas-2024
 - id: act-arsip-29
   archive_id: '29'
   type: lecture
@@ -547,9 +562,10 @@
   date: '2024-06-19'
   countries:
   - ID
-  mode: null
+  mode: online
   sources:
   - arsip-peta-2026
+  - undangan-apjhi-webinar-2024
 - id: act-arsip-31
   archive_id: '31'
   type: invited-talk
@@ -558,11 +574,13 @@
   event: The Roles of Creative Industry in Advancing The Prosperity of The Nation
   host: APTISI Solo Raya
   date: '2024-05-20'
+  city: Surakarta
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-aptisi-solo-2024
 - id: act-arsip-32
   archive_id: '32'
   type: invited-talk
@@ -623,6 +641,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-unmer-2023
 - id: act-arsip-34
   archive_id: '34'
   type: lecture
@@ -695,6 +714,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-stikes-hangtuah-2022
 - id: act-arsip-39
   archive_id: '39'
   type: meeting
@@ -973,3 +993,492 @@
   url: https://www.wiraraja.ac.id/berita-lppm-solusi-bahaya-plagiarisme
   sources:
   - arsip-peta-2026
+  - undangan-wiraraja-2018
+
+# ---- Added from invitation letters and certificates in the project files (November 2026) ----
+- id: act-2016-10-orcid-itb
+  type: presentation
+  scope: national
+  title: ORCID in publishing workflow
+  event: ORCID Indonesia Workshop 2016 (also panellist on ORCID adoption in Indonesia)
+  host: ORCID and Institut Teknologi Bandung
+  date: '2016-10-19'
+  city: Bandung
+  countries: [ID]
+  mode: null
+  sources: [undangan-orcid-itb-2016]
+- id: act-2016-12-rji-munas
+  type: presentation
+  scope: national
+  title: Academic Account in Publishing Workflow
+  event: Workshop dan Musyawarah Nasional ke-1 Relawan Jurnal Indonesia
+  host: Relawan Jurnal Indonesia, at the Faculty of Geography, Universitas Gadjah Mada
+  host_id: Relawan Jurnal Indonesia, di Fakultas Geografi Universitas Gadjah Mada
+  date: '2016-12-06'
+  city: Yogyakarta
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-munas-rji-2016]
+- id: act-2017-01-umpo
+  type: presentation
+  scope: national
+  title: Sarasehan Pengelola Jurnal Perguruan Tinggi se-Karesidenan Madiun
+  title_en: Forum of university journal managers from the Madiun region
+  host: LPPM Universitas Muhammadiyah Ponorogo and Relawan Jurnal Indonesia
+  host_id: LPPM Universitas Muhammadiyah Ponorogo dan Relawan Jurnal Indonesia
+  date: '2017-01-23'
+  city: Ponorogo
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-umpo-2017]
+- id: act-2017-02-atma-luhur
+  type: workshop
+  scope: national
+  title: Pelatihan Jurnal Elektronik menggunakan Open Journal System (OJS)
+  title_en: Electronic journal training with Open Journal Systems (OJS)
+  host: STMIK Atma Luhur (Yayasan Atma Luhur)
+  date: '2017-02-13'
+  city: Pangkalpinang
+  countries: [ID]
+  mode: null
+  sources: [undangan-atma-luhur-2017]
+- id: act-2017-03-ikip-jember
+  type: workshop
+  scope: national
+  title: Pelatihan Manajemen Jurnal Ilmiah dan Pengelolaan Open Journal System (OJS)
+  title_en: Training in scholarly journal management and Open Journal Systems (OJS)
+  host: LPPM IKIP PGRI Jember and Relawan Jurnal Indonesia
+  host_id: LPPM IKIP PGRI Jember dan Relawan Jurnal Indonesia
+  date: '2017-03-21'
+  city: Jember
+  countries: [ID]
+  mode: null
+  sources: [undangan-ikip-pgri-jember-2017, foto-ikip-pgri-jember-2017]
+- id: act-2017-04-rji-rakernas
+  type: workshop
+  scope: national
+  title: Series Workshop Jurnal Elektronik
+  title_en: Electronic journal workshop series (tutor)
+  event: Rapat Kerja Nasional I Perkumpulan Relawan Jurnal Indonesia
+  host: Relawan Jurnal Indonesia, at Universitas Muhammadiyah Sidoarjo
+  host_id: Relawan Jurnal Indonesia, di Universitas Muhammadiyah Sidoarjo
+  date: '2017-04-14'
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [undangan-rakernas-rji-2017]
+- id: act-2017-05-stie-dewantara
+  type: workshop
+  scope: national
+  title: Workshop Online Submission & Review
+  title_en: Workshop on online submission and review
+  host: STIE PGRI Dewantara Jombang and Relawan Jurnal Indonesia
+  host_id: STIE PGRI Dewantara Jombang dan Relawan Jurnal Indonesia
+  date: '2017-05-20'
+  city: Jombang
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-stie-dewantara-2017]
+- id: act-2017-07-jkbk-um
+  type: workshop
+  scope: national
+  title: Peningkatan Mutu Pengelolaan Jurnal Elektronik
+  title_en: Improving the quality of electronic journal management
+  event: Lokakarya Dewan Editor Jurnal Kajian Bimbingan dan Konseling
+  host: Jurnal Kajian Bimbingan dan Konseling, Fakultas Ilmu Pendidikan, Universitas Negeri Malang
+  date: '2017-07-07'
+  city: Malang
+  countries: [ID]
+  mode: null
+  sources: [undangan-jkbk-um-2017]
+- id: act-2017-07-pens
+  type: workshop
+  scope: national
+  title: Pelatihan Maintain OJS dan Penggunaan Software Antiplagiarisme
+  title_en: Training on maintaining OJS and using anti-plagiarism software (Similarity Check)
+  event: Pelatihan tim EMITTER International Journal of Engineering Technology
+  host: Politeknik Elektronika Negeri Surabaya
+  date: '2017-07-12'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  sources: [undangan-pens-2017, sertifikat-pens-2017]
+- id: act-2017-08-rji-maluku
+  type: workshop
+  scope: national
+  title: Manajemen Pengelolaan Jurnal dan Pelatihan Penggunaan OJS
+  title_en: Journal management and OJS training
+  event: Pelantikan Pengurus dan Workshop Relawan Jurnal Indonesia Korda Maluku
+  host: Relawan Jurnal Indonesia Korda Maluku, at Universitas Pattimura
+  host_id: Relawan Jurnal Indonesia Korda Maluku, di Universitas Pattimura
+  date: '2017-08-10'
+  city: Ambon
+  countries: [ID]
+  mode: null
+  sources: [undangan-rji-maluku-2017]
+- id: act-2017-08-hsbc-padang
+  type: workshop
+  scope: national
+  title: Indeksasi dan penataan pangkalan data jurnal elektronik
+  title_en: Indexation and database management of e-journals
+  event: Lokakarya Riset dan Publikasi Ilmiah "Mengarahkan Keuangan dan Perbankan untuk Pembangunan"
+  host: HSBC-PSF Project (Sampoerna University), Relawan Jurnal Indonesia and Universitas Andalas
+  host_id: HSBC-PSF Project (Sampoerna University), Relawan Jurnal Indonesia, dan Universitas Andalas
+  date: '2017-08-23'
+  city: Padang
+  countries: [ID]
+  mode: null
+  sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017]
+- id: act-2017-11-meulaboh
+  type: workshop
+  scope: national
+  title: Workshop Open Journal System (OJS)
+  title_en: Open Journal Systems (OJS) workshop
+  host: P3M STAIN Teungku Dirundeng Meulaboh and Relawan Jurnal Indonesia
+  host_id: P3M STAIN Teungku Dirundeng Meulaboh dan Relawan Jurnal Indonesia
+  date: '2017-11-22'
+  city: Meulaboh
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-stain-meulaboh-2017]
+- id: act-2018-01-stikes-soetomo
+  type: workshop
+  scope: national
+  title: Pengelolaan Jurnal Online
+  title_en: Online journal management
+  host: STIKES Yayasan RS Dr. Soetomo Surabaya
+  date: '2018-01-19'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-stikes-soetomo-2018]
+- id: act-2018-07-hsbc-banyuwangi
+  type: workshop
+  scope: national
+  title: Teknik submit, review, dan similarity check dalam publikasi ilmiah
+  title_en: Submission, review and similarity checking in scholarly publishing
+  event: Lokakarya Penelitian "Accelerating Lecturer's Research and Publication Capability for Development"
+  host: HSBC Indonesia (HSBC-PSF Project) and Relawan Jurnal Indonesia, at Universitas 17 Agustus 1945 Banyuwangi
+  host_id: HSBC Indonesia (HSBC-PSF Project) dan Relawan Jurnal Indonesia, di Universitas 17 Agustus 1945 Banyuwangi
+  date: '2018-07-03'
+  city: Banyuwangi
+  countries: [ID]
+  mode: null
+  sources: [undangan-hsbc-banyuwangi-2018]
+- id: act-2018-07-case-bogor
+  type: workshop
+  scope: international
+  title: 'Major services of Crossref: DOI, Cited-by, Crossmark, Funder Registry and Similarity Check'
+  event: Joint Convention of the Asia Pacific Association of Medical Journal Editors and the 5th Asian Science Editors' Conference & Workshop 2018
+  host: Asosiasi Dewan Editor Indonesia, IPB, Council of Asian Science Editors (CASE) and APAME
+  date: '2018-07-18'
+  city: Bogor
+  countries: [ID]
+  mode: null
+  sources: [undangan-adei-case-2018]
+- id: act-2018-10-uncen
+  type: workshop
+  scope: national
+  title: Manajemen penerbitan menggunakan OJS dan persiapan pengajuan akreditasi jurnal
+  title_en: Journal publishing with OJS and preparing for journal accreditation
+  event: Seminar dan Lokakarya Tata Kelola Jurnal Terakreditasi dan Pelatihan Penulisan Artikel Ilmiah
+  host: LPPM Universitas Cenderawasih
+  date: '2018-10-10'
+  city: Jayapura
+  countries: [ID]
+  mode: null
+  sources: [undangan-uncen-2018]
+- id: act-2018-11-him-sumba
+  type: workshop
+  scope: national
+  title: Teknik Memilih Jurnal Ilmiah Internasional Bereputasi dan Pencegahan Plagiasi
+  title_en: Choosing reputable international journals and preventing plagiarism
+  event: 'HSBC Indonesia Membina Research Workshop in Social Science & Humanities, Sumba Timur 2018'
+  host: HSBC-PSF Project (Sampoerna University), Universitas Kristen Wira Wacana and Relawan Jurnal Indonesia
+  host_id: HSBC-PSF Project (Sampoerna University), Universitas Kristen Wira Wacana, dan Relawan Jurnal Indonesia
+  date: '2018-11-06'
+  city: Waingapu
+  countries: [ID]
+  mode: null
+  sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018]
+- id: act-2018-11-unand
+  type: workshop
+  scope: national
+  title: 'Latihan Jurnal Wilayah X: lisensi Creative Commons, bedah jurnal untuk akreditasi dan DOAJ, OJS, dan menuju Scopus'
+  title_en: 'Journal training for Region X: Creative Commons licences, journal clinics for accreditation and DOAJ, OJS, and the path to Scopus'
+  host: Universitas Andalas
+  date: '2018-11-17'
+  city: Padang
+  countries: [ID]
+  mode: null
+  sources: [undangan-unand-2018]
+- id: act-2018-12-polije
+  type: workshop
+  scope: national
+  title: Pengembangan Sistem dan Manajemen Jurnal Kesehatan
+  title_en: Developing systems and management for health journals
+  host: Jurusan Kesehatan, Politeknik Negeri Jember
+  date: '2018-12-19'
+  city: Jember
+  countries: [ID]
+  mode: null
+  sources: [undangan-polije-2018]
+- id: act-2019-03-uns-apjhi
+  type: workshop
+  scope: national
+  title: Pelatihan dan Bimbingan Publikasi Jurnal Nasional dan Jurnal Internasional
+  title_en: Training and mentoring for national and international journal publication (speaker and mentor)
+  event: Pertemuan Tahunan APJHI 2019
+  host: Fakultas Hukum Universitas Sebelas Maret and APJHI
+  host_id: Fakultas Hukum Universitas Sebelas Maret dan APJHI
+  date: '2019-03-28'
+  city: Surakarta
+  countries: [ID]
+  mode: null
+  sources: [undangan-fh-uns-2019]
+- id: act-2019-05-akreditasi-surabaya
+  type: workshop
+  scope: national
+  title: Evaluasi Kesiapan Standar dan Manajemen Website, serta Pendaftaran Akreditasi Jurnal Nasional; Bedah Jurnal
+  title_en: Assessing website standards and management, registering for national journal accreditation, and journal clinics
+  event: Workshop Pendampingan Pengajuan Akreditasi Jurnal 2019
+  host: Directorate General of Research and Development Strengthening, Ministry of Research, Technology and Higher Education, with Universitas Muhammadiyah Sidoarjo
+  host_id: Direktorat Jenderal Penguatan Riset dan Pengembangan Kemenristekdikti, bersama Universitas Muhammadiyah Sidoarjo
+  date: '2019-05-24'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  sources: [undangan-kemenristekdikti-surabaya-2019]
+- id: act-2019-07-yuridika-wos
+  type: workshop
+  scope: national
+  title: Submit Indexing Web of Science Jurnal Yuridika
+  title_en: Preparing Yuridika for Web of Science indexing
+  host: Fakultas Hukum Universitas Airlangga
+  date: '2019-07-04'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  sources: [undangan-fh-unair-2019]
+- id: act-2020-02-bpsdmp-kominfo
+  type: workshop
+  scope: national
+  title: Simulasi manajemen penerbitan jurnal melalui OJS; langkah editor mereview naskah dan Similarity Check
+  title_en: Simulating journal publishing in OJS; editorial review steps and Similarity Check
+  event: Pelatihan Akreditasi Jurnal Nasional dari SINTA 4 menuju SINTA 2
+  host: BPSDMP Kominfo Surabaya
+  date: '2020-02-10'
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [undangan-bpsdmp-kominfo-2020]
+- id: act-2020-08-unja
+  type: invited-talk
+  scope: national
+  title: Penguatan Jurnal Ilmiah Menuju Jurnal Nasional Terakreditasi dan Persiapan Reakreditasi Jurnal
+  title_en: Strengthening journals for national accreditation and re-accreditation
+  event: Webinar
+  host: LPPM Universitas Jambi
+  date: '2020-08-10'
+  countries: [ID]
+  mode: online
+  sources: [undangan-unja-2020]
+- id: act-2021-04-uns-reviewer
+  type: workshop
+  scope: national
+  title: Workshop reviewer jurnal hukum
+  title_en: Workshop for law journal reviewers
+  host: Fakultas Hukum Universitas Sebelas Maret and APJHI
+  host_id: Fakultas Hukum Universitas Sebelas Maret dan APJHI
+  date: '2021-04-29'
+  countries: [ID]
+  mode: online
+  sources: [undangan-fh-uns-2021]
+- id: act-2021-11-iain-kediri
+  type: workshop
+  scope: national
+  title: Telaah Substansi Jurnal (Strategi Meningkatkan Kualitas Artikel)
+  title_en: Reviewing journal substance (strategies to raise article quality)
+  event: Workshop Pengelolaan Jurnal Ilmiah
+  host: LPPM IAIN Kediri
+  date: '2021-11-25'
+  city: Kediri
+  countries: [ID]
+  mode: null
+  sources: [undangan-iain-kediri-2021]
+- id: act-2022-02-yuridika-ojs
+  type: workshop
+  scope: national
+  title: Penataan OJS Jurnal Yuridika
+  title_en: Reorganising the OJS site of Yuridika
+  host: Fakultas Hukum Universitas Airlangga
+  date: '2022-02-11'
+  countries: [ID]
+  mode: online
+  sources: [undangan-yuridika-2022]
+- id: act-2022-03-upn-jatim
+  type: workshop
+  scope: national
+  title: Strategi Peningkatan Akreditasi Jurnal
+  title_en: Strategies for raising journal accreditation
+  event: Workshop Pengelolaan Jurnal
+  host: Fakultas Ekonomi dan Bisnis, UPN "Veteran" Jawa Timur
+  date: '2022-03-28'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  sources: [undangan-upn-jatim-2022]
+- id: act-2023-10-isi-padangpanjang
+  type: workshop
+  scope: national
+  title: Lokakarya Konferensi Internasional Terindeks
+  title_en: Workshop on indexed international conferences
+  host: LPPM Institut Seni Indonesia Padangpanjang
+  date: '2023-10-04'
+  city: Padang Panjang
+  countries: [ID]
+  mode: null
+  sources: [undangan-isi-padangpanjang-2023]
+- id: act-2023-11-unnes-apjhi
+  type: workshop
+  scope: national
+  title: Pendampingan Tata Kelola Jurnal Menuju Scopus dan Pendampingan Penulisan Artikel Ilmiah
+  title_en: Mentoring journal governance towards Scopus and mentoring article writing (facilitator)
+  event: Pertemuan Nasional APJHI dan Workshop Jurnal dan Publikasi Ilmiah 2023
+  host: APJHI and Fakultas Hukum Universitas Negeri Semarang
+  host_id: APJHI dan Fakultas Hukum Universitas Negeri Semarang
+  date: '2023-11-16'
+  city: Semarang
+  countries: [ID]
+  mode: null
+  sources: [undangan-unnes-apjhi-2023]
+- id: act-2024-10-unja-fgd
+  type: invited-talk
+  scope: national
+  title: Kode Etik Pengelolaan Jurnal Hukum Indonesia
+  title_en: A code of ethics for Indonesian law journal management
+  event: Focus Group Discussion
+  host: Fakultas Hukum Universitas Jambi and APJHI
+  host_id: Fakultas Hukum Universitas Jambi dan APJHI
+  date: '2024-10-24'
+  city: Jambi
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-fh-unja-2024]
+- id: act-2024-12-malang-bedah-jurnal
+  type: workshop
+  scope: national
+  title: Pelatihan Pendampingan dan Bedah Jurnal
+  title_en: Journal mentoring and journal clinic training
+  date: '2024-12-09'
+  city: Malang
+  countries: [ID]
+  mode: null
+  sources: [undangan-bedah-jurnal-malang-2024]
+- id: act-2025-01-bsk-ojs
+  type: workshop
+  scope: national
+  title: Pengelolaan Open Journal System (OJS)
+  title_en: Managing Open Journal Systems (OJS)
+  host: Badan Strategi Kebijakan Hukum, Ministry of Law of the Republic of Indonesia (assignment from APJHI)
+  host_id: Badan Strategi Kebijakan Hukum, Kementerian Hukum Republik Indonesia (penugasan APJHI)
+  date: '2025-01-20'
+  countries: [ID]
+  mode: null
+  sources: [penugasan-apjhi-2025]
+- id: act-2025-03-iain-palangkaraya
+  type: workshop
+  scope: national
+  title: Workshop Migrasi OJS 2
+  title_en: Workshop on migrating from OJS 2
+  host: LP2M IAIN Palangka Raya
+  date: '2025-03-15'
+  countries: [ID]
+  mode: online
+  sources: [undangan-iain-palangkaraya-2025]
+- id: act-2025-06-apjhi-pasundan
+  type: presentation
+  scope: national
+  title: Pemanfaatan AI dalam Penulisan Artikel
+  title_en: Using AI in article writing
+  event: Pertemuan Tahunan APJHI 2025 dan FGD Kode Etik Pengelolaan Jurnal Hukum Indonesia
+  host: Fakultas Hukum Universitas Pasundan and APJHI
+  host_id: Fakultas Hukum Universitas Pasundan dan APJHI
+  date: '2025-06-21'
+  city: Bandung
+  countries: [ID]
+  mode: null
+  sources: [undangan-apjhi-pasundan-2025]
+- id: act-2026-09-upnvj-qs
+  type: invited-talk
+  scope: national
+  title: Strategi peningkatan QS World University Rankings
+  title_en: Strategies for improving in the QS World University Rankings
+  event: Full Day QS Ranking
+  host: Fakultas Kedokteran, UPN "Veteran" Jakarta
+  date: '2026-09-22'
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [undangan-fk-upnvj-2026]
+- id: act-2026-09-fh-ub
+  type: workshop
+  scope: national
+  title: Workshop Penulisan Karya Ilmiah, Tesis dan Artikel
+  title_en: Workshop on writing theses and articles
+  host: Program Studi Magister Ilmu Hukum, Fakultas Hukum Universitas Brawijaya
+  date: '2026-09-25'
+  city: Malang
+  countries: [ID]
+  mode: null
+  sources: [undangan-fh-ub-2026]
+- id: act-2026-10-unsika
+  type: workshop
+  scope: national
+  title: 'Akselerasi Publikasi Internasional: Strategi Penulisan Artikel Ilmiah Terindeks Scopus yang Terintegrasi Kecerdasan Buatan'
+  title_en: 'Accelerating international publication: writing Scopus-indexed articles with AI'
+  event: Bootcamp Fakultas Hukum
+  host: Fakultas Hukum Universitas Singaperbangsa Karawang
+  date: '2026-10-01'
+  city: Karawang
+  countries: [ID]
+  mode: null
+  sources: [undangan-fh-unsika-2026]
+- id: act-2026-10-apjhi-unram
+  type: presentation
+  scope: national
+  title: Etika Publikasi dalam Pemanfaatan Kecerdasan Buatan untuk Penyusunan Artikel Hukum
+  title_en: Publication ethics in using AI to prepare law articles
+  event: 'Seminar dan Pertemuan Tahunan Nasional APJHI 2026: Mengawal Integritas Akademik di Tengah Internasionalisasi Jurnal Hukum Indonesia'
+  host: Fakultas Hukum Universitas Mataram and APJHI
+  host_id: Fakultas Hukum Universitas Mataram dan APJHI
+  date: '2026-10-15'
+  city: Mataram
+  countries: [ID]
+  mode: null
+  sources: [undangan-fh-unram-apjhi-2026]
+- id: act-2026-11-stmm
+  type: invited-talk
+  scope: national
+  title: Strategi Pengelolaan dan Optimalisasi Publikasi Artikel PkM
+  title_en: Managing and optimising the publication of community-engagement articles
+  event: 'FGD Hilirisasi Riset, Kebutuhan Masyarakat, dan Publikasi Akademik: Membangun Ekosistem Pengabdian yang Relevan dan Terukur'
+  host: Sekolah Tinggi Multi Media, Ministry of Communication and Digital Affairs
+  host_id: Sekolah Tinggi Multi Media, Kementerian Komunikasi dan Digital
+  date: '2026-11-05'
+  city: Yogyakarta
+  countries: [ID]
+  mode: null
+  sources: [undangan-stmm-2026]
+- id: act-2026-11-putm
+  type: lecture
+  scope: national
+  title: Kripto dan Aset Digital
+  title_en: Crypto and digital assets
+  event: 'Studium Generale PUTM 2026/2027: Literasi Investasi Syariah di Era Digital'
+  host: Pendidikan Ulama Tarjih Muhammadiyah, Pimpinan Pusat Muhammadiyah
+  date: '2026-11-14'
+  city: Yogyakarta
+  countries: [ID]
+  mode: null
+  sources: [undangan-putm-2026]

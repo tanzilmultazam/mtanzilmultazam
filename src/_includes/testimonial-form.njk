@@ -1,11 +1,16 @@
 {#- In-page testimonial form in a dialog.
-    With profile.testimonial_gform set, answers are posted to that Google Form.
-    Without it, the form opens the visitor's email app with the answers filled in. -#}
-{%- set gf = profile.testimonial_gform if (profile.testimonial_gform and profile.testimonial_gform.form_id) else null -%}
+    With profile.testimonial_sheet.endpoint set, answers go straight to a Google Sheet (Apps Script web app).
+    Otherwise, with profile.testimonial_gform set, answers are posted to that Google Form.
+    With neither, the form opens the visitor's email app with the answers filled in. -#}
+{%- set sheetUrl = profile.testimonial_sheet.endpoint if (profile.testimonial_sheet and profile.testimonial_sheet.endpoint) else "" -%}
+{%- set gf = profile.testimonial_gform if (not sheetUrl and profile.testimonial_gform and profile.testimonial_gform.form_id) else null -%}
+{%- set online = sheetUrl or gf -%}
 {%- set f = i18n.tf -%}
 <dialog class="tf" id="testimonial-form" aria-labelledby="tf-title">
   <form class="tf-body" method="dialog" novalidate
-        data-endpoint="{{ ('https://docs.google.com/forms/d/e/' + gf.form_id + '/formResponse') if gf and gf.form_id else '' }}"
+        data-endpoint="{{ sheetUrl or (('https://docs.google.com/forms/d/e/' + gf.form_id + '/formResponse') if gf else '') }}"
+        data-kind="{{ 'sheet' if sheetUrl else ('gform' if gf else 'mail') }}"
+        data-lang="{{ lang }}"
         data-mailto="{{ profile.email }}"
         data-subject="{{ i18n.testi_mail_subject[lang] }}">
     <header class="tf-head">
@@ -52,14 +57,14 @@
     <p class="tf-error" role="alert" hidden>{{ f.error[lang] }}</p>
     <footer class="tf-foot">
       <button type="button" class="btn btn-quiet" data-close>{{ f.cancel[lang] }}</button>
-      <button type="submit" class="btn">{{ f.submit[lang] if gf else f.submit_mail[lang] }}</button>
+      <button type="submit" class="btn">{{ f.submit[lang] if online else f.submit_mail[lang] }}</button>
     </footer>
   </form>
 
   <div class="tf-done" hidden>
     <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 25l7 7 13-15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <h2>{{ f.thanks_title[lang] }}</h2>
-    <p>{{ f.thanks[lang] if gf else f.thanks_mail[lang] }}</p>
+    <p>{{ f.thanks[lang] if online else f.thanks_mail[lang] }}</p>
     <button type="button" class="btn" data-close>{{ i18n.panel_close[lang] }}</button>
   </div>
 </dialog>
@@ -91,7 +96,14 @@
     err.hidden = true;
     if (form.elements.website.value) { form.hidden = true; done.hidden = false; return; }
     const endpoint = form.dataset.endpoint;
-    if (endpoint) {
+    if (endpoint && form.dataset.kind === "sheet") {
+      // Apps Script web app: plain field names; the script validates and appends a row.
+      const body = new URLSearchParams();
+      ["name", "email", "role", "country", "context", "quote"].forEach((n) => body.append(n, form.elements[n].value.trim()));
+      if (form.elements.consent.checked) body.append("consent", form.elements.consent.value);
+      body.append("lang", form.dataset.lang);
+      try { await fetch(endpoint, { method: "POST", mode: "no-cors", body }); } catch {}
+    } else if (endpoint) {
       const body = new URLSearchParams();
       form.querySelectorAll("[data-entry]").forEach((el) => {
         if (el.type === "checkbox") { if (el.checked) body.append(el.dataset.entry, el.value); }
