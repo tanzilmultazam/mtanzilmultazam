@@ -216,3 +216,29 @@ testi_mail_body: { en: "Name:%0D%0APosition and institution:%0D%0ACountry:%0D%0A
 translation: { en: "Translation", id: "Terjemahan" }
 show_translation: { en: "Show translation", id: "Lihat terjemahan" }
 testi_note_shown: { en: "Quotations are word-for-word excerpts from letters of recommendation and public LinkedIn recommendations; … marks a cut. New testimonials appear after I confirm them with the writer.", id: "Kutipan diambil kata demi kata dari surat rekomendasi dan rekomendasi LinkedIn yang bersifat publik; tanda … menandai bagian yang dipotong. Testimoni baru ditampilkan setelah saya konfirmasi dengan penulisnya." }
+copy_email_title: { en: "Copy email address", id: "Salin alamat email" }
+toast_copied: { en: "Email copied: {e}", id: "Email tersalin: {e}" }
+toast_failed: { en: "Could not copy. The address is {e}", id: "Gagal menyalin. Alamatnya {e}" }
+toast_open_mail: { en: "Open email app", id: "Buka aplikasi email" }
+tf:
+  title: { en: "Write a testimonial", id: "Tulis testimoni" }
+  intro: { en: "Share a few sentences about working with me or attending one of my talks. I will confirm with you before anything is published.", id: "Tuliskan beberapa kalimat tentang pengalaman bekerja sama atau mengikuti ceramah saya. Saya akan mengonfirmasi kepada Anda sebelum testimoni ditampilkan." }
+  name: { en: "Full name", id: "Nama lengkap" }
+  email: { en: "Email", id: "Email" }
+  email_hint: { en: "Only used to confirm with you. Never shown.", id: "Hanya untuk konfirmasi. Tidak ditampilkan." }
+  role: { en: "Position and institution", id: "Jabatan dan institusi" }
+  role_ph: { en: "e.g. Professor, Esil University", id: "mis. Profesor, Esil University" }
+  country: { en: "Country", id: "Negara" }
+  context: { en: "How we worked together, or the talk you attended", id: "Bentuk kerja sama, atau kegiatan yang Anda ikuti" }
+  context_ph: { en: "e.g. AIU-2024 conference, Astana", id: "mis. Konferensi AIU-2024, Astana" }
+  quote: { en: "Your testimonial", id: "Testimoni Anda" }
+  count: { en: "{n} words. About 60 words reads best.", id: "{n} kata. Sekitar 60 kata paling nyaman dibaca." }
+  consent: { en: "I agree that this testimonial, my name, position and institution may be published on this website.", id: "Saya setuju testimoni ini beserta nama, jabatan, dan institusi saya ditampilkan di situs ini." }
+  consent_value: { en: "Consent to publish: yes", id: "Persetujuan publikasi: ya" }
+  error: { en: "Please fill in the required fields and tick the consent box.", id: "Mohon lengkapi isian bertanda bintang dan centang persetujuan." }
+  cancel: { en: "Cancel", id: "Batal" }
+  submit: { en: "Send testimonial", id: "Kirim testimoni" }
+  submit_mail: { en: "Send by email", id: "Kirim lewat email" }
+  thanks_title: { en: "Thank you", id: "Terima kasih" }
+  thanks: { en: "Your testimonial has been sent. I will confirm with you by email before it appears on the site.", id: "Testimoni Anda sudah terkirim. Saya akan mengonfirmasi lewat email sebelum testimoni ditampilkan." }
+  thanks_mail: { en: "Your email app should now open with your testimonial filled in. Press send there to finish.", id: "Aplikasi email Anda akan terbuka dengan testimoni yang sudah terisi. Tekan kirim di sana untuk menyelesaikan." }

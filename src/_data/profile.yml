@@ -124,9 +124,19 @@ identifiers:
     value: A-2135-2016
     url: http://www.researcherid.com/rid/A-2135-2016
 
-# Link to the form where colleagues can submit a testimonial (for example a Google Form).
-# Leave empty to use an email link instead.
-testimonial_form: ""
+# Google Form that receives testimonials sent from the website's own form.
+# Fill in form_id and the entry numbers from the form's pre-filled link (see README).
+# While form_id is empty, the website form opens the visitor's email app instead.
+testimonial_gform:
+  form_id: ""
+  entries:
+    name: ""
+    email: ""
+    role: ""
+    country: ""
+    context: ""
+    quote: ""
+    consent: ""
 
 links:
   - label: LinkedIn

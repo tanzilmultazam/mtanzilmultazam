@@ -19,7 +19,7 @@ pageClass: home
       <p class="hero-actions">
         <a class="btn" href="{{ '/publications/' | lurl(lang) }}">{{ i18n.btn_publications[lang] }}</a>
         <a class="btn btn-quiet" href="{{ '/cv.pdf' if lang == 'en' else '/cv-id.pdf' }}" download>{{ i18n.btn_cv[lang] }}</a>
-        <a class="btn btn-quiet" href="mailto:{{ profile.email }}">{{ i18n.btn_email[lang] }}</a>
+        <a class="btn btn-quiet" href="mailto:{{ profile.email }}" data-copy-email="{{ profile.email }}" title="{{ i18n.copy_email_title[lang] }}">{{ i18n.btn_email[lang] }}</a>
       </p>
     </div>
     <figure class="hero-portrait">

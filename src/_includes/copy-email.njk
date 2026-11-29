@@ -1,0 +1,36 @@
+{#- Copy-to-clipboard for any [data-copy-email] link, with a toast. The link stays a mailto: link without JavaScript. -#}
+<div class="toast" role="status" aria-live="polite" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span class="toast-text"></span>
+  <a class="toast-action" href="mailto:{{ profile.email }}">{{ i18n.toast_open_mail[lang] }}</a>
+</div>
+<script>
+(() => {
+  const toast = document.querySelector(".toast");
+  const text = toast.querySelector(".toast-text");
+  let hideTimer;
+  const show = (message) => {
+    text.textContent = message;
+    toast.hidden = false;
+    requestAnimationFrame(() => toast.classList.add("is-on"));
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => { toast.classList.remove("is-on"); setTimeout(() => { toast.hidden = true; }, 250); }, 4500);
+  };
+  window.siteToast = show;
+  const copy = async (value) => {
+    try { await navigator.clipboard.writeText(value); return true; } catch {
+      const t = document.createElement("textarea");
+      t.value = value; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.append(t); t.select();
+      let ok = false; try { ok = document.execCommand("copy"); } catch {}
+      t.remove(); return ok;
+    }
+  };
+  document.querySelectorAll("[data-copy-email]").forEach((el) => el.addEventListener("click", async (e) => {
+    e.preventDefault();
+    const email = el.dataset.copyEmail;
+    const ok = await copy(email);
+    show(ok ? {{ i18n.toast_copied[lang] | json | safe }}.replace("{e}", email) : {{ i18n.toast_failed[lang] | json | safe }}.replace("{e}", email));
+  }));
+})();
+</script>
