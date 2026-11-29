@@ -71,6 +71,17 @@ Sheet penampung sudah dibuat di Google Drive dengan nama *Testimoni Website — 
 
 Catatan: bila pilihan *Siapa saja* tidak muncul (hanya "Siapa saja di umsida.ac.id"), admin Google Workspace kampus membatasi aplikasi web. Pakai akun Gmail pribadi untuk Sheet dan skripnya, atau minta admin membuka izin itu. Kode menolak isian bot (kolom jebakan), membatasi 30 isian per jam, dan menetralkan teks yang diawali `=`, `+`, `-`, atau `@` agar tidak dijalankan sebagai rumus. Setiap baris baru berstatus *Menunggu verifikasi*; tidak ada yang tampil di situs sebelum Anda menyalinnya ke `testimonials.yml`.
 
+**Menyetujui testimoni dari Sheet**
+
+1. Ubah kolom **Status** baris yang ingin ditampilkan menjadi `Disetujui` (pilihan lain: `Menunggu verifikasi`, `Ditolak`). Dropdown muncul setelah fungsi `setup()` dijalankan sekali di Apps Script.
+2. Situs mengambil semua baris `Disetujui` setiap kali dibangun: otomatis setiap hari pukul 04.17 WIB, setiap ada push ke `main`, atau seketika lewat menu **Situs web → Terbitkan sekarang** di Sheet.
+3. Yang diambil hanya nama, jabatan, negara, konteks, testimoni, dan bahasa. Email tidak pernah keluar dari Sheet.
+4. Mengubah Status kembali ke `Menunggu verifikasi` atau `Ditolak` menghapus testimoni dari situs pada pembangunan berikutnya.
+
+Teks testimoni tampil persis seperti di Sheet. Kalau perlu dipersingkat, potong kalimat utuh dan tandai dengan "…"; jangan mengubah kata-katanya. Testimoni yang ingin diberi terjemahan atau dirapikan sumbernya tetap bisa dipindahkan ke `testimonials.yml` (lalu ubah Status baris itu agar tidak tampil dua kali).
+
+Menu **Terbitkan sekarang** butuh token GitHub di Script Properties (`GITHUB_TOKEN`): token *fine-grained*, hanya untuk repo ini, izin *Actions: Read and write*. Tanpa token, situs tetap diperbarui otomatis sekali sehari.
+
 **Menghubungkan ke Google Form (alternatif)**
 
 1. Buat Google Form dengan 7 pertanyaan, berurutan: Nama lengkap (jawaban singkat), Email (jawaban singkat), Jabatan dan institusi (jawaban singkat), Negara (jawaban singkat), Bentuk kerja sama atau kegiatan (jawaban singkat), Testimoni (paragraf), Persetujuan publikasi (kotak centang dengan satu pilihan, teksnya persis `Persetujuan publikasi: ya`; tambahkan pilihan kedua `Consent to publish: yes` untuk pengunjung versi Inggris).

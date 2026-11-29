@@ -1,11 +1,14 @@
 # Builds the site from the data files and publishes it to GitHub Pages
-# on every push to main. Settings > Pages > Source must be "GitHub Actions".
+# on every push to main, once a day (to pick up testimonials approved in the Google Sheet),
+# and on demand. Settings > Pages > Source must be "GitHub Actions".
 name: Build and deploy site
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 21 * * *" # 04:17 WIB daily
 
 permissions:
   contents: read
