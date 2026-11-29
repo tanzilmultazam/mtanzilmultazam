@@ -3,6 +3,8 @@ export default {
   // Origin only (scheme + host). Paths get the repository prefix from the | url filter.
   url: new URL(process.env.SITE_URL || "https://tanzilmultazam.github.io").origin,
   built: new Date().toISOString().slice(0, 10),
+  // Changes on every build so browsers fetch fresh CSS instead of a cached copy.
+  version: (process.env.GITHUB_SHA || Date.now().toString(36)).slice(0, 8),
   // English is served at /, Indonesian at /id/.
   languages: ["en", "id"],
   nav: [

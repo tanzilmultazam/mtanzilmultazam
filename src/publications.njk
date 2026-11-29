@@ -18,16 +18,22 @@ eleventyComputed:
     <h1>{{ i18n.pubs_title[lang] }}</h1>
     <p class="lede">{{ i18n.pubs_lede[lang] }} <a href="{{ scopus.url }}">{{ i18n.scopus_profile[lang] }}</a> {{ i18n.footer_or[lang] }} <a href="{{ scholar.url }}">Google Scholar</a>.</p>
 
-    <div class="export" aria-labelledby="export-title">
+    <section class="export" aria-labelledby="export-title">
       <h2 id="export-title" class="export-title">{{ i18n.export_title[lang] }}</h2>
-      <p class="export-links">
-        <a href="/publications.bib" download>BibTeX</a>
-        <a href="/publications.ris" download>RIS</a>
-        <a href="/publications.json" download>CSL-JSON</a>
-        <a href="/publications.csv" download>CSV</a>
-      </p>
-      <p class="export-note">{{ i18n.export_lede[lang] }}</p>
-    </div>
+      <p class="export-note">{{ i18n.export_intro[lang] | fmt({ n: publications.length }) }}</p>
+      <ul class="export-grid">
+        {%- for f in i18n.export_formats %}
+        <li>
+          <a class="export-btn" href="/publications.{{ f.ext }}" download="Multazam-publications.{{ f.ext }}">
+            <svg class="export-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="export-name">{{ f.name }}</span>
+            <span class="export-use">{{ f.use[lang] }}</span>
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="export-note export-tip">{{ i18n.export_tip[lang] }}</p>
+    </section>
 
     <form class="filters" aria-label="{{ i18n.filter_label[lang] }}">
       <fieldset>
