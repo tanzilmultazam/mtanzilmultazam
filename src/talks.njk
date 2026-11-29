@@ -1,14 +1,19 @@
 ---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/talks/"
 layout: base.njk
-title: Talks and workshops
-permalink: /talks/
-description: Invited talks, guest lectures and workshops by Mochammad Tanzil Multazam on blockchain law, open access and scholarly publishing.
+eleventyComputed:
+  title: "{{ i18n.talks_title[lang] }}"
+  description: "{{ i18n.talks_desc[lang] }}"
 ---
 {%- set intl = activities | where("scope", "international") -%}
 <section class="band page-head">
   <div class="wrap">
-    <h1>Talks and workshops</h1>
-    <p class="lede">{{ activities.length }} recorded engagements, {{ intl.length }} of them international. Slides are linked where they are deposited with a DOI.</p>
+    <h1>{{ i18n.talks_title[lang] }}</h1>
+    <p class="lede">{{ i18n.talks_lede[lang] | fmt({ n: activities.length, i: intl.length }) }}</p>
   </div>
 </section>
 <section class="band">

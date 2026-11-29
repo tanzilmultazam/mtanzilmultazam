@@ -8,7 +8,7 @@
   "url": "{{ site.url }}{{ "/" | url }}",
   "image": "{{ site.url }}{{ profile.portrait | url }}",
   "email": "mailto:{{ profile.email }}",
-  "jobTitle": {{ profile.roles | json | safe }},
+  "jobTitle": [{% for r in profile.roles %}{{ r | L(lang) | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
   "affiliation": { "@type": "CollegeOrUniversity", "name": "Universitas Muhammadiyah Sidoarjo" },
   "knowsAbout": ["Business law", "Cyber law", "Blockchain regulation", "Decentralized finance", "Scholarly communication", "Open access"],
   "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0002-6373-1199" },
@@ -24,6 +24,7 @@
     {
       "@type": "{{ 'Book' if p.type == 'book' else 'ScholarlyArticle' }}",
       "name": {{ p.title | json | safe }},
+      {%- if p.title_en %}"alternateName": {{ p.title_en | json | safe }},{% endif %}
       "datePublished": "{{ p.year }}",
       {%- if p.doi %}"identifier": "https://doi.org/{{ p.doi }}", "url": "https://doi.org/{{ p.doi }}",{% endif %}
       {%- if p.container %}"isPartOf": {{ p.container | json | safe }},{% endif %}

@@ -1,4 +1,9 @@
 ---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '/' if lang == 'en' else '/id/' }}"
 layout: base.njk
 pageClass: home
 ---
@@ -8,21 +13,21 @@ pageClass: home
     <div class="hero-text">
       <h1 class="hero-name">{{ profile.name }}</h1>
       <ul class="hero-roles">
-        {%- for r in profile.roles %}<li>{{ r }}</li>{% endfor %}
+        {%- for r in profile.roles %}<li>{{ r | L(lang) }}</li>{% endfor %}
       </ul>
-      <p class="hero-intro">{{ profile.intro }}</p>
+      <p class="hero-intro">{{ profile.intro | L(lang) }}</p>
       <p class="hero-actions">
-        <a class="btn" href="/publications/">Read the publications</a>
-        <a class="btn btn-quiet" href="/cv.pdf" download>Download CV (PDF)</a>
-        <a class="btn btn-quiet" href="mailto:{{ profile.email }}">Email me</a>
+        <a class="btn" href="{{ '/publications/' | lurl(lang) }}">{{ i18n.btn_publications[lang] }}</a>
+        <a class="btn btn-quiet" href="{{ '/cv.pdf' if lang == 'en' else '/cv-id.pdf' }}" download>{{ i18n.btn_cv[lang] }}</a>
+        <a class="btn btn-quiet" href="mailto:{{ profile.email }}">{{ i18n.btn_email[lang] }}</a>
       </p>
     </div>
     <figure class="hero-portrait">
-      <div class="arch"><img src="{{ profile.portrait }}" alt="{{ profile.portrait_alt }}" width="436" height="558"></div>
+      <div class="arch"><img src="{{ profile.portrait }}" alt="{{ profile.portrait_alt | L(lang) }}" width="436" height="558"></div>
     </figure>
   </div>
   <div class="wrap">
-    <dl class="pid-strip" aria-label="Researcher identifiers">
+    <dl class="pid-strip" aria-label="{{ i18n.identifiers[lang] }}">
       {%- for id in profile.identifiers %}
       <div><dt>{{ id.label }}</dt><dd><a href="{{ id.url }}" rel="me">{{ id.value }}</a></dd></div>
       {%- endfor %}
@@ -32,12 +37,12 @@ pageClass: home
 
 <section class="band">
   <div class="wrap">
-    <h2>Research</h2>
+    <h2>{{ i18n.research[lang] }}</h2>
     <div class="cols-3">
       {%- for f in profile.research_focus %}
       <article class="focus">
-        <h3>{{ f.title }}</h3>
-        <p>{{ f.text }}</p>
+        <h3>{{ f | tr("title", lang) }}</h3>
+        <p>{{ f | tr("text", lang) }}</p>
       </article>
       {%- endfor %}
     </div>
@@ -47,21 +52,21 @@ pageClass: home
 <section class="band band-alt">
   <div class="wrap split">
     <div>
-      <h2>Current work</h2>
+      <h2>{{ i18n.current_work[lang] }}</h2>
       {%- for c in profile.current_projects %}
-      <h3>{{ c.title }}</h3>
-      <p>{{ c.text }}</p>
+      <h3>{{ c | tr("title", lang) }}</h3>
+      <p>{{ c | tr("text", lang) }}</p>
       {%- endfor %}
     </div>
     <div>
-      <h2>Teaching</h2>
+      <h2>{{ i18n.teaching[lang] }}</h2>
       <ul class="tags">
-        {%- for t in profile.teaching %}<li>{{ t }}</li>{% endfor %}
+        {%- for t in profile.teaching %}<li>{{ t | L(lang) }}</li>{% endfor %}
       </ul>
-      <h2 class="mt">In numbers</h2>
+      <h2 class="mt">{{ i18n.in_numbers[lang] }}</h2>
       <ul class="metrics">
         {%- for m in metrics %}
-        <li><span class="metric-value">{{ m.value }}</span> {{ m.label }}<br><span class="metric-src">{{ m.source }}, {{ m.retrieved | date }}</span></li>
+        <li><span class="metric-value">{{ m.value }}</span> {{ m | tr("label", lang) }}<br><span class="metric-src">{{ m | tr("source", lang) }}, {{ m.retrieved | date(lang) }}</span></li>
         {%- endfor %}
       </ul>
     </div>
@@ -71,8 +76,8 @@ pageClass: home
 <section class="band">
   <div class="wrap">
     <div class="section-head">
-      <h2>Recent work in law and technology</h2>
-      <a href="/publications/">All {{ publications.length }} publications</a>
+      <h2>{{ i18n.recent_law[lang] }}</h2>
+      <a href="{{ '/publications/' | lurl(lang) }}">{{ i18n.all_pubs[lang] | fmt({ n: publications.length }) }}</a>
     </div>
     <ol class="pub-list">
       {%- for p in lawPubs | limit(5) %}{% include "pub-item.njk" %}{% endfor %}
@@ -83,8 +88,8 @@ pageClass: home
 <section class="band band-alt">
   <div class="wrap">
     <div class="section-head">
-      <h2>Recent talks</h2>
-      <a href="/talks/">All talks and workshops</a>
+      <h2>{{ i18n.recent_talks[lang] }}</h2>
+      <a href="{{ '/talks/' | lurl(lang) }}">{{ i18n.all_talks[lang] }}</a>
     </div>
     <ol class="act-list">
       {%- for a in activities | sortByDate | limit(5) %}{% include "activity-item.njk" %}{% endfor %}
@@ -95,8 +100,8 @@ pageClass: home
 <section class="band">
   <div class="wrap">
     <div class="section-head">
-      <h2>Current roles</h2>
-      <a href="/experience/">Full experience</a>
+      <h2>{{ i18n.current_roles[lang] }}</h2>
+      <a href="{{ '/experience/' | lurl(lang) }}">{{ i18n.full_experience[lang] }}</a>
     </div>
     <ol class="role-list">
       {%- for r in positions | sortByStart %}{% if r | isCurrent %}{% include "role-item.njk" %}{% endif %}{% endfor %}

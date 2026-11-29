@@ -1,4 +1,4 @@
-// Prints the built /cv/ page to _site/cv.pdf with headless Chrome.
+// Prints the built CV pages to _site/cv.pdf (English) and _site/cv-id.pdf (Indonesian) with headless Chrome.
 // Runs after Eleventy, so the PDF always matches the data on the website.
 import fs from "node:fs";
 import http from "node:http";
@@ -37,22 +37,26 @@ await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
 const { port } = server.address();
 const browser = await puppeteer.launch({ executablePath: chrome, args: ["--no-sandbox", "--font-render-hinting=none"] });
 try {
-  const page = await browser.newPage();
-  await page.goto(`http://127.0.0.1:${port}${PREFIX}cv/`, { waitUntil: "networkidle0", timeout: 60000 });
-  await page.evaluate(() => document.fonts.ready);
-  const name = await page.$eval(".cv-head h1", (el) => el.textContent.trim());
-  await page.pdf({
-    path: path.join(SITE, "cv.pdf"),
-    format: "A4",
-    printBackground: true,
-    preferCSSPageSize: true,
-    displayHeaderFooter: true,
-    headerTemplate: "<span></span>",
-    footerTemplate: `<div style="width:100%;font:8px sans-serif;color:#566072;padding:0 16mm;display:flex;justify-content:space-between">
-      <span>${name.replace(/</g, "&lt;")}: Curriculum vitae</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
-  });
-  const pages = (fs.readFileSync(path.join(SITE, "cv.pdf"), "latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
-  console.log(`Wrote _site/cv.pdf (${pages} pages).`);
+  // One PDF per language, printed from the matching /cv/ page.
+  for (const [route, file] of [["cv/", "cv.pdf"], ["id/cv/", "cv-id.pdf"]]) {
+    const page = await browser.newPage();
+    await page.goto(`http://127.0.0.1:${port}${PREFIX}${route}`, { waitUntil: "networkidle0", timeout: 60000 });
+    await page.evaluate(() => document.fonts.ready);
+    const footer = await page.$eval("body", (el) => el.dataset.footer || "");
+    await page.pdf({
+      path: path.join(SITE, file),
+      format: "A4",
+      printBackground: true,
+      preferCSSPageSize: true,
+      displayHeaderFooter: true,
+      headerTemplate: "<span></span>",
+      footerTemplate: `<div style="width:100%;font:8px sans-serif;color:#566072;padding:0 16mm;display:flex;justify-content:space-between">
+        <span>${footer.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+    });
+    const pages = (fs.readFileSync(path.join(SITE, file), "latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
+    console.log(`Wrote _site/${file} (${pages} pages).`);
+    await page.close();
+  }
 } finally {
   await browser.close();
   server.close();

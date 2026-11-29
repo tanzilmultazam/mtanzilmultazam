@@ -1,35 +1,40 @@
 ---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/service/"
 layout: base.njk
-title: Service
-permalink: /service/
-description: Scholarly communication leadership, editorial work and professional service of Mochammad Tanzil Multazam.
+eleventyComputed:
+  title: "{{ i18n.svc_title[lang] }}"
+  description: "{{ i18n.svc_desc[lang] }}"
 ---
 <section class="band page-head">
   <div class="wrap">
-    <h1>Service to scholarship</h1>
-    <p class="lede">Governance of publishing infrastructure, community roles, editorial boards and advisory work. Roles that have ended are shown with their end year.</p>
+    <h1>{{ i18n.svc_title[lang] }}</h1>
+    <p class="lede">{{ i18n.svc_lede[lang] }}</p>
   </div>
 </section>
 <section class="band">
   <div class="wrap">
-    <h2>Governance and leadership</h2>
+    <h2>{{ i18n.governance[lang] }}</h2>
     <ol class="role-list">{% for r in service.governance | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">Community roles</h2>
+    <h2 class="mt">{{ i18n.community[lang] }}</h2>
     <ol class="role-list">{% for r in service.community | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
   </div>
 </section>
 <section class="band band-alt">
   <div class="wrap">
-    <h2>Editorial boards</h2>
+    <h2>{{ i18n.editorial[lang] }}</h2>
     <ol class="role-list">{% for r in service.editorial | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">Peer reviewer</h2>
-    <ul class="tags">{% for j in service.reviewer %}<li>{{ j }}</li>{% endfor %}</ul>
+    <h2 class="mt">{{ i18n.reviewer[lang] }}</h2>
+    <ul class="tags">{% for j in service.reviewer %}<li>{{ j.name }} ({{ i18n.since[lang] }} {{ j.since }})</li>{% endfor %}</ul>
   </div>
 </section>
 <section class="band">
   <div class="wrap">
-    <h2>Editor of conference proceedings</h2>
-    <p class="lede">{{ service.proceedings.length }} international proceedings with IOP Publishing, AIP Publishing, Atlantis Press, EAI, KnE and De Gruyter.</p>
+    <h2>{{ i18n.proceedings[lang] }}</h2>
+    <p class="lede">{{ i18n.proceedings_lede[lang] | fmt({ n: service.proceedings.length }) }}</p>
     <ul class="proc-list">
       {%- for p in service.proceedings | sortByDate("year") %}
       <li><a href="{{ p.url }}">{{ p.name }}</a> <span>{{ p.publisher }}, {{ p.year }}</span></li>
@@ -39,9 +44,9 @@ description: Scholarly communication leadership, editorial work and professional
 </section>
 <section class="band band-alt">
   <div class="wrap">
-    <h2>Advisory and assessment</h2>
+    <h2>{{ i18n.advisory[lang] }}</h2>
     <ol class="role-list">{% for r in service.advisory | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">Memberships</h2>
-    <ul class="plain-list">{% for m in service.memberships %}<li>{{ m }}</li>{% endfor %}</ul>
+    <h2 class="mt">{{ i18n.memberships[lang] }}</h2>
+    <ul class="plain-list">{% for m in service.memberships %}<li>{{ m | L(lang) }}</li>{% endfor %}</ul>
   </div>
 </section>

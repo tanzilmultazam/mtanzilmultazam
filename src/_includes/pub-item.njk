@@ -1,15 +1,16 @@
 <li class="pub" data-type="{{ p.type }}" data-field="{{ p.field }}">
   <p class="pub-cite">
     {{ p.authors | apaAuthors | safe }} ({{ p.year }}).
-    <span class="pub-title">{{ p.title }}</span>{% if p.title_en %} <span class="pub-trans">[{{ p.title_en }}]</span>{% endif %}.
+    <span class="pub-title">{{ p.title }}</span>{% if lang == "en" and p.title_en %} <span class="pub-trans" lang="en">[{{ p.title_en }}]</span>{% endif %}.
     {%- if p.type == "book" %} {{ p.container }}.
     {%- else %} <em>{{ p.container }}</em>{% if p.volume %}, <em>{{ p.volume }}</em>{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.
     {%- endif %}
     {%- if p.status != "published" %} <span class="pub-status">{{ p.status }}</span>{% endif %}
   </p>
   <p class="pub-meta">
-    <span>{{ p.type | typeLabel }}</span>
+    <span>{{ i18n.types[p.type][lang] }}</span>
     {%- if p.doi %} <a class="pid" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>
-    {%- elif p.url %} <a class="pid" href="{{ p.url }}">Journal site</a>{% endif %}
+    {%- elif p.url %} <a class="pid" href="{{ p.url }}">{{ i18n.journal_site[lang] }}</a>{% endif %}
   </p>
+  <span class="Z3988" title="{{ p | coins | safe }}"></span>
 </li>

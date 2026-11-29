@@ -36,6 +36,18 @@ Buka `src/_data/activities.yml` di GitHub, klik ikon pensil, lalu tambahkan di p
 
 Klik **Commit changes**. Tab **Actions** akan menampilkan proses build; centang hijau berarti situs sudah diperbarui.
 
+## Dua bahasa
+
+Situs tersedia dalam bahasa Inggris (`/`) dan Indonesia (`/id/`), dengan tombol **ID/EN** di menu. Keduanya dibangun dari data yang sama.
+
+- Teks deskriptif ditulis berpasangan: `title` (Inggris) dan `title_id` (Indonesia), atau `{ en: ..., id: ... }`. Kalau versi Indonesia kosong, versi Inggris yang tampil.
+- **Judul karya (publikasi, kegiatan, hibah) selalu ditulis dalam bahasa aslinya** di field `title`. Untuk judul non-Inggris, tambahkan terjemahan di `title_en`; terjemahan ini hanya tampil di versi Inggris, dalam kurung siku.
+- Teks antarmuka (menu, label, tombol) ada di `src/_data/i18n.yml`.
+
+## Unduhan metadata publikasi
+
+Halaman Publikasi menyediakan `publications.bib` (BibTeX), `publications.ris` (RIS), `publications.json` (CSL-JSON), dan `publications.csv`. Semuanya dibuat otomatis dari `publications.yml`. Zotero, Mendeley, dan EndNote bisa langsung mengimpor BibTeX, RIS, dan CSL-JSON. CSV untuk Excel atau laporan SINTA/BKD; Zotero tidak bisa mengimpor CSV. Setiap publikasi juga diberi penanda COinS, sehingga ekstensi Zotero di browser dapat menyimpan karya langsung dari halaman.
+
 ## Aturan data
 
 - `id` tidak boleh sama dan tidak boleh diubah setelah dibuat.
@@ -48,7 +60,7 @@ Jika ada kesalahan format, build akan berhenti dan tab **Actions** menunjukkan f
 
 ## CV PDF
 
-Tombol **Download CV (PDF)** di beranda dan footer mengunduh `cv.pdf`. File ini dibuat ulang otomatis setiap kali situs dibangun, dari data yang sama dengan website, jadi CV selalu sesuai isi `src/_data/`. Tampilan HTML-nya ada di `/cv/`; tata letaknya di `src/cv.njk` dan `src/assets/css/cv.css`.
+Tombol **Download CV (PDF)** di beranda dan footer mengunduh `cv.pdf` (Inggris) atau `cv-id.pdf` (Indonesia), lengkap dengan foto dari `src/assets/img/portrait.jpg`. File ini dibuat ulang otomatis setiap kali situs dibangun, dari data yang sama dengan website, jadi CV selalu sesuai isi `src/_data/`. Tampilan HTML-nya ada di `/cv/` dan `/id/cv/`; tata letaknya di `src/cv.njk` dan `src/assets/css/cv.css`.
 
 ## Menjalankan di komputer sendiri (opsional)
 

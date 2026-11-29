@@ -1,25 +1,31 @@
 # Degrees and professional training. end: null means ongoing.
 - id: edu-phd-ub
   degree: Doctoral program in Law (candidate)
+  degree_id: Program Doktor Ilmu Hukum (kandidat)
   org: Universitas Brawijaya
   location: Malang, Indonesia
   start: 2023
   end: null
   note: Business law and technology.
+  note_id: Hukum bisnis dan teknologi.
   sources: [orcid, library]
 
 - id: edu-mkn-unair
   degree: Magister Kenotariatan (M.Kn.), Master of Notarial Law
+  degree_id: Magister Kenotariatan (M.Kn.)
   org: Universitas Airlangga
   location: Surabaya, Indonesia
   start: 2008
   end: 2010
   note: Thesis on the use of video conferencing in drafting notarial deeds.
+  note_id: "Tesis: pemanfaatan video konferensi dalam pembuatan akta notaris."
   sources: [orcid, resume, library, scholar]
 
 - id: edu-peradi
   degree: Special Education Program for the Advocate Profession (PKPA)
+  degree_id: Pendidikan Khusus Profesi Advokat (PKPA)
   org: PERADI, Indonesian Advocates Association
+  org_id: Perhimpunan Advokat Indonesia (PERADI)
   location: Malang, Indonesia
   start: 2008
   end: 2008
@@ -27,9 +33,11 @@
 
 - id: edu-sh-umm
   degree: Sarjana Hukum (S.H.), Bachelor of Law
+  degree_id: Sarjana Hukum (S.H.)
   org: Universitas Muhammadiyah Malang
   location: Malang, Indonesia
   start: 2004
   end: 2008
   note: Administrative and constitutional law; thesis on the execution of administrative court decisions.
+  note_id: "Hukum administrasi dan tata negara; skripsi tentang pelaksanaan putusan Peradilan Tata Usaha Negara."
   sources: [orcid, resume, library, scholar]
