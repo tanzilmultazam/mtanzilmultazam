@@ -50,7 +50,9 @@ p { margin: 0 0 0.9em; }
 .skip:focus { left: 1rem; }
 
 /* Header */
-.site-header { border-bottom: 1px solid var(--rule); background: var(--paper); }
+.site-header { border-bottom: 1px solid var(--rule); background: var(--paper); position: sticky; top: 0; z-index: 50; }
+/* Anchored sections stop below the sticky header. */
+:target, section[id] { scroll-margin-top: 4.5rem; }
 .header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 0.5rem 1.5rem; padding-top: 0.9rem; padding-bottom: 0.9rem; }
 .brand { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--lapis); text-decoration: none; }
 .site-header ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
@@ -265,6 +267,9 @@ p { margin: 0 0 0.9em; }
   background: rgba(243, 232, 206, 0.95); border: 1px solid var(--walnut);
   outline: 1px solid var(--coast); outline-offset: -4px; padding: 0.55rem 0.7rem 0.5rem; color: var(--inkb);
 }
+/* On the world sheet the bottom-left corner holds Mexico; the cartouche sits over the
+   South Atlantic instead, where no city is marked. */
+.vmap[data-current="world"] .vmap-cartouche { left: 30%; }
 .vmap-cartouche-toggle { all: unset; box-sizing: border-box; width: 100%; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font: italic 600 0.98rem/1.2 var(--serif); color: var(--walnut); padding-bottom: 0.3rem; border-bottom: 1px solid var(--coast); }
 .vmap-cartouche-toggle:focus-visible { outline: 2px solid var(--wax); outline-offset: 2px; }
 .vmap-chev { width: 0.5rem; height: 0.5rem; border-right: 1.5px solid var(--walnut); border-bottom: 1.5px solid var(--walnut); transform: rotate(45deg) translateY(-2px); }

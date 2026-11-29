@@ -16,7 +16,7 @@
       <div class="map-stats-minor"><dt>{{ i18n.stat_cities_visited[lang] }}</dt><dd>{{ t.citiesVisited }}</dd></div>
     </dl>
 
-    <div class="vmap" data-map>
+    <div class="vmap" data-map data-current="world">
       <div class="vmap-frame">
         <div class="vmap-sheet">
           <div class="vmap-views" role="group" aria-label="{{ i18n.map_views[lang] }}">
@@ -94,6 +94,7 @@
   const show = (name) => {
     btns.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.viewBtn === name)));
     views.forEach((v) => { v.hidden = v.dataset.view !== name; });
+    root.dataset.current = name;
     // The Indonesia sheet is short and the flag list would cover Java and Sumatra.
     if (!userSet) setFlags(name !== "indonesia");
   };
