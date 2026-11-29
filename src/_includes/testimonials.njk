@@ -1,0 +1,91 @@
+{#- Testimonial carousel. Shows only verified entries; with none, shows an invitation. -#}
+{%- set items = testimonials | where("verified", true) -%}
+{%- set mailto = "mailto:" + profile.email + "?subject=" + (i18n.testi_mail_subject[lang] | urlencode) + "&body=" + i18n.testi_mail_body[lang] -%}
+{%- set writeHref = profile.testimonial_form or mailto -%}
+<section class="band testi-band" id="testimonials" aria-labelledby="testi-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="testi-heading">{{ i18n.testi_heading[lang] }}</h2>
+      <a class="btn btn-quiet btn-sm" href="{{ writeHref }}"{% if profile.testimonial_form %} target="_blank" rel="noopener"{% endif %}>{{ i18n.testi_write[lang] }}</a>
+    </div>
+
+    {%- if items.length %}
+    <p class="lede">{{ i18n.testi_lede[lang] }}</p>
+    <div class="testi" data-testi role="region" aria-roledescription="carousel" aria-label="{{ i18n.testi_label[lang] }}">
+      <div class="testi-track" aria-live="off">
+        {%- for t in items %}
+        <figure class="testi-card" role="group" aria-roledescription="slide" aria-label="{{ i18n.testi_of[lang] | fmt({ i: loop.index, n: items.length }) }}" lang="{{ t.lang or 'en' }}">
+          <svg class="testi-mark" viewBox="0 0 48 36" aria-hidden="true" focusable="false"><path d="M0 36V22C0 9 7 2 19 0l2 5c-7 2-10 7-10 13h9v18zm27 0V22C27 9 34 2 46 0l2 5c-7 2-10 7-10 13h9v18z"/></svg>
+          <blockquote><p>{{ t.quote }}</p>{% if lang == "en" and t.quote_en %}<p class="testi-trans" lang="en">[{{ t.quote_en }}]</p>{% endif %}</blockquote>
+          <figcaption>
+            {%- if t.country %}<img class="flag" src="/assets/flags/{{ t.country | lower }}.svg" alt="" width="20" height="15">{% endif %}
+            <span><strong>{{ t.name }}</strong><br>{{ t.role }}{% if t.context %}<br><span class="testi-ctx">{{ t.context }}</span>{% endif %}</span>
+          </figcaption>
+        </figure>
+        {%- endfor %}
+      </div>
+      {%- if items.length > 1 %}
+      <div class="testi-controls">
+        <button type="button" class="testi-btn" data-prev aria-label="{{ i18n.testi_prev[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <div class="testi-dots" role="group" aria-label="{{ i18n.testi_label[lang] }}">
+          {%- for t in items %}<button type="button" data-dot="{{ loop.index0 }}" aria-label="{{ i18n.testi_of[lang] | fmt({ i: loop.index, n: items.length }) }}"></button>{% endfor %}
+        </div>
+        <button type="button" class="testi-btn" data-next aria-label="{{ i18n.testi_next[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button type="button" class="testi-play" data-toggle data-pause="{{ i18n.testi_pause[lang] }}" data-play="{{ i18n.testi_play[lang] }}">{{ i18n.testi_pause[lang] }}</button>
+      </div>
+      {%- endif %}
+    </div>
+    <p class="note">{{ i18n.testi_note[lang] }}</p>
+    {%- else %}
+    <p class="lede">{{ i18n.testi_empty[lang] }} {{ i18n.testi_note[lang] }}</p>
+    {%- endif %}
+  </div>
+</section>
+{%- if items.length > 1 %}
+<script>
+(() => {
+  const root = document.querySelector("[data-testi]");
+  if (!root) return;
+  const track = root.querySelector(".testi-track");
+  const cards = [...track.children];
+  const dots = [...root.querySelectorAll("[data-dot]")];
+  const toggle = root.querySelector("[data-toggle]");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let index = 0, timer = null, playing = !reduce, hovering = false;
+
+  const perView = () => Math.max(1, Math.round(track.clientWidth / cards[0].getBoundingClientRect().width));
+  const last = () => Math.max(0, cards.length - perView());
+  const go = (i, smooth = true) => {
+    index = i > last() ? 0 : i < 0 ? last() : i;
+    track.scrollTo({ left: cards[index].offsetLeft - track.offsetLeft, behavior: smooth && !reduce ? "smooth" : "auto" });
+    dots.forEach((d, k) => d.setAttribute("aria-current", String(k === index)));
+  };
+  const stop = () => { clearInterval(timer); timer = null; };
+  const start = () => { stop(); if (playing && !hovering) timer = setInterval(() => go(index + 1), 6000); };
+  const setPlaying = (on) => { playing = on; toggle.textContent = on ? toggle.dataset.pause : toggle.dataset.play; toggle.setAttribute("aria-pressed", String(!on)); start(); };
+
+  root.querySelector("[data-prev]").addEventListener("click", () => { go(index - 1); start(); });
+  root.querySelector("[data-next]").addEventListener("click", () => { go(index + 1); start(); });
+  dots.forEach((d, k) => d.addEventListener("click", () => { go(k); start(); }));
+  toggle.addEventListener("click", () => setPlaying(!playing));
+  // Pause while the reader is pointing at or working inside the carousel.
+  root.addEventListener("mouseenter", () => { hovering = true; stop(); });
+  root.addEventListener("mouseleave", () => { hovering = false; start(); });
+  root.addEventListener("focusin", () => { hovering = true; stop(); });
+  root.addEventListener("focusout", () => { hovering = false; start(); });
+  // Keep the dots in step when the reader swipes.
+  let t;
+  track.addEventListener("scroll", () => {
+    clearTimeout(t);
+    t = setTimeout(() => {
+      const x = track.scrollLeft;
+      const k = cards.reduce((best, c, i) => (Math.abs(c.offsetLeft - track.offsetLeft - x) < Math.abs(cards[best].offsetLeft - track.offsetLeft - x) ? i : best), 0);
+      index = k; dots.forEach((d, j) => d.setAttribute("aria-current", String(j === k)));
+    }, 120);
+  });
+  document.addEventListener("visibilitychange", () => (document.hidden ? stop() : start()));
+  go(0, false);
+  setPlaying(playing);
+})();
+</script>
+{%- endif %}

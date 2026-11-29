@@ -47,6 +47,19 @@ Beranda menampilkan peta (Dunia, Asia, Indonesia) dan statistik negara serta kot
 - Kunjungan akademik tanpa ceramah (`visits.yml`) tampil sebagai belah ketupat dan dihitung terpisah.
 - Untuk menambah kota baru, isi `places.yml` (nama, kode negara, lintang, bujur). Kalau negaranya baru, tambahkan juga ke `countries.yml` beserta kode ISO numeriknya (`iso_n3`).
 
+## Testimoni
+
+Beranda memuat bagian **Kata kolega**. Isinya carousel yang bergeser otomatis setiap 6 detik, berhenti saat disentuh atau dipilih, dan bisa dijeda.
+
+Alurnya:
+1. Pengunjung menekan **Tulis testimoni**. Tombol ini membuka formulir yang alamatnya diisi di `testimonial_form` pada `profile.yml`, misalnya Google Form. Kalau kosong, tombol membuka email berisi templat isian.
+2. Anda memeriksa isian dan memastikan penulis setuju testimoninya ditampilkan.
+3. Salin isian ke `src/_data/testimonials.yml` dengan `verified: true` dan isi `consent` dengan catatan persetujuannya.
+
+Hanya testimoni `verified: true` yang tampil. Kalau belum ada, bagian ini hanya berisi ajakan menulis testimoni. Testimoni ditulis dalam bahasa aslinya; terjemahan Inggris bisa ditambahkan di `quote_en`.
+
+**Isi Google Form yang disarankan:** nama, jabatan dan institusi, negara, bentuk kerja sama atau kegiatan yang diikuti, testimoni (maksimal 60 kata), dan kotak centang persetujuan publikasi.
+
 ## Dua bahasa
 
 Situs tersedia dalam bahasa Inggris (`/`) dan Indonesia (`/id/`), dengan tombol **ID/EN** di menu. Keduanya dibangun dari data yang sama.

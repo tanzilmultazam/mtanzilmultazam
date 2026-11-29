@@ -66,6 +66,11 @@ for (const a of load("activities.yml")) {
 for (const v of load("visits.yml")) {
   for (const c of v.cities ?? []) if (!cityNames.has(c)) err("visits.yml", v.id, `city "${c}" is not in places.yml`);
 }
+for (const t of load("testimonials.yml") ?? []) {
+  if (!t.id || !t.name || !t.quote) err("testimonials.yml", t.id, "needs id, name and quote");
+  if (t.verified === true && !t.consent) err("testimonials.yml", t.id, "a verified testimonial needs a consent record");
+  if (t.country && !countries[t.country]) err("testimonials.yml", t.id, `country code ${t.country} is not in countries.yml`);
+}
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
 }

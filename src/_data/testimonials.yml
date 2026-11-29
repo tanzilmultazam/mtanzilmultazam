@@ -1,0 +1,20 @@
+# Testimonials from colleagues and talk participants.
+# Only entries with verified: true appear on the website. Keep a record of the
+# person's written consent to publish (the form answer or their email) before
+# setting verified to true. Write the quote in the language it was given in.
+#
+# Example (copy, fill in, then set verified: true):
+# - id: testi-2026-nama-singkat
+#   name: Full Name
+#   role: Position, Institution
+#   country: KZ                    # country code from countries.yml (optional)
+#   context: Event where they met you or heard your talk (optional)
+#   date: '2026-11'
+#   lang: en                       # en or id: language of the quote
+#   quote: >-
+#     The testimonial text.
+#   quote_en: ""                   # optional English translation for an Indonesian quote
+#   consent: form-2026-11-30       # where the consent to publish is recorded
+#   verified: false
+
+[]

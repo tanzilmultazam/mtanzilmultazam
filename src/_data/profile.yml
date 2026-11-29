@@ -124,6 +124,10 @@ identifiers:
     value: A-2135-2016
     url: http://www.researcherid.com/rid/A-2135-2016
 
+# Link to the form where colleagues can submit a testimonial (for example a Google Form).
+# Leave empty to use an email link instead.
+testimonial_form: ""
+
 links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/mochammad-tanzil-multazam-34b6b5104/

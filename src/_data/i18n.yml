@@ -63,7 +63,7 @@ area_schol: { en: "Scholarly communication", id: "Komunikasi ilmiah" }
 area_inter: { en: "Interdisciplinary collaborations", id: "Kolaborasi lintas bidang" }
 filter_status: { en: "Showing {n} of {t} publications.", id: "Menampilkan {n} dari {t} publikasi." }
 journal_site: { en: "Journal site", id: "Laman jurnal" }
-export_title: { en: "Download the list", id: "Unduh daftar" }
+export_title: { en: "Download all publications", id: "Unduh seluruh publikasi" }
 export_lede:
   en: "All publications on this page, for reference managers and spreadsheets. Zotero, Mendeley and EndNote import BibTeX, RIS or CSL-JSON directly; CSV is for Excel or SINTA and BKD reports and cannot be imported into Zotero."
   id: "Seluruh publikasi di halaman ini, untuk aplikasi pengelola referensi dan lembar kerja. Zotero, Mendeley, dan EndNote dapat langsung mengimpor BibTeX, RIS, atau CSL-JSON; CSV untuk Excel atau laporan SINTA dan BKD dan tidak dapat diimpor ke Zotero."
@@ -192,3 +192,24 @@ national_local: { en: "National and local", id: "Nasional dan lokal" }
 cv_places: { en: "{t} talks recorded, with forums held in {k} cities across {c} countries (online and hybrid forums excluded):", id: "{t} kegiatan tercatat, dengan forum di {k} kota pada {c} negara (forum daring dan hibrida tidak dihitung):" }
 cartouche_title: { en: "Countries visited", id: "Negara yang dikunjungi" }
 map_visit_short: { en: "visits", id: "kunjungan" }
+lang_label: { en: "Language", id: "Bahasa" }
+export_intro: { en: "{n} works with full metadata, ready for your reference manager or spreadsheet.", id: "{n} karya dengan metadata lengkap, siap dipakai di aplikasi referensi atau lembar kerja." }
+export_tip: { en: "Tip: with the Zotero Connector installed, the browser icon also saves every item on this page in one click. Zotero cannot import CSV.", id: "Tip: bila Zotero Connector terpasang, ikon di browser juga dapat menyimpan semua karya di halaman ini sekali klik. Zotero tidak dapat mengimpor CSV." }
+export_formats:
+  - { name: "BibTeX", ext: "bib", use: { en: "Zotero, Mendeley, LaTeX", id: "Zotero, Mendeley, LaTeX" } }
+  - { name: "RIS", ext: "ris", use: { en: "EndNote, Zotero, Mendeley", id: "EndNote, Zotero, Mendeley" } }
+  - { name: "CSL-JSON", ext: "json", use: { en: "Zotero, Pandoc, citation styles", id: "Zotero, Pandoc, gaya sitasi" } }
+  - { name: "CSV", ext: "csv", use: { en: "Excel, SINTA and BKD reports", id: "Excel, laporan SINTA dan BKD" } }
+testi_heading: { en: "What colleagues say", id: "Kata kolega" }
+testi_lede: { en: "From colleagues, partners and participants in my talks and workshops.", id: "Dari kolega, mitra, dan peserta ceramah serta lokakarya saya." }
+testi_empty: { en: "Have you worked with me or attended one of my talks? I would value your words.", id: "Pernah bekerja sama atau mengikuti ceramah saya? Saya akan senang membaca kesan Anda." }
+testi_write: { en: "Write a testimonial", id: "Tulis testimoni" }
+testi_note: { en: "Testimonials are published after I confirm them with the writer.", id: "Testimoni ditampilkan setelah saya konfirmasi dengan penulisnya." }
+testi_prev: { en: "Previous testimonial", id: "Testimoni sebelumnya" }
+testi_next: { en: "Next testimonial", id: "Testimoni berikutnya" }
+testi_pause: { en: "Pause", id: "Jeda" }
+testi_play: { en: "Play", id: "Putar" }
+testi_label: { en: "Testimonials", id: "Testimoni" }
+testi_of: { en: "{i} of {n}", id: "{i} dari {n}" }
+testi_mail_subject: { en: "Testimonial for Mochammad Tanzil Multazam", id: "Testimoni untuk Mochammad Tanzil Multazam" }
+testi_mail_body: { en: "Name:%0D%0APosition and institution:%0D%0ACountry:%0D%0AHow we worked together or which talk you attended:%0D%0A%0D%0ATestimonial:%0D%0A%0D%0A%0D%0AI agree that this testimonial, my name and my position may be published on Mochammad Tanzil Multazam's website: yes / no", id: "Nama:%0D%0AJabatan dan institusi:%0D%0ANegara:%0D%0ABentuk kerja sama atau kegiatan yang diikuti:%0D%0A%0D%0ATestimoni:%0D%0A%0D%0A%0D%0ASaya setuju testimoni, nama, dan jabatan saya ditampilkan di situs Mochammad Tanzil Multazam: ya / tidak" }

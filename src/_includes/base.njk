@@ -33,7 +33,14 @@
           {%- set href = item.url | lurl(lang) %}
           <li><a href="{{ href }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ i18n.nav[item.key][lang] }}</a></li>
           {%- endfor %}
-          <li class="lang-switch"><a href="{{ page.url | otherLang }}" hreflang="{{ 'id' if lang == 'en' else 'en' }}" lang="{{ 'id' if lang == 'en' else 'en' }}" title="{{ i18n.switch_to[lang] }}"><span aria-hidden="true">{{ i18n.switch_short[lang] }}</span><span class="sr-only">{{ i18n.switch_to[lang] }}</span></a></li>
+          <li class="lang-switch">
+            <div class="lang-seg" role="group" aria-label="{{ i18n.lang_label[lang] }}">
+              {%- set idUrl = page.url if lang == "id" else page.url | otherLang %}
+              {%- set enUrl = page.url if lang == "en" else page.url | otherLang %}
+              <a href="{{ idUrl }}" hreflang="id" lang="id"{% if lang == "id" %} aria-current="true"{% endif %}><span aria-hidden="true">ID</span><span class="sr-only">Bahasa Indonesia</span></a>
+              <a href="{{ enUrl }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %}><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
+            </div>
+          </li>
         </ul>
       </nav>
     </div>
