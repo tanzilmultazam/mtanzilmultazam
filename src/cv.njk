@@ -1,0 +1,133 @@
+---
+permalink: /cv/
+eleventyExcludeFromCollections: true
+---
+{%- set rank = positions | where("id", "pos-rank-lektor-kepala") | first -%}
+{%- set journals = publications | where("type", "journal-article") -%}
+{%- set confs = publications | where("type", "conference-paper") -%}
+{%- set books = publications | where("type", "book") -%}
+{%- set intl = activities | sortByDate | where("scope", "international") -%}
+{%- set natl = activities | sortByDate | where("scope", "national") -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curriculum vitae | {{ profile.name }}</title>
+  <meta name="description" content="Curriculum vitae of {{ profile.name }}, generated from the data behind this website.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/cv.css">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <nav class="cv-toolbar" aria-label="CV actions">
+    <a href="/">Back to the website</a>
+    <a class="cv-download" href="/cv.pdf" download>Download PDF</a>
+  </nav>
+
+  <article class="cv">
+    <header class="cv-head">
+      <h1>{{ profile.name }}{% if profile.credentials %}, {{ profile.credentials }}{% endif %}</h1>
+      <p class="cv-rank">{{ rank.title }}<br>{{ profile.affiliation }}</p>
+      <p class="cv-contact">
+        <span>{{ profile.email }}</span>
+        <span>{{ site.url }}{{ "/" | url }}</span>
+        {%- for id in profile.identifiers %}{% if id.label in ["ORCID", "Scopus Author ID", "SINTA"] %}
+        <span>{{ id.label }} {{ id.value }}</span>{% endif %}{% endfor %}
+      </p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>{{ profile.cv_summary }}</p>
+      <p class="cv-areas"><strong>Research areas:</strong> {% for f in profile.research_focus %}{{ f.title }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+    </section>
+
+    <section>
+      <h2>Academic rank and positions</h2>
+      <ul class="cv-list">{% for r in positions | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="cv-list">{% for r in education | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+    </section>
+
+    <section>
+      <h2>Honours and awards</h2>
+      <ul class="cv-list">
+        {%- for a in funding.awards %}
+        <li class="cv-row"><span class="cv-when">{{ (a.date or a.year) | date }}</span><span class="cv-what"><strong>{{ a.title }}</strong>, {{ a.org }}.{% if a.note %} {{ a.note }}{% endif %}</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      {%- set mDocs = metrics | where("id", "met-scopus-docs") | first -%}
+      {%- set mCit = metrics | where("id", "met-scopus-citations") | first -%}
+      {%- set mH = metrics | where("id", "met-scopus-h") | first -%}
+      <p class="cv-note">{{ publications.length }} works with verified metadata, APA 7, newest first. Scopus author export, {{ mDocs.retrieved | date }}: {{ mDocs.value }} documents, {{ mCit.value }} citations, h-index {{ mH.value }}.</p>
+      <h3>Journal articles ({{ journals.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in journals %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+      <h3>Conference papers ({{ confs.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in confs %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+      <h3>Books ({{ books.length }})</h3>
+      <ol class="cv-pubs" reversed>{% for p in books %}{% include "cv-pub.njk" %}{% endfor %}</ol>
+    </section>
+
+    <section>
+      <h2>Research grants and contracts</h2>
+      <ul class="cv-list">
+        {%- for g in funding.grants | sortByStart %}
+        <li class="cv-row"><span class="cv-when">{{ g.start | period(g.end) }}</span><span class="cv-what">{{ g.title }}. {{ g.funder }}.</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Invited talks and workshops</h2>
+      <h3>International ({{ intl.length }})</h3>
+      <ul class="cv-list">
+        {%- for a in intl %}
+        <li class="cv-row"><span class="cv-when">{{ a.date | date }}</span><span class="cv-what">{{ a.title }}. {{ a.type | activityLabel }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host %}, {{ a.host }}{% endif %}{% if a.place %}, {{ a.place }}{% endif %}.</span></li>
+        {%- endfor %}
+      </ul>
+      <h3>National ({{ natl.length }})</h3>
+      <ul class="cv-list">
+        {%- for a in natl %}
+        <li class="cv-row"><span class="cv-when">{{ a.date | date }}</span><span class="cv-what">{{ a.title }}{% if a.title_en %} [{{ a.title_en }}]{% endif %}. {{ a.type | activityLabel }}{% if a.host %}, {{ a.host }}{% endif %}.</span></li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Service to scholarly communication</h2>
+      <h3>Governance and leadership</h3>
+      <ul class="cv-list">{% for r in service.governance | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>Community roles</h3>
+      <ul class="cv-list">{% for r in service.community | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>Editorial boards</h3>
+      <ul class="cv-list">{% for r in service.editorial | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>Peer reviewer</h3>
+      <p>{{ service.reviewer | join("; ") }}.</p>
+      <h3>Editor of conference proceedings ({{ service.proceedings.length }})</h3>
+      <p>{% for p in service.proceedings | sortByDate("year") %}{{ p.name }} ({{ p.publisher }}, {{ p.year }}){% if not loop.last %}; {% endif %}{% endfor %}.</p>
+      <h3>Advisory and assessment</h3>
+      <ul class="cv-list">{% for r in service.advisory | sortByStart %}{% include "cv-role.njk" %}{% endfor %}</ul>
+      <h3>Memberships</h3>
+      <p>{{ service.memberships | join("; ") }}.</p>
+    </section>
+
+    <section>
+      <h2>Teaching</h2>
+      <p>{{ profile.teaching | join("; ") }}.</p>
+    </section>
+
+    <p class="cv-gen">Generated on {{ site.built }} from the data behind {{ site.url }}{{ "/" | url }}. Roles that have ended are shown with their end date.</p>
+  </article>
+</body>
+</html>

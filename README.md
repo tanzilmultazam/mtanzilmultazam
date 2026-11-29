@@ -46,6 +46,10 @@ Klik **Commit changes**. Tab **Actions** akan menampilkan proses build; centang 
 
 Jika ada kesalahan format, build akan berhenti dan tab **Actions** menunjukkan file dan baris yang bermasalah. Situs lama tetap tayang sampai kesalahan diperbaiki.
 
+## CV PDF
+
+Tombol **Download CV (PDF)** di beranda dan footer mengunduh `cv.pdf`. File ini dibuat ulang otomatis setiap kali situs dibangun, dari data yang sama dengan website, jadi CV selalu sesuai isi `src/_data/`. Tampilan HTML-nya ada di `/cv/`; tata letaknya di `src/cv.njk` dan `src/assets/css/cv.css`.
+
 ## Menjalankan di komputer sendiri (opsional)
 
 Butuh Node.js 22.
@@ -53,7 +57,8 @@ Butuh Node.js 22.
 ```bash
 npm install
 npm start          # buka http://localhost:8080
-npm run build      # cek data + bangun ke folder _site
+npm run build      # cek data + bangun situs + buat cv.pdf (butuh Google Chrome)
+npm run build:site # tanpa PDF
 ```
 
 ## Teknis

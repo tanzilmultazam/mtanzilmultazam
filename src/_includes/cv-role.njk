@@ -1,0 +1,4 @@
+<li class="cv-row">
+  <span class="cv-when">{{ r.start | default(null) | period(r.end) or "Current" }}</span>
+  <span class="cv-what"><strong>{{ r.role or r.title or r.degree }}</strong>, {{ r.org }}{% if r.location %}, {{ r.location }}{% endif %}.{% if r.note %} {{ r.note }}{% endif %}</span>
+</li>

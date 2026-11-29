@@ -21,6 +21,15 @@ intro: >-
   helping Indonesian and Central Asian journals register DOIs, adopt persistent
   identifiers and publish in open access.
 
+# Neutral third-person summary used on the CV (the intro above is first person, for the website).
+cv_summary: >-
+  Legal scholar in business and technology law whose research covers the regulation of
+  decentralized finance, smart contracts, NFTs and virtual land, legal due diligence for
+  blockchain enterprises, and cybercrime. Director of the University Library at
+  Universitas Muhammadiyah Sidoarjo and co-founder of Relawan Jurnal Indonesia. His work
+  on scholarly publishing, from journal editing since 2014 to DOIs, persistent identifiers,
+  open access and publication ethics, spans Indonesia and Central Asia.
+
 research_focus:
   - title: Blockchain and digital-asset regulation
     text: >-
