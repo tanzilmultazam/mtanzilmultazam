@@ -1,5 +1,22 @@
 # Employment and appointed positions. end: null means the position is current.
 # Dates are YYYY or YYYY-MM. Only mark a position current if it still is.
+- id: pos-rank-lektor-kepala
+  title: Lektor Kepala (Associate Professor) in Business and Technology Law
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2025-10
+  end: null
+  summary: Academic rank conferred by the Minister of Higher Education, Science and Technology, after passing the national competency assessment for Lektor Kepala in September 2025.
+  sources: [sk-kenaikan-jabatan, sertifikat-ujikom]
+
+- id: pos-rank-lektor
+  title: Lektor (Assistant Professor)
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2023-03
+  end: 2025-09
+  sources: [sk-kenaikan-jabatan]
+
 - id: pos-umsida-lecturer
   title: Lecturer, Department of Law
   org: Universitas Muhammadiyah Sidoarjo

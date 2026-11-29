@@ -40,12 +40,12 @@ description: Positions, education, research grants and awards of Mochammad Tanzi
       </li>
       {%- endfor %}
     </ol>
-    <h2 class="mt">Awards</h2>
+    <h2 class="mt">Honours and awards</h2>
     <ol class="role-list">
       {%- for a in funding.awards %}
       <li class="role">
-        <p class="role-period">{{ a.year }}</p>
-        <div><p class="role-title">{{ a.title }}</p><p class="role-org">{{ a.org }}</p></div>
+        <p class="role-period">{{ (a.date or a.year) | date }}</p>
+        <div><p class="role-title">{{ a.title }}</p><p class="role-org">{{ a.org }}</p>{% if a.note %}<p class="role-note">{{ a.note }}</p>{% endif %}</div>
       </li>
       {%- endfor %}
     </ol>

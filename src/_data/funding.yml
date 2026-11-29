@@ -58,6 +58,20 @@ grants:
     sources: [orcid]
 
 awards:
+  - id: honor-2026-esil
+    title: Honorary Professor
+    org: Esil University, Astana, Kazakhstan
+    year: 2026
+    date: 2026-10
+    note: Conferred by decision of the Academic Council, 1 October 2026 (Minutes No. 2).
+    sources: [diploma]
+  - id: honor-2026-eagi
+    title: Honorary Professor
+    org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
+    year: 2026
+    date: 2026-09
+    note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
+    sources: [attestat]
   - id: award-2018-best-lecturer
     title: Best Lecturer, university level
     org: Universitas Muhammadiyah Sidoarjo
