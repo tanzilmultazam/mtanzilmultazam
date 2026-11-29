@@ -1,170 +1,871 @@
-# Talks, keynotes, workshops and training. One entry per event.
-# type: keynote | invited-talk | presentation | workshop | lecture
-# scope: international | national
-# date: YYYY-MM or YYYY-MM-DD. doi/url: slides or recording, if public.
+# Talks, lectures, workshops and expert meetings. One entry per event.
+# type: keynote | invited-talk | workshop | lecture | meeting
+# scope: international | national | local
+# date: YYYY, YYYY-MM or YYYY-MM-DD (always in quotes). city must exist in places.yml.
+# countries: country codes (ID, KZ, UZ, ...). mode: online | hybrid | null (in person or not recorded).
+# Titles stay in their original language; title_en is the English translation.
+
+- id: act-2026-11-esil
+  type: invited-talk
+  scope: international
+  title: 'The Transparent Researcher: Governing Generative AI in Academic Publishing through Observable Workflows'
+  event: Esil University conference 2026 (distinguished speaker)
+  host: Esil University
+  date: '2026-11-18'
+  city: Astana
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-1
+  archive_id: '1'
+  type: workshop
+  scope: international
+  title: The Role of Crossref on the University Reputation and QS Ranking
+  event: Scopus Training and Academic Writing
+  host: Zarmed University, Uzbekistan
+  date: '2026-08-19'
+  countries:
+  - UZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t11
+  archive_id: T11
+  type: workshop
+  scope: national
+  title: Penggunaan Artificial Intelligence dalam Pengelolaan Jurnal Ilmiah
+  title_en: Using artificial intelligence in scholarly journal management
+  event: Workshop Tata Kelola Jurnal, peringatan satu dekade APJHI
+  host: APJHI dan Fakultas Syariah UIN Maulana Malik Ibrahim Malang
+  date: '2026-08-18'
+  city: Malang
+  countries:
+  - ID
+  mode: online
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-2
+  archive_id: '2'
+  type: workshop
+  scope: national
+  title: Standar Pengelolaan Jurnal Ilmiah
+  title_en: Standards for scholarly journal management
+  event: Workshop Pengelolaan Jurnal Ilmiah bagi Editor Jurnal FISIB Universitas Trunojoyo Madura
+  host: Universitas Trunojoyo Madura
+  date: '2026-07-30'
+  city: Bangkalan
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-3
+  archive_id: '3'
+  type: meeting
+  scope: national
+  title: Pengembangan AKD Syariah
+  title_en: Developing sharia-compliant digital financial assets
+  event: Kajian Pemenuhan Prinsip Syariah atas Aset Keuangan Digital dan Aset Kripto
+  host: Otoritas Jasa Keuangan, Jakarta
+  date: '2026-07-01'
+  city: Jakarta
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-4
+  archive_id: '4'
+  type: workshop
+  scope: national
+  title: Indeksasi Scopus dan bedah jurnal
+  title_en: Scopus indexing and journal review
+  event: Workshop dan Pendampingan Indeksasi Scopus bagi Jurnal di Universitas Brawijaya
+  host: Universitas Brawijaya, Malang
+  date: '2026-06-24'
+  city: Malang
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-5
+  archive_id: '5'
+  type: invited-talk
+  scope: international
+  title: The Role and Accessibility of Open Scholarly Infrastructure in Asia
+  event: FORCE11 (Future of Research Communications and e-Scholarship), 2026
+  host: Singapore Management University, Singapore
+  date: '2026-06-03'
+  city: Singapura
+  countries:
+  - SG
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t10
+  archive_id: T10
+  type: workshop
+  scope: national
+  title: 'From Local to Global: Elevating Indonesian Journals to Global Impact and Recognition'
+  event: Narasumber lokakarya hibrida di Aula IAIN Manado
+  host: LP2M IAIN Manado dan RJI Sulawesi Utara
+  date: '2026-04-24'
+  city: Manado
+  countries:
+  - ID
+  mode: hybrid
+  url: https://lp2m.iain-manado.ac.id/2026/04/27/lp2m-iain-manado-kerja-sama-rji-selenggarakan-one-day-workshop-51-pengelola-jurnal-dari-berbagai-pt-dan-lembaga-bergabung-untuk-tingkatkan-mutu-jurnal/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-6
+  archive_id: '6'
+  type: meeting
+  scope: international
+  title: 'Bedah Jurnal Yudisial: Koordinasi dan Persiapan Akreditasi'
+  title_en: 'Journal review for Jurnal Yudisial: coordination and accreditation preparation'
+  event: Koordinasi dan Konsultasi Persiapan Akreditasi Jurnal Yudisial
+  host: Komisi Yudisial
+  date: '2026-04-07'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
 - id: act-2026-04-gls
-  type: presentation
+  type: invited-talk
   scope: national
-  title: "Grant Linking System: Menghubungkan artikel, pendanaan riset, dan akuntabilitas ilmiah"
-  title_en: "Grant Linking System: Connecting articles, research funding and scholarly accountability"
-  date: 2026-04
+  title: 'Grant Linking System: Menghubungkan artikel, pendanaan riset, dan akuntabilitas ilmiah'
+  title_en: 'Grant Linking System: Connecting articles, research funding and scholarly accountability'
+  date: '2026-04'
+  countries:
+  - ID
+  mode: null
   doi: 10.5281/zenodo.19751227
-  sources: [orcid]
+  sources:
+  - orcid
 - id: act-2026-03-crypto-halal
-  type: presentation
+  type: invited-talk
   scope: national
-  title: "Kehalalan kripto menurut Muhammadiyah: Penjelasan dan penerapannya untuk praktisi Web3"
-  title_en: "Crypto permissibility according to Muhammadiyah: An explanation for Web3 practitioners"
+  title: 'Kehalalan kripto menurut Muhammadiyah: Penjelasan dan penerapannya untuk praktisi Web3'
+  title_en: 'Crypto permissibility according to Muhammadiyah: An explanation for Web3 practitioners'
   host: Universitas Muhammadiyah Sidoarjo
-  date: 2026-03
+  date: '2026-03'
+  countries:
+  - ID
+  mode: null
   doi: 10.5281/zenodo.18934673
-  sources: [orcid]
-- id: act-2026-02-diamond-oa
+  sources:
+  - orcid
+- id: act-arsip-7
+  archive_id: '7'
+  type: invited-talk
+  scope: national
+  title: 'Aspek Praktis Investasi dan Trading Aset Kripto: Mekanisme Transaksi, Risiko, dan Kerangka Kehati-hatian untuk Literasi Umat'
+  title_en: 'Practical aspects of crypto-asset investment and trading: transaction mechanisms, risks and a prudential framework for community literacy'
+  event: Halaqah Nasional Hukum Investasi Kripto Majelis Tarjih dan Tajdid PP Muhammadiyah Yogyakarta
+  host: Majelis Tarjih dan Tajdid PP Muhammadiyah Yogyakarta
+  date: '2026-02-28'
+  city: Yogyakarta
+  countries:
+  - ID
+  mode: null
+  doi: 10.5281/zenodo.18761768
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-8
+  archive_id: '8'
   type: invited-talk
   scope: international
-  title: Building a sustainable, high-integrity, article-centric diamond open access ecosystem
-  event: Global Summit on Diamond Open Access
-  place: Bengaluru, India
-  date: 2026-02
+  title: Building a Sustainable, High-Integrity, Article-Centric Diamond Open Access Ecosystem
+  event: 3rd Global Summit on Diamond Open Access
+  host: UNESCO-ICAR-Indian Institute of Horticultural Research, India
+  date: '2026-02-02'
+  city: Bengaluru
+  countries:
+  - IN
+  mode: null
   doi: 10.5281/zenodo.19411540
-  sources: [orcid, resume]
-- id: act-2026-01-charleston
+  url: https://diamondoasummit.org/venue-details/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-9
+  archive_id: '9'
   type: invited-talk
   scope: international
-  title: The importance of metadata for Asian scholarship
-  event: Charleston Conference Asia
-  place: Bangkok, Thailand
-  date: 2026-01
-  sources: [resume]
-- id: act-2025-11-eagi-ai
-  type: lecture
-  scope: international
-  title: AI usage in college
-  host: EAGI Institute
-  place: Kazakhstan
-  date: 2025-11
-  sources: [resume]
-- id: act-2025-07-eagi-defi
-  type: invited-talk
-  scope: international
-  title: "DeFi in Kazakhstan: New development strategy"
-  host: EAGI Institute
-  place: Kazakhstan
-  date: 2025-07
-  sources: [resume]
-- id: act-2025-07-doaj-tashkent
-  type: workshop
-  scope: international
-  title: DOAJ workshop
-  host: Tashkent State University of Economics
-  place: Tashkent, Uzbekistan
-  date: 2025-07
-  sources: [resume]
-- id: act-2025-07-rsc
-  type: invited-talk
-  scope: international
-  title: Royal Society of Chemistry Forum, IUPAC Open Knowledge
-  date: 2025-07
-  sources: [resume]
-- id: act-2024-11-nobel-fest
-  type: invited-talk
-  scope: international
-  title: Global Knowledge Week, Nobel Fest
-  host: Nazarbayev University
-  place: Astana, Kazakhstan
-  date: 2024-11
-  sources: [resume]
-- id: act-2024-11-eagi-writing
-  type: lecture
-  scope: international
-  title: Academic writing lecture
-  host: EAGI Institute
-  place: Kazakhstan
-  date: 2024-11
-  sources: [resume]
-- id: act-2024-11-doaj-uinsa
+  title: The Importance of Metadata for Asian Scholarship
+  event: 2026 Charleston Conference Asia, Bangkok-Thailand
+  host: Charleston Hub
+  date: '2026-01-28'
+  city: Bangkok
+  countries:
+  - TH
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-10-11
+  archive_id: 10,11
+  type: meeting
+  scope: national
+  title: Crypto Asset dalam Decentralized Finance
+  title_en: Crypto assets in decentralized finance
+  event: Rapat Pleno dan Kajian Ketarjihan Aset Kripto
+  host: Majelis Tarjih dan Tajdid PP Muhammadiyah
+  date: '2025-12-14'
+  countries:
+  - ID
+  mode: null
+  doi: 10.5281/zenodo.17970008
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-12
+  archive_id: '12'
   type: workshop
   scope: national
-  title: DOAJ workshop
+  title: Etika Pengelolaan Jurnal Ilmiah
+  title_en: Ethics of scholarly journal management
+  event: Training of Trainer 2025 Relawan Jurnal Indonesia
+  host: Relawan Jurnal Indonesia
+  date: '2025-12-11'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-13
+  archive_id: '13'
+  type: invited-talk
+  scope: international
+  title: 'AI-Driven Academic Integrity and Research Transparency: Building Trust in Kazakhstan’s Digital Education Ecosystem'
+  event: 'International Winter School titled “Digital Kazakhstan: Artificial Intelligence as a Growth Driver”'
+  host: M. Auezov South Kazakhstan University
+  date: '2025-12-08'
+  city: Shymkent
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-14
+  archive_id: '14'
+  type: meeting
+  scope: national
+  title: Standarisasi Mekanisme Penyusunan dan Penilaian Tugas Akhir di Perguruan Tinggi
+  title_en: Standardising the preparation and assessment of final projects in higher education
+  event: FGD Penyusunan Tugas Akhir Mahasiswa pada Perguruan Tinggi Agama Hindu Direktorat Jenderal Agama Hindu
+  host: Kementerian Agama Republik Indonesia, Direktorat Jenderal Bimbingan Masyarakat Hindu
+  date: '2025-12-04'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-15
+  archive_id: '15'
+  type: invited-talk
+  scope: international
+  title: DeFi for Kazakhstan’s New Digital Development Strategy
+  event: 'International Scientific and Practical Forum “Kussayinov Readings – Science and Education in the 21st Century: Trends and Prospects”'
+  host: A.K. Kussayinov Eurasian Humanities Institute (EAGI), Kazakhstan
+  date: '2025-11-22'
+  city: Astana
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t09
+  archive_id: T09
+  type: invited-talk
+  scope: national
+  title: Crossref 101 dan Pemeriksaan Kesehatan Metadata
+  title_en: Crossref 101 and metadata health checks
+  event: Crossref Satellite Event 2025 di Le Polonia Hotel & Convention
+  host: Dokumentasi UIN Sumatera Utara
+  date: '2025-10-23'
+  city: Medan
+  countries:
+  - ID
+  mode: null
+  url: https://uinsu.ac.id/index.php/2025/10/24/uin-su-berpartisipasi-dalam-crossref-satellite-event-2025-perkuat-tata-kelola-publikasi-ilmiah-berkelas-internasional/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-16-17
+  archive_id: 16,17
+  type: lecture
+  scope: local
+  title: Pemanfaatan AI dalam proses Advokasi
+  title_en: Using AI in legal advocacy
+  event: Pendidikan Khusus Profesi Advokat (PKPA) kerja sama Umsida dengan DPN PERADI dan DPC PERADI Surabaya
+  host: Umsida dengan DPN PERADI dan DPC PERADI Surabaya
+  date: '2025-10-04'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-18
+  archive_id: '18'
+  type: workshop
+  scope: national
+  title: Etika Pengelolaan Jurnal Ilmiah
+  title_en: Ethics of scholarly journal management
+  event: RJI Sharing Session Supervisi Jurnal Ilmiah
+  host: Relawan Jurnal Indonesia
+  date: '2025-08-07'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-19
+  archive_id: '19'
+  type: lecture
+  scope: international
+  title: Introduction to Intellectual Property Rights in the Digital Environment
+  event: 'Guest Lecture on “Intellectual Property Rights in the Digital Environment: How to Protect Your Creative Assets?”'
+  host: Bhurapa University
+  date: '2025-08-03'
+  countries:
+  - TH
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-20
+  archive_id: '20'
+  type: workshop
+  scope: international
+  title: How to successfully write high impact article
+  event: Scopus Camp and DOAJ Workshop 2025
+  host: Samarkand Branch Tashkent State University of Economic
+  date: '2025-07-18'
+  city: Samarkand
+  countries:
+  - UZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-21
+  archive_id: '21'
+  type: invited-talk
+  scope: international
+  title: Relawan Jurnal Indonesia and Open Research Landscape in Indonesia
+  event: IUPAC 2025-RSC Forum on Open Knowledge Dissemination
+  host: Royal Society Chemistry
+  date: '2025-07-15'
+  city: Kuala Lumpur
+  countries:
+  - MY
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t07
+  archive_id: T07
+  type: workshop
+  scope: national
+  title: Pendampingan Pengelolaan Jurnal Ilmiah Hukum
+  title_en: Mentoring for law journal management
+  event: Pemateri pendampingan pengelola jurnal
+  host: Fakultas Hukum Universitas Muslim Indonesia
+  date: '2024-11-25'
+  city: Makassar
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t08
+  archive_id: T08
+  type: invited-talk
+  scope: international
+  title: Inspiring Private Universities to Achieve World-Class Rankings
+  event: Narasumber konferensi internasional mengenai kolaborasi perguruan tinggi
+  host: Universitas Teknologi AKBA Makassar
+  date: '2024-11-25'
+  city: Makassar
+  countries:
+  - ID
+  mode: null
+  url: https://site.unitama.ac.id/2024/11/28/unitama-cetak-sejarah-gelar-konferensi-internasional-perdana-dengan-narasumber-dari-4-negara/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-22
+  archive_id: '22'
+  type: invited-talk
+  scope: international
+  title: 'From Research to Citability: Publication Strategies for Achieving Career Excellence'
+  event: Global Knowledge Week 2024 – the first international educational event in Central Asia
+  host: Nobel Fest and Nazarbayev University Kazakhstan
+  date: '2024-11-21'
+  city: Astana
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-23
+  archive_id: '23'
+  type: lecture
+  scope: international
+  title: 'From Research to Citability: Publication Strategies for Achieving Career Excellence'
+  event: Guest Lecture and Workshop on Academic Writing
+  host: EAGI-A.K. Kussayinov Eurasian Humanities Institute-Kazakhstan
+  date: '2024-11-21'
+  city: Astana
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t12
+  archive_id: T12
+  type: invited-talk
+  scope: international
+  title: Penggunaan Generative AI dalam Koridor Akademik dan Etik
+  title_en: Using generative AI within academic and ethical boundaries
+  event: Forum literasi AI untuk dosen dan mahasiswa
+  host: International School of Finance and Technology (ISFT), cabang Samarkand
+  date: '2024-11-18'
+  city: Samarkand
+  countries:
+  - UZ
+  mode: null
+  url: https://library.umsida.ac.id/perpustakaan-umsida-perkenalkan-etika-penggunaan-generative-ai-di-forum-internasional/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-24
+  archive_id: '24'
+  type: workshop
+  scope: local
+  title: 'DOAJ: How to Get Index in DOAJ'
+  event: Pendampingan Indexing Jurnal (DOAJ/Scopus) bagi Pengelola Jurnal UIN Sunan Ampel Surabaya
   host: UIN Sunan Ampel Surabaya
-  place: Surabaya, Indonesia
-  date: 2024-11
-  sources: [resume]
-- id: act-2024-09-mk-genai
-  type: invited-talk
-  scope: national
-  title: Generative AI in library and journal management
-  host: Constitutional Court of the Republic of Indonesia
-  host_id: Mahkamah Konstitusi Republik Indonesia
-  date: 2024-09
-  sources: [resume]
-- id: act-2024-09-apjhi-ethics
+  date: '2024-11-07'
+  city: Surabaya
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-25
+  archive_id: '25'
   type: workshop
   scope: national
-  title: Ethics in legal journal publishing
-  host: APJHI
-  date: 2024-09
-  sources: [resume]
-- id: act-2024-07-cyberlaw-data
+  title: Penggunaan Generative AI untuk Manajemen Perpustakaan dan Jurnal Ilmiah
+  title_en: Using generative AI for library and scholarly journal management
+  event: Workshop Pengembangan Digital Court Library dan Optimalisasi Manajemen Jurnal Pasca Terindeks Scopus Tahun 2024
+  host: Mahkamah Konstitusi
+  date: '2024-09-06'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-26
+  archive_id: '26'
+  type: invited-talk
+  scope: national
+  title: Pendapatan Jurnal Ilmiah dan Diamond Open Access Model
+  title_en: Journal revenue and the diamond open access model
+  event: Etika Publikasi dan Kualitas Artikel Jurnal Hukum Indonesia
+  host: Asosiasi Pengelola Jurnal Hukum Indonesia
+  date: '2024-09-05'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t06
+  archive_id: T06
+  type: workshop
+  scope: national
+  title: OJS Journal Upgrading and Editorial Workflow
+  event: Lokakarya bersama Public Knowledge Project di Arthama Hotel Makassar
+  host: Relawan Jurnal Indonesia dan Public Knowledge Project
+  date: '2024-08-24'
+  city: Makassar
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-27
+  archive_id: '27'
+  type: invited-talk
+  scope: local
+  title: Aspek hukum mengenai Kejahatan Cyber
+  title_en: Legal aspects of cybercrime
+  event: Seminar tentang Urgensi Keamanan Data Diri Berbasis Digitalisasi dalam Hukum Cyber
+  host: Prodi Hukum Universitas Muhammadiyah Sidoarjo
+  date: '2024-07-31'
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-28
+  archive_id: '28'
+  type: workshop
+  scope: national
+  title: Pemanfaatan Generative AI dalam Pengelolaan Jurnal Ilmiah Sesuai Standar COPE dan CSE
+  title_en: Using generative AI in journal management in line with COPE and CSE standards
+  event: Musyawarah Nasional APJHI, Workshop Jurnal dan Publikasi Ilmiah Tahun 2024
+  host: Asosiasi Pengelola Jurnal Hukum Indonesia dan Universitas Negeri Gorontalo
+  date: '2024-06-27'
+  city: Gorontalo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-29
+  archive_id: '29'
   type: lecture
   scope: national
-  title: Cyber law and personal data
-  host: Universitas Muhammadiyah Sidoarjo
-  place: Sidoarjo, Indonesia
-  date: 2024-07
-  sources: [resume]
-- id: act-2024-06-umgo-ai-writing
-  type: workshop
-  scope: national
-  title: AI and legal article writing
+  title: Pemanfaatan AI dalam Penulisan Artikel Ilmiah di Bidang Hukum
+  title_en: Using AI to write scholarly articles in law
+  event: Kuliah Pakar
   host: Universitas Muhammadiyah Gorontalo
-  place: Gorontalo, Indonesia
-  date: 2024-06
-  sources: [resume]
-- id: act-2024-06-cope-cse
-  type: workshop
+  date: '2024-06-27'
+  city: Gorontalo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-30
+  archive_id: '30'
+  type: invited-talk
   scope: national
-  title: COPE and CSE standards for journals
-  host: APJHI and Universitas Negeri Gorontalo
-  place: Gorontalo, Indonesia
-  date: 2024-06
-  sources: [resume]
-- id: act-2024-06-apjhi-ai
-  type: workshop
-  scope: national
-  title: AI and journal publishing
-  host: APJHI
-  date: 2024-06
-  sources: [resume]
-- id: act-2024-04-aiu
+  title: 'APJHI: Eksistensi AI dalam Publikasi Ilmiah Jurnal'
+  title_en: 'APJHI: the place of AI in scholarly journal publishing'
+  event: 'Pengelolaan Jurnal Ilmiah pada Era Artificial Intelligence: Peluang dan Tantangan'
+  host: Asosiasi Pengelola Jurnal Hukum Indonesia
+  date: '2024-06-19'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-31
+  archive_id: '31'
   type: invited-talk
   scope: international
-  title: AIU 2024
+  title: Digital Tools for Positioning Your Tourism Research Novelty
+  event: The Roles of Creative Industry in Advancing The Prosperity of The Nation
+  host: APTISI Solo Raya
+  date: '2024-05-20'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-32
+  archive_id: '32'
+  type: invited-talk
+  scope: international
+  title: 'How to conduct literature review: Current update'
+  event: 'International Conference “AIU-2024: The Synergy of Education, Science and Artificial Intelligence: from Idea to Practice”'
   host: Astana International University
-  place: Astana, Kazakhstan
-  date: 2024-04
-  sources: [resume]
-- id: act-2023-10-uaem
+  date: '2024-04-08'
+  city: Astana
+  countries:
+  - KZ
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t05
+  archive_id: T05
   type: invited-talk
   scope: international
-  title: Diamond Open Access Conference
-  host: Universidad Autónoma del Estado de Morelos (UAEM)
-  place: Mexico
-  date: 2023-10
-  sources: [resume]
+  title: Governance and Global Federation of Diamond Open Access
+  event: Panelis Global Summit on Diamond Open Access
+  host: Universidad Autónoma del Estado de México
+  date: '2023-10-26'
+  city: Toluca
+  countries:
+  - MX
+  mode: null
+  url: https://library.umsida.ac.id/kepala-perpustakaan-umsida-mengemukakan-kunci-keberhasilan-akses-terbuka-pada-global-summit-di-mexico/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t04
+  archive_id: T04
+  type: workshop
+  scope: national
+  title: Peran Sentral Asosiasi Keilmuan dalam Perkembangan Jurnal di Indonesia
+  title_en: The central role of learned associations in the development of Indonesian journals
+  event: Talkshow dan workshop nasional di Ruang Diorama Gedung Rektorat, Ciputat
+  host: UIN Syarif Hidayatullah Jakarta dan Relawan Jurnal Indonesia
+  date: '2023-06-24'
+  city: Tangerang Selatan
+  countries:
+  - ID
+  mode: null
+  url: https://library.umsida.ac.id/di-uin-jakarta-kepala-perpustakaan-universitas-muhammadiyah-sidoarjo-menekankan-peran-asosiasi-keilmuan-dalam-talkshow-dan-workshop-nasional/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-33
+  archive_id: '33'
+  type: workshop
+  scope: local
+  title: 1. Penguatan penulisan artikel ilmiah 2. Kiat memilih jurnal ilmiah yang aman
+  title_en: 1. Strengthening scholarly article writing 2. How to choose a safe journal
+  event: Pelatihan Mentor Publikasi Ilmiah
+  host: Universitas Merdeka Malang
+  date: '2023-02-06'
+  city: Malang
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-34
+  archive_id: '34'
+  type: lecture
+  scope: national
+  title: Introduction to Legal Due Diligence
+  event: Pendidikan Keahlian Profesi Advokat (PKPA) 2023
+  host: Universitas Muhammadiyah Sidoarjo
+  date: '2023-01-03'
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-35
+  archive_id: '35'
+  type: workshop
+  scope: national
+  title: Indeksasi JournalStories
+  title_en: JournalStories indexing
+  event: Workshop RJI Peduli Gempa Cianjur
+  host: Relawan Jurnal Indonesia
+  date: '2022-11-27'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-36
+  archive_id: '36'
+  type: meeting
+  scope: national
+  title: Diskusi dan Konsultasi Penyesuaian Fitur Open Journal System Badan Penelitian dan Pengembangan Hukum dan HAM
+  title_en: Discussion and consultation on adapting Open Journal Systems features for the Law and Human Rights Research and Development Agency
+  event: Penyesuaian Fitur Open Journal System Badan Penelitian dan Pengembangan Hukum dan HAM
+  host: Balitbang Hukum dan HAM Republik Indonesia
+  date: '2022-11-16'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-37
+  archive_id: '37'
+  type: workshop
+  scope: national
+  title: Peningkatan Kapasitas Editor dan Reviewer Jurnal Menuju Internasional
+  title_en: Building the capacity of journal editors and reviewers for international standing
+  event: Workshop Peningkatan Kapasitas Editor dan Reviewer Jurnal Menuju Internasional
+  host: Universitas Merdeka Malang
+  date: '2022-11-05'
+  city: Malang
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-38
+  archive_id: '38'
+  type: invited-talk
+  scope: local
+  title: H-Index dan update Sinta Versi 3
+  title_en: H-index and the SINTA version 3 update
+  event: Strategi meningkatkan H indek & Update SINTA
+  host: Stikes Hang Tuah Surabaya
+  date: '2022-07-29'
+  city: Surabaya
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-39
+  archive_id: '39'
+  type: meeting
+  scope: national
+  title: Standar Pengelolaan Jurnal Ilmiah
+  title_en: Standards for scholarly journal management
+  event: Diskusi dan Konsultasi Penyesuaian Fitur Open Journal System Badan Penelitian dan Pengembangan Hukum dan HAM
+  host: Badan Penelitian dan Pengembangan Hukum dan HAM
+  date: '2022-07-13'
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-40
+  archive_id: '40'
+  type: workshop
+  scope: national
+  title: Pelatihan Teknis Pengelolaan Jurnal Ilmiah dengan OJS
+  title_en: Technical training on managing scholarly journals with OJS
+  event: Workshop pengelolaan jurnal ilmiah terakreditasi oleh Mahkamah Konstitusi dan APJHI
+  host: Mahkamah Konstitusi
+  date: '2022-06-03'
+  city: Malang
+  countries:
+  - ID
+  mode: null
+  url: https://s.mkri.id/microsite/documents/lkewbk_1684221165_0a657776e608f664184a.pdf
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-41
+  archive_id: '41'
+  type: lecture
+  scope: international
+  title: The dynamic of DeFi as financial alternative today
+  event: International Virtual Short Course, The Use of Digital Media and Marketing Communication or Business Strategies
+  host: Universitas Muhammadiyah Sidoarjo, Uhamka, KBBS Thailand
+  date: '2022-04-20'
+  countries:
+  - ID
+  - TH
+  mode: online
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-42
+  archive_id: '42'
+  type: invited-talk
+  scope: national
+  title: Blockchain dan Digitalisasi Notaris di Indonesia
+  title_en: Blockchain and the digitalisation of notaries in Indonesia
+  event: Blockchain dalam perspektif hukum dan bisnis
+  host: Universitas Muhammadiyah Sidoarjo
+  date: '2021-12-01'
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-43
+  archive_id: '43'
+  type: invited-talk
+  scope: local
+  title: Legalitas aset kripto di Indonesia-Cryptocurrency Haram?
+  title_en: 'The legality of crypto assets in Indonesia: Is cryptocurrency haram?'
+  event: Cryptocurrency Haram?
+  host: Lembaga Bantuan Hukum Muhammadiyah Mojokerto
+  date: '2021-11-29'
+  city: Mojokerto
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-44
+  archive_id: '44'
+  type: workshop
+  scope: local
+  title: Standar Pengelolaan Jurnal Ilmiah
+  title_en: Standards for scholarly journal management
+  event: Workshop Setup dan Pengelolaan OJS 3
+  host: Universitas Hang Tuah Surabaya
+  date: '2021-11-04'
+  city: Surabaya
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-45
+  archive_id: '45'
+  type: workshop
+  scope: local
+  title: Standar Penulisan Artikel Ilmiah
+  title_en: Standards for writing scholarly articles
+  event: Pelatihan Penulisan Artikel Ilmiah pada Jurnal Internasional Bereputasi
+  host: IAIN Kudus
+  date: '2021-10-07'
+  city: Kudus
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
 - id: act-2021-retraction
   type: workshop
   scope: national
-  title: "Mekanisme retraction, corrigendum, dan erratum pada jurnal ilmiah"
+  title: Mekanisme retraction, corrigendum, dan erratum pada jurnal ilmiah
   title_en: Retraction, corrigendum and erratum procedures for scholarly journals
-  date: 2021
+  date: '2021'
+  countries:
+  - ID
+  mode: null
   doi: 10.5281/zenodo.5527534
-  sources: [orcid]
+  sources:
+  - orcid
 - id: act-2021-doi-ojs
   type: workshop
   scope: national
-  title: "Pemaparan fungsi DOI dan ragam identifier, serta implementasinya di OJS"
+  title: Pemaparan fungsi DOI dan ragam identifier, serta implementasinya di OJS
   title_en: DOIs and other persistent identifiers, and how to implement them in OJS
-  date: 2021
+  date: '2021'
+  countries:
+  - ID
+  mode: null
   doi: 10.5281/zenodo.5765744
-  sources: [orcid]
+  sources:
+  - orcid
+- id: act-arsip-t03
+  archive_id: T03
+  type: invited-talk
+  scope: national
+  title: Digital Object Identifier
+  event: 'Webtalk Seri 2: Peningkatan Tata Kelola Jurnal Menuju Akreditasi Sinta'
+  host: Pusat Manajemen Publikasi Universitas Pattimura
+  date: '2020-08-06'
+  city: Ambon
+  countries:
+  - ID
+  mode: online
+  url: https://malukuexpress.com/pusat-manajemen-publikasi-universitas-pattimura-menggelar-webtalk-seri-2/pendidikan/
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t02
+  archive_id: T02
+  type: workshop
+  scope: national
+  title: Orientasi OJS pada Perguruan Tinggi Islam
+  title_en: OJS orientation for Islamic higher education institutions
+  event: Sarasehan Dapur Jurnal Online, bersama Andri Putra Kesmawan
+  host: Dokumentasi Relawan Jurnal Indonesia
+  date: '2018-08-08'
+  city: Sorong
+  countries:
+  - ID
+  mode: null
+  sources:
+  - arsip-peta-2026
+- id: act-arsip-t01
+  archive_id: T01
+  type: invited-talk
+  scope: national
+  title: Sosialisasi pemeriksaan plagiarisme
+  title_en: Plagiarism checking awareness
+  event: Pemeriksaan kemiripan tulisan dan pencegahan plagiarisme bagi sivitas akademika
+  host: LPPM Universitas Wiraraja
+  date: '2018-04-11'
+  city: Sumenep
+  countries:
+  - ID
+  mode: null
+  url: https://www.wiraraja.ac.id/berita-lppm-solusi-bahaya-plagiarisme
+  sources:
+  - arsip-peta-2026

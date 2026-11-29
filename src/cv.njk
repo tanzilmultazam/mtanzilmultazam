@@ -11,7 +11,7 @@ eleventyExcludeFromCollections: true
 {%- set confs = publications | where("type", "conference-paper") -%}
 {%- set books = publications | where("type", "book") -%}
 {%- set intl = activities | sortByDate | where("scope", "international") -%}
-{%- set natl = activities | sortByDate | where("scope", "national") -%}
+{%- set natl = activities | sortByDate | whereIn("scope", ["national", "local"]) -%}
 {%- set mDocs = metrics | where("id", "met-scopus-docs") | first -%}
 {%- set mCit = metrics | where("id", "met-scopus-citations") | first -%}
 {%- set mH = metrics | where("id", "met-scopus-h") | first -%}
@@ -101,16 +101,17 @@ eleventyExcludeFromCollections: true
 
     <section>
       <h2>{{ i18n.cv_talks[lang] }}</h2>
+      <p class="cv-note">{{ i18n.cv_places[lang] | fmt({ t: geo.totals.talks, c: geo.totals.countriesSpoken, k: geo.totals.citiesSpoken }) }} {% for r in geo.countries | selectattr("talks") %}{{ r[lang] }} ({{ r.talks }}){% if not loop.last %}, {% endif %}{% endfor %}.</p>
       <h3>{{ i18n.international[lang] }} ({{ intl.length }})</h3>
       <ul class="cv-list">
         {%- for a in intl %}
-        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host %}, {{ a | tr("host", lang) }}{% endif %}{% if a.place %}, {{ a.place }}{% endif %}.</span></li>
+        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host and a.host != a.event %}, {{ a | tr("host", lang) }}{% endif %}{% if a.city %}, {{ a.city }}{% endif %}{% for code in a.countries or [] %}, {{ countries[code][lang] }}{% endfor %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}.</span></li>
         {%- endfor %}
       </ul>
-      <h3>{{ i18n.national[lang] }} ({{ natl.length }})</h3>
+      <h3>{{ i18n.national_local[lang] }} ({{ natl.length }})</h3>
       <ul class="cv-list">
         {%- for a in natl %}
-        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.host %}, {{ a | tr("host", lang) }}{% endif %}.</span></li>
+        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.title }}{% if lang == "en" and a.title_en %} [{{ a.title_en }}]{% endif %}. {{ i18n.activity_types[a.type][lang] }}{% if a.event %}, {{ a.event }}{% endif %}{% if a.host and a.host != a.event %}, {{ a | tr("host", lang) }}{% endif %}{% if a.city %}, {{ a.city }}{% endif %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}.</span></li>
         {%- endfor %}
       </ul>
     </section>

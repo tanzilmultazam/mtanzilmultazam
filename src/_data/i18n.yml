@@ -2,145 +2,191 @@
 months:
   en: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
   id: [Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agu, Sep, Okt, Nov, Des]
-present: { en: present, id: sekarang }
-current: { en: Current, id: Aktif }
-lang_name: { en: English, id: Bahasa Indonesia }
-switch_to: { en: Baca dalam Bahasa Indonesia, id: Read in English }
-switch_short: { en: ID, id: EN }
-skip: { en: Skip to content, id: Langsung ke isi }
-nav_main: { en: Main, id: Menu utama }
+present: { en: "present", id: "sekarang" }
+current: { en: "Current", id: "Aktif" }
+lang_name: { en: "English", id: "Bahasa Indonesia" }
+switch_to: { en: "Baca dalam Bahasa Indonesia", id: "Read in English" }
+switch_short: { en: "ID", id: "EN" }
+skip: { en: "Skip to content", id: "Langsung ke isi" }
+nav_main: { en: "Main", id: "Menu utama" }
 
 nav:
-  home: { en: Home, id: Beranda }
-  publications: { en: Publications, id: Publikasi }
-  talks: { en: Talks, id: Kegiatan }
-  experience: { en: Experience, id: Pengalaman }
-  service: { en: Service, id: Pengabdian Profesi }
+  home: { en: "Home", id: "Beranda" }
+  publications: { en: "Publications", id: "Publikasi" }
+  talks: { en: "Talks", id: "Kegiatan" }
+  experience: { en: "Experience", id: "Pengalaman" }
+  service: { en: "Service", id: "Pengabdian Profesi" }
 
-btn_publications: { en: Read the publications, id: Lihat publikasi }
-btn_cv: { en: Download CV (PDF), id: Unduh CV (PDF) }
-btn_email: { en: Email me, id: Kirim email }
-identifiers: { en: Researcher identifiers, id: Pengenal peneliti }
-research: { en: Research, id: Bidang riset }
-current_work: { en: Current work, id: Riset berjalan }
-teaching: { en: Teaching, id: Mata kuliah }
-in_numbers: { en: In numbers, id: Dalam angka }
-recent_law: { en: Recent work in law and technology, id: Karya terbaru bidang hukum dan teknologi }
+btn_publications: { en: "Read the publications", id: "Lihat publikasi" }
+btn_cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" }
+btn_email: { en: "Email me", id: "Kirim email" }
+identifiers: { en: "Researcher identifiers", id: "Pengenal peneliti" }
+research: { en: "Research", id: "Bidang riset" }
+current_work: { en: "Current work", id: "Riset berjalan" }
+teaching: { en: "Teaching", id: "Mata kuliah" }
+in_numbers: { en: "In numbers", id: "Dalam angka" }
+recent_law: { en: "Recent work in law and technology", id: "Karya terbaru bidang hukum dan teknologi" }
 all_pubs: { en: "All {n} publications", id: "Semua {n} publikasi" }
-recent_talks: { en: Recent talks, id: Kegiatan terbaru }
-all_talks: { en: All talks and workshops, id: Semua kegiatan }
-current_roles: { en: Current roles, id: Jabatan saat ini }
-full_experience: { en: Full experience, id: Seluruh pengalaman }
+recent_talks: { en: "Recent talks", id: "Kegiatan terbaru" }
+all_talks: { en: "All talks and workshops", id: "Semua kegiatan" }
+current_roles: { en: "Current roles", id: "Jabatan saat ini" }
+full_experience: { en: "Full experience", id: "Seluruh pengalaman" }
 
-footer_profiles: { en: Profiles, id: Profil }
+footer_profiles: { en: "Profiles", id: "Profil" }
 footer_cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" }
-footer_cv_online: { en: view it online, id: lihat versi daring }
-footer_or: { en: or, id: atau }
+footer_cv_online: { en: "view it online", id: "lihat versi daring" }
+footer_or: { en: "or", id: "atau" }
 footer_note:
   en: Every entry on this site comes from a version-controlled data file and links to its DOI or source where one exists.
   id: Setiap entri di situs ini berasal dari berkas data yang terkendali versinya dan ditautkan ke DOI atau sumbernya bila tersedia.
-footer_built: { en: Last built, id: Terakhir diperbarui }
+footer_built: { en: "Last built", id: "Terakhir diperbarui" }
 
-pubs_title: { en: Publications, id: Publikasi }
+pubs_title: { en: "Publications", id: "Publikasi" }
 pubs_desc:
   en: Journal articles, conference papers and books by Mochammad Tanzil Multazam, with DOIs.
   id: Artikel jurnal, makalah konferensi, dan buku karya Mochammad Tanzil Multazam, lengkap dengan DOI.
 pubs_lede:
   en: "Newest first, in APA 7 style. Titles appear in their original language; English translations are given in brackets. Each entry links to its DOI where one exists. For citation counts, see the"
   id: "Diurutkan dari yang terbaru, dengan gaya APA 7. Judul ditulis dalam bahasa aslinya. Setiap entri ditautkan ke DOI bila tersedia. Untuk jumlah sitasi, lihat"
-scopus_profile: { en: Scopus profile, id: profil Scopus }
+scopus_profile: { en: "Scopus profile", id: "profil Scopus" }
 pubs_note:
   en: Preprints on the UMSIDA Preprints server, teaching materials and slides are listed on the
   id: Preprint di server UMSIDA Preprints, bahan ajar, dan salindia tercantum di
-orcid_record: { en: ORCID record, id: rekaman ORCID }
-filter_label: { en: Filter publications, id: Saring publikasi }
-filter_type: { en: Type, id: Jenis }
-filter_area: { en: Area, id: Bidang }
-filter_all: { en: All, id: Semua }
-filter_all_areas: { en: All areas, id: Semua bidang }
-area_law: { en: Law and technology, id: Hukum dan teknologi }
-area_schol: { en: Scholarly communication, id: Komunikasi ilmiah }
-area_inter: { en: Interdisciplinary collaborations, id: Kolaborasi lintas bidang }
+orcid_record: { en: "ORCID record", id: "rekaman ORCID" }
+filter_label: { en: "Filter publications", id: "Saring publikasi" }
+filter_type: { en: "Type", id: "Jenis" }
+filter_area: { en: "Area", id: "Bidang" }
+filter_all: { en: "All", id: "Semua" }
+filter_all_areas: { en: "All areas", id: "Semua bidang" }
+area_law: { en: "Law and technology", id: "Hukum dan teknologi" }
+area_schol: { en: "Scholarly communication", id: "Komunikasi ilmiah" }
+area_inter: { en: "Interdisciplinary collaborations", id: "Kolaborasi lintas bidang" }
 filter_status: { en: "Showing {n} of {t} publications.", id: "Menampilkan {n} dari {t} publikasi." }
-journal_site: { en: Journal site, id: Laman jurnal }
-export_title: { en: Download the list, id: Unduh daftar }
+journal_site: { en: "Journal site", id: "Laman jurnal" }
+export_title: { en: "Download the list", id: "Unduh daftar" }
 export_lede:
   en: "All publications on this page, for reference managers and spreadsheets. Zotero, Mendeley and EndNote import BibTeX, RIS or CSL-JSON directly; CSV is for Excel or SINTA and BKD reports and cannot be imported into Zotero."
   id: "Seluruh publikasi di halaman ini, untuk aplikasi pengelola referensi dan lembar kerja. Zotero, Mendeley, dan EndNote dapat langsung mengimpor BibTeX, RIS, atau CSL-JSON; CSV untuk Excel atau laporan SINTA dan BKD dan tidak dapat diimpor ke Zotero."
 
 types:
-  journal-article: { en: Journal article, id: Artikel jurnal }
-  conference-paper: { en: Conference paper, id: Makalah konferensi }
-  book: { en: Book, id: Buku }
-  chapter: { en: Book chapter, id: Bab buku }
-  preprint: { en: Preprint, id: Preprint }
+  journal-article: { en: "Journal article", id: "Artikel jurnal" }
+  conference-paper: { en: "Conference paper", id: "Makalah konferensi" }
+  book: { en: "Book", id: "Buku" }
+  chapter: { en: "Book chapter", id: "Bab buku" }
+  preprint: { en: "Preprint", id: "Preprint" }
 types_plural:
-  journal-article: { en: Journal articles, id: Artikel jurnal }
-  conference-paper: { en: Conference papers, id: Makalah konferensi }
-  book: { en: Books, id: Buku }
+  journal-article: { en: "Journal articles", id: "Artikel jurnal" }
+  conference-paper: { en: "Conference papers", id: "Makalah konferensi" }
+  book: { en: "Books", id: "Buku" }
 activity_types:
-  keynote: { en: Keynote, id: Pembicara utama }
-  invited-talk: { en: Invited talk, id: Pembicara undangan }
-  presentation: { en: Presentation, id: Presentasi }
-  workshop: { en: Workshop, id: Lokakarya }
-  lecture: { en: Guest lecture, id: Kuliah tamu }
-slides: { en: Slides, id: Salindia }
-link: { en: Link, id: Tautan }
+  keynote: { en: "Keynote", id: "Pembicara utama" }
+  invited-talk: { en: "Invited talk", id: "Pembicara undangan" }
+  presentation: { en: "Presentation", id: "Presentasi" }
+  workshop: { en: "Workshop", id: "Lokakarya" }
+  lecture: { en: "Guest lecture", id: "Kuliah tamu" }
+  meeting: { en: "Expert meeting", id: "Rapat atau diskusi pakar" }
+slides: { en: "Slides", id: "Salindia" }
+link: { en: "Link", id: "Tautan" }
 
-talks_title: { en: Talks and workshops, id: Kegiatan ilmiah }
+talks_title: { en: "Talks and workshops", id: "Kegiatan ilmiah" }
 talks_desc:
   en: Invited talks, guest lectures and workshops by Mochammad Tanzil Multazam on blockchain law, open access and scholarly publishing.
   id: Pembicara undangan, kuliah tamu, dan lokakarya oleh Mochammad Tanzil Multazam tentang hukum blockchain, akses terbuka, dan publikasi ilmiah.
 talks_lede:
   en: "{n} recorded engagements, {i} of them international. Slides are linked where they are deposited with a DOI."
   id: "{n} kegiatan tercatat, {i} di antaranya internasional. Salindia ditautkan bila sudah disimpan dengan DOI."
-international: { en: International, id: Internasional }
-national: { en: National, id: Nasional }
+international: { en: "International", id: "Internasional" }
+national: { en: "National", id: "Nasional" }
 
-exp_title: { en: Experience, id: Pengalaman }
+exp_title: { en: "Experience", id: "Pengalaman" }
 exp_desc:
   en: Positions, education, research grants and awards of Mochammad Tanzil Multazam.
   id: Jabatan, pendidikan, hibah riset, dan penghargaan Mochammad Tanzil Multazam.
 exp_lede:
   en: Current roles first. Dates come from appointment decrees, ORCID, the CV and the university library profile.
   id: Jabatan yang masih aktif ditampilkan lebih dulu. Tanggal bersumber dari SK, ORCID, CV, dan profil di laman Perpustakaan.
-positions: { en: Positions, id: Jabatan }
-positions_cv: { en: Academic rank and positions, id: Jabatan akademik dan jabatan lain }
-education: { en: Education, id: Pendidikan }
-grants: { en: Research grants and contracts, id: Hibah dan kontrak riset }
-honours: { en: Honours and awards, id: Penghargaan dan gelar kehormatan }
+positions: { en: "Positions", id: "Jabatan" }
+positions_cv: { en: "Academic rank and positions", id: "Jabatan akademik dan jabatan lain" }
+education: { en: "Education", id: "Pendidikan" }
+grants: { en: "Research grants and contracts", id: "Hibah dan kontrak riset" }
+honours: { en: "Honours and awards", id: "Penghargaan dan gelar kehormatan" }
 
-svc_title: { en: Service to scholarship, id: Pengabdian bagi ekosistem ilmiah }
+svc_title: { en: "Service to scholarship", id: "Pengabdian bagi ekosistem ilmiah" }
 svc_desc:
   en: Scholarly communication leadership, editorial work and professional service of Mochammad Tanzil Multazam.
   id: Kepemimpinan di bidang komunikasi ilmiah, kerja editorial, dan pengabdian profesi Mochammad Tanzil Multazam.
 svc_lede:
   en: Governance of publishing infrastructure, community roles, editorial boards and advisory work. Roles that have ended are shown with their end year.
   id: Tata kelola infrastruktur publikasi, peran komunitas, dewan redaksi, dan peran penasihat. Peran yang sudah berakhir ditampilkan dengan tahun berakhirnya.
-governance: { en: Governance and leadership, id: Tata kelola dan kepemimpinan }
-community: { en: Community roles, id: Peran komunitas }
-editorial: { en: Editorial boards, id: Dewan redaksi }
-reviewer: { en: Peer reviewer, id: Mitra bestari }
-since: { en: from, id: sejak }
-proceedings: { en: Editor of conference proceedings, id: Editor prosiding konferensi }
+governance: { en: "Governance and leadership", id: "Tata kelola dan kepemimpinan" }
+community: { en: "Community roles", id: "Peran komunitas" }
+editorial: { en: "Editorial boards", id: "Dewan redaksi" }
+reviewer: { en: "Peer reviewer", id: "Mitra bestari" }
+since: { en: "from", id: "sejak" }
+proceedings: { en: "Editor of conference proceedings", id: "Editor prosiding konferensi" }
 proceedings_lede:
   en: "{n} international proceedings with IOP Publishing, AIP Publishing, Atlantis Press, EAI, KnE and De Gruyter."
   id: "{n} prosiding internasional bersama IOP Publishing, AIP Publishing, Atlantis Press, EAI, KnE, dan De Gruyter."
-advisory: { en: Advisory and assessment, id: Penasihat dan asesor }
-memberships: { en: Memberships, id: Keanggotaan }
-service_cv: { en: Service to scholarly communication, id: Pengabdian bagi komunikasi ilmiah }
+advisory: { en: "Advisory and assessment", id: "Penasihat dan asesor" }
+memberships: { en: "Memberships", id: "Keanggotaan" }
+service_cv: { en: "Service to scholarly communication", id: "Pengabdian bagi komunikasi ilmiah" }
 
-cv_title: { en: Curriculum vitae, id: Daftar riwayat hidup }
-cv_back: { en: Back to the website, id: Kembali ke situs }
-cv_download: { en: Download PDF, id: Unduh PDF }
-cv_profile: { en: Profile, id: Profil }
-cv_areas: { en: Research areas, id: Bidang riset }
+cv_title: { en: "Curriculum vitae", id: "Daftar riwayat hidup" }
+cv_back: { en: "Back to the website", id: "Kembali ke situs" }
+cv_download: { en: "Download PDF", id: "Unduh PDF" }
+cv_profile: { en: "Profile", id: "Profil" }
+cv_areas: { en: "Research areas", id: "Bidang riset" }
 cv_pubs_note:
   en: "{n} works with verified metadata, APA 7, newest first. Titles in their original language, with English translations in brackets."
   id: "{n} karya dengan metadata terverifikasi, gaya APA 7, diurutkan dari yang terbaru. Judul ditulis dalam bahasa aslinya."
 cv_scopus: { en: "Scopus author export, {d}: {docs} documents, {cit} citations, h-index {h}.", id: "Ekspor profil penulis Scopus, {d}: {docs} dokumen, {cit} sitasi, indeks-h {h}." }
-cv_talks: { en: Invited talks and workshops, id: Narasumber dan lokakarya }
+cv_talks: { en: "Invited talks and workshops", id: "Narasumber dan lokakarya" }
 cv_gen:
   en: "Generated on {d} from the data behind {u}. Roles that have ended are shown with their end date."
   id: "Dibuat pada {d} dari data situs {u}. Peran yang sudah berakhir ditampilkan dengan tanggal berakhirnya."
-cv_footer: { en: Curriculum vitae, id: Daftar riwayat hidup }
+cv_footer: { en: "Curriculum vitae", id: "Daftar riwayat hidup" }
+
+# Map and talk locations
+map_heading: { en: "Where I have spoken", id: "Jejak ceramah" }
+map_title: { en: "Map of cities where Mochammad Tanzil Multazam has given talks or made academic visits", id: "Peta kota tempat Mochammad Tanzil Multazam memberikan ceramah atau melakukan kunjungan akademik" }
+map_lede:
+  en: "Cities where I have given talks, lectures and workshops, and where I have made academic visits. Select a city to see what happened there."
+  id: "Kota tempat saya memberikan ceramah, kuliah, dan lokakarya, serta kota kunjungan akademik. Pilih sebuah kota untuk melihat kegiatannya."
+map_views: { en: "Map view", id: "Tampilan peta" }
+view_world: { en: "World", id: "Dunia" }
+view_asia: { en: "Asia", id: "Asia" }
+view_indonesia: { en: "Indonesia", id: "Indonesia" }
+map_talk_one: { en: "1 talk", id: "1 ceramah" }
+map_talks: { en: "{n} talks", id: "{n} ceramah" }
+map_remote: { en: "online or hybrid forum only", id: "hanya forum daring atau hibrida" }
+map_visit: { en: "academic visit", id: "kunjungan akademik" }
+legend_talk: { en: "Talks given in the city (larger circle, more talks)", id: "Ceramah di kota tersebut (lingkaran makin besar, makin banyak ceramah)" }
+legend_remote: { en: "Online or hybrid forum only", id: "Hanya forum daring atau hibrida" }
+legend_visit: { en: "Academic visit without a talk", id: "Kunjungan akademik tanpa ceramah" }
+stat_countries: { en: "countries where I have spoken", id: "negara tempat saya berceramah" }
+stat_cities: { en: "cities where I have spoken", id: "kota tempat saya berceramah" }
+stat_talks: { en: "talks, lectures and workshops recorded", id: "ceramah, kuliah, dan lokakarya tercatat" }
+stat_visited: { en: "countries visited, including {n} for academic visits only", id: "negara dikunjungi, termasuk {n} khusus kunjungan akademik" }
+stat_rule:
+  en: "Counts use the city where each forum took place. Online and hybrid forums are shown on the map but not counted as visits."
+  id: "Penghitungan memakai kota tempat forum diselenggarakan. Forum daring dan hibrida tampil di peta tetapi tidak dihitung sebagai kunjungan."
+country_cities_one: { en: "1 city", id: "1 kota" }
+country_cities: { en: "{n} cities", id: "{n} kota" }
+country_talks_one: { en: "1 talk", id: "1 ceramah" }
+country_talks: { en: "{n} talks", id: "{n} ceramah" }
+country_nocity: { en: "{n} without a recorded city", id: "{n} tanpa catatan kota" }
+also_visited: { en: "Also visited", id: "Kunjungan lain" }
+visit_only: { en: "Academic visits only", id: "Hanya kunjungan akademik" }
+panel_close: { en: "Close", id: "Tutup" }
+panel_hint: { en: "Select a marker on the map to see the talks and visits in that city.", id: "Pilih penanda di peta untuk melihat ceramah dan kunjungan di kota tersebut." }
+online: { en: "Online", id: "Daring" }
+hybrid: { en: "Hybrid", id: "Hibrida" }
+local: { en: "Local", id: "Lokal" }
+visits_title: { en: "Academic visits and partnerships", id: "Kunjungan akademik dan kemitraan" }
+visits_lede:
+  en: Partnership visits, agreements and recognition that did not include a talk. They are not counted as talks.
+  id: Kunjungan kemitraan, perjanjian kerja sama, dan penghargaan yang tidak disertai ceramah. Kegiatan ini tidak dihitung sebagai ceramah.
+undated: { en: "Date not recorded", id: "Tanggal belum tercatat" }
+source_link: { en: "Report", id: "Berita" }
+national_local: { en: "National and local", id: "Nasional dan lokal" }
+cv_places: { en: "{t} talks recorded, with forums held in {k} cities across {c} countries (online and hybrid forums excluded):", id: "{t} kegiatan tercatat, dengan forum di {k} kota pada {c} negara (forum daring dan hibrida tidak dihitung):" }

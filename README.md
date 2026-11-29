@@ -11,6 +11,9 @@ membangun ulang situs dalam 1–2 menit.
 | Nama, foto, teks pembuka, fokus riset, mata kuliah, ID peneliti | `src/_data/profile.yml` |
 | Publikasi | `src/_data/publications.yml` |
 | Talk, keynote, workshop | `src/_data/activities.yml` |
+| Kota di peta (koordinat) | `src/_data/places.yml` |
+| Kunjungan akademik tanpa ceramah | `src/_data/visits.yml` |
+| Nama negara (EN/ID) | `src/_data/countries.yml` |
 | Jabatan dan pekerjaan | `src/_data/positions.yml` |
 | Pendidikan | `src/_data/education.yml` |
 | Organisasi, editor, reviewer, editor prosiding, asesor | `src/_data/service.yml` |
@@ -35,6 +38,14 @@ Buka `src/_data/activities.yml` di GitHub, klik ikon pensil, lalu tambahkan di p
 ```
 
 Klik **Commit changes**. Tab **Actions** akan menampilkan proses build; centang hijau berarti situs sudah diperbarui.
+
+## Peta dan statistik ceramah
+
+Beranda menampilkan peta (Dunia, Asia, Indonesia) dan statistik negara serta kota tempat Anda berceramah, lengkap dengan bendera. Semuanya dihitung otomatis dari `activities.yml`, `places.yml`, dan `visits.yml`.
+
+- Kegiatan dengan `mode: online` atau `mode: hybrid` tampil di peta sebagai lingkaran kosong, tetapi tidak dihitung sebagai kota atau negara yang dikunjungi.
+- Kunjungan akademik tanpa ceramah (`visits.yml`) tampil sebagai belah ketupat dan dihitung terpisah.
+- Untuk menambah kota baru, isi `places.yml` (nama, kode negara, lintang, bujur). Kalau negaranya baru, tambahkan juga ke `countries.yml` beserta kode ISO numeriknya (`iso_n3`).
 
 ## Dua bahasa
 

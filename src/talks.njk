@@ -28,3 +28,23 @@ eleventyComputed:
     {%- endfor %}
   </div>
 </section>
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{{ i18n.visits_title[lang] }}</h2>
+    <p class="lede">{{ i18n.visits_lede[lang] }}</p>
+    <ol class="act-list">
+      {%- for v in visits | sortByDate %}
+      <li class="act">
+        <p class="act-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</p>
+        <div>
+          <p class="act-title">{{ v | tr("title", lang) }}</p>
+          {%- set sm = v | tr("summary", lang) %}{% if sm %}<p class="act-meta">{{ sm }}</p>{% endif %}
+          <p class="act-place">
+            {%- for name in v.cities %}{% set pl = places | where("name", name) | first %}<img class="flag" src="/assets/flags/{{ pl.country | lower }}.svg" alt="" width="20" height="15"> {{ name }}, {{ countries[pl.country][lang] }}{% if not loop.last %}; {% endif %} {% endfor %}
+            {%- if v.url %} <a class="pid" href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

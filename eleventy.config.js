@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import yaml from "js-yaml";
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { renderMap } from "./lib/geo.js";
 
 const ME = /^Multazam,/;
 const i18n = yaml.load(fs.readFileSync(new URL("./src/_data/i18n.yml", import.meta.url), "utf8"));
@@ -34,6 +35,23 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addWatchTarget("./lib/");
+  // Copy only the flags the site uses.
+  const countries = yaml.load(fs.readFileSync(new URL("./src/_data/countries.yml", import.meta.url), "utf8"));
+  for (const code of Object.keys(countries)) {
+    eleventyConfig.addPassthroughCopy({ [`node_modules/flag-icons/flags/4x3/${code.toLowerCase()}.svg`]: `assets/flags/${code.toLowerCase()}.svg` });
+  }
+
+  // {% worldMap geo, "asia", lang %} -> static SVG map
+  eleventyConfig.addShortcode("worldMap", (geo, view, lang) => {
+    const countries2 = Object.fromEntries(geo.countries.map((c) => [c.code, c]));
+    return renderMap(geo, view, lang, {
+      mapTitle: i18n.map_title[lang],
+      country: (code) => countries2[code]?.[lang] ?? code,
+      talks: (n) => (n === 1 ? i18n.map_talk_one[lang] : i18n.map_talks[lang].replace("{n}", n)),
+      remote: i18n.map_remote[lang],
+      visit: i18n.map_visit[lang],
+    });
+  });
 
   eleventyConfig.addFilter("date", formatDate);
   eleventyConfig.addFilter("year", yearOf);
@@ -97,6 +115,7 @@ export default function (eleventyConfig) {
     }));
 
   eleventyConfig.addFilter("where", (items, key, value) => items.filter((i) => i[key] === value));
+  eleventyConfig.addFilter("whereIn", (items, key, values) => items.filter((i) => values.includes(i[key])));
   eleventyConfig.addFilter("limit", (items, n) => items.slice(0, n));
   eleventyConfig.addFilter("count", (items, key, value) => items.filter((i) => i[key] === value).length);
   eleventyConfig.addFilter("sameAs", (profile) => [

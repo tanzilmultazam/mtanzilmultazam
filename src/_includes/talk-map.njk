@@ -1,0 +1,106 @@
+{#- World map of talk locations with statistics. Needs: geo, lang, i18n, countries. -#}
+{%- set t = geo.totals -%}
+<section class="band band-map" id="map" aria-labelledby="map-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="map-heading">{{ i18n.map_heading[lang] }}</h2>
+      <a href="{{ '/talks/' | lurl(lang) }}">{{ i18n.all_talks[lang] }}</a>
+    </div>
+    <p class="lede">{{ i18n.map_lede[lang] }}</p>
+
+    <dl class="map-stats">
+      <div><dt>{{ i18n.stat_countries[lang] }}</dt><dd>{{ t.countriesSpoken }}</dd></div>
+      <div><dt>{{ i18n.stat_cities[lang] }}</dt><dd>{{ t.citiesSpoken }}</dd></div>
+      <div><dt>{{ i18n.stat_talks[lang] }}</dt><dd>{{ t.talks }}</dd></div>
+      <div class="map-stats-minor"><dt>{{ i18n.stat_visited[lang] | fmt({ n: t.countriesVisited - t.countriesSpoken }) }}</dt><dd>{{ t.countriesVisited }}</dd></div>
+    </dl>
+
+    <div class="map-frame" data-map>
+      <div class="map-views" role="group" aria-label="{{ i18n.map_views[lang] }}">
+        {%- for v in ["world", "asia", "indonesia"] %}
+        <button type="button" data-view-btn="{{ v }}" aria-pressed="{{ 'true' if v == 'world' else 'false' }}">{{ i18n["view_" + v][lang] }}</button>
+        {%- endfor %}
+      </div>
+      {%- for v in ["world", "asia", "indonesia"] %}
+      <div class="map-view" data-view="{{ v }}"{% if v != "world" %} hidden{% endif %}>{% worldMap geo, v, lang %}</div>
+      {%- endfor %}
+      <ul class="map-legend">
+        <li><span class="lg lg-talk" aria-hidden="true"></span>{{ i18n.legend_talk[lang] }}</li>
+        <li><span class="lg lg-remote" aria-hidden="true"></span>{{ i18n.legend_remote[lang] }}</li>
+        <li><span class="lg lg-visit" aria-hidden="true"></span>{{ i18n.legend_visit[lang] }}</li>
+      </ul>
+
+      <div class="map-panel" aria-live="polite">
+        <p class="map-hint">{{ i18n.panel_hint[lang] }}</p>
+        {%- for c in geo.cities %}
+        {%- set ctry = countries[c.country] %}
+        <div class="city-panel" data-city-panel="{{ c.name }}" hidden>
+          <h3><img class="flag" src="/assets/flags/{{ c.country | lower }}.svg" alt="" width="20" height="15"> {{ c.name_en if (lang == "en" and c.name_en) else c.name }}, {{ ctry[lang] }}</h3>
+          <ul class="city-items">
+            {%- for a in (c.talks.concat(c.remote)) | sortByDate %}
+            <li><span class="ci-date">{{ a.date | date(lang) }}</span> <span class="ci-title">{{ a.title }}{% if lang == "en" and a.title_en %} <span class="pub-trans">[{{ a.title_en }}]</span>{% endif %}</span>
+              <span class="ci-meta">{{ i18n.activity_types[a.type][lang] }}{% if a.host %}, {{ a | tr("host", lang) }}{% endif %}{% if a.mode %} ({{ i18n[a.mode][lang] }}){% endif %}</span></li>
+            {%- endfor %}
+            {%- for v in c.visits %}
+            <li class="ci-visit"><span class="ci-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</span> <span class="ci-title">{{ v | tr("title", lang) }}</span>
+              <span class="ci-meta">{{ i18n.map_visit[lang] | capitalize }}{% if v.url %}. <a href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+
+    <ol class="country-list">
+      {%- for r in geo.countries %}
+      <li>
+        <img class="flag flag-lg" src="/assets/flags/{{ r.code | lower }}.svg" alt="" width="32" height="24">
+        <div>
+          <p class="cl-name">{{ r[lang] }}</p>
+          {%- if r.talks > 0 %}
+          <p class="cl-count">{{ (i18n.country_cities_one[lang] if r.talkCities.length == 1 else i18n.country_cities[lang] | fmt({ n: r.talkCities.length })) if r.talkCities.length else "" }}{% if r.talkCities.length %}, {% endif %}{{ i18n.country_talks_one[lang] if r.talks == 1 else i18n.country_talks[lang] | fmt({ n: r.talks }) }}{% if r.talksWithoutCity %} ({{ i18n.country_nocity[lang] | fmt({ n: r.talksWithoutCity }) }}){% endif %}</p>
+          <p class="cl-cities">{% for c in r.talkCities %}<button type="button" class="city-chip" data-city="{{ c.name }}">{{ c.name_en if (lang == "en" and c.name_en) else c.name }}{% if c.count > 1 %} <b>{{ c.count }}</b>{% endif %}</button>{% endfor %}</p>
+          {%- if r.visitCities.length %}<p class="cl-visits">{{ i18n.also_visited[lang] }}: {% for c in r.visitCities %}{{ c.name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+          {%- else %}
+          <p class="cl-count">{{ i18n.visit_only[lang] }}: {% for c in r.visitCities %}{{ c.name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    <p class="note">{{ i18n.stat_rule[lang] }}</p>
+  </div>
+</section>
+<script>
+(() => {
+  const section = document.getElementById("map");
+  const root = section && section.querySelector("[data-map]");
+  if (!root) return;
+  const views = root.querySelectorAll("[data-view]");
+  const btns = root.querySelectorAll("[data-view-btn]");
+  const panels = root.querySelectorAll("[data-city-panel]");
+  const hint = root.querySelector(".map-hint");
+  const show = (name) => {
+    btns.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.viewBtn === name)));
+    views.forEach((v) => { v.hidden = v.dataset.view !== name; });
+  };
+  btns.forEach((b) => b.addEventListener("click", () => show(b.dataset.viewBtn)));
+  // On narrow screens the world view is too small to read; start with Asia.
+  if (matchMedia("(max-width: 40rem)").matches) show("asia");
+  const select = (name) => {
+    let found = false;
+    panels.forEach((p) => { const on = p.dataset.cityPanel === name; p.hidden = !on; found ||= on; });
+    hint.hidden = found;
+    root.querySelectorAll(".marker").forEach((m) => m.classList.toggle("is-selected", m.dataset.city === name));
+  };
+  root.addEventListener("click", (e) => { const m = e.target.closest(".marker"); if (m) select(m.dataset.city); });
+  section.querySelectorAll(".city-chip").forEach((chip) => chip.addEventListener("click", () => {
+    select(chip.dataset.city);
+    root.querySelector(".map-panel").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+  }));
+  root.addEventListener("keydown", (e) => {
+    const m = e.target.closest(".marker");
+    if (m && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(m.dataset.city); }
+  });
+})();
+</script>

@@ -1,0 +1,100 @@
+# Academic visits and partnership work without a talk. These are not counted as talks.
+
+- id: visit-2023-08-silkroad
+  date: '2023-08'
+  cities:
+  - Samarkand
+  - Bukhara
+  - Khujand
+  title: Silk Road partnership visit
+  title_id: Kunjungan kerja sama Jalur Sutra
+  summary: Partnership meetings with Samarkand State University, Turon Zarmed University, Silkroad International University of Tourism and Cultural Heritage, the Samarkand branches of Tashkent State University
+    of Economics and Tashkent University of Information Technologies, Bukhara State University, and the Institute of Economy and Trade of Tajik State University of Commerce in Khujand.
+  summary_id: Pertemuan kemitraan dengan Samarkand State University, Turon Zarmed University, Silkroad International University of Tourism and Cultural Heritage, cabang Samarkand dari Tashkent State University
+    of Economics dan Tashkent University of Information Technologies, Bukhara State University, serta Institute of Economy and Trade of Tajik State University of Commerce di Khujand.
+  url: https://umsida.ac.id/kolaborasi-internasional-bersama-silkroad-countries/
+- id: visit-2024-11-samarkand-award
+  date: '2024-11'
+  cities:
+  - Samarkand
+  title: Award from the Samarkand Branch of Tashkent State University of Economics for work through the Silkroad Research Network
+  title_id: Penghargaan dari Samarkand Branch of Tashkent State University of Economics atas kontribusi melalui Silkroad Research Network
+  url: https://library.umsida.ac.id/direktur-perpustakaan-universitas-muhammadiyah-sidoarjo-terima-penghargaan-internasional-dari-samarkand-branch-of-tashkent-state-university-of-economics/
+- id: visit-2026-08-crossref
+  date: '2026-08'
+  cities:
+  - Tashkent
+  - Samarkand
+  title: Crossref support visit
+  title_id: Kunjungan pendampingan Crossref
+  summary: Crossref support for universities in Tashkent and Samarkand, 19–25 August 2026.
+  summary_id: Pendampingan Crossref bagi universitas di Tashkent dan Samarkand, 19–25 Agustus 2026.
+- id: visit-bukhara-0
+  date: null
+  cities:
+  - Bukhara
+  title: MoU with Bukhara State University on journal management and a publication repository.
+  title_id: Penandatanganan MoU dengan Bukhara State University tentang pengelolaan jurnal dan repositori publikasi.
+  url: https://library.umsida.ac.id/perpustakaan-umsida-tandatangani-mou-dengan-bukhara-state-university/
+- id: visit-bishkek-0
+  date: null
+  cities:
+  - Bishkek
+  title: Exploratory meetings with the I. Ch. Isamidinov teacher-training institute, Adam University and the Kyrgyz State Academy of Physical Culture and Sports on journal management.
+  title_id: Penjajakan kerja sama pengelolaan jurnal dengan institut pendidikan guru I. Ch. Isamidinov, Adam University, dan Kyrgyz State Academy of Physical Culture and Sports.
+  url: https://library.umsida.ac.id/kepala-perpustakaan-umsida-jajaki-kerjasama-pengelolaan-jurnal-ilmiah-di-kyrgyzstan/
+- id: visit-tashkent-1
+  date: null
+  cities:
+  - Tashkent
+  title: Library cooperation with the Tashkent branch of Plekhanov Russian University of Economics.
+  title_id: Kerja sama perpustakaan dengan cabang Tashkent Plekhanov Russian University of Economics.
+  url: https://library.umsida.ac.id/perpustakaan-umsida-jalin-kerjasama-dengan-plekhanov-russian-university-of-economics-tashkent/
+- id: visit-tashkent-2
+  date: null
+  cities:
+  - Tashkent
+  title: Delegation visit to Alfraganus University, Tashkent State Transport University and the State Museum of History of Uzbekistan.
+  title_id: Kunjungan delegasi ke Alfraganus University, Tashkent State Transport University, dan State Museum of History of Uzbekistan.
+  url: https://library.umsida.ac.id/universitas-muhammadiyah-sidoarjo-tingkatkan-kerjasama-ilmiah-dengan-universitas-di-uzbekistan/
+- id: visit-shymkent-0
+  date: null
+  cities:
+  - Shymkent
+  title: MoU between UMSIDA and Auezov South Kazakhstan University on joint research, student exchange, journal management and research literacy.
+  title_id: MoU antara UMSIDA dan Auezov South Kazakhstan University tentang riset bersama, pertukaran mahasiswa, pengelolaan jurnal, dan literasi ilmiah.
+  url: https://library.umsida.ac.id/umsida-dan-universitas-di-shymkent-kazakhstan-jalin-kerjasama-untuk-peningkatan-penelitian-dan-literasi-ilmiah/
+- id: visit-almaty-0
+  date: null
+  cities:
+  - Almaty
+  title: Visits to Narxoz University, Kazakh National Agrarian University and the Kazakh Automobile and Road Institute; the last two signed MoUs with UMSIDA.
+  title_id: Kunjungan ke Narxoz University, Kazakh National Agrarian University, dan Kazakh Automobile and Road Institute; dua yang terakhir menandatangani MoU dengan UMSIDA.
+  url: https://library.umsida.ac.id/perpustakaan-umsida-gandeng-universitas-di-almaty-untuk-kolaborasi-pengelolaan-jurnal-ilmiah/
+- id: visit-astana-0
+  date: null
+  cities:
+  - Astana
+  title: Exploratory meetings with the AML Academy, Esil University and L.N. Gumilyov Eurasian National University.
+  title_id: Penjajakan kerja sama dengan AML Academy, Esil University, dan L.N. Gumilyov Eurasian National University.
+  url: https://library.umsida.ac.id/kepala-perpustakaan-umsida-perkuat-jaringan-internasional-melalui-kunjungan-strategis-ke-astana-kazakhstan/
+- id: visit-kokshetau-0
+  date: null
+  cities:
+  - Kokshetau
+  title: MoA with Kokshetau University named after Abai Myrzakhmetov and a briefing for the leadership of Ualikhanov University.
+  title_id: MoA dengan Kokshetau University Abai Myrzakhmetov dan pemaparan skema kolaborasi kepada pimpinan Ualikhanov University.
+  url: https://library.umsida.ac.id/perpustakaan-umsida-jalin-kerjasama-dengan-universitas-di-kokshetau-perkuat-literasi-ilmiah-di-wilayah-utara-kazakhstan/
+- id: visit-2025-09-khujand
+  date: '2025-09'
+  cities:
+  - Khujand
+  title: Certificate of appreciation from IET TSUC for journal mentoring and academic partnership
+  title_id: Sertifikat apresiasi dari IET TSUC atas pendampingan jurnal dan kemitraan akademik
+- id: visit-2024-11-makassar
+  date: '2024-11'
+  cities:
+  - Makassar
+  title: International partnership agenda with universities from Kazakhstan and Uzbekistan, hosted by STIEM Bongaya
+  title_id: Agenda kerja sama internasional bersama universitas dari Kazakhstan dan Uzbekistan di STIEM Bongaya
+  url: https://stiem-bongaya.ac.id/kolaborasi-internasional-stiem-bongaya-dengan-4-kampus-dari-kazakhstan-dan-uzbekistan/

@@ -44,10 +44,27 @@ for (const g of ["governance", "community", "editorial", "advisory"]) checkRoles
 const funding = load("funding.yml");
 checkRoles("funding.yml grants", funding.grants);
 
+const places = load("places.yml");
+const countries = load("countries.yml");
+const cityNames = new Set(places.map((p) => p.name));
+for (const p of places) {
+  if (!countries[p.country]) err("places.yml", p.name, `country code ${p.country} is not in countries.yml`);
+  if (typeof p.lat !== "number" || typeof p.lon !== "number") err("places.yml", p.name, "lat and lon must be numbers");
+}
+const DAY = /^\d{4}(-\d{2}(-\d{2})?)?$/;
+const actIds = new Set();
 for (const a of load("activities.yml")) {
   if (!a.id || !a.title || !a.date) err("activities.yml", a.id, "needs id, title and date");
-  if (!okDate(a.date)) err("activities.yml", a.id, "date must be YYYY or YYYY-MM");
-  if (a.scope && !["international", "national"].includes(a.scope)) err("activities.yml", a.id, "scope must be international or national");
+  if (actIds.has(a.id)) err("activities.yml", a.id, "duplicate id"); actIds.add(a.id);
+  if (typeof a.date !== "string" || !DAY.test(a.date)) err("activities.yml", a.id, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
+  if (!["keynote", "invited-talk", "presentation", "workshop", "lecture", "meeting"].includes(a.type)) err("activities.yml", a.id, `unknown type "${a.type}"`);
+  if (!["international", "national", "local"].includes(a.scope)) err("activities.yml", a.id, "scope must be international, national or local");
+  if (![null, undefined, "online", "hybrid"].includes(a.mode)) err("activities.yml", a.id, "mode must be online, hybrid or empty");
+  if (a.city && !cityNames.has(a.city)) err("activities.yml", a.id, `city "${a.city}" is not in places.yml`);
+  for (const c of a.countries ?? []) if (!countries[c]) err("activities.yml", a.id, `country code ${c} is not in countries.yml`);
+}
+for (const v of load("visits.yml")) {
+  for (const c of v.cities ?? []) if (!cityNames.has(c)) err("visits.yml", v.id, `city "${c}" is not in places.yml`);
 }
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
