@@ -1,0 +1,79 @@
+# Identity and front-page text. Edit freely; keep the standard name and affiliation.
+name: Mochammad Tanzil Multazam
+name_short: Tanzil Multazam
+aliases: [M. Tanzil Multazam, M T Multazam, Mochamad Tanzil Multazam, Muhammad Tanzil Multazam]
+credentials: S.H., M.Kn.
+affiliation: Faculty of Law, Universitas Muhammadiyah Sidoarjo, Sidoarjo, Indonesia
+email: tanzilmultazam@umsida.ac.id
+portrait: /assets/img/portrait.jpg
+portrait_alt: Mochammad Tanzil Multazam outdoors in winter, wearing a black peci and scarf
+
+roles:
+  - Lecturer in business and technology law, Faculty of Law, Universitas Muhammadiyah Sidoarjo
+  - Director of the University Library, Universitas Muhammadiyah Sidoarjo
+  - Doctoral candidate in Law, Universitas Brawijaya
+
+intro: >-
+  I study how law keeps up with code: the legal status of decentralized exchanges,
+  smart contracts, NFTs and virtual land, and the due diligence that blockchain
+  enterprises owe their users. I also work on the plumbing of scholarship itself,
+  helping Indonesian and Central Asian journals register DOIs, adopt persistent
+  identifiers and publish in open access.
+
+research_focus:
+  - title: Blockchain and digital-asset regulation
+    text: >-
+      Legal certainty for DeFi liquidity providers, smart-contract standard clauses,
+      NFT ownership and virtual land, and legal due diligence for blockchain enterprises.
+  - title: Cybercrime and digital evidence
+    text: >-
+      Personal data protection, cyberstalking, deepfakes and money laundering patterns
+      in blockchain ecosystems, taught through cybercrime and digital forensics courses.
+  - title: Scholarly communication infrastructure
+    text: >-
+      DOIs, ORCID, grant identifiers and open access policy for journals in Indonesia
+      and along the Silk Road, from editorial ethics to metadata quality.
+
+current_projects:
+  - title: Money laundering patterns in blockchain ecosystems
+    text: >-
+      Research on how laundering moves through DeFi protocols, to inform Indonesian
+      regulatory frameworks and the teaching of information-technology crime.
+  - title: Silkroad Research Network
+    text: >-
+      A network linking journal editors and research offices in Indonesia with
+      universities in Uzbekistan, Kazakhstan and the wider Silk Road region.
+
+teaching:
+  - Corporate Law
+  - Corporate Crime, including money laundering
+  - Cybercrime and IT Law
+  - Blockchain and Cyber Law
+  - Business Law
+  - Research Methods
+  - Digital Forensics
+
+identifiers:
+  - label: ORCID
+    value: 0000-0002-6373-1199
+    url: https://orcid.org/0000-0002-6373-1199
+  - label: Scopus Author ID
+    value: "57200559335"
+    url: https://www.scopus.com/authid/detail.uri?authorId=57200559335
+  - label: SINTA
+    value: "255752"
+    url: https://sinta.kemdikbud.go.id/authors/profile/255752
+  - label: Google Scholar
+    value: -prqKvMAAAAJ
+    url: https://scholar.google.com/citations?user=-prqKvMAAAAJ
+  - label: ResearcherID
+    value: A-2135-2016
+    url: http://www.researcherid.com/rid/A-2135-2016
+
+links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/mochammad-tanzil-multazam-34b6b5104/
+  - label: Library profile
+    url: https://library.umsida.ac.id/kepala-perpustakaan/
+  - label: Silkroad Research Network
+    url: https://silkroadrn.org/

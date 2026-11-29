@@ -1,0 +1,877 @@
+# Publications. One entry per work. Edit here; the website rebuilds from this file.
+# type: journal-article | conference-paper | book | chapter | preprint
+# status: published | in press | accepted | under review  (write it exactly as it is)
+# verification: verified (DOI/Scopus/publisher) | self-reported
+
+- id: pub-2026-cyberstalking-in-mobile-repair-services
+  type: conference-paper
+  title: Cyberstalking in mobile repair services and associated legal risks
+  authors:
+  - Iffany, A. S. B.
+  - Multazam, M. T.
+  - Mediawati, N. F.
+  - Rosnawati, E.
+  - Ubaydullaev, M.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3337'
+  issue: '1'
+  pages: '060007'
+  doi: 10.1063/5.0296084
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105027749389
+  verification: verified
+- id: pub-2026-legal-challenges-in-nft-ownership-and-us
+  type: conference-paper
+  title: Legal challenges in NFT ownership and user rights on splinterlands
+  authors:
+  - Rani, T. N.
+  - Multazam, M. T.
+  - Mediawati, N. F.
+  - Rosnawati, E.
+  - Sadriddinovna, A. R.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3337'
+  issue: '1'
+  pages: '060006'
+  doi: 10.1063/5.0296083
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105027764792
+  verification: verified
+- id: pub-2026-neural-network-systems-for-cyber-attack
+  type: conference-paper
+  title: Neural Network Systems for Cyber Attack Detection
+  authors:
+  - Umarov, S.
+  - Abdurakhmonova, M.
+  - Karimov, U.
+  - Nurmatova, I.
+  - Karimova, G.
+  - Multazam, M. T.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3374'
+  issue: '1'
+  pages: '040046'
+  doi: 10.1063/5.0317111
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105036069082
+  verification: verified
+- id: pub-2026-rfid-based-virtual-guide-for-museums
+  type: conference-paper
+  title: RFID-Based Virtual Guide for Museums
+  authors:
+  - Syarifudin, A.
+  - Anshory, I.
+  - Nazirovna, U. M.
+  - Multazam, M. T.
+  - Mamadiyarov, Z.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3374'
+  issue: '1'
+  pages: '040045'
+  doi: 10.1063/5.0317518
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105035991373
+  verification: verified
+- id: pub-2026-regulatory-challenges-and-legal-authorit
+  type: conference-paper
+  title: Regulatory Challenges and Legal Authority in Blockchain-Based Electronic Transactions
+  authors:
+  - Noviandari, A.
+  - Multazam, M. T.
+  - Nematjanovna, K. M.
+  - Mediawati, N. F.
+  - Purwaningsih, S. B.
+  - Nadirkhanov, U. S.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3374'
+  issue: '1'
+  pages: '040028'
+  doi: 10.1063/5.0317043
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105035996201
+  verification: verified
+- id: pub-2026-regulatory-technology-regtech-and-legal
+  type: conference-paper
+  title: Regulatory Technology (RegTech) and Legal Implications of Hidden CCTV Surveillance
+  authors:
+  - Makhfudotin, H. Y.
+  - Multazam, M. T.
+  - Umarov, B.
+  - Nematjanovna, K. M.
+  - Rosnawati, E.
+  - Phahlevy, R. R.
+  container: AIP Conference Proceedings
+  year: 2026
+  volume: '3374'
+  issue: '1'
+  pages: '040025'
+  doi: 10.1063/5.0317031
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105035992873
+  verification: verified
+- type: journal-article
+  year: 2025
+  title: Misuse of ambulances for nonmedical purposes and legal consequences
+  authors:
+  - Muaini, P. A.
+  - Multazam, M. T.
+  container: Academia Open
+  volume: '10'
+  issue: '2'
+  doi: 10.21070/acopen.10.2025.11986
+  sources:
+  - orcid
+  - scholar
+  status: published
+  field: law
+  verification: verified
+  pages: ''
+  id: pub-2025-misuse-of-ambulances-for-nonmedical-purp
+- id: pub-2025-urgency-of-mutual-insurance-policy-guara
+  type: conference-paper
+  title: Urgency of Mutual Insurance Policy Guarantee Program in Indonesia
+  authors:
+  - Mediawati, N. F.
+  - Multazam, M. T.
+  - Amanda, F.
+  container: E3S Web of Conferences
+  year: 2025
+  volume: '622'
+  issue: ''
+  pages: '04005'
+  doi: 10.1051/e3sconf/202562204005
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-105003911570
+  verification: verified
+- type: journal-article
+  year: 2024
+  title: 'Kelemahan kontrak pintar: Risiko konsumen dalam blockchain'
+  title_en: 'Weaknesses of smart contracts: Consumer risk in blockchain'
+  authors:
+  - Pratama, S. P.
+  - Multazam, M. T.
+  container: Customary Law Journal
+  volume: '1'
+  issue: '3'
+  pages: 1–11
+  doi: 10.47134/jcl.v1i3.2870
+  sources:
+  - publisher-pdf
+  - scholar
+  status: published
+  field: law
+  verification: verified
+  id: pub-2024-kelemahan-kontrak-pintar-risiko-konsumen
+- id: pub-2024-securing-blockchain-enterprises-legal-du
+  type: journal-article
+  title: 'Securing Blockchain Enterprises: Legal Due Diligence Amidst Rising Cyber Threats'
+  authors:
+  - Multazam, M. T.
+  - Phahlevi, R. R.
+  - Purnomo, M. I.
+  - Purwaningsih, S. B.
+  - Sobirov, B.
+  container: Padjadjaran Jurnal Ilmu Hukum
+  year: 2024
+  volume: '11'
+  issue: '1'
+  pages: 26–52
+  doi: 10.22304/pjih.v11n1.a2
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85191342232
+  verification: verified
+- id: pub-2024-the-international-arbitration-award-as-a
+  type: journal-article
+  title: The International Arbitration Award as a Simple Proof Requirement in Bankruptcy
+  authors:
+  - Hartini, R.
+  - Ali, H. M.
+  - Multazam, M. T.
+  - Faizin, M.
+  - Putra, A. D. H.
+  container: Lex Scientia Law Review
+  year: 2024
+  volume: '8'
+  issue: '1'
+  pages: 1–28
+  doi: 10.15294/lslr.v8i1.14056
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85206581564
+  verification: verified
+- type: book
+  year: 2023
+  title: Buku Ajar Hukum Perusahaan
+  title_en: Corporate law textbook
+  authors:
+  - Multazam, M. T.
+  - Mediawati, N. F.
+  - Purwaningsih, S. B.
+  container: UMSIDA Press
+  doi: 10.21070/978-623-464-061-8
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  volume: ''
+  issue: ''
+  pages: ''
+  id: pub-2023-buku-ajar-hukum-perusahaan
+- id: pub-2023-is-it-legal-to-provide-liquidity-on-the
+  type: journal-article
+  title: Is It Legal to Provide Liquidity on the Vexanium Decentralized Exchange in Indonesia?
+  authors:
+  - Multazam, M. T.
+  - Huzairin, R. A.
+  - Prataman, S. P.
+  - Irwansyah
+  container: Yustisia
+  year: 2023
+  volume: '12'
+  issue: '1'
+  pages: 29–46
+  doi: 10.20961/yustisia.v12i1.69007
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85173968651
+  verification: verified
+- type: book
+  year: 2023
+  title: Manajemen Backlink Konteks Webometrics
+  title_en: Backlink management for Webometrics
+  authors:
+  - Arief, I.
+  - Multazam, M. T.
+  container: UMSIDA Press
+  doi: 10.21070/2023/978-623-464-069-4
+  field: scholarly-communication
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  verification: verified
+  volume: ''
+  issue: ''
+  pages: ''
+  id: pub-2023-manajemen-backlink-konteks-webometrics
+- type: journal-article
+  year: 2023
+  title: 'Virtual land: Deciphering blockchain-based property transactions and their legal implications'
+  authors:
+  - Maulana, M. A.
+  - Multazam, M. T.
+  container: Jurnal Wawasan Yuridika
+  volume: '7'
+  issue: '1'
+  pages: 86–105
+  doi: 10.25072/jwy.v7i1.574
+  sources:
+  - orcid
+  - publisher-pdf
+  - scholar
+  status: published
+  field: law
+  verification: verified
+  id: pub-2023-virtual-land-deciphering-blockchain-base
+- type: book
+  year: 2022
+  title: Buku Ajar Hukum Lingkungan
+  title_en: Environmental law textbook
+  authors:
+  - Rosnawati, E.
+  - Multazam, M. T.
+  container: UMSIDA Press
+  doi: 10.21070/2022/978-623-464-035-9
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  volume: ''
+  issue: ''
+  pages: ''
+  id: pub-2022-buku-ajar-hukum-lingkungan
+- type: journal-article
+  year: 2022
+  title: Exploring the legal and policy implications of non-fungible tokens
+  authors:
+  - Multazam, M. T.
+  container: Jurnal Politik dan Pemerintahan Daerah
+  volume: '4'
+  issue: '2'
+  pages: 293–303
+  doi: 10.36355/jppd.v4i2.58
+  sources:
+  - orcid
+  - publisher-pdf
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  id: pub-2022-exploring-the-legal-and-policy-implicati
+- type: journal-article
+  year: 2022
+  title: 'Standards for conducting legal due diligence: Current developments'
+  authors:
+  - Multazam, M. T.
+  - Phahlevy, R. R.
+  - Huzairin, R. A.
+  - Purnama, M. I.
+  container: Indonesian Journal of Law and Economics Review
+  volume: '15'
+  doi: 10.21070/ijler.v15i0.762
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  issue: ''
+  pages: ''
+  id: pub-2022-standards-for-conducting-legal-due-dilig
+- type: book
+  year: 2022
+  title: Teknologi Blockchain dan Implementasinya
+  title_en: Blockchain technology and its implementation
+  authors:
+  - Fadhillah, Y.
+  - Samosir, K.
+  - Angriawan, R.
+  - Jamaludin, J.
+  - Ardiana, D. P. Y.
+  - Parewe, A. M. A. K.
+  - Yuswardi, Y.
+  - Simarmata, J.
+  - Pakpahan, A. F.
+  - Multazam, M. T.
+  container: Yayasan Kita Menulis
+  sources:
+  - orcid
+  - scholar
+  - library
+  - project-doc
+  verification: self-reported
+  status: published
+  field: law
+  volume: ''
+  issue: ''
+  pages: ''
+  doi: ''
+  id: pub-2022-teknologi-blockchain-dan-implementasinya
+- type: journal-article
+  year: 2021
+  title: The Government of Indonesia's accountability against forest degradation due to deforestation based on the Paris Agreement to the United Nations Framework Convention on Climate Change
+  authors:
+  - Sari, C. A.
+  - Multazam, M. T.
+  container: Rechtsidee
+  volume: '8'
+  doi: 10.21070/jihr.2021.8.719
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  issue: ''
+  pages: ''
+  id: pub-2021-the-government-of-indonesia-s-accountabi
+- type: journal-article
+  year: 2021
+  title: 'Unleashing the potential of DeFi: A comprehensive guide to maximizing rewards while mitigating risks'
+  authors:
+  - Multazam, M. T.
+  container: 'Ganaya: Jurnal Ilmu Sosial dan Humaniora'
+  volume: '4'
+  issue: '3'
+  pages: 906–918
+  url: http://jayapanguspress.penerbit.org/index.php/ganaya
+  sources:
+  - publisher-pdf
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  doi: ''
+  id: pub-2021-unleashing-the-potential-of-defi-a-compr
+- id: pub-2020-correlation-of-internal-enterprise-adequ
+  type: journal-article
+  title: Correlation of internal enterprise adequacy factors in supporting corporate social responsibility activity performance
+  authors:
+  - Handiwibowo, G. A.
+  - Syairudin, B.
+  - Ambarwati, R.
+  - Multazam, M. T.
+  container: Quality - Access to Success
+  year: 2020
+  volume: '21'
+  issue: '179'
+  pages: 33–36
+  doi: ''
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85096680190
+  verification: verified
+- type: journal-article
+  year: 2020
+  title: 'Revolutionizing legal education: Embracing technology to equip students for success in the digital age'
+  authors:
+  - Multazam, M. T.
+  container: Borneo Educational Journal (Borju)
+  volume: '2'
+  issue: '2'
+  pages: 115–127
+  doi: 10.24903/bej.v2i2.1275
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  id: pub-2020-revolutionizing-legal-education-embracin
+- id: pub-2019-assessment-for-good-university-governanc
+  type: conference-paper
+  title: Assessment for good university governance in higher education focus on align strategy business with it at big data era
+  authors:
+  - Lieharyani, D. C.
+  - Hari Ginardi, R. V.
+  - Ambarwati, R.
+  - Multazam, M. T.
+  container: 'Journal of Physics: Conference Series'
+  year: 2019
+  volume: '1175'
+  issue: '1'
+  pages: '012204'
+  doi: 10.1088/1742-6596/1175/1/012204
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85067832169
+  verification: verified
+- id: pub-2019-combination-base64-and-gost-algorithm-fo
+  type: conference-paper
+  title: Combination Base64 and GOST algorithm for security process
+  authors:
+  - Rahim, R.
+  - Sumarno, S.
+  - Multazam, M. T.
+  - Thamrin, S.
+  - Sumantri, S. H.
+  container: 'Journal of Physics: Conference Series'
+  year: 2019
+  volume: '1402'
+  issue: '6'
+  pages: '066054'
+  doi: 10.1088/1742-6596/1402/6/066054
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85077823902
+  verification: verified
+- type: journal-article
+  year: 2019
+  title: 'GO-PUB: Open-Select-Submit'
+  authors:
+  - Irawan, D. E.
+  - Kesmawan, A. P.
+  - Multazam, M. T.
+  - Kunto, E.
+  container: Research Ideas and Outcomes
+  volume: '5'
+  pages: e47232
+  doi: 10.3897/rio.5.e47232
+  field: scholarly-communication
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  verification: verified
+  issue: ''
+  id: pub-2019-go-pub-open-select-submit
+- id: pub-2019-gost-enhancement-key-processing-with-tri
+  type: conference-paper
+  title: GOST enhancement key processing with Triple Transposition Key
+  authors:
+  - Rahim, R.
+  - Suprianto, S.
+  - Multazam, M. T.
+  container: 'Journal of Physics: Conference Series'
+  year: 2019
+  volume: '1402'
+  issue: '6'
+  pages: '066093'
+  doi: 10.1088/1742-6596/1402/6/066093
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85077823478
+  verification: verified
+- id: pub-2019-index-group-optimization-based-on-automa
+  type: conference-paper
+  title: Index group optimization based on automatic clustering using K-Means genetic algorithm
+  authors:
+  - Multazam, M. T.
+  - Dijaya, R.
+  - Devi, N. M. S.
+  container: 'Journal of Physics: Conference Series'
+  year: 2019
+  volume: '1402'
+  issue: '6'
+  pages: '066028'
+  doi: 10.1088/1742-6596/1402/6/066028
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85077814981
+  verification: verified
+- id: pub-2019-indonesian-experience-in-studying-capita
+  type: journal-article
+  title: 'Indonesian experience in studying capital structure of real estate firms: Applying finance theory to supply chain management'
+  authors:
+  - Sriyono
+  - Septian
+  - Multazam, M. T.
+  container: International Journal of Supply Chain Management
+  year: 2019
+  volume: '8'
+  issue: '4'
+  pages: 723–726
+  doi: ''
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85071562293
+  verification: verified
+- type: journal-article
+  year: 2019
+  title: 'Legal validity of grace period renewal of labour agreement in Indonesia: An example from PT. X in Sidoarjo'
+  authors:
+  - Taufik, M. A.
+  - Mediawati, N. F.
+  - Phahlevy, R. R.
+  - Multazam, M. T.
+  container: Indonesian Journal of Law and Economics Review
+  volume: '2'
+  issue: '2'
+  doi: 10.21070/ijler.v2i2.33
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  pages: ''
+  id: pub-2019-legal-validity-of-grace-period-renewal-o
+- id: pub-2019-puzzle-game-solving-with-breadth-first-s
+  type: conference-paper
+  title: Puzzle game solving with breadth first search algorithm
+  authors:
+  - Rahim, R.
+  - Dijaya, R.
+  - Multazam, M. T.
+  - Gs, A. D.
+  - Sudrajat, D.
+  container: 'Journal of Physics: Conference Series'
+  year: 2019
+  volume: '1402'
+  issue: '6'
+  pages: '066040'
+  doi: 10.1088/1742-6596/1402/6/066040
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85077818824
+  verification: verified
+- id: pub-2018-classification-of-indonesian-quote-on-tw
+  type: conference-paper
+  title: Classification of Indonesian quote on Twitter using Naïve Bayes
+  authors:
+  - Rachmadany, A.
+  - Pranoto, Y. M.
+  - Gunawan
+  - Multazam, M. T.
+  - Nandiyanto, A. B. D.
+  - Abdullah, A. G.
+  - Widiaty, I.
+  container: 'IOP Conference Series: Materials Science and Engineering'
+  year: 2018
+  volume: '288'
+  issue: '1'
+  pages: '012162'
+  doi: 10.1088/1757-899x/288/1/012162
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85041638406
+  verification: verified
+- id: pub-2018-effect-of-ginger-drinks-on-nausea-vomiti
+  type: conference-paper
+  title: Effect of Ginger Drinks on Nausea Vomiting in the First Trimester of Pregnancy
+  authors:
+  - Kusumawardani, P. A.
+  - Cholifah, S.
+  - Multazam, M. T.
+  - Nandiyanto, A. B. D.
+  - Abdullah, A. G.
+  - Widiaty, I.
+  container: 'IOP Conference Series: Materials Science and Engineering'
+  year: 2018
+  volume: '288'
+  issue: '1'
+  pages: '012161'
+  doi: 10.1088/1757-899x/288/1/012161
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85041644956
+  verification: verified
+- type: journal-article
+  year: 2018
+  title: 'Era baru publikasi di Indonesia: Status jurnal open access di Directory of Open Access Journal (DOAJ)'
+  title_en: 'A new era of publication in Indonesia: The status of open access journals in DOAJ'
+  authors:
+  - Irawan, D. E.
+  - Abraham, J.
+  - Multazam, M. T.
+  - Rachmi, C. N.
+  - Mulyaningsih, I.
+  - Viridi, S.
+  - Mukti, R. R.
+  - Djamal, M.
+  - Puradimaja, D. J.
+  container: Berkala Ilmu Perpustakaan dan Informasi
+  volume: '14'
+  issue: '2'
+  pages: 133–147
+  doi: 10.22146/bip.32920
+  field: scholarly-communication
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  verification: verified
+  id: pub-2018-era-baru-publikasi-di-indonesia-status-j
+- id: pub-2018-green-chemistry-principles-an-alternativ
+  type: conference-paper
+  title: 'Green Chemistry Principles: An Alternative Approach to Practice Laboratory Safety and Health'
+  authors:
+  - Wahyuningsih, A. S.
+  - Multazam, M. T.
+  - Nandiyanto, A. B. D.
+  - Abdullah, A. G.
+  - Widiaty, I.
+  container: 'IOP Conference Series: Materials Science and Engineering'
+  year: 2018
+  volume: '288'
+  issue: '1'
+  pages: '012001'
+  doi: 10.1088/1757-899x/288/1/012001
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85041638497
+  verification: verified
+- id: pub-2018-integration-telegram-bot-on-e-complaint
+  type: conference-paper
+  title: Integration Telegram Bot on E-Complaint Applications in College
+  authors:
+  - Rosid, M. A.
+  - Rachmadany, A.
+  - Multazam, M. T.
+  - Nandiyanto, A. B. D.
+  - Abdullah, A. G.
+  - Widiaty, I.
+  container: 'IOP Conference Series: Materials Science and Engineering'
+  year: 2018
+  volume: '288'
+  issue: '1'
+  pages: '012159'
+  doi: 10.1088/1757-899x/288/1/012159
+  status: published
+  field: interdisciplinary
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85041683936
+  verification: verified
+- id: pub-2018-the-law-of-zakah-for-indebted-company
+  type: journal-article
+  title: The law of Zakah for indebted company
+  authors:
+  - Mawardi, I.
+  - Fauji, I.
+  - Kusuma, K. A.
+  - Multazam, M. T.
+  - Santosa, N. E. T. I.
+  container: Opcion
+  year: 2018
+  volume: '34'
+  issue: '86'
+  pages: 1769–1786
+  doi: ''
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85063284017
+  verification: verified
+- id: pub-2018-the-shifting-of-village-autonomy-concept
+  type: journal-article
+  title: The shifting of village autonomy concept in Indonesia
+  authors:
+  - Phahlevy, R. R.
+  - Multazam, M. T.
+  container: Opcion
+  year: 2018
+  volume: '34'
+  issue: '85'
+  pages: 2865–2885
+  doi: ''
+  status: published
+  field: law
+  sources:
+  - scopus
+  scopus_eid: 2-s2.0-85061528209
+  verification: verified
+- type: journal-article
+  year: 2018
+  title: Verlijden pada jabatan notaris di Indonesia (Bukti di Sidoarjo)
+  authors:
+  - Multazam, M. T.
+  - Purwaningsih, S. B.
+  container: Res Judicata
+  volume: '1'
+  issue: '1'
+  pages: 19–33
+  doi: 10.29406/rj.v1i1.1036
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  id: pub-2018-verlijden-pada-jabatan-notaris-di-indone
+- type: journal-article
+  year: 2017
+  title: Penerapan Open Science di Indonesia agar riset lebih terbuka, mudah diakses, dan meningkatkan dampak saintifik
+  title_en: Implementing open science in Indonesia to make research more open, accessible and impactful
+  authors:
+  - Irawan, D. E.
+  - Rachmi, C. N.
+  - Irawan, H.
+  - Abraham, J.
+  - Kusno, K.
+  - Multazam, M. T.
+  - Rosada, K. K.
+  - Nugroho, S. H.
+  - Kusumah, G.
+  - Holidin, D.
+  - Aziz, N. A.
+  container: Berkala Ilmu Perpustakaan dan Informasi
+  volume: '13'
+  issue: '1'
+  pages: 25–36
+  doi: 10.22146/bip.17054
+  field: scholarly-communication
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  verification: verified
+  id: pub-2017-penerapan-open-science-di-indonesia-agar
+- type: journal-article
+  year: 2015
+  title: Labour Rights Protection of Foreign Workers After Enactment of Law Number 6 of 2012 in Sidoarjo Regency
+  authors:
+  - Phahlevy, R. R.
+  - Multazam, M. T.
+  - Mediawati, N. F.
+  container: Rechtsidee
+  volume: '2'
+  issue: '1'
+  pages: 21–52
+  doi: 10.21070/jihr.v2i1.3
+  sources:
+  - orcid
+  - scholar
+  - library
+  status: published
+  field: law
+  verification: verified
+  id: pub-2015-labour-rights-protection-of-foreign-work
+- type: journal-article
+  year: 2014
+  title: The Authority of Notary as Public Official in The Making of Land Deed and Auction Minutes Deed According to The Law Number 30 of 2004 on Notary
+  authors:
+  - Multazam, M. T.
+  container: Rechtsidee
+  volume: '1'
+  issue: '2'
+  pages: 147–162
+  doi: 10.21070/jihr.v1i2.94
+  sources:
+  - orcid
+  - scholar
+  status: published
+  field: law
+  verification: verified
+  id: pub-2014-the-authority-of-notary-as-public-offici

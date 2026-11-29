@@ -1,0 +1,72 @@
+# Employment and appointed positions. end: null means the position is current.
+# Dates are YYYY or YYYY-MM. Only mark a position current if it still is.
+- id: pos-umsida-lecturer
+  title: Lecturer, Department of Law
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2013-06
+  end: null
+  summary: Teaches corporate law, corporate crime, cybercrime and IT law, blockchain and cyber law, research methods and digital forensics.
+  sources: [orcid, resume, library]
+
+- id: pos-umsida-library-director
+  title: Director of the University Library
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2023-03
+  end: null
+  summary: Leads information, digital and academic literacy services and supports the university's scholarly publications, journals and international seminars.
+  sources: [orcid, resume, library]
+
+- id: pos-silkroad-director
+  title: Founder and Director
+  org: Silkroad Research Network
+  location: Sidoarjo, Indonesia, and Samarkand, Uzbekistan
+  start: 2023-10
+  end: null
+  summary: Connects Indonesian journal managers with universities in Central Asia and the Silk Road region for training, joint research and community service.
+  sources: [orcid, resume, library]
+
+- id: pos-muhammadiyah-tarjih-advisor
+  title: Expert Advisor on the crypto-asset fatwa
+  org: Majelis Tarjih dan Tajdid, Muhammadiyah
+  location: Yogyakarta, Indonesia
+  start: 2025-01
+  end: null
+  summary: Provides legal and regulatory input on the ownership, trading and use of crypto assets for Muhammadiyah's religious guidance.
+  sources: [resume]
+
+- id: pos-crossref-gls-consultant
+  title: Consultant, Grant Linking System (Asia)
+  org: Crossref
+  location: Remote
+  start: 2026-03
+  end: 2026-10
+  summary: Engagement with research funders in Asia on registering grants and linking them to publications.
+  sources: [orcid, library]
+
+- id: pos-umsida-publication-center
+  title: Head of the Scientific Publication Center
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2016
+  end: 2023-03
+  summary: Managed the university's journals, academic books and international seminars. All UMSIDA journals gained national accreditation during this period.
+  sources: [resume, library, orcid]
+
+- id: pos-rechtsidee-eic
+  title: Editor-in-Chief, Rechtsidee
+  org: Universitas Muhammadiyah Sidoarjo
+  location: Sidoarjo, Indonesia
+  start: 2014
+  end: 2018
+  sources: [orcid]
+
+- id: pos-fkpt-researcher
+  title: Researcher
+  org: Forum Koordinasi Penanggulangan Terorisme, East Java (affiliated with BNPT)
+  location: Surabaya, Indonesia
+  start: 2014-06
+  end: 2016-12
+  summary: Outreach and research on the causes of radicalisation and terrorism in East Java.
+  sources: [resume]

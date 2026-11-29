@@ -1,0 +1,179 @@
+# Professional service, grouped for the website. end: null = current.
+# Write roles exactly as appointed (member stays member, reviewer stays reviewer).
+
+governance:
+  - id: svc-crossref-board
+    role: Member of the Board of Directors (elected)
+    org: Crossref
+    start: 2027
+    end: 2029
+    note: Elected for the 2027 to 2029 term; the term has not started yet.
+    sources: [chat, library]
+  - id: svc-rji-supervisory
+    role: Co-founder and member of the Supervisory Board
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2017
+    end: null
+    note: RJI provides Crossref DOI services to Indonesian journals and publishers.
+    sources: [resume, library, orcid]
+  - id: svc-rji-supervisory-chair
+    role: Chair of the Supervisory Board
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2017
+    end: 2022
+    sources: [library]
+  - id: svc-rji-product
+    role: Head of Product Development
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2019
+    end: null
+    sources: [library]
+  - id: svc-apjhi-certification
+    role: Co-founder and Head of Certification
+    org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
+    start: 2020
+    end: null
+    sources: [orcid, library]
+  - id: svc-apjhi-vice
+    role: Vice Chair
+    org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
+    start: 2016
+    end: 2020
+    sources: [orcid, library]
+  - id: svc-fpptma-vice
+    role: Vice Chair
+    org: Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah, East Java
+    start: 2023
+    end: 2025
+    sources: [library]
+
+community:
+  - id: svc-doaj-ambassador
+    role: DOAJ Ambassador for Indonesia
+    org: Directory of Open Access Journals
+    start: 2018
+    end: 2026
+    sources: [orcid, library]
+  - id: svc-crossref-ambassador
+    role: Crossref Ambassador for Indonesia
+    org: Crossref
+    start: 2018
+    end: 2022
+    sources: [orcid]
+  - id: svc-orcid-ambassador
+    role: ORCID Ambassador, Asia-Pacific
+    org: ORCID
+    start: 2017
+    end: 2020
+    sources: [orcid]
+
+editorial:
+  - id: ed-yuridika
+    role: Editor
+    org: Yuridika, Universitas Airlangga
+    start: 2019
+    end: null
+    url: https://e-journal.unair.ac.id/YDK/about/editorialTeam
+    sources: [orcid, library]
+  - id: ed-substantive-justice
+    role: Editor
+    org: Substantive Justice, Universitas Muslim Indonesia
+    start: 2019
+    end: null
+    url: https://substantivejustice.id/index.php/sucila/about/editorialTeam
+    sources: [orcid, library]
+  - id: ed-novelty
+    role: Editor
+    org: Novelty, Universitas Ahmad Dahlan
+    start: null
+    end: null
+    url: http://journal.uad.ac.id/index.php/Novelty/about/editorialTeam
+    sources: [resume, library]
+  - id: ed-undang
+    role: Editor
+    org: Undang Jurnal Hukum, Universitas Jambi
+    start: 2020
+    end: null
+    url: https://ujh.unja.ac.id/index.php/home/about/editorialTeam
+    sources: [orcid, library]
+  - id: ed-melayunesia
+    role: Editor
+    org: Melayunesia Law, Universitas Riau
+    start: null
+    end: null
+    url: https://myl.ejournal.unri.ac.id/index.php/ML/about/editorialTeam
+    sources: [library]
+  - id: ed-umsida-managing
+    role: Managing Editor
+    org: IJINS, IJLER, IJCCD and Academia Open, Universitas Muhammadiyah Sidoarjo
+    start: 2019
+    end: null
+    sources: [orcid]
+
+reviewer:
+  - Hasanuddin Law Review (from 2017)
+  - Media Hukum (from 2018)
+  - "Al-Ihkam: Jurnal Hukum dan Pranata Sosial (from 2018)"
+  - Journal of Indonesian Legal Studies (from 2020)
+  - Padjadjaran Jurnal Ilmu Hukum (from 2022)
+
+# Editor of international conference proceedings (from the library profile and Scopus).
+proceedings:
+  - { name: ICIGR 2017, publisher: Atlantis Press, year: 2018, url: "https://www.atlantis-press.com/proceedings/icigr-17/people" }
+  - { name: ICEMSS 2018, publisher: EAI, year: 2018, url: "https://eudl.eu/proceedings/ICEMSS/2018" }
+  - { name: SU-AFBE 2018, publisher: EAI, year: 2019, url: "https://eudl.eu/proceedings/SU-AFBE/2018" }
+  - { name: CIFET 2019, publisher: EAI, year: 2020, url: "https://eudl.eu/proceedings/CIFET/2019" }
+  - { name: ICAS-PGS 2019, publisher: EAI, year: 2020, url: "https://eudl.eu/proceedings/ICAS-PGS/2019" }
+  - { name: ICESE, publisher: IOP Publishing, year: 2020, url: "https://doi.org/10.1088/1755-1315/519/1/011001" }
+  - { name: AFBE 2019, publisher: Atlantis Press, year: 2020, url: "https://www.atlantis-press.com/proceedings/afbe-19/people" }
+  - { name: ICESE, publisher: IOP Publishing, year: 2021, url: "https://iopscience.iop.org/article/10.1088/1755-1315/819/1/011001" }
+  - { name: ACHOST 2020, publisher: IOP Publishing, year: 2021, url: "https://doi.org/10.1088/1755-1315/755/1/011001" }
+  - { name: VICOSPILED 2021, publisher: De Gruyter (Sciendo), year: 2021, url: "https://sciendo.com/book/9788366675377" }
+  - { name: ICNSSE 2020, publisher: Atlantis Press, year: 2021, url: "https://www.atlantis-press.com/proceedings/icnsse-20/people" }
+  - { name: ICONBMT 2020, publisher: Atlantis Press, year: 2021, url: "https://www.atlantis-press.com/proceedings/iconbmt-20/people" }
+  - { name: ICIGR 2022, publisher: KnE Publishing, year: 2022, url: "https://knepublishing.com/index.php/KnE-Social/issue/view/323" }
+  - { name: VICOSPILED 2022, publisher: KnE Publishing, year: 2022, url: "https://knepublishing.com/index.php/KnE-Social/issue/view/334" }
+  - { name: ICONIK, publisher: KnE Publishing, year: 2022, url: "https://knepublishing.com/index.php/KnE-Social/issue/view/314" }
+  - { name: ACHOST 2021, publisher: IOP Publishing, year: 2022, url: "https://doi.org/10.1088/1755-1315/1104/1/011001" }
+  - { name: ICAFE, publisher: IOP Publishing, year: 2022, url: "https://iopscience.iop.org/article/10.1088/1755-1315/1018/1/011001" }
+  - { name: ICEMINE, publisher: AIP Publishing, year: 2023, url: "https://printorders.aip.org/proceedings/2363" }
+  - { name: ICSSET 2024, publisher: AIP Publishing, year: 2026, url: "https://doi.org/10.1063/12.0039913" }
+
+advisory:
+  - id: adv-mk
+    role: Adviser and speaker on AI in legal information systems and library development
+    org: Constitutional Court of the Republic of Indonesia
+    start: 2023
+    end: 2024
+    sources: [resume, orcid]
+  - id: adv-journal-assessor
+    role: Journal accreditation assessor
+    org: Ministry of Research, Technology and Higher Education
+    start: 2017
+    end: 2020
+    sources: [orcid, library]
+  - id: adv-notary-supervisor
+    role: Member, Regional Supervisory Council of Notaries
+    org: Majelis Pengawas Daerah Notaris, Sidoarjo
+    start: 2016
+    end: 2020
+    sources: [orcid]
+  - id: adv-lsp-pustaka
+    role: Competency assessor
+    org: LSP Pustaka Ilmiah Elektronik
+    start: 2026
+    end: null
+    sources: [library]
+  - id: adv-lsp-penulis
+    role: Competency assessor
+    org: LSP Penulis dan Editor Profesional
+    start: 2018
+    end: 2026
+    sources: [library]
+
+memberships:
+  - Committee on Publication Ethics (COPE), through the organisational membership of Relawan Jurnal Indonesia
+  - Council of Asian Science Editors (CASE), from 2018
+  - Indonesia Cyber Law Community (ICLC), from 2018
+  - Majelis Hukum dan HAM, Muhammadiyah East Java and Sidoarjo
+  - Penulis Profesional, from 2018

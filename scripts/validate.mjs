@@ -1,0 +1,60 @@
+// Checks the data files before every build. The build stops if any check fails,
+// so a typo never reaches the public site.
+import fs from "node:fs";
+import yaml from "js-yaml";
+
+const dir = new URL("../src/_data/", import.meta.url);
+const load = (f) => yaml.load(fs.readFileSync(new URL(f, dir), "utf8"));
+const errors = [];
+const err = (file, id, msg) => errors.push(`${file} [${id ?? "?"}]: ${msg}`);
+const DATE = /^\d{4}(-\d{2})?$/;
+const okDate = (v) => v === null || v === undefined || DATE.test(String(v));
+
+const pubs = load("publications.yml");
+const TYPES = ["journal-article", "conference-paper", "book", "chapter", "preprint"];
+const STATUS = ["published", "in press", "accepted", "under review"];
+const FIELDS = ["law", "scholarly-communication", "interdisciplinary"];
+const seen = new Set(), dois = new Set();
+for (const p of pubs) {
+  for (const k of ["id", "type", "title", "authors", "year", "status", "field"]) if (p[k] === undefined || p[k] === "") err("publications.yml", p.id, `missing ${k}`);
+  if (seen.has(p.id)) err("publications.yml", p.id, "duplicate id"); seen.add(p.id);
+  if (!TYPES.includes(p.type)) err("publications.yml", p.id, `unknown type "${p.type}"`);
+  if (!STATUS.includes(p.status)) err("publications.yml", p.id, `unknown status "${p.status}"`);
+  if (!FIELDS.includes(p.field)) err("publications.yml", p.id, `unknown field "${p.field}"`);
+  if (!Array.isArray(p.authors) || !p.authors.some((a) => a.startsWith("Multazam,"))) err("publications.yml", p.id, "authors must be a list that includes Multazam, M. T.");
+  if (p.doi) {
+    if (!/^10\.\d{4,9}\/\S+$/.test(p.doi)) err("publications.yml", p.id, `DOI looks malformed: ${p.doi}`);
+    if (dois.has(p.doi.toLowerCase())) err("publications.yml", p.id, `duplicate DOI ${p.doi}`);
+    dois.add(p.doi.toLowerCase());
+  }
+  if (!Number.isInteger(p.year)) err("publications.yml", p.id, "year must be a number like 2024");
+}
+
+const checkRoles = (file, list) => {
+  for (const r of list ?? []) {
+    if (!r.id) err(file, r.title ?? r.role, "missing id");
+    if (!okDate(r.start) || !okDate(r.end)) err(file, r.id, "dates must be YYYY or YYYY-MM");
+    if (r.start && r.end && String(r.end) < String(r.start)) err(file, r.id, "end is before start");
+  }
+};
+checkRoles("positions.yml", load("positions.yml"));
+checkRoles("education.yml", load("education.yml"));
+const service = load("service.yml");
+for (const g of ["governance", "community", "editorial", "advisory"]) checkRoles(`service.yml ${g}`, service[g]);
+const funding = load("funding.yml");
+checkRoles("funding.yml grants", funding.grants);
+
+for (const a of load("activities.yml")) {
+  if (!a.id || !a.title || !a.date) err("activities.yml", a.id, "needs id, title and date");
+  if (!okDate(a.date)) err("activities.yml", a.id, "date must be YYYY or YYYY-MM");
+  if (a.scope && !["international", "national"].includes(a.scope)) err("activities.yml", a.id, "scope must be international or national");
+}
+for (const m of load("metrics.yml")) {
+  if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
+}
+
+if (errors.length) {
+  console.error(`Data check failed (${errors.length}):\n- ` + errors.join("\n- "));
+  process.exit(1);
+}
+console.log(`Data check passed: ${pubs.length} publications, ${seen.size} ids, ${dois.size} DOIs.`);

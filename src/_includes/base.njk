@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} | {% endif %}{{ profile.name }}</title>
+  <meta name="description" content="{{ description or profile.intro | striptags | truncate(155) }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | url }}">
+  <meta property="og:type" content="{{ 'profile' if page.url == '/' else 'website' }}">
+  <meta property="og:title" content="{{ title or profile.name }}">
+  <meta property="og:description" content="{{ description or profile.intro | striptags | truncate(155) }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | url }}">
+  <meta property="og:image" content="{{ site.url }}{{ profile.portrait | url }}">
+  <meta name="citation_author" content="{{ profile.name }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  {% include "jsonld.njk" %}
+</head>
+<body class="page-{{ pageClass or 'inner' }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">{{ profile.name_short }}</a>
+      <nav aria-label="Main">
+        <ul>
+          {%- for item in site.nav %}
+          <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <h2 class="footer-name">{{ profile.name }}</h2>
+        <p>{{ profile.affiliation }}</p>
+        <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+      </div>
+      <div>
+        <h2 class="footer-head">Profiles</h2>
+        <ul class="plain">
+          {%- for id in profile.identifiers %}
+          <li><a href="{{ id.url }}" rel="me">{{ id.label }}</a></li>
+          {%- endfor %}
+          {%- for l in profile.links %}
+          <li><a href="{{ l.url }}" rel="me">{{ l.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="footer-note">
+        <p>Every entry on this site comes from a version-controlled data file and links to its DOI or source where one exists.</p>
+        <p>Last built {{ site.built }}.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
