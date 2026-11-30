@@ -136,3 +136,23 @@ npm run build:site # tanpa PDF
 - Deploy: `.github/workflows/pages.yml` (GitHub Actions ke GitHub Pages).
 - Validasi data: `scripts/validate.mjs`.
 - Metadata: JSON-LD schema.org (`Person`, `ScholarlyArticle`) di setiap halaman.
+
+## Profil ringkas untuk situs lain (laman Perpustakaan)
+
+Setiap build menghasilkan profil ringkas bertab (Ringkasan, Publikasi, Kegiatan ilmiah, Pengalaman, Layanan) dari data yang sama:
+
+- `/embed/profil/` (Indonesia) dan `/embed/profile/` (Inggris): halaman untuk iframe.
+- `/embed/profil/snippet.html`: potongan HTML mandiri untuk ditempel ke blok *Custom HTML* WordPress. Tab bekerja tanpa JavaScript; semua gaya diberi awalan `.mtm` agar tidak bentrok dengan tema.
+
+**Cara 1, iframe (disarankan, ikut terbarui otomatis):**
+
+```html
+<iframe id="mtm-profile" src="https://tanzilmultazam.github.io/mtanzilmultazam/embed/profil/"
+        title="Profil Mochammad Tanzil Multazam" loading="lazy"
+        style="width:100%;border:0;min-height:900px"></iframe>
+<script src="https://tanzilmultazam.github.io/mtanzilmultazam/assets/js/embed.js" defer></script>
+```
+
+Skrip kecil itu menyesuaikan tinggi iframe dengan isinya. Jika WordPress menghapus tag `<script>`, iframe tetap tampil dengan tinggi 900 px dan bilah gulir.
+
+**Cara 2, tempel HTML:** salin isi `snippet.html` ke blok *Custom HTML*. Isinya tidak ikut terbarui; tempel ulang setiap ada perubahan.

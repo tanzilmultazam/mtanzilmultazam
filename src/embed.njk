@@ -1,0 +1,33 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "/embed/{{ 'profile' if lang == 'en' else 'profil' }}/index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{{ profile.name }}</title>
+<base target="_blank">
+<link rel="canonical" href="{{ site.url }}{{ '/' | lurl(lang) | url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:transparent}body{font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;padding:4px}</style>
+</head>
+<body>
+{% include "embed-profile.njk" %}
+<script>
+// Tell the page that embeds this one how tall it is, so the iframe never needs its own scrollbar.
+(() => {
+  const send = () => parent.postMessage({ type: "mtm-profile-height", height: document.documentElement.scrollHeight }, "*");
+  new ResizeObserver(send).observe(document.body);
+  addEventListener("load", send);
+})();
+</script>
+</body>
+</html>

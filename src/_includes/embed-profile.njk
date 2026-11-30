@@ -1,0 +1,218 @@
+{#- Compact, self-contained profile for other websites (the UMSIDA Library page).
+    Everything is scoped under .mtm; links and images are absolute; tabs work without JavaScript
+    (radio inputs), so the fragment survives editors that strip scripts. -#}
+{%- set base = site.url -%}
+{%- set T = {
+  tabs: { en: "Profile sections", id: "Bagian profil" },
+  summary: { en: "Overview", id: "Ringkasan" },
+  pubs: { en: "Publications", id: "Publikasi" },
+  talks: { en: "Talks", id: "Kegiatan ilmiah" },
+  exp: { en: "Experience", id: "Pengalaman" },
+  svc: { en: "Service", id: "Layanan" },
+  focus: { en: "Research focus", id: "Fokus riset" },
+  numbers: { en: "In numbers", id: "Dalam angka" },
+  talks_n: { en: "talks and workshops", id: "ceramah dan lokakarya" },
+  countries_n: { en: "countries visited", id: "negara dikunjungi" },
+  cities_n: { en: "cities visited", id: "kota dikunjungi" },
+  visits: { en: "Academic visits", id: "Kunjungan akademik" },
+  positions: { en: "Positions", id: "Jabatan" },
+  education: { en: "Education", id: "Pendidikan" },
+  honours: { en: "Honours", id: "Penghargaan" },
+  grants: { en: "Research grants", id: "Hibah penelitian" },
+  governance: { en: "Governance", id: "Tata kelola organisasi" },
+  community: { en: "Scholarly community", id: "Komunitas ilmiah" },
+  editorial: { en: "Editorial roles", id: "Peran editorial" },
+  advisory: { en: "Advisory and assessment", id: "Penasihat dan penilai" },
+  reviewer: { en: "Reviewer for", id: "Mitra bestari untuk" },
+  memberships: { en: "Memberships", id: "Keanggotaan" },
+  cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" },
+  full: { en: "Full profile", id: "Profil lengkap" },
+  updated: { en: "Updated", id: "Diperbarui" },
+  all_pubs: { en: "All publications with downloadable citations", id: "Semua publikasi dan unduhan sitasi" },
+  all_talks: { en: "All talks with map", id: "Semua kegiatan beserta peta" },
+  undated: { en: "Undated", id: "Tanpa tanggal" },
+  online: { en: "online", id: "daring" },
+  hybrid: { en: "hybrid", id: "hibrida" }
+} -%}
+{%- set L = lang -%}
+{%- set home = base + ('/' | lurl(L) | url) -%}
+{%- set link = 'target="_blank" rel="noopener"' -%}
+<div class="mtm" lang="{{ L }}">
+<style>
+.mtm{--mtm-lapis:#1D3461;--mtm-tile:#13807C;--mtm-ochre:#A8741F;--mtm-ink:#1A2230;--mtm-muted:#566072;--mtm-rule:#D5DBE4;--mtm-soft:#ECEFF4;--mtm-card:#fff;color:var(--mtm-ink);font-size:15px;line-height:1.55;max-width:60rem;margin:0 auto;text-align:left}
+.mtm *,.mtm *::before,.mtm *::after{box-sizing:border-box}
+.mtm h2,.mtm h3,.mtm p,.mtm ul,.mtm ol,.mtm li,.mtm figure,.mtm details,.mtm summary,.mtm label{margin:0;padding:0;border:0;background:none;box-shadow:none;text-transform:none;letter-spacing:normal;font-family:inherit}
+.mtm h2,.mtm h3{line-height:1.25}
+.mtm ul,.mtm ol{list-style:none}
+.mtm a{color:var(--mtm-tile);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.mtm a:hover{text-decoration-thickness:2px}
+.mtm-head{display:grid;grid-template-columns:7.5rem 1fr;gap:1.25rem;align-items:start;padding-bottom:1.1rem;border-bottom:1px solid var(--mtm-rule)}
+.mtm-photo{width:7.5rem;aspect-ratio:3/4;object-fit:cover;border-radius:3.75rem 3.75rem .35rem .35rem;border:2px solid var(--mtm-tile);padding:3px;background:var(--mtm-card)}
+.mtm .mtm-name{font-size:1.55rem;line-height:1.2;font-weight:700;color:var(--mtm-lapis);margin-bottom:.15rem}
+.mtm-cred{font-size:.95rem;font-weight:400;color:var(--mtm-muted)}
+.mtm .mtm-roles{margin:.35rem 0 .6rem}
+.mtm-roles li{padding-left:.9rem;position:relative;font-size:.9rem;color:var(--mtm-muted)}
+.mtm-roles li::before{content:"";position:absolute;left:0;top:.6em;width:.38rem;height:.38rem;background:var(--mtm-tile);transform:rotate(45deg)}
+.mtm-ids{display:flex;flex-wrap:wrap;gap:.35rem .5rem;font-size:.8rem}
+.mtm-ids a{display:inline-block;padding:.1rem .5rem;border:1px solid var(--mtm-rule);border-radius:999px;text-decoration:none;color:var(--mtm-lapis);background:var(--mtm-card)}
+.mtm-ids a:hover{border-color:var(--mtm-tile)}
+.mtm-ids .mtm-cta{background:var(--mtm-lapis);border-color:var(--mtm-lapis);color:#fff}
+.mtm-tabs>input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.mtm-tablist{display:flex;gap:.25rem;margin:1rem 0 0;border-bottom:2px solid var(--mtm-rule);overflow-x:auto;scrollbar-width:thin}
+.mtm .mtm-tablist label{display:block;flex:none;cursor:pointer;padding:.5rem .85rem;font-weight:600;font-size:.92rem;color:var(--mtm-muted);border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;user-select:none}
+.mtm .mtm-tablist label:hover{color:var(--mtm-lapis)}
+.mtm-tablist .mtm-n{font-weight:400;font-size:.8rem;margin-left:.25rem;color:var(--mtm-muted)}
+.mtm-panel{display:none;padding:1rem 0 .25rem}
+{%- for i in range(1, 6) %}
+#mtm-t{{ i }}:checked~.mtm-panels #mtm-p{{ i }}{display:block}
+#mtm-t{{ i }}:checked~.mtm-tablist label[for=mtm-t{{ i }}]{color:var(--mtm-lapis);border-bottom-color:var(--mtm-tile)}
+#mtm-t{{ i }}:focus-visible~.mtm-tablist label[for=mtm-t{{ i }}]{outline:3px solid var(--mtm-ochre);outline-offset:-3px}
+{%- endfor %}
+.mtm .mtm-h{font-size:1rem;font-weight:700;color:var(--mtm-lapis);margin:1.1rem 0 .45rem}
+.mtm .mtm-panel>.mtm-h:first-child{margin-top:0}
+.mtm .mtm-lede{max-width:44rem;margin-bottom:.9rem}
+.mtm-focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.6rem}
+.mtm-focus li{background:var(--mtm-soft);border-left:3px solid var(--mtm-tile);padding:.55rem .75rem;font-size:.88rem}
+.mtm-focus b{display:block;color:var(--mtm-lapis);margin-bottom:.15rem}
+.mtm-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.6rem}
+.mtm-nums li{border:1px solid var(--mtm-rule);padding:.5rem .7rem;background:var(--mtm-card)}
+.mtm-nums b{display:block;font-size:1.4rem;line-height:1.1;color:var(--mtm-lapis)}
+.mtm-nums span{font-size:.82rem;color:var(--mtm-muted)}
+.mtm-nums small{display:block;font-size:.72rem;color:var(--mtm-muted);margin-top:.15rem}
+.mtm details{border-bottom:1px solid var(--mtm-rule)}
+.mtm summary{cursor:pointer;padding:.4rem 0;font-weight:700;color:var(--mtm-lapis);list-style:none;display:flex;justify-content:space-between;align-items:center}
+.mtm summary::-webkit-details-marker{display:none}
+.mtm summary::after{content:"+";font-weight:400;font-size:1.1rem;color:var(--mtm-tile)}
+.mtm details[open]>summary::after{content:"\2013"}
+.mtm summary span{font-weight:400;font-size:.8rem;color:var(--mtm-muted);margin-left:auto;margin-right:.6rem}
+.mtm-list{padding-bottom:.5rem}
+.mtm-list li{padding:.4rem 0;border-top:1px dashed var(--mtm-rule);font-size:.9rem}
+.mtm-list li:first-child{border-top:0}
+.mtm-t{font-weight:600;color:var(--mtm-ink)}
+.mtm-m{display:block;font-size:.82rem;color:var(--mtm-muted)}
+.mtm-tag{display:inline-block;font-size:.72rem;padding:0 .35rem;border:1px solid var(--mtm-rule);border-radius:3px;color:var(--mtm-muted);margin-right:.35rem;vertical-align:1px}
+.mtm-roles2 li{display:grid;grid-template-columns:7.5rem 1fr;gap:.75rem;padding:.4rem 0;border-top:1px dashed var(--mtm-rule);font-size:.9rem}
+.mtm-roles2 li:first-child{border-top:0}
+.mtm-when{color:var(--mtm-muted);font-size:.82rem;padding-top:.1rem}
+.mtm-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.mtm-chips li{font-size:.8rem;padding:.1rem .5rem;background:var(--mtm-soft);border-radius:3px}
+.mtm .mtm-more{margin-top:.6rem;font-size:.85rem}
+.mtm .mtm-foot{margin-top:1rem;padding-top:.6rem;border-top:1px solid var(--mtm-rule);font-size:.78rem;color:var(--mtm-muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+@media (max-width:36rem){.mtm .mtm-tablist label{padding:.45rem .6rem;font-size:.86rem}.mtm-head{grid-template-columns:5rem 1fr;gap:.85rem}.mtm-photo{width:5rem;border-radius:2.5rem 2.5rem .3rem .3rem}.mtm-name{font-size:1.25rem}.mtm-roles2 li{grid-template-columns:1fr;gap:0}}
+@media print{.mtm-tablist{display:none}.mtm-panel{display:block!important}}
+</style>
+
+<header class="mtm-head">
+  <img class="mtm-photo" src="{{ base }}{{ profile.portrait | url }}" alt="{{ profile.portrait_alt | L(L) }}" width="120" height="160" loading="lazy">
+  <div>
+    <h2 class="mtm-name">{{ profile.name }} <span class="mtm-cred">{{ profile.credentials }}</span></h2>
+    <ul class="mtm-roles">{% for r in profile.roles %}<li>{{ r | L(L) }}</li>{% endfor %}</ul>
+    <p class="mtm-ids">
+      <a class="mtm-cta" href="{{ base }}{{ ('/cv.pdf' if L == 'en' else '/cv-id.pdf') | url }}" {{ link | safe }}>{{ T.cv[L] }}</a>
+      <a href="{{ home }}" {{ link | safe }}>{{ T.full[L] }}</a>
+      {%- for i in profile.identifiers %}<a href="{{ i.url }}" {{ link | safe }}>{{ i.label }}</a>{% endfor %}
+      {%- for l in profile.links %}{% if l.label == "LinkedIn" %}<a href="{{ l.url }}" {{ link | safe }}>LinkedIn</a>{% endif %}{% endfor %}
+    </p>
+  </div>
+</header>
+
+{%- set pubs = publications | sortByDate("year") %}
+{%- set acts = activities | sortByDate("date") %}
+<div class="mtm-tabs">
+  <input type="radio" name="mtm-tab" id="mtm-t1" checked>
+  <input type="radio" name="mtm-tab" id="mtm-t2">
+  <input type="radio" name="mtm-tab" id="mtm-t3">
+  <input type="radio" name="mtm-tab" id="mtm-t4">
+  <input type="radio" name="mtm-tab" id="mtm-t5">
+  <div class="mtm-tablist" aria-label="{{ T.tabs[L] }}">
+    <label for="mtm-t1">{{ T.summary[L] }}</label>
+    <label for="mtm-t2">{{ T.pubs[L] }}<span class="mtm-n">{{ pubs.length }}</span></label>
+    <label for="mtm-t3">{{ T.talks[L] }}<span class="mtm-n">{{ acts.length }}</span></label>
+    <label for="mtm-t4">{{ T.exp[L] }}</label>
+    <label for="mtm-t5">{{ T.svc[L] }}</label>
+  </div>
+
+  <div class="mtm-panels">
+    <section class="mtm-panel" id="mtm-p1">
+      <p class="mtm-lede">{{ profile.intro | L(L) }}</p>
+      <h3 class="mtm-h">{{ T.focus[L] }}</h3>
+      <ul class="mtm-focus">{% for f in profile.research_focus %}<li><b>{{ f | tr("title", L) }}</b>{{ f | tr("text", L) }}</li>{% endfor %}</ul>
+      <h3 class="mtm-h">{{ T.numbers[L] }}</h3>
+      <ul class="mtm-nums">
+        {%- for m in metrics %}<li><b>{{ m.value }}</b><span>{{ m | tr("label", L) }}</span><small>{{ m | tr("source", L) }}, {{ m.retrieved | date(L) }}</small></li>{% endfor %}
+        <li><b>{{ geo.totals.talks }}</b><span>{{ T.talks_n[L] }}</span></li>
+        <li><b>{{ geo.totals.countriesVisited }}</b><span>{{ T.countries_n[L] }}</span></li>
+        <li><b>{{ geo.totals.citiesVisited }}</b><span>{{ T.cities_n[L] }}</span></li>
+      </ul>
+    </section>
+
+    <section class="mtm-panel" id="mtm-p2">
+      {%- for year, items in pubs | groupByYear("year") %}
+      <details{% if loop.index <= 2 %} open{% endif %}>
+        <summary>{{ year }}<span>{{ items.length }}</span></summary>
+        <ol class="mtm-list">
+          {%- for p in items %}
+          <li><span class="mtm-tag">{{ i18n.types[p.type][L] }}</span>{% if p.doi %}<a class="mtm-t" href="https://doi.org/{{ p.doi }}" {{ link | safe }}>{{ p.title }}</a>{% elif p.url %}<a class="mtm-t" href="{{ p.url }}" {{ link | safe }}>{{ p.title }}</a>{% else %}<span class="mtm-t">{{ p.title }}</span>{% endif %}{% if p.status != "published" %} <span class="mtm-tag">{{ p.status }}</span>{% endif %}
+            <span class="mtm-m">{{ p.authors | apaAuthors | safe }}. <em>{{ p.container }}</em>{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.</span></li>
+          {%- endfor %}
+        </ol>
+      </details>
+      {%- endfor %}
+      <p class="mtm-more"><a href="{{ base }}{{ '/publications/' | lurl(L) | url }}" {{ link | safe }}>{{ T.all_pubs[L] }}</a></p>
+    </section>
+
+    <section class="mtm-panel" id="mtm-p3">
+      {%- for year, items in acts | groupByYear("date") %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary>{{ year if year != "—" else T.undated[L] }}<span>{{ items.length }}</span></summary>
+        <ol class="mtm-list">
+          {%- for a in items %}
+          {%- set ev = [a.event, (a | tr("host", L)) if a.host != a.event else ""] | select | join(", ") %}
+          <li><span class="mtm-tag">{{ i18n.activity_types[a.type][L] }}</span><span class="mtm-t">{{ a.title_en if (L == "en" and a.title_en) else a.title }}</span>
+            <span class="mtm-m">{{ a.date | date(L) }}{% if ev %} · {{ ev }}{% endif %}{% if a.city %} · {{ a.city }}{% endif %}{% if a.countries and a.countries[0] != "ID" %}, {{ countries[a.countries[0]][L] }}{% endif %}{% if a.mode %} · {{ T[a.mode][L] }}{% endif %}</span></li>
+          {%- endfor %}
+        </ol>
+      </details>
+      {%- endfor %}
+      <details>
+        <summary>{{ T.visits[L] }}<span>{{ visits.length }}</span></summary>
+        <ol class="mtm-list">
+          {%- for v in visits | sortByDate("date") %}
+          <li><span class="mtm-t">{{ v | tr("title", L) }}</span><span class="mtm-m">{% if v.date %}{{ v.date | date(L) }} · {% endif %}{% for c in v.cities %}{% set pl = places | where("name", c) %}{{ pl[0].name_en if (L == "en" and pl.length and pl[0].name_en) else c }}{% if not loop.last %}, {% endif %}{% endfor %}</span></li>
+          {%- endfor %}
+        </ol>
+      </details>
+      <p class="mtm-more"><a href="{{ base }}{{ '/talks/' | lurl(L) | url }}" {{ link | safe }}>{{ T.all_talks[L] }}</a></p>
+    </section>
+
+    <section class="mtm-panel" id="mtm-p4">
+      {%- macro roles(list, L) %}
+      <ol class="mtm-roles2">
+        {%- for r in list | sortByStart %}
+        {%- set org = r | tr("org", L) %}
+        <li><span class="mtm-when">{{ r.start | default(null) | period(r.end, L) }}</span><span><span class="mtm-t">{{ (r | tr("role", L)) or (r | tr("title", L)) or (r | tr("degree", L)) }}</span><span class="mtm-m">{{ org }}</span></span></li>
+        {%- endfor %}
+      </ol>
+      {%- endmacro %}
+      <h3 class="mtm-h">{{ T.positions[L] }}</h3>{{ roles(positions, L) }}
+      <h3 class="mtm-h">{{ T.education[L] }}</h3>{{ roles(education, L) }}
+      <h3 class="mtm-h">{{ T.honours[L] }}</h3>
+      <ol class="mtm-roles2">{% for a in funding.awards %}<li><span class="mtm-when">{{ (a.date or a.year) | date(L) }}</span><span><span class="mtm-t">{{ a | tr("title", L) }}</span><span class="mtm-m">{{ a.org }}</span></span></li>{% endfor %}</ol>
+      <h3 class="mtm-h">{{ T.grants[L] }}</h3>
+      <ol class="mtm-roles2">{% for g in funding.grants | sortByStart %}<li><span class="mtm-when">{{ g.start | period(g.end, L) }}</span><span><span class="mtm-t">{{ g.title }}</span><span class="mtm-m">{{ g | tr("funder", L) }}</span></span></li>{% endfor %}</ol>
+    </section>
+
+    <section class="mtm-panel" id="mtm-p5">
+      <h3 class="mtm-h">{{ T.governance[L] }}</h3>{{ roles(service.governance, L) }}
+      <h3 class="mtm-h">{{ T.community[L] }}</h3>{{ roles(service.community, L) }}
+      <h3 class="mtm-h">{{ T.editorial[L] }}</h3>{{ roles(service.editorial, L) }}
+      <h3 class="mtm-h">{{ T.advisory[L] }}</h3>{{ roles(service.advisory, L) }}
+      <h3 class="mtm-h">{{ T.reviewer[L] }}</h3>
+      <ul class="mtm-chips">{% for j in service.reviewer %}<li>{{ j.name }}</li>{% endfor %}</ul>
+      <h3 class="mtm-h">{{ T.memberships[L] }}</h3>
+      <ul class="mtm-chips">{% for m in service.memberships %}<li>{{ m | L(L) }}</li>{% endfor %}</ul>
+    </section>
+  </div>
+</div>
+<p class="mtm-foot"><span>{{ T.updated[L] }} {{ site.built | date(L) }}</span><a href="{{ home }}" {{ link | safe }}>{{ home | replace("https://", "") }}</a></p>
+</div>
