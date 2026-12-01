@@ -22,6 +22,7 @@ unri: { name: "Universitas Riau", type: univ, country: ID }
 unpad: { name: "Universitas Padjadjaran", type: univ, country: ID }
 unhas: { name: "Universitas Hasanuddin", type: univ, country: ID }
 unram: { name: "Universitas Mataram", type: univ, country: ID }
+uwgm: { name: "Universitas Widya Gama Mahakam", type: univ, country: ID }
 unmul: { name: "Universitas Mulawarman", type: univ, country: ID }
 unpatti: { name: "Universitas Pattimura", type: univ, country: ID }
 uncen: { name: "Universitas Cenderawasih", type: univ, country: ID }
