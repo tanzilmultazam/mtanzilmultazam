@@ -1,0 +1,10 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "/embed/{{ 'profile' if lang == 'en' else 'profil' }}/snippet.html"
+eleventyExcludeFromCollections: true
+---
+<!-- Profile of {{ profile.name }}, generated {{ site.built }} from {{ site.url }}{{ '/' | url }}. Paste into a "Custom HTML" block. -->
+{% include "embed-profile.njk" %}

@@ -1,0 +1,87 @@
+---
+permalink: "/embed/index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Profil untuk laman Perpustakaan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--lapis:#1D3461;--tile:#13807C;--ink:#1A2230;--muted:#566072;--rule:#D5DBE4;--paper:#F6F7F9;--card:#fff}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:2rem 1rem 3rem}
+h1{font-size:1.6rem;color:var(--lapis);margin:0 0 .3rem}
+.lede{color:var(--muted);margin:0 0 1.5rem;max-width:44rem}
+.card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--tile);padding:1.1rem 1.25rem;margin-bottom:1.25rem}
+.card h2{font-size:1.05rem;margin:0 0 .3rem;color:var(--lapis)}
+.card p{margin:.2rem 0 .8rem;color:var(--muted);font-size:.93rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;font:600 .92rem "Public Sans",sans-serif;padding:.55rem .95rem;border:1px solid var(--lapis);background:var(--lapis);color:#fff;text-decoration:none;cursor:pointer;border-radius:2px}
+.btn.quiet{background:var(--card);color:var(--lapis)}
+.btn:focus-visible{outline:3px solid #A8741F;outline-offset:2px}
+ol{margin:.3rem 0 0;padding-left:1.2rem;font-size:.93rem}
+code{background:#ECEFF4;padding:.05rem .3rem;border-radius:2px;font-size:.88em}
+.status{min-height:1.3em;font-size:.88rem;color:var(--tile);margin-top:.5rem}
+iframe{width:100%;border:1px solid var(--rule);background:#fff;min-height:600px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Profil untuk laman Perpustakaan</h1>
+  <p class="lede">Profil ringkas bertab yang dibuat dari data situs ini, versi {{ site.built }}. Pilih salah satu cara di bawah untuk memasangnya di WordPress.</p>
+
+  <section class="card">
+    <h2>Cara 1: tempel HTML (perlu diulang setiap ada pembaruan)</h2>
+    <p>Kode mandiri; tab bekerja tanpa JavaScript dan gaya tidak bentrok dengan tema.</p>
+    <div class="btns">
+      <button class="btn" type="button" data-copy="{{ '/embed/profil/snippet.html' | url }}">Salin kode (Indonesia)</button>
+      <a class="btn quiet" href="/embed/profil/snippet.html" download="profil-perpustakaan-{{ site.built }}.html">Unduh HTML (Indonesia)</a>
+      <a class="btn quiet" href="/embed/profile/snippet.html" download="library-profile-{{ site.built }}.html">Unduh HTML (English)</a>
+    </div>
+    <p class="status" role="status" aria-live="polite"></p>
+    <ol>
+      <li>Di WordPress, buka laman <em>Kepala Perpustakaan</em> lalu <strong>Edit</strong>.</li>
+      <li>Pilih blok profil yang lama (atau tambah blok <strong>Custom HTML</strong>), hapus isinya.</li>
+      <li>Tempel kode (Ctrl+V). Bila memakai file unduhan, buka file itu dengan Notepad, pilih semua, salin, lalu tempel.</li>
+      <li>Klik <strong>Update</strong>. Pastikan login sebagai Administrator; akun Editor akan menghapus tag <code>&lt;style&gt;</code> dan <code>&lt;input&gt;</code>.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Cara 2: iframe (dipasang sekali, ikut terbarui otomatis)</h2>
+    <p>Tempel kode ini satu kali di blok Custom HTML; setiap pembaruan situs langsung terlihat di laman Perpustakaan.</p>
+    <div class="btns"><button class="btn quiet" type="button" data-copy-text="iframe">Salin kode iframe</button></div>
+    <p class="status" role="status" aria-live="polite"></p>
+    <template id="iframe">&lt;iframe id="mtm-profile" src="{{ site.url }}{{ '/embed/profil/' | url }}" title="Profil Mochammad Tanzil Multazam" loading="lazy" style="width:100%;border:0;min-height:900px"&gt;&lt;/iframe&gt;
+&lt;script src="{{ site.url }}{{ '/assets/js/embed.js' | url }}" defer&gt;&lt;/script&gt;</template>
+  </section>
+
+  <section class="card">
+    <h2>Pratinjau</h2>
+    <iframe src="/embed/profil/" title="Pratinjau profil" loading="lazy"></iframe>
+  </section>
+</main>
+<script>
+(() => {
+  const say = (btn, msg) => { const s = btn.closest(".card").querySelector(".status"); s.textContent = msg; setTimeout(() => { s.textContent = ""; }, 4000); };
+  const copy = async (text, btn) => {
+    try { await navigator.clipboard.writeText(text); say(btn, "Kode tersalin. Tempel di blok Custom HTML WordPress."); }
+    catch { say(btn, "Browser menolak menyalin otomatis. Gunakan tombol Unduh HTML."); }
+  };
+  document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    try { const r = await fetch(b.dataset.copy, { cache: "no-store" }); copy(await r.text(), b); }
+    catch { say(b, "Gagal mengambil kode. Gunakan tombol Unduh HTML."); }
+  }));
+  document.querySelectorAll("[data-copy-text]").forEach((b) => b.addEventListener("click", () => {
+    const t = document.getElementById(b.dataset.copyText).innerHTML.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+    copy(t, b);
+  }));
+})();
+</script>
+</body>
+</html>
