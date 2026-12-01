@@ -202,6 +202,11 @@ export_formats:
   - { name: "RIS", ext: "ris", use: { en: "EndNote, Zotero, Mendeley", id: "EndNote, Zotero, Mendeley" } }
   - { name: "CSL-JSON", ext: "json", use: { en: "Zotero, Pandoc, citation styles", id: "Zotero, Pandoc, gaya sitasi" } }
   - { name: "CSV", ext: "csv", use: { en: "Excel, SINTA and BKD reports", id: "Excel, laporan SINTA dan BKD" } }
+rail_label: { en: "Testimonials from colleagues", id: "Testimoni kolega" }
+rail_heading: { en: "Colleagues say", id: "Kata kolega" }
+rail_hide: { en: "Minimise testimonials", id: "Kecilkan testimoni" }
+rail_show: { en: "Testimonials", id: "Testimoni" }
+rail_all: { en: "All testimonials", id: "Semua testimoni" }
 funded_by: { en: "Travel funded by {x}", id: "Perjalanan dibiayai oleh {x}" }
 travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undangan yang dibiayai" }
 travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }

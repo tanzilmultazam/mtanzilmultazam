@@ -1,0 +1,111 @@
+{#- Testimonial rail on every page: docked in the right margin on wide screens, a small
+    floating card (minimised by default) on medium screens, hidden on phones.
+    Two testimonials show at once; every 10 seconds they move up by one. Position and minimised state carry over between pages. -#}
+{%- set items = (sheetTestimonials | reverse).concat(testimonials | where("verified", true)) -%}
+{%- if items.length %}
+<aside class="rail" data-rail aria-label="{{ i18n.rail_label[lang] }}" hidden>
+  <div class="rail-head">
+    <span class="rail-title">{{ i18n.rail_heading[lang] }}</span>
+    <span class="rail-count" data-rail-count aria-hidden="true">{{ "1–2" if items.length > 1 else "1" }} / {{ items.length }}</span>
+    <button type="button" class="rail-min" data-rail-min aria-label="{{ i18n.rail_hide[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="rail-window" data-rail-window>
+    <ol class="rail-track" data-rail-track aria-live="off">
+      {%- for t in items %}
+      <li class="rail-card" lang="{{ t.lang or 'en' }}" aria-roledescription="slide" aria-label="{{ i18n.testi_of[lang] | fmt({ i: loop.index, n: items.length }) }}">
+        <blockquote><p>{{ t.quote }}</p></blockquote>
+        <p class="rail-who">{%- if t.country %}<img class="flag" src="/assets/flags/{{ t.country | lower }}.svg" alt="" width="16" height="12">{% endif %}<span><strong>{{ t.name }}</strong><br>{{ t.role }}</span></p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+  <div class="rail-foot">
+    <button type="button" class="rail-btn" data-rail-prev aria-label="{{ i18n.testi_prev[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button type="button" class="rail-btn" data-rail-next aria-label="{{ i18n.testi_next[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <a class="rail-all" href="{{ '/' | lurl(lang) }}#testimonials">{{ i18n.rail_all[lang] }}</a>
+  </div>
+</aside>
+<button type="button" class="rail-pill" data-rail-pill hidden aria-label="{{ i18n.rail_label[lang] }}">
+  <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9 7 2 19 0l2 5c-7 2-10 7-10 13h9v18zm27 0V22C27 9 34 2 46 0l2 5c-7 2-10 7-10 13h9v18z"/></svg>{{ i18n.rail_show[lang] }} <span>{{ items.length }}</span>
+</button>
+<script>
+(() => {
+  const rail = document.querySelector("[data-rail]"), pill = document.querySelector("[data-rail-pill]");
+  const track = rail.querySelector("[data-rail-track]"), win = rail.querySelector("[data-rail-window]");
+  const counter = rail.querySelector("[data-rail-count]");
+  const cards = [...track.children], n = cards.length;
+  const wide = matchMedia("(min-width: 105rem)"), medium = matchMedia("(min-width: 48rem)");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Slide position and minimised state carry over to the next page in this browser tab.
+  // Docked (wide screens) starts open; floating (medium screens) starts minimised.
+  const KEY = "mtm-rail";
+  let st = {};
+  try { st = JSON.parse(sessionStorage.getItem(KEY)) || {}; } catch {}
+  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+  let index = Number.isInteger(st.i) && st.i >= 0 && st.i < n ? st.i : 0;
+  let timer = null, paused = false, away = false;
+  const minimised = () => (wide.matches ? st.minWide === true : st.minFloat !== false);
+
+  // Two cards are visible at once; copies of the first two at the end keep the motion upward
+  // when the slides loop.
+  const SHOW = Math.min(2, n);
+  if (n > SHOW) cards.slice(0, SHOW).forEach((c0) => { const c = c0.cloneNode(true); c.setAttribute("aria-hidden", "true"); c.inert = true; track.append(c); });
+  rail.style.setProperty("--rail-show", SHOW);
+  const step = () => cards[0].offsetHeight;
+  const place = (i, animate) => {
+    track.style.transition = animate && !reduce ? "" : "none";
+    track.style.transform = `translateY(${-i * step()}px)`;
+    const a = i % n;
+    cards.forEach((c, k) => { c.inert = !(k === a || (SHOW > 1 && k === (a + 1) % n)); });
+    counter.textContent = SHOW > 1 ? `${a + 1}–${((a + 1) % n) + 1} / ${n}` : `${a + 1} / ${n}`;
+  };
+  const go = (i) => {
+    if (i < 0) { place(n, false); void track.offsetHeight; i = n - 1; }
+    index = i; place(i, true);
+    if (i === n) {
+      if (reduce) { index = 0; place(0, false); }
+      else track.addEventListener("transitionend", () => { index = 0; place(0, false); }, { once: true });
+    }
+    st.i = index % n; save();
+  };
+  const stop = () => { clearInterval(timer); timer = null; };
+  const start = () => {
+    stop();
+    if (n > SHOW && !reduce && !paused && !rail.hidden && !document.hidden) timer = setInterval(() => go(index + 1), 10000);
+  };
+  const layout = () => {
+    const on = medium.matches && !away;
+    rail.classList.toggle("is-docked", wide.matches);
+    pill.classList.toggle("is-docked-pill", wide.matches);
+    rail.hidden = !on || minimised();
+    pill.hidden = !on || !minimised();
+    if (!rail.hidden) place(index, false);
+    start();
+  };
+  const setMin = (m) => {
+    if (wide.matches) st.minWide = m; else st.minFloat = m;
+    save(); layout();
+    (m ? pill : rail.querySelector("[data-rail-min]")).focus();
+  };
+
+  rail.querySelector("[data-rail-min]").addEventListener("click", () => setMin(true));
+  pill.addEventListener("click", () => setMin(false));
+  rail.querySelector("[data-rail-next]").addEventListener("click", () => { go(index + 1); start(); });
+  rail.querySelector("[data-rail-prev]").addEventListener("click", () => { go(index - 1); start(); });
+  rail.addEventListener("mouseenter", () => { paused = true; stop(); });
+  rail.addEventListener("mouseleave", () => { paused = false; start(); });
+  rail.addEventListener("focusin", () => { paused = true; stop(); });
+  rail.addEventListener("focusout", () => { paused = false; start(); });
+  document.addEventListener("visibilitychange", start);
+  wide.addEventListener("change", layout);
+  medium.addEventListener("change", layout);
+  addEventListener("resize", () => { if (!rail.hidden) place(index, false); });
+  // On the home page, step aside while the full testimonial section is on screen.
+  const section = document.getElementById("testimonials");
+  if (section && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => { away = e.isIntersecting; layout(); }, { threshold: 0.15 }).observe(section);
+  }
+  layout();
+})();
+</script>
+{%- endif %}
