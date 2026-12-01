@@ -300,3 +300,4 @@ press_types:
   organization: { en: "Organisation portal", id: "Portal organisasi" }
   media: { en: "News outlet", id: "Media daring" }
   institution: { en: "Institution website", id: "Situs institusi" }
+  blog: { en: "Staff blog", id: "Blog staf" }

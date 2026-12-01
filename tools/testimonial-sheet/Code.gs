@@ -108,11 +108,28 @@ function setupBerita() {
   sh.setFrozenRows(1);
   sh.setColumnWidth(1, 420); sh.setColumnWidth(2, 220); sh.setColumnWidth(3, 320); sh.setColumnWidth(4, 260);
   if (sh.getLastRow() < 2) {
-    sh.getRange(2, 1, 3, 3).setValues([
-      ["https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/", "", ""],
-      ["https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/", "", ""],
+    const seed = [
+      ["https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/", "https://perma.cc/CA8L-VJ22", ""],
+      ["https://megapolitan.id/kripto-bukan-sekadar-mata-uang-menelisik-logika-investasi-dan-risiko-di-balik-blockchain/", "https://perma.cc/6PJG-D4HX", ""],
+      ["https://blockchainmedia.id/akademisi-muhammadiyah-soroti-rasionalitas-investasi-kripto/", "https://perma.cc/KPZ8-Y4K5", ""],
+      ["https://maklumat.id/pakar-umsida-luruskan-salah-kaprah-kripto-dan-bitcoin-di-masyarakat/", "https://perma.cc/7DB3-YEXS", ""],
+      ["https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/", "https://perma.cc/8BDS-YK9J", ""],
       ["https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/", "", "https://web.archive.org/web/20261201073210/https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/"],
-    ]);
+      ["https://www.unja.ac.id/fh-unja-gelar-forum-group-discussion-bersama-asosiasi-pengelola-jurnal-hukum-se-indonesia/", "https://perma.cc/P66X-WPL7", ""],
+      ["https://en.mkri.id/news/details/2023-05-12/Participants_of_Workshop_on_Academic_Publication_Learn_Journal_Management", "https://perma.cc/GVY4-TVPH", ""],
+      ["https://pmc.unpatti.ac.id/2020/07/webtalk-2-peningkatan-tata-kelola-jurnal-menuju-akreditasi-sinta/", "https://perma.cc/EA26-SQRS", ""],
+      ["https://pai.unida.gontor.ac.id/dosen-pai-unida-gontor-ikuti-lokakarya-literasi-jurnal/", "https://perma.cc/7MM3-47XS", ""],
+      ["https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/", "", "https://web.archive.org/web/20190207200304/https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/"],
+      ["https://andri.staff.ut.ac.id/510/", "https://perma.cc/EHD7-UKBJ", ""],
+      ["https://andri.staff.ut.ac.id/akomodasi-keinginan-dosen-ut-publis-pada-jurnal-bereputasi-lppm-fasilitas-dengan-batch-2/", "https://perma.cc/9WHB-QJFC", ""],
+      ["https://ep.usu.ac.id/index.php/pengumuman/211-e-workshop-peningkatan-kompetensi-penelitian.html", "https://perma.cc/BUH3-FZ89", ""],
+      ["https://id.creativecommons.net/2020/02/02/diskusi-untuk-bidang-publikasi-karya-ilmiah-daring-dengan-perwakilan-doaj/", "https://perma.cc/FSC4-7YB3", ""],
+      ["https://riaureview.com/news/detail/2897/pendidikan/adv/pekanbaru/rektor-unilak-sambut-hangat-rektor-sampoerna-university-hadir", "https://perma.cc/X4MK-U8TD", ""],
+      ["https://andri.staff.ut.ac.id/lppm-ut-genjot-publikasi-ilmiah/", "https://perma.cc/5MWN-QAUT", ""],
+      ["https://www.ihdn.ac.id/berita-ihdn/institut-hindu-dharma-negeri-denpasar-tuan-rumah-munas-relawan-jurnal-indonesia-rji-2019/", "https://perma.cc/7UH8-FB5M", ""],
+      ["https://www.mkri.id/index.php?page=web.Berita&id=18261&menu=2", "https://perma.cc/P5TL-JTFZ", ""],
+    ];
+    sh.getRange(2, 1, seed.length, 3).setValues(seed);
   }
   // Shade rows that have a news link but neither archive yet.
   const range = sh.getRange("A2:D1000");
