@@ -117,7 +117,6 @@ function setupBerita() {
       ["https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/", "", "https://web.archive.org/web/20261201073210/https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/"],
       ["https://www.unja.ac.id/fh-unja-gelar-forum-group-discussion-bersama-asosiasi-pengelola-jurnal-hukum-se-indonesia/", "https://perma.cc/P66X-WPL7", ""],
       ["https://en.mkri.id/news/details/2023-05-12/Participants_of_Workshop_on_Academic_Publication_Learn_Journal_Management", "https://perma.cc/GVY4-TVPH", ""],
-      ["https://pwmu.co/288716/04/06/soal-perlindungan-data-pribadi-hati-hati-aplikasi-gratis/", "https://perma.cc/2CKE-EBYB", ""],
       ["https://pmc.unpatti.ac.id/2020/07/webtalk-2-peningkatan-tata-kelola-jurnal-menuju-akreditasi-sinta/", "https://perma.cc/EA26-SQRS", ""],
       ["https://pai.unida.gontor.ac.id/dosen-pai-unida-gontor-ikuti-lokakarya-literasi-jurnal/", "https://perma.cc/7MM3-47XS", ""],
       ["https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/", "", "https://web.archive.org/web/20190207200304/https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/"],
@@ -127,6 +126,7 @@ function setupBerita() {
       ["https://id.creativecommons.net/2020/02/02/diskusi-untuk-bidang-publikasi-karya-ilmiah-daring-dengan-perwakilan-doaj/", "https://perma.cc/FSC4-7YB3", ""],
       ["https://riaureview.com/news/detail/2897/pendidikan/adv/pekanbaru/rektor-unilak-sambut-hangat-rektor-sampoerna-university-hadir", "https://perma.cc/X4MK-U8TD", ""],
       ["https://andri.staff.ut.ac.id/lppm-ut-genjot-publikasi-ilmiah/", "https://perma.cc/5MWN-QAUT", ""],
+      ["https://www.ihdn.ac.id/berita-ihdn/institut-hindu-dharma-negeri-denpasar-tuan-rumah-munas-relawan-jurnal-indonesia-rji-2019/", "https://perma.cc/7UH8-FB5M", ""],
     ];
     sh.getRange(2, 1, seed.length, 3).setValues(seed);
   }

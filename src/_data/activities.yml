@@ -1115,7 +1115,7 @@
   city: Yogyakarta
   countries: [ID]
   mode: null
-  sources: [sertifikat-munas-rji-2016]
+  sources: [sertifikat-munas-rji-2016, press-2016-12-unida-munas-rji]
 - id: act-2017-01-umpo
   inst: [umpo, rji]
   type: presentation
@@ -1816,3 +1816,17 @@
   countries: [ID]
   mode: null
   sources: [chat-2026-12-01, press-2018-09-riaureview-unilak, pernyataan-pembiayaan-2026-12]
+- id: act-2019-10-rji-munas
+  inst: [rji, uhn-sugriwa]
+  type: meeting
+  scope: national
+  title: Musyawarah Nasional Relawan Jurnal Indonesia 2019; terpilih kembali sebagai Ketua Dewan Pengawas
+  title_en: Relawan Jurnal Indonesia national congress 2019; re-elected Chair of the Supervisory Board
+  event: Musyawarah Nasional (Munas) Relawan Jurnal Indonesia 2019
+  host: Relawan Jurnal Indonesia, at Institut Hindu Dharma Negeri Denpasar (now Universitas Hindu Negeri I Gusti Bagus Sugriwa)
+  host_id: Relawan Jurnal Indonesia, di Institut Hindu Dharma Negeri Denpasar (kini Universitas Hindu Negeri I Gusti Bagus Sugriwa)
+  date: '2019-10-25'
+  city: Denpasar
+  countries: [ID]
+  mode: null
+  sources: [chat-2026-12-01, press-2019-10-ihdn-munas-rji, relawanjurnal-dewan-pengawas]

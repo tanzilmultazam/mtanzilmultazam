@@ -176,3 +176,53 @@
   activity: act-2019-02-ut-pendampingan
   summary: Report on the first batch of LPPM Universitas Terbuka's mentoring for publishing in reputable journals in Bogor, naming me among the mentors.
   summary_id: Laporan pendampingan penulisan artikel jurnal bereputasi Batch-1 oleh LPPM Universitas Terbuka di Bogor, yang menyebut saya sebagai salah satu pendamping.
+- id: press-2019-10-ihdn-munas-rji
+  outlet: Institut Hindu Dharma Negeri Denpasar
+  outlet_type: institution
+  title: "Institut Hindu Dharma Negeri Denpasar Tuan Rumah Munas Relawan Jurnal Indonesia (RJI) 2019"
+  date: '2019-10'
+  url: https://www.ihdn.ac.id/berita-ihdn/institut-hindu-dharma-negeri-denpasar-tuan-rumah-munas-relawan-jurnal-indonesia-rji-2019/
+  lang: id
+  perma: https://perma.cc/7UH8-FB5M
+  wayback:
+  activity: act-2019-10-rji-munas
+  summary: Report on Relawan Jurnal Indonesia's 2019 national congress in Denpasar, attended by 64 delegates from 33 provinces, listing me as Chair of the Supervisory Board in the elected line-up.
+  summary_id: Laporan Munas Relawan Jurnal Indonesia 2019 di Denpasar yang dihadiri 64 utusan dari 33 provinsi, yang mencantumkan saya sebagai Ketua Dewan Pengawas dalam susunan hasil Munas.
+- id: press-2016-12-unida-munas-rji
+  outlet: Universitas Darussalam Gontor
+  outlet_type: institution
+  title: "UNIDA GONTOR Menuju Akreditasi Jurnal Nasional Dan Internasional"
+  date: '2016-12-31'
+  url: https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/
+  lang: id
+  perma:
+  wayback: https://web.archive.org/web/20190207200304/https://unida.gontor.ac.id/unida-gontor-menuju-akreditasi-jurnal-nasional-dan-internasional/
+  activity: act-2016-12-rji-munas
+  summary: UNIDA Gontor's report on the first national congress and Open Journal Systems workshop of Relawan Jurnal Indonesia (6–7 December 2016), naming me among the speakers as editor-in-chief of Rechtsidee and Mendeley Advisor.
+  summary_id: Laporan UNIDA Gontor tentang Munas pertama dan Workshop Open Journal System Relawan Jurnal Indonesia (6–7 Desember 2016), yang menyebut saya di antara pemateri sebagai Editor in Chief Rechtsidee dan Mendeley Advisor.
+- id: press-2020-07-unpatti-webtalk
+  outlet: Publication Management Center, Universitas Pattimura
+  outlet_type: institution
+  title: "Webtalk #2 “Peningkatan Tata Kelola Jurnal Menuju Akreditasi Sinta”"
+  author: PMC Admin
+  date: '2020-07-30'
+  url: https://pmc.unpatti.ac.id/2020/07/webtalk-2-peningkatan-tata-kelola-jurnal-menuju-akreditasi-sinta/
+  lang: id
+  perma: https://perma.cc/EA26-SQRS
+  wayback:
+  activity: act-arsip-t03
+  summary: Universitas Pattimura's announcement of its second webtalk on journal governance for SINTA accreditation (6 August 2020), listing me among the three speakers.
+  summary_id: Pengumuman Webtalk #2 Universitas Pattimura tentang tata kelola jurnal menuju akreditasi SINTA (6 Agustus 2020), yang mencantumkan saya di antara tiga narasumber.
+- id: press-2024-10-unja-fgd-apjhi
+  outlet: Universitas Jambi
+  outlet_type: institution
+  title: "FH UNJA Gelar Forum Group Discussion Bersama Asosiasi Pengelola Jurnal Hukum Se-Indonesia"
+  author: Silvia Yuliansari, Aprilya Dian Putri
+  date: '2024-10'
+  url: https://www.unja.ac.id/fh-unja-gelar-forum-group-discussion-bersama-asosiasi-pengelola-jurnal-hukum-se-indonesia/
+  lang: id
+  perma: https://perma.cc/P66X-WPL7
+  wayback:
+  activity: act-2024-10-unja-fgd
+  summary: Universitas Jambi's report on the Faculty of Law and APJHI focus group on a code of ethics for Indonesian law journals (24 October 2024), naming me among the five speakers.
+  summary_id: Laporan Universitas Jambi tentang FGD Fakultas Hukum UNJA dan APJHI mengenai kode etik pengelolaan jurnal hukum Indonesia (24 Oktober 2024), yang menyebut saya di antara lima narasumber.
