@@ -119,8 +119,8 @@ const pressIds = new Set();
 for (const pr of load("press.yml") ?? []) {
   for (const k of ["id", "outlet", "outlet_type", "title", "date", "url", "summary", "summary_id"]) if (!pr[k]) err("press.yml", pr.id, `missing ${k}`);
   if (pressIds.has(pr.id)) err("press.yml", pr.id, "duplicate id"); pressIds.add(pr.id);
-  if (!["organization", "media", "institution"].includes(pr.outlet_type)) err("press.yml", pr.id, `unknown outlet_type "${pr.outlet_type}"`);
-  if (typeof pr.date !== "string" || !DAY.test(pr.date)) err("press.yml", pr.id, "date must be quoted 'YYYY-MM-DD'");
+  if (!["organization", "media", "institution", "blog"].includes(pr.outlet_type)) err("press.yml", pr.id, `unknown outlet_type "${pr.outlet_type}"`);
+  if (typeof pr.date !== "string" || !DAY.test(pr.date)) err("press.yml", pr.id, "date must be quoted 'YYYY-MM-DD' (or 'YYYY-MM' when the page shows no day)");
   if (pr.activity && !actIdSet.has(pr.activity)) err("press.yml", pr.id, `activity "${pr.activity}" not found`);
   if (/umsida\.ac\.id/.test(pr.url ?? "")) err("press.yml", pr.id, "UMSIDA's own releases are not press coverage");
   if (!["id", "en"].includes(pr.lang)) err("press.yml", pr.id, "lang must be id or en");

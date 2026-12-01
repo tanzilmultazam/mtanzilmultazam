@@ -29,6 +29,7 @@ uncen: { name: "Universitas Cenderawasih", type: univ, country: ID }
 ung: { name: "Universitas Negeri Gorontalo", type: univ, country: ID }
 utm: { name: "Universitas Trunojoyo Madura", type: univ, country: ID }
 ut: { name: "Universitas Terbuka", type: univ, country: ID }
+unida-gontor: { name: "Universitas Darussalam Gontor", type: univ, country: ID }
 unsika: { name: "Universitas Singaperbangsa Karawang", type: univ, country: ID }
 upnjatim: { name: "UPN \"Veteran\" Jawa Timur", type: univ, country: ID }
 upnvj: { name: "UPN \"Veteran\" Jakarta", type: univ, country: ID }
@@ -146,3 +147,4 @@ charleston: { name: "Charleston Hub (Charleston Conference)", type: intl, countr
 # --- Companies ---
 hsbc: { name: "HSBC Indonesia", type: corp, country: ID }
 psf: { name: "Putera Sampoerna Foundation", type: corp, country: ID }
+cc-indonesia: { name: "Creative Commons Indonesia", type: assoc, country: ID }

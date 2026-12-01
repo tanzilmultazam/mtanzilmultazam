@@ -5,7 +5,7 @@
 #   id           press-YYYY-MM-slug
 #   outlet       site name as the reader knows it
 #   outlet_type  organization (official portal of an organisation) | media (news or opinion outlet)
-#                | institution (another university or agency's own site)
+#                | institution (another university or agency's own site) | blog (a staff or personal blog)
 #   title        headline exactly as published
 #   author       byline as published ("Redaksi" when unsigned)
 #   date         publication date, quoted 'YYYY-MM-DD'
@@ -26,7 +26,7 @@
   date: '2026-03-01'
   url: https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/
   lang: id
-  perma:
+  perma: https://perma.cc/CA8L-VJ22
   wayback:
   activity: act-arsip-7
   summary: Report on the national halaqah on crypto-investment law at Universitas Ahmad Dahlan, covering my talk on the practical side and risks of crypto-asset investment and trading.
@@ -40,11 +40,11 @@
   date: '2025-12-21'
   url: https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/
   lang: id
-  perma:
+  perma: https://perma.cc/8BDS-YK9J
   wayback:
   activity: act-arsip-10-11
   summary: Report on the Muhammadiyah Tarjih Council's study of cryptocurrency and blockchain, summarising my view that crypto is better understood as a digital asset than as money, and that the largest security risk lies in how users keep their private keys.
-  summary_id: Liputan kajian Majelis Tarjih dan Tajdid PP Muhammadiyah tentang kripto dan blockchain; meringkas pandangannya bahwa kripto lebih tepat dipahami sebagai aset digital, bukan uang, dan bahwa risiko keamanan terbesar ada pada pengelolaan kunci privat oleh pengguna.
+  summary_id: Liputan kajian Majelis Tarjih dan Tajdid PP Muhammadiyah tentang kripto dan blockchain; meringkas pandangan saya bahwa kripto lebih tepat dipahami sebagai aset digital, bukan uang, dan bahwa risiko keamanan terbesar ada pada pengelolaan kunci privat oleh pengguna.
 - id: press-2026-10-unram-apjhi
   outlet: Universitas Mataram
   outlet_type: institution
@@ -58,3 +58,95 @@
   activity: act-2026-10-apjhi-unram
   summary: Universitas Mataram's report on the APJHI 2026 annual meeting and seminar, listing me among the nine seminar speakers.
   summary_id: Laporan Universitas Mataram tentang Pertemuan Tahunan dan Seminar APJHI 2026; menyebut saya di antara sembilan pembicara seminar.
+- id: press-2026-03-megapolitan-kripto
+  outlet: Megapolitan.id
+  outlet_type: media
+  title: "Kripto Bukan Sekadar Mata Uang: Menelisik Logika Investasi dan Risiko di Balik Blockchain"
+  author: Salwa
+  date: '2026-03-02'
+  url: https://megapolitan.id/kripto-bukan-sekadar-mata-uang-menelisik-logika-investasi-dan-risiko-di-balik-blockchain/
+  lang: id
+  perma: https://perma.cc/6PJG-D4HX
+  wayback:
+  activity: act-arsip-7
+  summary: Report on the national halaqah on crypto-investment law at Universitas Ahmad Dahlan, covering my points on calling crypto a crypto asset, the scarcity of tokens with real utility, leverage risk in futures markets and on-chain analysis.
+  summary_id: Liputan Halaqah Nasional Hukum Investasi Kripto di Universitas Ahmad Dahlan, memuat pandangan saya tentang penyebutan kripto sebagai crypto asset, langkanya token yang benar-benar berutilitas, risiko leverage di pasar futures, dan analisis on-chain.
+  quote: "Dari puluhan juta aset kripto yang ada, yang benar-benar memiliki utilitas kemungkinan kurang dari seribu."
+- id: press-2026-03-blockchainmedia-kripto
+  outlet: Blockchainmedia.id
+  outlet_type: media
+  title: "Akademisi Muhammadiyah Soroti Rasionalitas Investasi Kripto"
+  author: Dhemas Putra
+  date: '2026-03-02'
+  url: https://blockchainmedia.id/akademisi-muhammadiyah-soroti-rasionalitas-investasi-kripto/
+  lang: id
+  perma: https://perma.cc/KPZ8-Y4K5
+  wayback:
+  activity: act-arsip-7
+  summary: A crypto-industry outlet's report on my talk at the national halaqah on crypto-investment law, on understanding the whole ecosystem, the utility of crypto assets and literacy against speculation.
+  summary_id: Liputan media industri kripto tentang paparan saya di Halaqah Nasional Hukum Investasi Kripto, mengenai pemahaman ekosistem secara menyeluruh, utilitas aset kripto, dan literasi untuk menghindari spekulasi.
+- id: press-2025-12-maklumat-kripto
+  outlet: Maklumat.id
+  outlet_type: media
+  title: "Pakar Umsida Luruskan Salah Kaprah Kripto dan Bitcoin di Masyarakat"
+  author: Redaksi
+  date: '2025-12-15'
+  url: https://maklumat.id/pakar-umsida-luruskan-salah-kaprah-kripto-dan-bitcoin-di-masyarakat/
+  lang: id
+  perma: https://perma.cc/7DB3-YEXS
+  wayback:
+  activity: act-arsip-10-11
+  summary: Report on the Muhammadiyah Tarjih Council's forum re-evaluating its fatwa on Bitcoin and crypto assets, covering my explanation of crypto as a digital asset rather than money, blockchain and DeFi, risks, and OJK Regulation No. 27 of 2024.
+  summary_id: Liputan forum reevaluasi fatwa Muhammadiyah tentang Bitcoin dan aset kripto oleh Majelis Tarjih dan Tajdid, memuat penjelasan saya tentang kripto sebagai aset digital dan bukan uang, blockchain dan DeFi, risiko, serta Peraturan OJK Nomor 27 Tahun 2024.
+  quote: "Banyak kesalahpahaman yang berkembang, mulai dari anggapan kripto sebagai uang, perjudian, atau sekadar spekulasi"
+- id: press-2018-07-ccid-doaj
+  outlet: Creative Commons Indonesia
+  outlet_type: organization
+  title: "Diskusi Untuk Bidang Publikasi Karya Ilmiah Daring dengan Perwakilan DOAJ"
+  author: CCID
+  date: '2018-07-18'
+  url: https://id.creativecommons.net/2020/02/02/diskusi-untuk-bidang-publikasi-karya-ilmiah-daring-dengan-perwakilan-doaj/
+  lang: id
+  perma: https://perma.cc/FSC4-7YB3
+  wayback:
+  activity: act-2018-07-doaj-bogor
+  summary: Creative Commons Indonesia's account of a meeting in Bogor with Tom Olijhoek of DOAJ, naming me among the Relawan Jurnal Indonesia representatives alongside Creative Commons Indonesia and INA-Rxiv.
+  summary_id: Catatan Creative Commons Indonesia tentang pertemuan di Bogor dengan Tom Olijhoek dari DOAJ, yang menyebut saya di antara perwakilan Relawan Jurnal Indonesia bersama Creative Commons Indonesia dan INA-Rxiv.
+- id: press-2019-05-ut-batch2
+  outlet: andri.staff.ut.ac.id (Universitas Terbuka)
+  outlet_type: blog
+  title: "Akomodasi Keinginan Dosen Publis Pada Jurnal Bereputasi, LPPM Fasilitasi dengan Batch-2"
+  author: Andriyansah
+  date: '2019-05-04'
+  url: https://andri.staff.ut.ac.id/akomodasi-keinginan-dosen-ut-publis-pada-jurnal-bereputasi-lppm-fasilitas-dengan-batch-2/
+  lang: id
+  perma: https://perma.cc/9WHB-QJFC
+  wayback:
+  activity: act-2019-04-ut-batch2
+  summary: Report on the second batch of LPPM Universitas Terbuka's mentoring for publishing in reputable journals, naming me among the mentors.
+  summary_id: Laporan pendampingan penulisan artikel jurnal bereputasi Batch-2 oleh LPPM Universitas Terbuka, yang menyebut saya sebagai salah satu pendamping.
+- id: press-2019-10-ut-batch4
+  outlet: andri.staff.ut.ac.id (Universitas Terbuka)
+  outlet_type: blog
+  title: "Wakil Rektor Bidang Akademik, Yakini Publikasi UT Tahun 2020 Akan Meningkat"
+  author: Andriyansah
+  date: '2019-10-06'
+  url: https://andri.staff.ut.ac.id/510/
+  lang: id
+  perma: https://perma.cc/EHD7-UKBJ
+  wayback:
+  activity: act-2019-10-ut-batch4
+  summary: Report on the fourth batch of LPPM Universitas Terbuka's mentoring for publishing in reputable journals, naming me among the facilitators.
+  summary_id: Laporan pendampingan penulisan artikel jurnal bereputasi Batch-4 oleh LPPM Universitas Terbuka, yang menyebut saya sebagai salah satu fasilitator.
+- id: press-2020-03-unida-gontor
+  outlet: Prodi PAI Universitas Darussalam Gontor
+  outlet_type: institution
+  title: "Dosen PAI UNIDA Gontor Ikuti Lokakarya Literasi Jurnal"
+  date: '2020-03'
+  url: https://pai.unida.gontor.ac.id/dosen-pai-unida-gontor-ikuti-lokakarya-literasi-jurnal/
+  lang: id
+  perma: https://perma.cc/7MM3-47XS
+  wayback:
+  activity: act-2020-03-unida-gontor
+  summary: Report on the journal literacy workshop for 41 editors from 26 UNIDA Gontor journals, naming me as one of the two speakers, on peer review with OJS 2, publication ethics and national accreditation.
+  summary_id: Laporan Lokakarya Literasi Jurnal bagi 41 pengelola dari 26 jurnal UNIDA Gontor, yang menyebut saya sebagai salah satu dari dua pemateri, tentang peer review dengan OJS 2, etika publikasi, dan akreditasi nasional.

@@ -1034,6 +1034,7 @@
   countries:
   - ID
   mode: null
+  url: https://perma.cc/98LC-CJ37
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
@@ -1233,6 +1234,7 @@
   city: Padang
   countries: [ID]
   mode: null
+  url: https://perma.cc/C3RH-NMKE
   sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017, pernyataan-pembiayaan-2026-12]
 - id: act-2017-11-meulaboh
   inst: [stain-meulaboh, rji]
@@ -1731,3 +1733,70 @@
   mode: null
   url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
   sources: [berita-rji-2024-09-28, foto-rji-uwgm-2024]
+- id: act-2018-02-hsbc-ambon
+  inst: [hsbc, psf, rji, unpatti]
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: "Research Workshop: Accelerating Lecturers' Research and Publication Capability for Development"
+  event: HSBC Indonesia Membina Research Workshop, dengan lokakarya lisensi Creative Commons dan perkenalan program Training of Trainers Creative Commons Indonesia
+  host: Relawan Jurnal Indonesia and HSBC Indonesia, at Universitas Pattimura
+  host_id: Relawan Jurnal Indonesia dan HSBC Indonesia, di Universitas Pattimura
+  date: '2018-02-07'
+  city: Ambon
+  countries: [ID]
+  mode: null
+  url: https://perma.cc/323R-JV3S
+  sources: [chat-2026-12-01, berita-ccid-ambon-2018, pernyataan-pembiayaan-2026-12]
+- id: act-2018-07-doaj-bogor
+  inst: [rji, doaj, cc-indonesia]
+  type: meeting
+  scope: international
+  title: Penjajakan kolaborasi Relawan Jurnal Indonesia dan DOAJ
+  title_en: Exploring collaboration between Relawan Jurnal Indonesia and DOAJ
+  event: Diskusi publikasi karya ilmiah daring bersama Tom Olijhoek (DOAJ), Creative Commons Indonesia, dan INA-Rxiv
+  host: Relawan Jurnal Indonesia
+  date: '2018-07'
+  city: Bogor
+  countries: [ID]
+  mode: null
+  sources: [chat-2026-12-01, press-2018-07-ccid-doaj]
+- id: act-2019-04-ut-batch2
+  inst: [ut]
+  type: workshop
+  scope: national
+  title: Pendampingan Penulisan Artikel Ilmiah Bereputasi (Batch 2)
+  title_en: Mentoring for writing articles in reputable journals (batch 2)
+  event: Konsinyering Batch-2 pendampingan penulisan artikel untuk jurnal bereputasi bagi dosen Universitas Terbuka
+  host: LPPM Universitas Terbuka
+  date: '2019-04-30'
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [chat-2026-12-01, press-2019-05-ut-batch2]
+- id: act-2019-10-ut-batch4
+  inst: [ut]
+  type: workshop
+  scope: national
+  title: Pendampingan Penulisan Artikel Ilmiah Bereputasi (Batch 4)
+  title_en: Mentoring for writing articles in reputable journals (batch 4)
+  event: Pendampingan penulisan artikel untuk jurnal bereputasi bagi dosen Universitas Terbuka, Batch-4
+  host: LPPM Universitas Terbuka
+  date: '2019-10-05'
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [chat-2026-12-01, press-2019-10-ut-batch4]
+- id: act-2020-03-unida-gontor
+  inst: [unida-gontor]
+  type: workshop
+  scope: national
+  title: 'Lokakarya Literasi Jurnal: proses peer review dengan OJS 2, etika publikasi, serta akreditasi jurnal nasional dan bedah jurnal'
+  title_en: 'Journal literacy workshop: peer review with OJS 2, publication ethics, and national journal accreditation with journal clinics'
+  event: Lokakarya Literasi Jurnal
+  host: Rumah Jurnal Universitas Darussalam (UNIDA) Gontor
+  date: '2020-03-17'
+  city: Ponorogo
+  countries: [ID]
+  mode: null
+  sources: [chat-2026-12-01, press-2020-03-unida-gontor]
