@@ -18,6 +18,7 @@ membangun ulang situs dalam 1–2 menit.
 | Pendidikan | `src/_data/education.yml` |
 | Organisasi, editor, reviewer, editor prosiding, asesor | `src/_data/service.yml` |
 | Hibah dan penghargaan | `src/_data/funding.yml` |
+| Berita di situs lain (Di media) | `src/_data/press.yml` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
 | Foto profil | `src/assets/img/portrait.jpg` |
 
@@ -92,6 +93,40 @@ Menu **Terbitkan sekarang** butuh token GitHub di Script Properties (`GITHUB_TOK
 Setelah testimoni masuk dan dikonfirmasi, salin ke `src/_data/testimonials.yml` dengan `verified: true` dan catatan `consent`. Kutipan ditulis kata demi kata; potongan ditandai "…".
 
 **Salin email.** Tombol **Email me** dan alamat email di footer menyalin alamat ke clipboard dan menampilkan notifikasi, dengan tautan untuk membuka aplikasi email.
+
+## Di media (pemberitaan pihak ketiga)
+
+Berita di situs selain UMSIDA yang menyebut nama Anda tampil di bagian **Di media** pada halaman Talks. Kegiatan yang diberitakan mendapat lencana "Diberitakan …".
+
+**Tempat menaruh tautan:** tab **Berita** di Google Sheet "Testimoni Website".
+
+| Kolom | Isi |
+|---|---|
+| A. URL berita | Tautan asli berita |
+| B. Perma.cc | Misalnya `https://perma.cc/ABCD-1234` |
+| C. Wayback Machine | Misalnya `https://web.archive.org/web/20261201073210/https://…` |
+| D. Catatan | Catatan pribadi, tidak pernah dipublikasikan |
+
+Baris yang belum punya arsip Perma maupun Wayback otomatis berwarna oranye.
+
+**Alur kerja:**
+1. Tempel URL berita di Sheet. Arsipnya boleh menyusul.
+2. Minta Claude untuk "proses berita". Claude membaca berita baru, mengecek apakah nama Anda disebut, lalu menulis entrinya di `src/_data/press.yml`, berisi judul, media, tanggal, ringkasan dua bahasa, kutipan verbatim jika ada, dan tautan ke kegiatan.
+3. Tautan Perma atau Wayback yang ditempel di Sheet dibaca otomatis di setiap build. Pilih **Situs web → Terbitkan sekarang** agar langsung tampil.
+
+**Halaman status:** `/press-status/` (tidak ada di menu, tidak diindeks) menunjukkan jumlah berita yang tayang, yang belum punya arsip, dan tautan di Sheet yang belum diproses.
+
+**Aturan:**
+- `quote` hanya diisi kata-kata yang tercetak dalam tanda kutip di berita. Rilis dari umsida.ac.id ditolak oleh build.
+- `outlet_type` diisi salah satu dari:
+  - `organization` untuk portal resmi organisasi;
+  - `media` untuk media berita;
+  - `institution` untuk situs kampus atau lembaga lain.
+
+**Pemasangan sekali** (setelah PR ini di-merge):
+1. Salin isi `tools/testimonial-sheet/Code.gs` yang baru ke Apps Script, lalu simpan.
+2. Jalankan fungsi `setupBerita` sekali.
+3. Pilih Deploy → Manage deployments → ikon pensil → Version: New version → Deploy.
 
 ## Dua bahasa
 

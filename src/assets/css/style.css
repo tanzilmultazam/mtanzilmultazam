@@ -556,3 +556,17 @@ p { margin: 0 0 0.9em; }
 .chip { font: 0.9rem var(--sans); padding: 0.35rem 0.8rem; border: 1px solid var(--rule); background: var(--card); color: var(--ink); cursor: pointer; border-radius: 2px; }
 .chip:hover { border-color: var(--lapis); }
 .chip[aria-pressed="true"] { background: var(--lapis); border-color: var(--lapis); color: var(--paper); }
+
+/* Press coverage */
+.badge-press { background: color-mix(in srgb, var(--tile) 12%, transparent); color: var(--ink); border-color: color-mix(in srgb, var(--tile) 40%, transparent); text-decoration: none; }
+.badge-press:hover { border-color: var(--tile); }
+.press-list { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+.press-item { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.25rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+.press-outlet { margin: 0 0 .15rem; font-weight: 600; font-size: .9rem; color: var(--muted); }
+.press-type { font-weight: 400; font-size: .8rem; margin-left: .35rem; }
+.press-item .act-title a { color: var(--ink); text-decoration-color: var(--tile); }
+.press-quote { margin: .6rem 0 .4rem; padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--tile); }
+.press-quote p { margin: 0; font-style: italic; }
+.press-quote footer { font-size: .8rem; color: var(--muted); margin-top: .2rem; }
+.press-item .pid + .pid { margin-left: .8rem; }
+@media (max-width: 40rem) { .press-item { grid-template-columns: 1fr; } }

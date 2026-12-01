@@ -36,8 +36,16 @@ governance:
     role_id: Sekretaris merangkap Wakil Dewan Pengawas
     org: Relawan Jurnal Indonesia (RJI)
     start: 2022
-    end: 2026
+    end: 2026-07
     sources: [chat-2026-12-01, flyer-rji-kalsel-2024, undangan-crossref-25-rji-2025]
+  - id: svc-rji-supervisory-member
+    inst: [rji]
+    role: Member of the Supervisory Board
+    role_id: Anggota Dewan Pengawas
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2026-07
+    end: null
+    sources: [chat-2026-12-01, berita-unram-apjhi-2026]
   - id: svc-rji-product
     inst: [rji]
     role: Head of Product Development

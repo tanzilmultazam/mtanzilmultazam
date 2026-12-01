@@ -1,0 +1,84 @@
+---
+permalink: "/press-status/index.html"
+eleventyExcludeFromCollections: true
+---
+{%- set all = coverage.items.concat(coverage.queue) -%}
+{%- set noArch = all | rejectattr("perma") | rejectattr("wayback") -%}
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Status arsip berita</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--lapis:#1D3461;--tile:#13807C;--ink:#1A2230;--muted:#566072;--rule:#D5DBE4;--paper:#F6F7F9;--warn:#FCE8C8;--warnline:#C98A1E}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Public Sans",system-ui,sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:2rem 1rem 3rem}
+h1{font-size:1.5rem;color:var(--lapis);margin:0 0 .3rem}
+.lede{color:var(--muted);margin:0 0 1.2rem;max-width:48rem}
+.sum{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.sum li{background:#fff;border:1px solid var(--rule);padding:.55rem .9rem}
+.sum b{font-size:1.25rem;color:var(--lapis);margin-right:.35rem;font-variant-numeric:tabular-nums}
+.sum .is-warn{border-color:var(--warnline);background:var(--warn)}
+.note{background:var(--warn);border-left:3px solid var(--warnline);padding:.6rem .9rem;margin:0 0 1.2rem}
+.tbl{overflow-x:auto;background:#fff;border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;min-width:46rem}
+th,td{text-align:left;padding:.55rem .7rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:.82rem;color:var(--muted);font-weight:600;background:#FAFBFC}
+tr.no-arch{background:var(--warn)}
+td.url a{color:var(--ink);word-break:break-all}
+.t{display:block;font-weight:600}
+.yes{color:var(--tile);font-weight:600}
+.no{color:#9A5B00}
+.st{font-size:.82rem;white-space:nowrap}
+.q{color:#9A5B00}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Status arsip berita</h1>
+  <p class="lede">Halaman kerja, tidak ditautkan dari menu dan tidak diindeks mesin pencari. Data per {{ site.built }}. Tempel tautan Perma.cc atau Wayback di tab <strong>Berita</strong> pada Google Sheet, lalu pilih <em>Situs web → Terbitkan sekarang</em>.</p>
+
+  <ul class="sum">
+    <li><b>{{ coverage.items.length }}</b>tayang di situs</li>
+    <li class="{{ 'is-warn' if noArch.length }}"><b>{{ noArch.length }}</b>belum ada arsip</li>
+    <li class="{{ 'is-warn' if coverage.queue.length }}"><b>{{ coverage.queue.length }}</b>di Sheet, menunggu diproses</li>
+  </ul>
+
+  {%- if not coverage.sheetReached %}
+  <p class="note">Google Sheet belum terbaca saat build ini. Daftar di bawah hanya dari press.yml. Pastikan Apps Script sudah diperbarui (Deploy → Manage deployments → New version) dan tab Berita sudah dibuat.</p>
+  {%- endif %}
+  {%- if coverage.sheetProblems.length %}
+  <p class="note">Tautan di Sheet yang tidak dikenali: {{ coverage.sheetProblems | join("; ") }}. Perma harus berbentuk https://perma.cc/ABCD-1234; Wayback berbentuk https://web.archive.org/web/2026…/https://…</p>
+  {%- endif %}
+
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Berita</th><th>Perma.cc</th><th>Wayback</th><th>Status</th><th>Baris Sheet</th></tr></thead>
+    <tbody>
+    {%- for p in coverage.items | sortByDate %}
+      <tr class="{{ 'no-arch' if not (p.perma or p.wayback) }}">
+        <td class="url"><span class="t">{{ p.title }}</span>{{ p.outlet }}, {{ p.date }} · <a href="{{ p.url }}">buka</a></td>
+        <td>{% if p.perma %}<a class="yes" href="{{ p.perma }}">ada</a>{% else %}<span class="no">belum</span>{% endif %}</td>
+        <td>{% if p.wayback %}<a class="yes" href="{{ p.wayback }}">ada</a>{% else %}<span class="no">belum</span>{% endif %}</td>
+        <td class="st">Tayang</td>
+        <td>{{ p.sheetRow or "—" }}</td>
+      </tr>
+    {%- endfor %}
+    {%- for q in coverage.queue %}
+      <tr class="{{ 'no-arch' if not (q.perma or q.wayback) }}">
+        <td class="url"><a href="{{ q.url }}">{{ q.url }}</a></td>
+        <td>{% if q.perma %}<a class="yes" href="{{ q.perma }}">ada</a>{% else %}<span class="no">belum</span>{% endif %}</td>
+        <td>{% if q.wayback %}<a class="yes" href="{{ q.wayback }}">ada</a>{% else %}<span class="no">belum</span>{% endif %}</td>
+        <td class="st q">Menunggu diproses</td>
+        <td>{{ q.row }}</td>
+      </tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  </div>
+</main>
+</body>
+</html>

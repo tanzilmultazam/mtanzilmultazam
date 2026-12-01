@@ -176,7 +176,7 @@
   sources:
   - orcid
 - id: act-arsip-7
-  inst: [muhammadiyah]
+  inst: [muhammadiyah, uad]
   archive_id: '7'
   type: invited-talk
   scope: national
@@ -192,6 +192,7 @@
   doi: 10.5281/zenodo.18761768
   sources:
   - arsip-peta-2026
+  - press-2026-03-muhammadiyah-kripto
 - id: act-arsip-8
   inst: [icar-iihr]
   archive_id: '8'
