@@ -1702,10 +1702,10 @@
   sources: [flyer-rji-samarinda-2019]
 - id: act-2024-08-crossref-jakarta
   inst: [crossref, rji, pkp]
+  funded_by: [crossref]
   type: presentation
   scope: international
-  title: 'Crossref Jakarta: metadata and open scholarly communications (speaker for Relawan Jurnal Indonesia)'
-  title_id: 'Crossref Jakarta: metadata dan komunikasi ilmiah terbuka (pembicara mewakili Relawan Jurnal Indonesia)'
+  title: Metadata and open scholarly communications
   event: Crossref Jakarta, two-day event
   host: Crossref, with Relawan Jurnal Indonesia and the Public Knowledge Project
   host_id: Crossref, bersama Relawan Jurnal Indonesia dan Public Knowledge Project
@@ -1713,7 +1713,7 @@
   city: Jakarta
   countries: [ID]
   mode: null
-  sources: [flyer-crossref-jakarta-2024]
+  sources: [flyer-crossref-jakarta-2024, konfirmasi-email-pembiayaan]
 - id: act-2024-09-rji-uwgm
   inst: [rji, uwgm]
   type: presentation
@@ -1729,3 +1729,18 @@
   mode: null
   url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
   sources: [berita-rji-2024-09-28, foto-rji-uwgm-2024]
+- id: act-2024-09-rji-uwgm
+  inst: [rji, uwgm]
+  type: presentation
+  scope: national
+  title: 'Transformasi Jurnal: Integrasi AI dan Strategi Menuju Indeksasi Global'
+  title_en: 'Journal transformation: integrating AI and strategies for global indexing'
+  event: Workshop Relawan Jurnal Indonesia
+  host: Relawan Jurnal Indonesia and Universitas Widya Gama Mahakam
+  host_id: Relawan Jurnal Indonesia dan Universitas Widya Gama Mahakam
+  date: '2024-09-27'
+  city: Samarinda
+  countries: [ID]
+  mode: null
+  url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
+  sources: [berita-rji-2024-09, foto-rji-uwgm-2024]
