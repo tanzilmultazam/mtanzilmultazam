@@ -3,6 +3,7 @@
 
 governance:
   - id: svc-crossref-board
+    inst: [crossref]
     role: Member of the Board of Directors (elected)
     role_id: Anggota Dewan Direksi (terpilih)
     org: Crossref
@@ -12,6 +13,7 @@ governance:
     note_id: Terpilih untuk masa jabatan 2027–2029; masa jabatan belum dimulai.
     sources: [chat, library]
   - id: svc-rji-supervisory
+    inst: [rji]
     role: Co-founder and member of the Supervisory Board
     role_id: Pendiri dan anggota Dewan Pengawas
     org: Relawan Jurnal Indonesia (RJI)
@@ -21,6 +23,7 @@ governance:
     note_id: RJI menyediakan layanan DOI Crossref bagi jurnal dan penerbit di Indonesia.
     sources: [resume, library, orcid]
   - id: svc-rji-supervisory-chair
+    inst: [rji]
     role: Chair of the Supervisory Board
     role_id: Ketua Dewan Pengawas
     org: Relawan Jurnal Indonesia (RJI)
@@ -28,6 +31,7 @@ governance:
     end: 2022
     sources: [library]
   - id: svc-rji-product
+    inst: [rji]
     role: Head of Product Development
     role_id: Kepala Bidang Pengembangan Produk
     org: Relawan Jurnal Indonesia (RJI)
@@ -35,6 +39,7 @@ governance:
     end: null
     sources: [library]
   - id: svc-apjhi-certification
+    inst: [apjhi]
     role: Co-founder and Head of Certification
     role_id: Pendiri dan Ketua Bidang Sertifikasi
     org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
@@ -42,6 +47,7 @@ governance:
     end: null
     sources: [orcid, library]
   - id: svc-apjhi-vice
+    inst: [apjhi]
     role: Vice Chair
     role_id: Wakil Ketua
     org: Asosiasi Pengelola Jurnal Hukum Indonesia (APJHI)
@@ -49,6 +55,7 @@ governance:
     end: 2020
     sources: [orcid, library]
   - id: svc-fpptma-vice
+    inst: [fpptma]
     role: Vice Chair
     role_id: Wakil Ketua
     org: Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah, East Java
@@ -59,6 +66,7 @@ governance:
 
 community:
   - id: svc-doaj-ambassador
+    inst: [doaj]
     role: DOAJ Ambassador for Indonesia
     role_id: Duta DOAJ untuk Indonesia
     org: Directory of Open Access Journals
@@ -66,6 +74,7 @@ community:
     end: 2026
     sources: [orcid, library]
   - id: svc-crossref-ambassador
+    inst: [crossref]
     role: Crossref Ambassador for Indonesia
     role_id: Duta Crossref untuk Indonesia
     org: Crossref
@@ -73,6 +82,7 @@ community:
     end: 2022
     sources: [orcid]
   - id: svc-orcid-ambassador
+    inst: [orcid]
     role: ORCID Ambassador, Asia-Pacific
     role_id: Duta ORCID, Asia-Pasifik
     org: ORCID
@@ -82,6 +92,7 @@ community:
 
 editorial:
   - id: ed-yuridika
+    inst: [unair]
     role: Editor
     org: Yuridika, Universitas Airlangga
     start: 2019
@@ -89,6 +100,7 @@ editorial:
     url: https://e-journal.unair.ac.id/YDK/about/editorialTeam
     sources: [orcid, library]
   - id: ed-substantive-justice
+    inst: [umi]
     role: Editor
     org: Substantive Justice, Universitas Muslim Indonesia
     start: 2019
@@ -96,6 +108,7 @@ editorial:
     url: https://substantivejustice.id/index.php/sucila/about/editorialTeam
     sources: [orcid, library]
   - id: ed-novelty
+    inst: [uad]
     role: Editor
     org: Novelty, Universitas Ahmad Dahlan
     start: null
@@ -103,6 +116,7 @@ editorial:
     url: http://journal.uad.ac.id/index.php/Novelty/about/editorialTeam
     sources: [resume, library]
   - id: ed-undang
+    inst: [unja]
     role: Editor
     org: Undang Jurnal Hukum, Universitas Jambi
     start: 2020
@@ -110,6 +124,7 @@ editorial:
     url: https://ujh.unja.ac.id/index.php/home/about/editorialTeam
     sources: [orcid, library]
   - id: ed-melayunesia
+    inst: [unri]
     role: Editor
     org: Melayunesia Law, Universitas Riau
     start: null
@@ -117,6 +132,7 @@ editorial:
     url: https://myl.ejournal.unri.ac.id/index.php/ML/about/editorialTeam
     sources: [library]
   - id: ed-umsida-managing
+    inst: [umsida]
     role: Managing Editor
     role_id: Redaktur Pelaksana (Managing Editor)
     org: IJINS, IJLER, IJCCD and Academia Open, Universitas Muhammadiyah Sidoarjo
@@ -125,11 +141,11 @@ editorial:
     sources: [orcid]
 
 reviewer:
-  - { name: Hasanuddin Law Review, since: 2017 }
-  - { name: Media Hukum, since: 2018 }
-  - { name: "Al-Ihkam: Jurnal Hukum dan Pranata Sosial", since: 2018 }
-  - { name: Journal of Indonesian Legal Studies, since: 2020 }
-  - { name: Padjadjaran Jurnal Ilmu Hukum, since: 2022 }
+  - { name: Hasanuddin Law Review, since: 2017, inst: unhas }
+  - { name: Media Hukum, since: 2018, inst: umy }
+  - { name: "Al-Ihkam: Jurnal Hukum dan Pranata Sosial", since: 2018, inst: iainmadura }
+  - { name: Journal of Indonesian Legal Studies, since: 2020, inst: unnes }
+  - { name: Padjadjaran Jurnal Ilmu Hukum, since: 2022, inst: unpad }
 
 # Editor of international conference proceedings (from the library profile and Scopus).
 proceedings:
@@ -155,6 +171,7 @@ proceedings:
 
 advisory:
   - id: adv-hsbc-psf-consultant
+    inst: [hsbc, psf, sampoerna-univ]
     role: Program consultant, higher education and SME capacity-building programmes
     role_id: Konsultan program, peningkatan kapasitas pendidikan tinggi dan UMKM
     org: HSBC Indonesia and Putera Sampoerna Foundation (HSBC-PSF Project), with Sampoerna University
@@ -165,6 +182,7 @@ advisory:
     note_id: Program menjangkau lebih dari 2.500 dosen, 3.000 mahasiswa, dan 1.000 pelaku usaha lokal. Juga menjadi pakar intelijen pasar UMKM bagi lebih dari 550 wirausaha di enam kota (2019–2020).
     sources: [letter-of-recognition-hsbc-psf-2022]
   - id: adv-hsbc-psf-publishing
+    inst: [hsbc, psf]
     role: Lead of the Relawan Jurnal Indonesia expert team and invited speaker, Publishing Scientific Findings in Reputed International and National Journals Program
     role_id: Pemimpin tim pakar Relawan Jurnal Indonesia dan narasumber, Publishing Scientific Findings in Reputed International and National Journals Program
     org: HSBC-PSF Project
@@ -174,6 +192,7 @@ advisory:
     note_id: Diikuti lebih dari 1.100 dosen dari 15 kota.
     sources: [letter-of-recognition-hsbc-psf-2022]
   - id: adv-mk
+    inst: [mk]
     role: Adviser and speaker on AI in legal information systems and library development
     role_id: Narasumber dan pendamping tentang AI dalam sistem informasi hukum dan pengembangan perpustakaan
     org: Constitutional Court of the Republic of Indonesia
@@ -182,6 +201,7 @@ advisory:
     end: 2024
     sources: [resume, orcid]
   - id: adv-journal-assessor
+    inst: [kemdikti]
     role: Journal accreditation assessor (e-journal management)
     role_id: Asesor akreditasi jurnal ilmiah (bidang manajemen e-journal)
     org: Ministry of Research, Technology and Higher Education
@@ -190,6 +210,7 @@ advisory:
     end: 2020
     sources: [orcid, library, undangan-asesor-2018-2020]
   - id: adv-sinta-verifier
+    inst: [kemdikti]
     role: Member, SINTA verification team
     role_id: Anggota tim verifikasi SINTA
     org: Directorate General of Research and Development Strengthening, Ministry of Research, Technology and Higher Education
@@ -198,6 +219,7 @@ advisory:
     end: 2017
     sources: [sertifikat-verifikator-sinta-2017]
   - id: adv-notary-supervisor
+    inst: [kemenkum]
     role: Member, Regional Supervisory Council of Notaries
     role_id: Anggota Majelis Pengawas Daerah Notaris
     org: Majelis Pengawas Daerah Notaris, Sidoarjo
@@ -205,6 +227,7 @@ advisory:
     end: 2020
     sources: [orcid]
   - id: adv-lsp-pustaka
+    inst: [lsp-pustaka]
     role: Competency assessor
     role_id: Asesor kompetensi
     org: LSP Pustaka Ilmiah Elektronik
@@ -212,6 +235,7 @@ advisory:
     end: null
     sources: [library]
   - id: adv-lsp-penulis
+    inst: [lsp-penulis]
     role: Competency assessor
     role_id: Asesor kompetensi
     org: LSP Penulis dan Editor Profesional

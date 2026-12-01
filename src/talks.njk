@@ -28,6 +28,14 @@ eleventyComputed:
     {%- endfor %}
   </div>
 </section>
+<section class="band" id="institutions">
+  <div class="wrap">
+    <h2>{{ i18n.hosts_heading[lang] }}</h2>
+    <p class="lede">{{ i18n.hosts_lede[lang] | fmt({ n: reach.interacted.total, c: reach.interacted.countries.length }) }}</p>
+    {%- set r = reach.interacted %}{% set mode = "hosts" %}{% include "reach-list.njk" %}
+    <p class="note">{{ i18n.reach_lede[lang] }}</p>
+  </div>
+</section>
 <section class="band band-alt">
   <div class="wrap">
     <h2>{{ i18n.visits_title[lang] }}</h2>

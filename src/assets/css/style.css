@@ -452,3 +452,37 @@ p { margin: 0 0 0.9em; }
   :root:not([data-theme="light"]) body::before, :root:not([data-theme="light"]) body::after { background-image: url("../img/girih-dark.svg"); opacity: 0.22; }
 }
 @media print { body::before, body::after { display: none !important; } }
+
+/* Institutional network */
+.rb-univ { background: var(--lapis); } .rb-gov { background: var(--tile); } .rb-assoc { background: var(--ochre); }
+.rb-intl { background: #7A5C99; } .rb-corp { background: var(--muted); }
+:root[data-theme="dark"] .rb-intl { background: #B79CD6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rb-intl { background: #B79CD6; } }
+.reach-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+.reach-card { background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--tile); padding: 1.1rem 1.25rem 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.reach-num { margin: 0; display: flex; gap: 0.9rem; align-items: baseline; }
+.reach-num b { font-family: var(--serif); font-size: 3.2rem; line-height: 0.9; color: var(--lapis); font-weight: 600; font-variant-numeric: lining-nums; }
+.reach-num span { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+.reach-bar { display: flex; height: 0.6rem; gap: 2px; border-radius: 2px; overflow: hidden; }
+.reach-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.86rem; color: var(--muted); }
+.reach-legend li { display: flex; align-items: center; gap: 0.35rem; }
+.reach-legend i, .inst-group h3 i { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px; flex: none; }
+.reach-legend b { color: var(--ink); }
+.reach-flags { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; font-size: 0.86rem; color: var(--muted); }
+.reach-flags span { margin-right: 0.3rem; }
+.reach-flags .flag { box-shadow: 0 0 0 1px var(--rule); }
+.reach-link { margin-top: auto; font-weight: 600; font-size: 0.92rem; }
+.inst-group { margin-top: 1.75rem; }
+.inst-group h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.05rem; color: var(--lapis); margin: 0 0 0.5rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--rule); }
+.inst-group h3 span { font-family: var(--sans); font-weight: 400; font-size: 0.85rem; color: var(--muted); }
+.inst-list { list-style: none; margin: 0; padding: 0; columns: 2 22rem; column-gap: 2rem; }
+.inst-list > li { break-inside: avoid; display: grid; grid-template-columns: 20px 1fr; column-gap: 0.6rem; padding: 0.35rem 0; border-bottom: 1px dashed var(--rule); font-size: 0.93rem; }
+.inst-list .flag { margin-top: 0.25rem; box-shadow: 0 0 0 1px var(--rule); }
+.inst-meta { grid-column: 2; font-size: 0.8rem; color: var(--muted); }
+.inst-list-roles { columns: 1; }
+.inst-list-roles > li { padding: 0.55rem 0; }
+.inst-name { font-weight: 600; }
+.inst-roles { grid-column: 2; list-style: none; margin: 0.15rem 0 0; padding: 0; font-size: 0.86rem; color: var(--ink); }
+.inst-roles li { padding-left: 0.85rem; position: relative; }
+.inst-roles li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.32rem; height: 0.32rem; background: var(--tile); transform: rotate(45deg); }
+.inst-roles span { color: var(--muted); font-size: 0.8rem; }

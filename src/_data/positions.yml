@@ -2,6 +2,7 @@
 # Dates are YYYY or YYYY-MM. Only mark a position current if it still is.
 # Indonesian text goes in the fields ending in _id.
 - id: pos-rank-lektor-kepala
+  inst: [umsida]
   title: Lektor Kepala (Associate Professor) in Business and Technology Law
   title_id: Lektor Kepala, ranting ilmu Hukum Bisnis dan Teknologi
   org: Universitas Muhammadiyah Sidoarjo
@@ -13,6 +14,7 @@
   sources: [sk-kenaikan-jabatan, sertifikat-ujikom]
 
 - id: pos-rank-lektor
+  inst: [umsida]
   title: Lektor (Assistant Professor)
   title_id: Lektor
   org: Universitas Muhammadiyah Sidoarjo
@@ -22,6 +24,7 @@
   sources: [sk-kenaikan-jabatan]
 
 - id: pos-umsida-lecturer
+  inst: [umsida]
   title: Lecturer, Department of Law
   title_id: Dosen Program Studi Hukum
   org: Universitas Muhammadiyah Sidoarjo
@@ -33,6 +36,7 @@
   sources: [orcid, resume, library]
 
 - id: pos-umsida-library-director
+  inst: [umsida]
   title: Director of the University Library
   title_id: Direktur Perpustakaan
   org: Universitas Muhammadiyah Sidoarjo
@@ -44,6 +48,7 @@
   sources: [orcid, resume, library]
 
 - id: pos-silkroad-director
+  inst: [silkroad-rn]
   title: Founder and Director
   title_id: Pendiri dan Direktur
   org: Silkroad Research Network
@@ -56,6 +61,7 @@
   sources: [orcid, resume, library]
 
 - id: pos-muhammadiyah-tarjih-advisor
+  inst: [muhammadiyah]
   title: Expert Advisor on the crypto-asset fatwa
   title_id: Tenaga Ahli penyusunan fatwa aset kripto
   org: Majelis Tarjih dan Tajdid, Muhammadiyah
@@ -67,6 +73,7 @@
   sources: [resume]
 
 - id: pos-crossref-gls-consultant
+  inst: [crossref]
   title: Consultant, Grant Linking System (Asia)
   title_id: Konsultan Grant Linking System (Asia)
   org: Crossref
@@ -79,6 +86,7 @@
   sources: [orcid, library]
 
 - id: pos-umsida-publication-center
+  inst: [umsida]
   title: Head of the Scientific Publication Center
   title_id: Kepala Pusat Publikasi Ilmiah
   org: Universitas Muhammadiyah Sidoarjo
@@ -90,6 +98,7 @@
   sources: [resume, library, orcid]
 
 - id: pos-rechtsidee-eic
+  inst: [umsida]
   title: Editor-in-Chief, Rechtsidee
   title_id: Ketua Dewan Redaksi, Rechtsidee
   org: Universitas Muhammadiyah Sidoarjo
@@ -99,6 +108,7 @@
   sources: [orcid]
 
 - id: pos-fkpt-researcher
+  inst: [bnpt]
   title: Researcher
   title_id: Peneliti
   org: Forum Koordinasi Penanggulangan Terorisme, East Java (affiliated with BNPT)

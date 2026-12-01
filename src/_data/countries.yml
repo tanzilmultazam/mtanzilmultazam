@@ -10,3 +10,8 @@ SG: { en: Singapore, id: Singapura, iso_n3: "702" }
 TH: { en: Thailand, id: Thailand, iso_n3: "764" }
 TJ: { en: Tajikistan, id: Tajikistan, iso_n3: "762" }
 UZ: { en: Uzbekistan, id: Uzbekistan, iso_n3: "860" }
+# Countries of institutions only (not places visited)
+CA: { en: Canada, id: Kanada, iso_n3: "124" }
+GB: { en: United Kingdom, id: Britania Raya, iso_n3: "826" }
+KR: { en: South Korea, id: Korea Selatan, iso_n3: "410" }
+US: { en: United States, id: Amerika Serikat, iso_n3: "840" }

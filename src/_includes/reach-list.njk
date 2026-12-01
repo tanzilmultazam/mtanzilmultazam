@@ -1,0 +1,23 @@
+{#- Institution list grouped by type. Set `r` (reach.interacted or reach.trusted) and `mode` ("hosts" or "trusted"). -#}
+{%- for g in r.groups %}
+<div class="inst-group">
+  <h3><i class="rb-{{ g.type }}" aria-hidden="true"></i>{{ i18n.reach_types[g.type][lang] }} <span>{{ g.items.length }}</span></h3>
+  <ul class="inst-list{% if mode == 'trusted' %} inst-list-roles{% endif %}">
+    {%- for i in g.items %}
+    <li>
+      <img class="flag" src="/assets/flags/{{ i.country | lower }}.svg" alt="{{ countries[i.country][lang] }}" title="{{ countries[i.country][lang] }}" width="20" height="15">
+      <span class="inst-name">{{ i.name_en if (lang == "en" and i.name_en) else i.name }}</span>
+      {%- if mode == "trusted" %}
+      <ul class="inst-roles">{% for ro in i.roles %}<li>{{ ro.role_id if (lang == "id" and ro.role_id) else ro.role }}{% set per = ro.start | period(ro.end, lang) if ro.start else "" %}{% if per %} <span>{{ per }}</span>{% endif %}</li>{% endfor %}</ul>
+      {%- else %}
+      {%- set bits = [] %}
+      {%- if i.activities %}{% set bits = (bits.push(i18n.reach_act_one[lang] if i.activities == 1 else i18n.reach_acts[lang] | fmt({ n: i.activities })), bits) %}{% endif %}
+      {%- if i.visits %}{% set bits = (bits.push(i18n.reach_visit_one[lang] if i.visits == 1 else i18n.reach_visits[lang] | fmt({ n: i.visits })), bits) %}{% endif %}
+      {%- if i.roles.length %}{% set bits = (bits.push(i18n.reach_role_one[lang] if i.roles.length == 1 else i18n.reach_roles[lang] | fmt({ n: i.roles.length })), bits) %}{% endif %}
+      <span class="inst-meta">{{ bits | join(" · ") }}</span>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</div>
+{%- endfor %}
