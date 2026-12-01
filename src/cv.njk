@@ -94,7 +94,7 @@ eleventyExcludeFromCollections: true
       <h2>{{ i18n.grants[lang] }}</h2>
       <ul class="cv-list">
         {%- for g in funding.grants | sortByStart %}
-        <li class="cv-row"><span class="cv-when">{{ g.start | period(g.end, lang) }}</span><span class="cv-what">{{ g.title }}{% if lang == "en" and g.title_en %} [{{ g.title_en }}]{% endif %}. {{ g | tr("funder", lang) }}.</span></li>
+        <li class="cv-row"><span class="cv-when">{{ g.start | period(g.end, lang) }}</span><span class="cv-what">{{ g.title }}{% if lang == "en" and g.title_en %} [{{ g.title_en }}]{% endif %}. {{ g | tr("funder", lang) }}.{% set gr = g | tr("role", lang) %}{% if gr %} {{ gr }}.{% endif %}</span></li>
         {%- endfor %}
       </ul>
     </section>

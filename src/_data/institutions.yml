@@ -95,6 +95,12 @@ tsuc: { name: "Tajik State University of Commerce (Institute of Economy and Trad
 isamidinov: { name: "I. Ch. Isamidinov teacher-training institute", type: univ, country: KG }
 adam-univ: { name: "Adam University", type: univ, country: KG }
 kgafks: { name: "Kyrgyz State Academy of Physical Culture and Sports", type: univ, country: KG }
+zhezu: { name: "Zhezkazgan University named after O.A. Baikonurov", type: univ, country: KZ }
+ssuv: { name: "Samarkand State University of Veterinary Medicine, Livestock and Biotechnologies", type: univ, country: UZ }
+au-plovdiv: { name: "Agricultural University – Plovdiv", type: univ, country: BG }
+urk: { name: "University of Agriculture in Krakow", type: univ, country: PL }
+tus: { name: "Technological University of the Shannon: Midlands Midwest", type: univ, country: IE }
+upi: { name: "Universitas Pendidikan Indonesia", type: univ, country: ID }
 smu: { name: "Singapore Management University", type: univ, country: SG }
 burapha: { name: "Burapha University", type: univ, country: TH }
 uaemex: { name: "Universidad Autónoma del Estado de México", type: univ, country: MX }
@@ -126,6 +132,7 @@ lsp-pustaka: { name: "LSP Pustaka Ilmiah Elektronik", type: assoc, country: ID }
 lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country: ID }
 
 # --- International ---
+eu-eacea: { name: "European Union, through the European Education and Culture Executive Agency (EACEA)", type: intl, country: BE }
 science-europe: { name: "Science Europe", type: intl, country: BE }
 crossref: { name: "Crossref", type: intl, country: US }
 doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB }

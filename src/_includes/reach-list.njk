@@ -13,6 +13,7 @@
       {%- set bits = [] %}
       {%- if i.activities %}{% set bits = (bits.push(i18n.reach_act_one[lang] if i.activities == 1 else i18n.reach_acts[lang] | fmt({ n: i.activities })), bits) %}{% endif %}
       {%- if i.visits %}{% set bits = (bits.push(i18n.reach_visit_one[lang] if i.visits == 1 else i18n.reach_visits[lang] | fmt({ n: i.visits })), bits) %}{% endif %}
+      {%- if i.projects %}{% set bits = (bits.push(i18n.reach_project_one[lang] if i.projects == 1 else i18n.reach_projects[lang] | fmt({ n: i.projects })), bits) %}{% endif %}
       {%- if i.roles.length %}{% set bits = (bits.push(i18n.reach_role_one[lang] if i.roles.length == 1 else i18n.reach_roles[lang] | fmt({ n: i.roles.length })), bits) %}{% endif %}
       <span class="inst-meta">{{ bits | join(" · ") }}</span>
       {%- endif %}

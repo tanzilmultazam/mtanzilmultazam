@@ -92,7 +92,10 @@ for (const v of load("visits.yml")) {
 }
 for (const r of load("positions.yml")) checkInst("positions.yml", r);
 for (const g of ["governance", "community", "editorial", "advisory", "reviewer"]) for (const r of service[g] ?? []) checkInst(`service.yml ${g}`, r);
-for (const g of ["grants", "awards"]) for (const r of funding[g] ?? []) checkInst(`funding.yml ${g}`, r);
+for (const g of ["grants", "awards"]) for (const r of funding[g] ?? []) {
+  checkInst(`funding.yml ${g}`, r);
+  for (const id of [].concat(r.partners ?? [])) if (!insts[id]) err(`funding.yml ${g}`, r.id, `partner "${id}" is not in institutions.yml`);
+}
 
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");

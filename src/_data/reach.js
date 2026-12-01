@@ -12,7 +12,7 @@ export default function () {
   const insts = read("institutions.yml");
   const service = read("service.yml");
   const funding = read("funding.yml");
-  const rows = Object.fromEntries(Object.entries(insts).map(([id, i]) => [id, { id, ...i, activities: 0, visits: 0, roles: [] }]));
+  const rows = Object.fromEntries(Object.entries(insts).map(([id, i]) => [id, { id, ...i, activities: 0, visits: 0, projects: 0, roles: [] }]));
   const ids = (rec) => [].concat(rec.inst ?? []);
 
   for (const a of read("activities.yml")) for (const id of ids(a)) rows[id].activities++;
@@ -38,7 +38,9 @@ export default function () {
   }
   for (const r of service.reviewer ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "reviewer", role: `Reviewer, ${r.name}`, role_id: `Mitra bestari, ${r.name}`, start: r.since, end: null, current: true });
   for (const r of funding.awards ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "honour", role: r.title, role_id: r.title_id, start: r.date ?? r.year, end: r.date ?? r.year, current: false });
-  for (const r of funding.grants ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "grant", role: "Research grant", role_id: "Hibah penelitian", start: r.start, end: r.end, current: false });
+  for (const r of funding.grants ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "grant", role: r.role ? `Grant: ${r.title}` : "Research grant", role_id: r.role ? `Hibah: ${r.title}` : "Hibah penelitian", start: r.start, end: r.end, current: false });
+  // Consortium partners in funded projects: worked with, not a role they gave.
+  for (const r of funding.grants ?? []) for (const id of [].concat(r.partners ?? [])) rows[id].projects++;
   // Travel paid by the host or a funder counts as trust: they paid to bring me there.
   for (const a of [...read("activities.yml"), ...read("visits.yml")]) for (const id of [].concat(a.funded_by ?? [])) {
     if (!a.date) continue;
@@ -48,9 +50,9 @@ export default function () {
 
   const all = Object.values(rows);
   for (const r of all) {
-    r.interacted = r.activities + r.visits + r.roles.length > 0;
+    r.interacted = r.activities + r.visits + r.projects + r.roles.length > 0;
     r.trusted = r.roles.length > 0;
-    r.weight = r.activities + r.visits + r.roles.length;
+    r.weight = r.activities + r.visits + r.projects + r.roles.length;
   }
   const counted = all.filter((r) => !r.own);
   const summarise = (list) => ({

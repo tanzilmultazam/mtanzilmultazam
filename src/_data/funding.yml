@@ -2,6 +2,19 @@
 # Grant titles stay in their original language (title); title_en is the English
 # translation, shown only on the English site.
 grants:
+  - id: grant-2026-inspire21
+    inst: [eagi, eu-eacea]
+    partners: [zhezu, ssuv, au-plovdiv, urk, tsue, tus, upi]
+    title: "INSPIRE 21: Empowering International Cooperation and Skills for Sustainable Growth in the 21st Century"
+    funder: "European Union, Erasmus+ Capacity Building in Higher Education (ERASMUS-EDU-2026-CBHE), project 101323465; coordinated by the A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan"
+    funder_id: "Uni Eropa, Erasmus+ Capacity Building in Higher Education (ERASMUS-EDU-2026-CBHE), proyek 101323465; dikoordinasikan oleh A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan"
+    role: Partner coordinator and LEAR (Legal Entity Appointed Representative) for Universitas Muhammadiyah Sidoarjo, one of nine partners from six countries
+    role_id: Koordinator mitra dan LEAR (Legal Entity Appointed Representative) Universitas Muhammadiyah Sidoarjo, salah satu dari sembilan mitra dari enam negara
+    start: 2026-11
+    end: 2029-10
+    type: grant
+    url: https://egi.edu.kz/en/2026/10/30/eagi-stal-koordinatorom-novogo-proekta-erasmus-cbhe-inspire-21/
+    sources: [proposal-101323465, berita-eagi-2026-10-30]
   - id: grant-2023-aml-blockchain
     inst: [umsida]
     title: Pola pencucian uang pada ekosistem blockchain sebagai penunjang Program MBKM di Mata Kuliah Kejahatan Teknologi Informasi

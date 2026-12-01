@@ -204,6 +204,8 @@ export_formats:
 funded_by: { en: "Travel funded by {x}", id: "Perjalanan dibiayai oleh {x}" }
 travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undangan yang dibiayai" }
 travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
+reach_projects: { en: "{n} joint projects", id: "{n} proyek bersama" }
+reach_project_one: { en: "1 joint project", id: "1 proyek bersama" }
 reach_heading: { en: "Institutional network", id: "Jejaring institusi" }
 reach_lede: { en: "Counted once per institution: faculties, institutes, branches and journals are merged into their university, and agencies into their ministry. Universitas Muhammadiyah Sidoarjo, my own institution, is not counted.", id: "Dihitung satu kali per institusi: fakultas, lembaga, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya. Universitas Muhammadiyah Sidoarjo, institusi saya sendiri, tidak dihitung." }
 reach_interacted: { en: "institutions have hosted my talks and workshops, partnered on visits and agreements, or given me a role", id: "institusi telah mengundang saya sebagai narasumber, menjadi tuan rumah, bermitra dalam kunjungan dan kerja sama, atau memberi saya peran" }
