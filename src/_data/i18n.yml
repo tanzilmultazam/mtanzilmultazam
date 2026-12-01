@@ -286,3 +286,16 @@ tf:
   thanks_title: { en: "Thank you", id: "Terima kasih" }
   thanks: { en: "Your testimonial has been sent. I will confirm with you by email before it appears on the site.", id: "Testimoni Anda sudah terkirim. Saya akan mengonfirmasi lewat email sebelum testimoni ditampilkan." }
   thanks_mail: { en: "Your email app should now open with your testimonial filled in. Press send there to finish.", id: "Aplikasi email Anda akan terbuka dengan testimoni yang sudah terisi. Tekan kirim di sana untuk menyelesaikan." }
+
+# Press coverage
+press_heading: { en: "In the media", id: "Di media" }
+press_lede: { en: "Reports on other sites that name me as a speaker or summarise my views. Universitas Muhammadiyah Sidoarjo's own releases are not included. Summaries are mine; quotations are copied from the article.", id: "Pemberitaan di situs lain yang menyebut saya sebagai narasumber atau meringkas pandangan saya. Rilis Universitas Muhammadiyah Sidoarjo sendiri tidak dimasukkan. Ringkasan ditulis oleh saya; kutipan disalin dari berita." }
+press_badge: { en: "Reported by {x}", id: "Diberitakan {x}" }
+press_archive: { en: "Archived copy (Perma.cc)", id: "Salinan arsip (Perma.cc)" }
+press_read: { en: "Read the article", id: "Baca berita" }
+press_quoted: { en: "Quoted in the article", id: "Dikutip dalam berita" }
+press_see_talk: { en: "See the talk", id: "Lihat kegiatannya" }
+press_types:
+  organization: { en: "Organisation portal", id: "Portal organisasi" }
+  media: { en: "News outlet", id: "Media daring" }
+  institution: { en: "Institution website", id: "Situs institusi" }

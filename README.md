@@ -18,6 +18,7 @@ membangun ulang situs dalam 1–2 menit.
 | Pendidikan | `src/_data/education.yml` |
 | Organisasi, editor, reviewer, editor prosiding, asesor | `src/_data/service.yml` |
 | Hibah dan penghargaan | `src/_data/funding.yml` |
+| Berita di situs lain (Di media) | `src/_data/press.yml` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
 | Foto profil | `src/assets/img/portrait.jpg` |
 
@@ -92,6 +93,25 @@ Menu **Terbitkan sekarang** butuh token GitHub di Script Properties (`GITHUB_TOK
 Setelah testimoni masuk dan dikonfirmasi, salin ke `src/_data/testimonials.yml` dengan `verified: true` dan catatan `consent`. Kutipan ditulis kata demi kata; potongan ditandai "…".
 
 **Salin email.** Tombol **Email me** dan alamat email di footer menyalin alamat ke clipboard dan menampilkan notifikasi, dengan tautan untuk membuka aplikasi email.
+
+## Di media (pemberitaan pihak ketiga)
+
+Berita di situs selain UMSIDA yang menyebut nama Anda secara substantif, sebagai narasumber, dikutip, atau pandangan Anda diringkas, dicatat di `src/_data/press.yml`. Berita tampil di bagian **Di media** pada halaman Talks. Kegiatan yang diberitakan mendapat lencana "Diberitakan …".
+
+Langkah menambah berita:
+1. Buat arsip di Perma.cc dari URL berita. Salin tautannya, misalnya `https://perma.cc/ABCD-1234`.
+2. Tambahkan entri baru di `press.yml`. Isi `activity` dengan id kegiatan yang diliput, jika ada.
+3. `quote` hanya boleh berisi kata-kata yang tercetak di dalam tanda kutip di berita, disalin persis. Jika berita hanya memparafrasekan, kosongkan `quote`.
+4. `outlet_type` diisi sesuai jenis sumber:
+   - `organization` untuk portal resmi organisasi, misalnya muhammadiyah.or.id;
+   - `media` untuk media berita;
+   - `institution` untuk situs kampus atau lembaga lain.
+
+Build akan berhenti jika:
+- URL berita berasal dari umsida.ac.id;
+- tautan arsip bukan Perma.cc.
+
+Build hanya memberi peringatan, tanpa berhenti, jika berita belum punya arsip.
 
 ## Dua bahasa
 

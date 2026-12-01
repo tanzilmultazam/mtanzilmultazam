@@ -1,0 +1,39 @@
+# Coverage by third parties: news or reports on other sites that name Tanzil substantively
+# (as speaker, quoted, or with his views summarised). UMSIDA's own releases are not listed here.
+#
+# Fields
+#   id           press-YYYY-MM-slug
+#   outlet       site name as the reader knows it
+#   outlet_type  organization (official portal of an organisation) | media (news or opinion outlet)
+#                | institution (another university or agency's own site)
+#   title        headline exactly as published
+#   author       byline as published ("Redaksi" when unsigned)
+#   date         publication date, quoted 'YYYY-MM-DD'
+#   url          original link
+#   archive      Perma.cc link (https://perma.cc/XXXX-XXXX). Leave empty until made; the build warns.
+#   activity     id in activities.yml that the article reports, if any
+#   summary / summary_en   one sentence written by us, describing what the article says about him
+#   quote        optional; only words printed inside quotation marks in the article, copied verbatim
+- id: press-2026-03-muhammadiyah-kripto
+  outlet: muhammadiyah.or.id
+  outlet_type: organization
+  title: "Menimbang Rasionalitas Investasi Kripto antara Inovasi Teknologi dan Risiko Spekulasi"
+  author: ilham
+  date: '2026-03-01'
+  url: https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/
+  archive:
+  activity: act-arsip-7
+  summary: Liputan Halaqah Nasional Hukum Investasi Kripto di Universitas Ahmad Dahlan, memuat paparan tentang aspek praktis investasi dan trading aset kripto serta risikonya.
+  summary_en: Report on the national halaqah on crypto-investment law at Universitas Ahmad Dahlan, covering his talk on the practical side and risks of crypto-asset investment and trading.
+  quote: "Keinginan kaya instan melalui kripto justru sering berakhir bangkrut instan"
+- id: press-2025-12-ibtimes-kripto
+  outlet: IBTimes.ID
+  outlet_type: media
+  title: "Muhammadiyah Mulai Mengkaji Cryptocurrency dan Blockchain"
+  author: Redaksi IBTimes.ID
+  date: '2025-12-21'
+  url: https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/
+  archive:
+  activity: act-arsip-10-11
+  summary: Liputan kajian Majelis Tarjih dan Tajdid PP Muhammadiyah tentang kripto dan blockchain; meringkas pandangannya bahwa kripto lebih tepat dipahami sebagai aset digital, bukan uang, dan bahwa risiko keamanan terbesar ada pada pengelolaan kunci privat oleh pengguna.
+  summary_en: Report on the Muhammadiyah Tarjih Council's study of cryptocurrency and blockchain, summarising his view that crypto is better understood as a digital asset than as money, and that the largest security risk lies in how users keep their private keys.

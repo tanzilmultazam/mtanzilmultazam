@@ -28,6 +28,34 @@ eleventyComputed:
     {%- endfor %}
   </div>
 </section>
+{%- if press.length %}
+<section class="band band-alt" id="press" aria-labelledby="press-heading">
+  <div class="wrap">
+    <h2 id="press-heading">{{ i18n.press_heading[lang] }}</h2>
+    <p class="lede">{{ i18n.press_lede[lang] }}</p>
+    <ol class="press-list">
+      {%- for pr in press | sortByDate %}
+      {%- set pa = (activities | where("id", pr.activity))[0] if pr.activity else null %}
+      <li class="press-item" id="{{ pr.id }}">
+        <p class="act-date">{{ pr.date | date(lang) }}</p>
+        <div>
+          <p class="press-outlet">{{ pr.outlet }} <span class="press-type">{{ i18n.press_types[pr.outlet_type][lang] }}</span></p>
+          <p class="act-title"><a href="{{ pr.url }}" lang="id">{{ pr.title }}</a></p>
+          <p class="act-meta">{{ pr | tr("summary", lang) }}</p>
+          {%- if pr.quote %}
+          <blockquote class="press-quote" lang="id"><p>&ldquo;{{ pr.quote }}&rdquo;</p><footer>{{ i18n.press_quoted[lang] }}</footer></blockquote>
+          {%- endif %}
+          <p class="act-place">
+            <a class="pid" href="{{ pr.url }}">{{ i18n.press_read[lang] }}</a>
+            {%- if pr.archive %} <a class="pid" href="{{ pr.archive }}">{{ i18n.press_archive[lang] }}</a>{% endif %}
+            {%- if pa %} <a class="pid" href="#{{ pa.id }}">{{ i18n.press_see_talk[lang] }}</a>{% endif %}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
 <section class="band" id="institutions">
   <div class="wrap">
     <h2>{{ i18n.hosts_heading[lang] }}</h2>
