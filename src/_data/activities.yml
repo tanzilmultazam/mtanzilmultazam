@@ -442,15 +442,17 @@
   type: invited-talk
   scope: international
   title: 'From Research to Citability: Publication Strategies for Achieving Career Excellence'
-  event: Global Knowledge Week 2024 – the first international educational event in Central Asia
+  event: World Knowledge Week, Nobel Fest x Teacher's Summit 2024
   host: Nobel Fest and Nazarbayev University Kazakhstan
   date: '2024-11-21'
   city: Astana
   countries:
   - KZ
   mode: null
+  url: https://library.umsida.ac.id/prestasi-global-perpustakaan-umsida-direktur-diundang-sebagai-pembicara-di-nobel-fest-2024/
   sources:
   - arsip-peta-2026
+  - laman-perpustakaan-2024-11-22
 - id: act-arsip-23
   inst: [eagi]
   funded_by: [eagi]

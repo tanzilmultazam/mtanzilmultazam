@@ -83,7 +83,7 @@
   end: 2026-10
   summary: Engagement with research funders in Asia on registering grants and linking them to publications.
   summary_id: Pendampingan lembaga pendana riset di Asia untuk mendaftarkan hibah dan menautkannya ke publikasi.
-  sources: [orcid, library]
+  sources: [orcid, library, kontrak-kontraktor-crossref-2026-03-16]
 
 - id: pos-umsida-publication-center
   inst: [umsida]
