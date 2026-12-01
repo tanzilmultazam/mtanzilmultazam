@@ -166,6 +166,10 @@
   country: ID
   lat: -0.95
   lon: 100.35
+- name: Pekanbaru
+  country: ID
+  lat: 0.51
+  lon: 101.45
 - name: Jambi
   country: ID
   lat: -1.61

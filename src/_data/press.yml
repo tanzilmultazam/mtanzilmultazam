@@ -150,3 +150,29 @@
   activity: act-2020-03-unida-gontor
   summary: Report on the journal literacy workshop for 41 editors from 26 UNIDA Gontor journals, naming me as one of the two speakers, on peer review with OJS 2, publication ethics and national accreditation.
   summary_id: Laporan Lokakarya Literasi Jurnal bagi 41 pengelola dari 26 jurnal UNIDA Gontor, yang menyebut saya sebagai salah satu dari dua pemateri, tentang peer review dengan OJS 2, etika publikasi, dan akreditasi nasional.
+- id: press-2018-09-riaureview-unilak
+  outlet: RiauReview.com
+  outlet_type: media
+  title: "Rektor Unilak Sambut Hangat Rektor Sampoerna University Hadir"
+  author: Redaksi
+  date: '2018-09-27'
+  url: https://riaureview.com/news/detail/2897/pendidikan/adv/pekanbaru/rektor-unilak-sambut-hangat-rektor-sampoerna-university-hadir
+  lang: id
+  perma: https://perma.cc/X4MK-U8TD
+  wayback:
+  activity: act-2018-09-hsbc-unilak
+  summary: Report on the two-day research and publication seminar and workshop at Universitas Lancang Kuning, naming me among the Relawan Jurnal Indonesia speakers.
+  summary_id: Liputan seminar dan workshop penelitian dan publikasi dua hari di Universitas Lancang Kuning, yang menyebut saya di antara narasumber dari Relawan Jurnal Indonesia.
+- id: press-2019-02-ut-batch1
+  outlet: andri.staff.ut.ac.id (Universitas Terbuka)
+  outlet_type: blog
+  title: "LPPM-UT Genjot Publikasi Ilmiah"
+  author: Andriyansah
+  date: '2019-02-13'
+  url: https://andri.staff.ut.ac.id/lppm-ut-genjot-publikasi-ilmiah/
+  lang: id
+  perma: https://perma.cc/5MWN-QAUT
+  wayback:
+  activity: act-2019-02-ut-pendampingan
+  summary: Report on the first batch of LPPM Universitas Terbuka's mentoring for publishing in reputable journals in Bogor, naming me among the mentors.
+  summary_id: Laporan pendampingan penulisan artikel jurnal bereputasi Batch-1 oleh LPPM Universitas Terbuka di Bogor, yang menyebut saya sebagai salah satu pendamping.

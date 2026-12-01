@@ -30,6 +30,7 @@ ung: { name: "Universitas Negeri Gorontalo", type: univ, country: ID }
 utm: { name: "Universitas Trunojoyo Madura", type: univ, country: ID }
 ut: { name: "Universitas Terbuka", type: univ, country: ID }
 unida-gontor: { name: "Universitas Darussalam Gontor", type: univ, country: ID }
+unilak: { name: "Universitas Lancang Kuning", type: univ, country: ID }
 unsika: { name: "Universitas Singaperbangsa Karawang", type: univ, country: ID }
 upnjatim: { name: "UPN \"Veteran\" Jawa Timur", type: univ, country: ID }
 upnvj: { name: "UPN \"Veteran\" Jakarta", type: univ, country: ID }

@@ -125,6 +125,8 @@ function setupBerita() {
       ["https://andri.staff.ut.ac.id/akomodasi-keinginan-dosen-ut-publis-pada-jurnal-bereputasi-lppm-fasilitas-dengan-batch-2/", "https://perma.cc/9WHB-QJFC", ""],
       ["https://ep.usu.ac.id/index.php/pengumuman/211-e-workshop-peningkatan-kompetensi-penelitian.html", "https://perma.cc/BUH3-FZ89", ""],
       ["https://id.creativecommons.net/2020/02/02/diskusi-untuk-bidang-publikasi-karya-ilmiah-daring-dengan-perwakilan-doaj/", "https://perma.cc/FSC4-7YB3", ""],
+      ["https://riaureview.com/news/detail/2897/pendidikan/adv/pekanbaru/rektor-unilak-sambut-hangat-rektor-sampoerna-university-hadir", "https://perma.cc/X4MK-U8TD", ""],
+      ["https://andri.staff.ut.ac.id/lppm-ut-genjot-publikasi-ilmiah/", "https://perma.cc/5MWN-QAUT", ""],
     ];
     sh.getRange(2, 1, seed.length, 3).setValues(seed);
   }

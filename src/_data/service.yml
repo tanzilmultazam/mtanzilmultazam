@@ -24,12 +24,13 @@ governance:
     sources: [resume, library, orcid]
   - id: svc-rji-supervisory-chair
     inst: [rji]
-    role: Chair of the Supervisory Board
-    role_id: Ketua Dewan Pengawas
+    role: Chair of the Supervisory Board (two terms, 2016–2019 and 2019–2022)
+    role_id: Ketua Dewan Pengawas (dua periode, 2016–2019 dan 2019–2022)
     org: Relawan Jurnal Indonesia (RJI)
-    start: 2017
+    start: 2016-12
     end: 2022
-    sources: [library]
+    url: https://relawanjurnal.id/dewan-pengawas/
+    sources: [library, relawanjurnal-dewan-pengawas, berita-ihdn-munas-rji-2019]
   - id: svc-rji-supervisory-secretary
     inst: [rji]
     role: Secretary and Deputy of the Supervisory Board
@@ -37,7 +38,8 @@ governance:
     org: Relawan Jurnal Indonesia (RJI)
     start: 2022
     end: 2026-07
-    sources: [chat-2026-12-01, flyer-rji-kalsel-2024, undangan-crossref-25-rji-2025]
+    url: https://relawanjurnal.id/dewan-pengawas/
+    sources: [chat-2026-12-01, flyer-rji-kalsel-2024, undangan-crossref-25-rji-2025, relawanjurnal-dewan-pengawas]
   - id: svc-rji-supervisory-member
     inst: [rji]
     role: Member of the Supervisory Board
@@ -45,7 +47,10 @@ governance:
     org: Relawan Jurnal Indonesia (RJI)
     start: 2026-07
     end: null
-    sources: [chat-2026-12-01, berita-unram-apjhi-2026]
+    note: Term 2026–2030.
+    note_id: Periode 2026–2030.
+    url: https://relawanjurnal.id/dewan-pengawas/
+    sources: [chat-2026-12-01, berita-unram-apjhi-2026, relawanjurnal-dewan-pengawas]
   - id: svc-rji-product
     inst: [rji]
     role: Head of Product Development
