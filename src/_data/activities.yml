@@ -1836,10 +1836,11 @@
   scope: national
   title: E-Workshop Peningkatan Kompetensi Penelitian
   title_en: E-workshop on strengthening research competence
-  event: E-Workshop Peningkatan Kompetensi Penelitian
-  host: Universitas Sumatera Utara
+  event: E-Workshop Peningkatan Kompetensi Penelitian (Zoom), untuk mahasiswa dan dosen Ekonomi Pembangunan
+  host: Development Economics Study Programme, Faculty of Economics, Universitas Sumatera Utara
+  host_id: Program Studi Ekonomi Pembangunan, Fakultas Ekonomi, Universitas Sumatera Utara
   date: '2020-11-14'
   city: Medan
   countries: [ID]
   mode: online
-  sources: [chat-2026-12-01, press-2020-11-usu-eworkshop]
+  sources: [chat-2026-12-01, press-2020-11-usu-eworkshop, flyer-usu-ep-2020]
