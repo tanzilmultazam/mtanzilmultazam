@@ -139,6 +139,8 @@ npm run build:site # tanpa PDF
 
 ## Profil ringkas untuk situs lain (laman Perpustakaan)
 
+Halaman bantu: `/embed/` berisi tombol **Salin kode**, **Unduh HTML**, kode iframe, dan pratinjau.
+
 Setiap build menghasilkan profil ringkas bertab (Ringkasan, Publikasi, Kegiatan ilmiah, Pengalaman, Layanan) dari data yang sama:
 
 - `/embed/profil/` (Indonesia) dan `/embed/profile/` (Inggris): halaman untuk iframe.
