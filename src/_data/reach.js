@@ -40,7 +40,8 @@ export default function () {
   for (const r of funding.awards ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "honour", role: r.title, role_id: r.title_id, start: r.date ?? r.year, end: r.date ?? r.year, current: false });
   for (const r of funding.grants ?? []) for (const id of ids(r)) rows[id].roles.push({ kind: "grant", role: "Research grant", role_id: "Hibah penelitian", start: r.start, end: r.end, current: false });
   // Travel paid by the host or a funder counts as trust: they paid to bring me there.
-  for (const a of read("activities.yml")) for (const id of [].concat(a.funded_by ?? [])) {
+  for (const a of [...read("activities.yml"), ...read("visits.yml")]) for (const id of [].concat(a.funded_by ?? [])) {
+    if (!a.date) continue;
     const what = a.event ? String(a.event) : String(a.title);
     rows[id].roles.push({ kind: "travel", role: `Travel funding: ${what}`, role_id: `Pembiayaan perjalanan: ${what}`, start: a.date.slice(0, 7), end: a.date.slice(0, 7), current: false });
   }

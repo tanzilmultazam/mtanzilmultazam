@@ -99,13 +99,13 @@ eleventyExcludeFromCollections: true
       </ul>
     </section>
 
-    {%- set funded = activities | selectattr("funded_by") | sortByDate %}
+    {%- set funded = activities.concat(visits) | selectattr("funded_by") | sortByDate %}
     {%- if funded.length %}
     <section>
       <h2>{{ i18n.travel_funding[lang] }}</h2>
       <ul class="cv-list">
         {%- for a in funded %}{% set fx = [] %}{% for fid in a.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %}
-        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.event or a.title }}{% if a.city %}, {{ a.city }}{% endif %}. {{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}.</span></li>
+        <li class="cv-row"><span class="cv-when">{{ a.date | date(lang) }}</span><span class="cv-what">{{ a.event or (a | tr("title", lang)) }}{% if a.city %}, {{ a.city }}{% elif a.cities %}, {{ a.cities | join(", ") }}{% endif %}. {{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}.</span></li>
         {%- endfor %}
       </ul>
     </section>

@@ -66,13 +66,14 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-3
-  inst: [ojk]
+  inst: [ojk, muhammadiyah]
+  funded_by: [muhammadiyah]
   archive_id: '3'
   type: meeting
   scope: national
   title: Pengembangan AKD Syariah
   title_en: Developing sharia-compliant digital financial assets
-  event: Kajian Pemenuhan Prinsip Syariah atas Aset Keuangan Digital dan Aset Kripto
+  event: Konsinyering Kajian Pemenuhan Prinsip Syariah atas Aset Keuangan Digital dan Aset Kripto, mewakili Majelis Tarjih dan Tajdid PP Muhammadiyah
   host: Otoritas Jasa Keuangan, Jakarta
   date: '2026-07-01'
   city: Jakarta
@@ -82,6 +83,7 @@
   sources:
   - arsip-peta-2026
   - undangan-ojk-2026
+  - pernyataan-pembiayaan-2026-12
 - id: act-arsip-4
   inst: [ub]
   archive_id: '4'
@@ -115,6 +117,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t10
   inst: [iainmanado, rji]
   archive_id: T10
@@ -222,6 +225,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-10-11
   inst: [muhammadiyah]
   archive_id: 10,11
@@ -302,6 +306,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t09
   inst: [crossref, rji]
   archive_id: T09
@@ -367,6 +372,7 @@
   - arsip-peta-2026
 - id: act-arsip-20
   inst: [tsue]
+  funded_by: [tsue]
   archive_id: '20'
   type: workshop
   scope: international
@@ -397,6 +403,7 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t07
   inst: [umi]
   archive_id: T07
@@ -656,6 +663,7 @@
   url: https://library.umsida.ac.id/kepala-perpustakaan-umsida-mengemukakan-kunci-keberhasilan-akses-terbuka-pada-global-summit-di-mexico/
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t04
   inst: [uinjkt, rji]
   archive_id: T04
@@ -921,6 +929,7 @@
   - arsip-peta-2026
 - id: act-2019-hsbc-educenter-denpasar
   inst: [hsbc, psf, unmas]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -935,8 +944,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-makassar
   inst: [hsbc, psf, nitro]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -951,8 +962,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-sidoarjo
   inst: [hsbc, psf, umsida]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -967,8 +980,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-balikpapan
   inst: [hsbc, psf, uniba]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -983,8 +998,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-batam
   inst: [hsbc, psf, unrika]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -999,8 +1016,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-medan
   inst: [hsbc, psf, usu]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -1015,6 +1034,7 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-02-ut-pendampingan
   inst: [ut]
   type: workshop
@@ -1198,6 +1218,7 @@
   sources: [undangan-rji-maluku-2017]
 - id: act-2017-08-hsbc-padang
   inst: [hsbc, psf, sampoerna-univ, rji, unand]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Indeksasi dan penataan pangkalan data jurnal elektronik
@@ -1209,7 +1230,7 @@
   city: Padang
   countries: [ID]
   mode: null
-  sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017]
+  sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017, pernyataan-pembiayaan-2026-12]
 - id: act-2017-11-meulaboh
   inst: [stain-meulaboh, rji]
   type: workshop
@@ -1237,6 +1258,7 @@
   sources: [sertifikat-stikes-soetomo-2018]
 - id: act-2018-07-hsbc-banyuwangi
   inst: [hsbc, psf, rji, untag-bwi]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Teknik submit, review, dan similarity check dalam publikasi ilmiah
@@ -1248,7 +1270,7 @@
   city: Banyuwangi
   countries: [ID]
   mode: null
-  sources: [undangan-hsbc-banyuwangi-2018]
+  sources: [undangan-hsbc-banyuwangi-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-07-case-bogor
   inst: [adei, ipb, case, apame]
   type: workshop
@@ -1276,6 +1298,7 @@
   sources: [undangan-uncen-2018]
 - id: act-2018-11-him-sumba
   inst: [hsbc, psf, sampoerna-univ, ukww, rji]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Teknik Memilih Jurnal Ilmiah Internasional Bereputasi dan Pencegahan Plagiasi
@@ -1287,7 +1310,7 @@
   city: Waingapu
   countries: [ID]
   mode: null
-  sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018]
+  sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-11-unand
   inst: [unand]
   type: workshop
@@ -1328,6 +1351,7 @@
   sources: [undangan-fh-uns-2019]
 - id: act-2019-05-akreditasi-surabaya
   inst: [kemdikti, umsida]
+  funded_by: [kemdikti]
   type: workshop
   scope: national
   title: Evaluasi Kesiapan Standar dan Manajemen Website, serta Pendaftaran Akreditasi Jurnal Nasional; Bedah Jurnal
@@ -1339,7 +1363,7 @@
   city: Surabaya
   countries: [ID]
   mode: null
-  sources: [undangan-kemenristekdikti-surabaya-2019]
+  sources: [undangan-kemenristekdikti-surabaya-2019, pernyataan-pembiayaan-2026-12]
 - id: act-2019-07-yuridika-wos
   inst: [unair]
   type: workshop
@@ -1616,3 +1640,34 @@
   countries: [KZ]
   mode: null
   sources: [sertifikat-eagi-2026]
+
+- id: act-2024-10-esil-esnrg
+  inst: [esil, silkroad-rn]
+  funded_by: [esil]
+  type: keynote
+  scope: international
+  title: Keynote, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
+  title_id: Pembicara utama, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
+  event: Esil University 25th anniversary (guest of honour) and ESNRG 2024
+  host: Esil University, with Silkroad Research Network
+  host_id: Esil University, bersama Silkroad Research Network
+  date: '2024-10-03'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
+  sources: [laman-perpustakaan-2024-10-03]
+- id: act-2024-10-esil-training
+  inst: [esil]
+  funded_by: [esil]
+  type: workshop
+  scope: international
+  title: Training on writing scientific articles and submitting to Scopus- and Web of Science-indexed journals
+  title_id: Pelatihan penulisan artikel ilmiah dan submisi ke jurnal terindeks Scopus dan Web of Science
+  host: Esil University
+  date: '2024-10-04'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
+  sources: [laman-perpustakaan-2024-10-03]

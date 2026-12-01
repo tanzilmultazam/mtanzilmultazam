@@ -123,6 +123,7 @@
   url: https://stiem-bongaya.ac.id/kolaborasi-internasional-stiem-bongaya-dengan-4-kampus-dari-kazakhstan-dan-uzbekistan/
 - id: visit-2020-hsbc-bcc-roadshow
   inst: [hsbc, psf, ugm, itb, unair, sampoerna-univ]
+  funded_by: [hsbc, psf]
   date: '2020-01'
   cities:
   - Yogyakarta

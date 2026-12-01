@@ -86,7 +86,10 @@ for (const a of load("activities.yml")) {
   checkInst("activities.yml", a);
   for (const id of [].concat(a.funded_by ?? [])) if (!insts[id]) err("activities.yml", a.id, `funded_by "${id}" is not in institutions.yml`);
 }
-for (const v of load("visits.yml")) checkInst("visits.yml", v);
+for (const v of load("visits.yml")) {
+  checkInst("visits.yml", v);
+  for (const id of [].concat(v.funded_by ?? [])) if (!insts[id]) err("visits.yml", v.id, `funded_by "${id}" is not in institutions.yml`);
+}
 for (const r of load("positions.yml")) checkInst("positions.yml", r);
 for (const g of ["governance", "community", "editorial", "advisory", "reviewer"]) for (const r of service[g] ?? []) checkInst(`service.yml ${g}`, r);
 for (const g of ["grants", "awards"]) for (const r of funding[g] ?? []) checkInst(`funding.yml ${g}`, r);
