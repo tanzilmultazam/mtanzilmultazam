@@ -219,3 +219,7 @@
   country: ID
   lat: -3.32
   lon: 114.59
+- name: Samarinda
+  country: ID
+  lat: -0.5
+  lon: 117.15
