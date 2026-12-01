@@ -488,3 +488,28 @@ p { margin: 0 0 0.9em; }
 .inst-roles span { color: var(--muted); font-size: 0.8rem; }
 
 .badge-funded { background: color-mix(in srgb, var(--ochre) 16%, transparent); color: var(--ink); border-color: color-mix(in srgb, var(--ochre) 45%, transparent); }
+
+/* Photos */
+@media (min-width: 40rem) { .act.has-photo { grid-template-columns: 9.5rem minmax(0, 1fr) 9.5rem; } }
+.act-photo { align-self: start; }
+.photo-link { display: block; border: 1px solid var(--rule); background: var(--card); padding: 3px; line-height: 0; }
+.photo-link img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-link:hover, .photo-link:focus-visible { border-color: var(--tile); }
+@media (max-width: 40rem) { .act-photo { max-width: 16rem; margin-top: 0.5rem; } }
+.gallery { columns: 3 16rem; column-gap: 1.25rem; margin-top: 1.25rem; }
+.g-item { break-inside: avoid; margin: 0 0 1.25rem; }
+.g-item[hidden] { display: none; }
+.g-item .photo-link img { aspect-ratio: auto; }
+.g-item figcaption { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.45rem 0.1rem 0; font-size: 0.86rem; }
+.g-cap { color: var(--ink); line-height: 1.4; }
+.g-meta { color: var(--muted); font-size: 0.8rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; }
+.g-credit { color: var(--muted); font-size: 0.75rem; font-style: italic; }
+.lightbox { border: 0; padding: 0; background: transparent; max-width: min(92vw, 1600px); max-height: 92vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(8, 12, 22, 0.88); }
+.lightbox img { display: block; max-width: 100%; max-height: 82vh; margin: 0 auto; }
+.lb-cap { color: #E3E8F0; font-size: 0.9rem; text-align: center; margin: 0.6rem auto 0; max-width: 60rem; }
+.lb-close { position: absolute; top: -2.4rem; right: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid #E3E8F0; background: transparent; color: #E3E8F0; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip { font: 0.9rem var(--sans); padding: 0.35rem 0.8rem; border: 1px solid var(--rule); background: var(--card); color: var(--ink); cursor: pointer; border-radius: 2px; }
+.chip:hover { border-color: var(--lapis); }
+.chip[aria-pressed="true"] { background: var(--lapis); border-color: var(--lapis); color: var(--paper); }

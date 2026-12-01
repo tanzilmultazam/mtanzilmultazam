@@ -97,6 +97,19 @@ for (const g of ["grants", "awards"]) for (const r of funding[g] ?? []) {
   for (const id of [].concat(r.partners ?? [])) if (!insts[id]) err(`funding.yml ${g}`, r.id, `partner "${id}" is not in institutions.yml`);
 }
 
+// Photos: both sizes exist, and the linked talk or visit exists.
+const actIdSet = new Set(load("activities.yml").map((a) => a.id));
+const visitIdSet = new Set(load("visits.yml").map((v) => v.id));
+for (const p of load("photos.yml") ?? []) {
+  for (const suffix of ["", "-640"]) {
+    if (!fs.existsSync(new URL(`../src/assets/photos/${p.file}${suffix}.jpg`, import.meta.url))) err("photos.yml", p.file, `missing src/assets/photos/${p.file}${suffix}.jpg`);
+  }
+  if (!["event", "candid"].includes(p.kind)) err("photos.yml", p.file, "kind must be event or candid");
+  if (p.activity && !actIdSet.has(p.activity)) err("photos.yml", p.file, `activity "${p.activity}" not found`);
+  if (p.visit && !visitIdSet.has(p.visit)) err("photos.yml", p.file, `visit "${p.visit}" not found`);
+  if (!p.caption) err("photos.yml", p.file, "needs a caption (it is also the alt text)");
+}
+
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
 }

@@ -42,7 +42,8 @@ eleventyComputed:
     <p class="lede">{{ i18n.visits_lede[lang] }}</p>
     <ol class="act-list">
       {%- for v in visits | sortByDate %}
-      <li class="act">
+      {%- set vph = (photos | where("visit", v.id) | where("kind", "event"))[0] %}
+      <li class="act{% if vph %} has-photo{% endif %}" id="{{ v.id }}">
         <p class="act-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</p>
         <div>
           <p class="act-title">{{ v | tr("title", lang) }}</p>
@@ -52,6 +53,7 @@ eleventyComputed:
             {%- if v.funded_by %}{% set fx = [] %}{% for fid in v.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %} <span class="badge badge-funded">{{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}</span>{% endif %}
             {%- if v.url %} <a class="pid" href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
         </div>
+        {%- if vph %}{% set ph = vph %}<div class="act-photo">{% include "photo-thumb.njk" %}</div>{% endif %}
       </li>
       {%- endfor %}
     </ol>

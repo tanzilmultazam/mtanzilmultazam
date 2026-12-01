@@ -16,6 +16,7 @@ nav:
   talks: { en: "Talks", id: "Kegiatan" }
   experience: { en: "Experience", id: "Pengalaman" }
   service: { en: "Service", id: "Pengabdian Profesi" }
+  photos: { en: "Gallery", id: "Galeri" }
 
 btn_publications: { en: "Read the publications", id: "Lihat publikasi" }
 btn_cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" }
@@ -206,6 +207,15 @@ travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undan
 travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
 reach_projects: { en: "{n} joint projects", id: "{n} proyek bersama" }
 reach_project_one: { en: "1 joint project", id: "1 proyek bersama" }
+gallery_title: { en: "Gallery", id: "Galeri" }
+gallery_lede: { en: "Moments from talks, workshops and visits, and a few from the hours in between.", id: "Momen dari ceramah, lokakarya, dan kunjungan, serta sedikit dari waktu di sela-selanya." }
+gallery_all: { en: "All", id: "Semua" }
+gallery_event: { en: "At work", id: "Saat berkegiatan" }
+gallery_candid: { en: "In between", id: "Di sela perjalanan" }
+gallery_filter: { en: "Show photos", id: "Tampilkan foto" }
+photo_credit: { en: "Photo: {x}", id: "Foto: {x}" }
+photo_open: { en: "Enlarge photo", id: "Perbesar foto" }
+photo_see_talk: { en: "See the talk", id: "Lihat kegiatan" }
 reach_heading: { en: "Institutional network", id: "Jejaring institusi" }
 reach_lede: { en: "Counted once per institution: faculties, institutes, branches and journals are merged into their university, and agencies into their ministry. Universitas Muhammadiyah Sidoarjo, my own institution, is not counted.", id: "Dihitung satu kali per institusi: fakultas, lembaga, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya. Universitas Muhammadiyah Sidoarjo, institusi saya sendiri, tidak dihitung." }
 reach_interacted: { en: "institutions have hosted my talks and workshops, partnered on visits and agreements, or given me a role", id: "institusi telah mengundang saya sebagai narasumber, menjadi tuan rumah, bermitra dalam kunjungan dan kerja sama, atau memberi saya peran" }
