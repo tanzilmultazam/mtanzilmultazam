@@ -1,0 +1,5 @@
+{#- One photo as a link to the full image; the lightbox in base.njk opens it in place. Expects `ph`. -#}
+{%- set cap = ph | tr("caption", lang) -%}
+<a class="photo-link" href="/assets/photos/{{ ph.file }}.jpg" data-lightbox data-caption="{{ cap }}{% if ph.credit %} ({{ i18n.photo_credit[lang] | fmt({ x: ph.credit }) }}){% endif %}" aria-label="{{ i18n.photo_open[lang] }}: {{ cap }}">
+  <img src="/assets/photos/{{ ph.file }}-640.jpg" alt="{{ cap }}" loading="lazy" decoding="async">
+</a>

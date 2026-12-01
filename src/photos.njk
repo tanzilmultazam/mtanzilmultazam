@@ -1,0 +1,52 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/photos/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ i18n.gallery_title[lang] }}"
+  description: "{{ i18n.gallery_lede[lang] }}"
+---
+<section class="band page-head">
+  <div class="wrap">
+    <h1>{{ i18n.gallery_title[lang] }}</h1>
+    <p class="lede">{{ i18n.gallery_lede[lang] }}</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="{{ i18n.gallery_filter[lang] }}" data-gallery-filter>
+      <button type="button" class="chip" aria-pressed="true" data-kind="all">{{ i18n.gallery_all[lang] }} ({{ photos.length }})</button>
+      <button type="button" class="chip" aria-pressed="false" data-kind="event">{{ i18n.gallery_event[lang] }} ({{ photos | where("kind", "event") | length }})</button>
+      <button type="button" class="chip" aria-pressed="false" data-kind="candid">{{ i18n.gallery_candid[lang] }} ({{ photos | where("kind", "candid") | length }})</button>
+    </div>
+    <div class="gallery">
+      {%- for ph in photos | sortByDate("date") %}
+      {%- set rec = (activities | where("id", ph.activity))[0] if ph.activity else (visits | where("id", ph.visit))[0] %}
+      {%- set pl = (places | where("name", ph.city))[0] %}
+      <figure class="g-item" data-kind="{{ ph.kind }}">
+        {% include "photo-thumb.njk" %}
+        <figcaption>
+          <span class="g-cap">{{ ph | tr("caption", lang) }}</span>
+          <span class="g-meta">{% if pl %}<img class="flag" src="/assets/flags/{{ pl.country | lower }}.svg" alt="" width="16" height="12"> {% endif %}{{ (pl | tr("name", lang)) if pl else ph.city }} · {{ ph.date | date(lang) }}
+            {%- if rec %} · <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ i18n.photo_see_talk[lang] }}</a>{% endif %}</span>
+          {%- if ph.credit %}<span class="g-credit">{{ i18n.photo_credit[lang] | fmt({ x: ph.credit }) }}</span>{% endif %}
+        </figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const bar = document.querySelector("[data-gallery-filter]");
+  const items = [...document.querySelectorAll(".g-item")];
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-kind]"); if (!b) return;
+    bar.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    items.forEach((it) => { it.hidden = b.dataset.kind !== "all" && it.dataset.kind !== b.dataset.kind; });
+  });
+})();
+</script>
