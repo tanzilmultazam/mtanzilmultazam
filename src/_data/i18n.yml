@@ -201,6 +201,11 @@ export_formats:
   - { name: "RIS", ext: "ris", use: { en: "EndNote, Zotero, Mendeley", id: "EndNote, Zotero, Mendeley" } }
   - { name: "CSL-JSON", ext: "json", use: { en: "Zotero, Pandoc, citation styles", id: "Zotero, Pandoc, gaya sitasi" } }
   - { name: "CSV", ext: "csv", use: { en: "Excel, SINTA and BKD reports", id: "Excel, laporan SINTA dan BKD" } }
+rail_label: { en: "Testimonials from colleagues", id: "Testimoni kolega" }
+rail_heading: { en: "Colleagues say", id: "Kata kolega" }
+rail_hide: { en: "Minimise testimonials", id: "Kecilkan testimoni" }
+rail_show: { en: "Testimonials", id: "Testimoni" }
+rail_all: { en: "All testimonials", id: "Semua testimoni" }
 testi_heading: { en: "What colleagues say", id: "Kata kolega" }
 testi_lede: { en: "From colleagues, partners and participants in my talks and workshops.", id: "Dari kolega, mitra, dan peserta ceramah serta lokakarya saya." }
 testi_empty: { en: "Have you worked with me or attended one of my talks? I would value your words.", id: "Pernah bekerja sama atau mengikuti ceramah saya? Saya akan senang membaca kesan Anda." }
