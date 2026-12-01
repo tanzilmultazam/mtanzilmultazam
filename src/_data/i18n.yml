@@ -201,10 +201,13 @@ export_formats:
   - { name: "RIS", ext: "ris", use: { en: "EndNote, Zotero, Mendeley", id: "EndNote, Zotero, Mendeley" } }
   - { name: "CSL-JSON", ext: "json", use: { en: "Zotero, Pandoc, citation styles", id: "Zotero, Pandoc, gaya sitasi" } }
   - { name: "CSV", ext: "csv", use: { en: "Excel, SINTA and BKD reports", id: "Excel, laporan SINTA dan BKD" } }
+funded_by: { en: "Travel funded by {x}", id: "Perjalanan dibiayai oleh {x}" }
+travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undangan yang dibiayai" }
+travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
 reach_heading: { en: "Institutional network", id: "Jejaring institusi" }
 reach_lede: { en: "Counted once per institution: faculties, institutes, branches and journals are merged into their university, and agencies into their ministry. Universitas Muhammadiyah Sidoarjo, my own institution, is not counted.", id: "Dihitung satu kali per institusi: fakultas, lembaga, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya. Universitas Muhammadiyah Sidoarjo, institusi saya sendiri, tidak dihitung." }
 reach_interacted: { en: "institutions have hosted my talks and workshops, partnered on visits and agreements, or given me a role", id: "institusi telah mengundang saya sebagai narasumber, menjadi tuan rumah, bermitra dalam kunjungan dan kerja sama, atau memberi saya peran" }
-reach_trusted: { en: "institutions have entrusted me with a formal role: board seats, editorships, assessor and ambassador roles, reviewer seats, honorary titles and research grants", id: "institusi mempercayakan peran resmi kepada saya: kursi dewan, editor, asesor, duta, mitra bestari, gelar kehormatan, dan hibah penelitian" }
+reach_trusted: { en: "institutions have entrusted me with a formal role: board seats, editorships, assessor and ambassador roles, reviewer seats, honorary titles, research grants and funded travel", id: "institusi mempercayakan peran resmi kepada saya: kursi dewan, editor, asesor, duta, mitra bestari, gelar kehormatan, hibah penelitian, dan pembiayaan perjalanan" }
 reach_in_countries: { en: "from {n} countries", id: "dari {n} negara" }
 reach_see_hosts: { en: "See the institutions", id: "Lihat daftar institusi" }
 reach_see_trusted: { en: "See the roles", id: "Lihat daftar peran" }
@@ -217,7 +220,7 @@ reach_types:
 hosts_heading: { en: "Hosts and partners", id: "Tuan rumah dan mitra" }
 hosts_lede: { en: "{n} institutions from {c} countries, with how often we have worked together. Joint events count for every host.", id: "{n} institusi dari {c} negara, beserta seberapa sering kami bekerja sama. Kegiatan bersama dihitung untuk setiap penyelenggara." }
 trusted_heading: { en: "Entrusted by", id: "Dipercaya oleh" }
-trusted_lede: { en: "{n} institutions that have given me a formal role, an honour, a grant or a reviewer seat.", id: "{n} institusi yang memberi saya peran resmi, penghargaan, hibah, atau kursi mitra bestari." }
+trusted_lede: { en: "{n} institutions that have given me a formal role, an honour, a grant, funded travel or a reviewer seat.", id: "{n} institusi yang memberi saya peran resmi, penghargaan, hibah, pembiayaan perjalanan, atau kursi mitra bestari." }
 reach_acts: { en: "{n} talks", id: "{n} kegiatan" }
 reach_act_one: { en: "1 talk", id: "1 kegiatan" }
 reach_visits: { en: "{n} visits", id: "{n} kunjungan" }

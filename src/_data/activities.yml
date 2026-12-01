@@ -101,6 +101,7 @@
   - undangan-ub-scopus-2026
 - id: act-arsip-5
   inst: [smu]
+  funded_by: [crossref]
   archive_id: '5'
   type: invited-talk
   scope: international
@@ -207,6 +208,7 @@
   - arsip-peta-2026
 - id: act-arsip-9
   inst: [charleston]
+  funded_by: [crossref]
   archive_id: '9'
   type: invited-talk
   scope: international
@@ -286,6 +288,7 @@
   - undangan-bimas-hindu-2025
 - id: act-arsip-15
   inst: [eagi]
+  funded_by: [eagi]
   archive_id: '15'
   type: invited-talk
   scope: international
@@ -380,6 +383,7 @@
   - undangan-sbtsue-2025
 - id: act-arsip-21
   inst: [rsc]
+  funded_by: [rsc]
   archive_id: '21'
   type: invited-talk
   scope: international
@@ -442,6 +446,7 @@
   - arsip-peta-2026
 - id: act-arsip-23
   inst: [eagi]
+  funded_by: [eagi]
   archive_id: '23'
   type: lecture
   scope: international
@@ -636,6 +641,7 @@
   - arsip-peta-2026
 - id: act-arsip-t05
   inst: [uaemex]
+  funded_by: [science-europe]
   archive_id: T05
   type: invited-talk
   scope: international

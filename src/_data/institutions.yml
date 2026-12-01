@@ -123,6 +123,7 @@ lsp-pustaka: { name: "LSP Pustaka Ilmiah Elektronik", type: assoc, country: ID }
 lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country: ID }
 
 # --- International ---
+science-europe: { name: "Science Europe", type: intl, country: BE }
 crossref: { name: "Crossref", type: intl, country: US }
 doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB }
 orcid: { name: "ORCID", type: intl, country: US }

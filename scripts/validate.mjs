@@ -82,7 +82,10 @@ for (const [id, i] of Object.entries(insts)) {
 const checkInst = (file, rec) => {
   for (const id of [].concat(rec.inst ?? [])) if (!insts[id]) err(file, rec.id ?? rec.name, `inst "${id}" is not in institutions.yml`);
 };
-for (const a of load("activities.yml")) checkInst("activities.yml", a);
+for (const a of load("activities.yml")) {
+  checkInst("activities.yml", a);
+  for (const id of [].concat(a.funded_by ?? [])) if (!insts[id]) err("activities.yml", a.id, `funded_by "${id}" is not in institutions.yml`);
+}
 for (const v of load("visits.yml")) checkInst("visits.yml", v);
 for (const r of load("positions.yml")) checkInst("positions.yml", r);
 for (const g of ["governance", "community", "editorial", "advisory", "reviewer"]) for (const r of service[g] ?? []) checkInst(`service.yml ${g}`, r);

@@ -486,3 +486,5 @@ p { margin: 0 0 0.9em; }
 .inst-roles li { padding-left: 0.85rem; position: relative; }
 .inst-roles li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.32rem; height: 0.32rem; background: var(--tile); transform: rotate(45deg); }
 .inst-roles span { color: var(--muted); font-size: 0.8rem; }
+
+.badge-funded { background: color-mix(in srgb, var(--ochre) 16%, transparent); color: var(--ink); border-color: color-mix(in srgb, var(--ochre) 45%, transparent); }
