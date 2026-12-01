@@ -1021,12 +1021,13 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-medan
-  inst: [hsbc, psf, usu]
+  inst: [hsbc, psf, sampoerna-univ, rji, usu]
   funded_by: [hsbc, psf]
   type: workshop
   scope: national
-  title: Market Intelligence for Local Market Needs
-  event: 'HSBC Indonesia EduCenter 2019: Workshop and Capacity Building for Local Business'
+  title: Pakar Bisnis dan Hak Kekayaan Intelektual pada CEO Sharing Session dan Applied Research Workshop
+  title_en: Business and intellectual property rights expert at the CEO Sharing Session and the Applied Research Workshop
+  event: "HSBC EduCenter 2019 Medan (24–27 Juni): CEO Sharing Session & Building Competencies of Management Professional, dan Applied Research Workshop & Financial Management's Capacity Building for SMEs & NGOs"
   host: HSBC Indonesia and Putera Sampoerna Foundation, with Universitas Sumatera Utara (USU)
   host_id: HSBC Indonesia dan Putera Sampoerna Foundation, bersama Universitas Sumatera Utara (USU)
   date: '2019-06-24'
@@ -1037,6 +1038,8 @@
   url: https://perma.cc/98LC-CJ37
   sources:
   - tor-hsbc-educenter-2019
+  - flyer-hsbc-educenter-usu-2019-ceo
+  - flyer-hsbc-educenter-usu-2019-applied-research
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-02-ut-pendampingan
