@@ -13,5 +13,6 @@ export default {
     { key: "talks", url: "/talks/" },
     { key: "experience", url: "/experience/" },
     { key: "service", url: "/service/" },
+    { key: "photos", url: "/photos/" },
   ],
 };

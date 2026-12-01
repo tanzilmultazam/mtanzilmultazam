@@ -136,3 +136,13 @@ npm run build:site # tanpa PDF
 - Deploy: `.github/workflows/pages.yml` (GitHub Actions ke GitHub Pages).
 - Validasi data: `scripts/validate.mjs`.
 - Metadata: JSON-LD schema.org (`Person`, `ScholarlyArticle`) di setiap halaman.
+
+## Jejaring institusi
+
+Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman Kegiatan, dan *Dipercaya oleh* di halaman Pengabdian Profesi dihitung otomatis dari `src/_data/institutions.yml`.
+
+- Setiap institusi ditulis sekali, dengan `type` (`univ`, `gov`, `assoc`, `intl`, `corp`) dan `country`. Fakultas, LPPM, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya.
+- Kegiatan, kunjungan, jabatan, peran layanan, mitra bestari, penghargaan, dan hibah ditautkan dengan `inst: [id, id]`. Kegiatan bersama boleh punya beberapa id.
+- `own: true` (UMSIDA, Silkroad Research Network) tetap tercatat tetapi tidak dihitung.
+- "Dipercaya oleh" = institusi yang muncul di jabatan, peran layanan, mitra bestari, penghargaan, atau hibah. "Telah bekerja sama" = semua institusi yang tertaut ke mana pun.
+- Pemeriksaan data menghentikan build bila ada `inst` yang tidak terdaftar.

@@ -16,6 +16,7 @@ nav:
   talks: { en: "Talks", id: "Kegiatan" }
   experience: { en: "Experience", id: "Pengalaman" }
   service: { en: "Service", id: "Pengabdian Profesi" }
+  photos: { en: "Gallery", id: "Galeri" }
 
 btn_publications: { en: "Read the publications", id: "Lihat publikasi" }
 btn_cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" }
@@ -201,6 +202,43 @@ export_formats:
   - { name: "RIS", ext: "ris", use: { en: "EndNote, Zotero, Mendeley", id: "EndNote, Zotero, Mendeley" } }
   - { name: "CSL-JSON", ext: "json", use: { en: "Zotero, Pandoc, citation styles", id: "Zotero, Pandoc, gaya sitasi" } }
   - { name: "CSV", ext: "csv", use: { en: "Excel, SINTA and BKD reports", id: "Excel, laporan SINTA dan BKD" } }
+funded_by: { en: "Travel funded by {x}", id: "Perjalanan dibiayai oleh {x}" }
+travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undangan yang dibiayai" }
+travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
+reach_projects: { en: "{n} joint projects", id: "{n} proyek bersama" }
+reach_project_one: { en: "1 joint project", id: "1 proyek bersama" }
+gallery_title: { en: "Gallery", id: "Galeri" }
+gallery_lede: { en: "Moments from talks, workshops and visits, and a few from the hours in between.", id: "Momen dari ceramah, lokakarya, dan kunjungan, serta sedikit dari waktu di sela-selanya." }
+gallery_all: { en: "All", id: "Semua" }
+gallery_event: { en: "At work", id: "Saat berkegiatan" }
+gallery_candid: { en: "In between", id: "Di sela perjalanan" }
+gallery_filter: { en: "Show photos", id: "Tampilkan foto" }
+photo_credit: { en: "Photo: {x}", id: "Foto: {x}" }
+photo_open: { en: "Enlarge photo", id: "Perbesar foto" }
+photo_see_talk: { en: "See the talk", id: "Lihat kegiatan" }
+reach_heading: { en: "Institutional network", id: "Jejaring institusi" }
+reach_lede: { en: "Counted once per institution: faculties, institutes, branches and journals are merged into their university, and agencies into their ministry. Universitas Muhammadiyah Sidoarjo, my own institution, is not counted.", id: "Dihitung satu kali per institusi: fakultas, lembaga, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya. Universitas Muhammadiyah Sidoarjo, institusi saya sendiri, tidak dihitung." }
+reach_interacted: { en: "institutions have hosted my talks and workshops, partnered on visits and agreements, or given me a role", id: "institusi telah mengundang saya sebagai narasumber, menjadi tuan rumah, bermitra dalam kunjungan dan kerja sama, atau memberi saya peran" }
+reach_trusted: { en: "institutions have entrusted me with a formal role: board seats, editorships, assessor and ambassador roles, reviewer seats, honorary titles, research grants and funded travel", id: "institusi mempercayakan peran resmi kepada saya: kursi dewan, editor, asesor, duta, mitra bestari, gelar kehormatan, hibah penelitian, dan pembiayaan perjalanan" }
+reach_in_countries: { en: "from {n} countries", id: "dari {n} negara" }
+reach_see_hosts: { en: "See the institutions", id: "Lihat daftar institusi" }
+reach_see_trusted: { en: "See the roles", id: "Lihat daftar peran" }
+reach_types:
+  univ: { en: "Universities", id: "Perguruan tinggi" }
+  gov: { en: "Government and state bodies", id: "Kementerian dan lembaga negara" }
+  assoc: { en: "Associations and organisations", id: "Asosiasi dan organisasi" }
+  intl: { en: "International scholarly organisations", id: "Organisasi ilmiah internasional" }
+  corp: { en: "Companies and foundations", id: "Perusahaan dan yayasan" }
+hosts_heading: { en: "Hosts and partners", id: "Tuan rumah dan mitra" }
+hosts_lede: { en: "{n} institutions from {c} countries, with how often we have worked together. Joint events count for every host.", id: "{n} institusi dari {c} negara, beserta seberapa sering kami bekerja sama. Kegiatan bersama dihitung untuk setiap penyelenggara." }
+trusted_heading: { en: "Entrusted by", id: "Dipercaya oleh" }
+trusted_lede: { en: "{n} institutions that have given me a formal role, an honour, a grant, funded travel or a reviewer seat.", id: "{n} institusi yang memberi saya peran resmi, penghargaan, hibah, pembiayaan perjalanan, atau kursi mitra bestari." }
+reach_acts: { en: "{n} talks", id: "{n} kegiatan" }
+reach_act_one: { en: "1 talk", id: "1 kegiatan" }
+reach_visits: { en: "{n} visits", id: "{n} kunjungan" }
+reach_visit_one: { en: "1 visit", id: "1 kunjungan" }
+reach_roles: { en: "{n} roles", id: "{n} peran" }
+reach_role_one: { en: "1 role", id: "1 peran" }
 testi_heading: { en: "What colleagues say", id: "Kata kolega" }
 testi_lede: { en: "From colleagues, partners and participants in my talks and workshops.", id: "Dari kolega, mitra, dan peserta ceramah serta lokakarya saya." }
 testi_empty: { en: "Have you worked with me or attended one of my talks? I would value your words.", id: "Pernah bekerja sama atau mengikuti ceramah saya? Saya akan senang membaca kesan Anda." }

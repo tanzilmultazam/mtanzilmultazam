@@ -50,6 +50,7 @@ eleventyComputed:
         <div>
           <p class="role-title">{{ g.title }}{% if lang == "en" and g.title_en %} <span class="pub-trans">[{{ g.title_en }}]</span>{% endif %}</p>
           <p class="role-org">{{ g | tr("funder", lang) }}{% if g.amount %}, {{ g.amount }}{% endif %}</p>
+          {%- set gr = g | tr("role", lang) %}{% if gr %}<p class="role-note">{{ gr }}{% if g.url %} · <a href="{{ g.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>{% endif %}
         </div>
       </li>
       {%- endfor %}

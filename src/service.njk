@@ -15,7 +15,14 @@ eleventyComputed:
     <p class="lede">{{ i18n.svc_lede[lang] }}</p>
   </div>
 </section>
-<section class="band">
+<section class="band" id="trusted">
+  <div class="wrap">
+    <h2>{{ i18n.trusted_heading[lang] }}</h2>
+    <p class="lede">{{ i18n.trusted_lede[lang] | fmt({ n: reach.trusted.total }) }}</p>
+    {%- set r = reach.trusted %}{% set mode = "trusted" %}{% include "reach-list.njk" %}
+  </div>
+</section>
+<section class="band band-alt">
   <div class="wrap">
     <h2>{{ i18n.governance[lang] }}</h2>
     <ol class="role-list">{% for r in service.governance | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
@@ -23,7 +30,7 @@ eleventyComputed:
     <ol class="role-list">{% for r in service.community | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
   </div>
 </section>
-<section class="band band-alt">
+<section class="band">
   <div class="wrap">
     <h2>{{ i18n.editorial[lang] }}</h2>
     <ol class="role-list">{% for r in service.editorial | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
@@ -31,7 +38,7 @@ eleventyComputed:
     <ul class="tags">{% for j in service.reviewer %}<li>{{ j.name }} ({{ i18n.since[lang] }} {{ j.since }})</li>{% endfor %}</ul>
   </div>
 </section>
-<section class="band">
+<section class="band band-alt">
   <div class="wrap">
     <h2>{{ i18n.proceedings[lang] }}</h2>
     <p class="lede">{{ i18n.proceedings_lede[lang] | fmt({ n: service.proceedings.length }) }}</p>
@@ -42,7 +49,7 @@ eleventyComputed:
     </ul>
   </div>
 </section>
-<section class="band band-alt">
+<section class="band">
   <div class="wrap">
     <h2>{{ i18n.advisory[lang] }}</h2>
     <ol class="role-list">{% for r in service.advisory | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>

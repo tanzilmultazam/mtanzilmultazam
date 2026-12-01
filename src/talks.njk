@@ -28,21 +28,32 @@ eleventyComputed:
     {%- endfor %}
   </div>
 </section>
+<section class="band" id="institutions">
+  <div class="wrap">
+    <h2>{{ i18n.hosts_heading[lang] }}</h2>
+    <p class="lede">{{ i18n.hosts_lede[lang] | fmt({ n: reach.interacted.total, c: reach.interacted.countries.length }) }}</p>
+    {%- set r = reach.interacted %}{% set mode = "hosts" %}{% include "reach-list.njk" %}
+    <p class="note">{{ i18n.reach_lede[lang] }}</p>
+  </div>
+</section>
 <section class="band band-alt">
   <div class="wrap">
     <h2>{{ i18n.visits_title[lang] }}</h2>
     <p class="lede">{{ i18n.visits_lede[lang] }}</p>
     <ol class="act-list">
       {%- for v in visits | sortByDate %}
-      <li class="act">
+      {%- set vph = (photos | where("visit", v.id) | where("kind", "event"))[0] %}
+      <li class="act{% if vph %} has-photo{% endif %}" id="{{ v.id }}">
         <p class="act-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</p>
         <div>
           <p class="act-title">{{ v | tr("title", lang) }}</p>
           {%- set sm = v | tr("summary", lang) %}{% if sm %}<p class="act-meta">{{ sm }}</p>{% endif %}
           <p class="act-place">
             {%- for name in v.cities %}{% set pl = places | where("name", name) | first %}<img class="flag" src="/assets/flags/{{ pl.country | lower }}.svg" alt="" width="20" height="15"> {{ name }}, {{ countries[pl.country][lang] }}{% if not loop.last %}; {% endif %} {% endfor %}
+            {%- if v.funded_by %}{% set fx = [] %}{% for fid in v.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %} <span class="badge badge-funded">{{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}</span>{% endif %}
             {%- if v.url %} <a class="pid" href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
         </div>
+        {%- if vph %}{% set ph = vph %}<div class="act-photo">{% include "photo-thumb.njk" %}</div>{% endif %}
       </li>
       {%- endfor %}
     </ol>

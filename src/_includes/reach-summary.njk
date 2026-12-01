@@ -1,0 +1,23 @@
+{#- Home page: how many institutions, and of which kind. -#}
+{%- set ri = reach.interacted -%}{%- set rt = reach.trusted -%}
+<section class="band reach-band" aria-labelledby="reach-heading">
+  <div class="wrap">
+    <h2 id="reach-heading">{{ i18n.reach_heading[lang] }}</h2>
+    <div class="reach-grid">
+      {%- for item in [[ri, "reach_interacted", "/talks/#institutions", "reach_see_hosts"], [rt, "reach_trusted", "/service/#trusted", "reach_see_trusted"]] %}
+      {%- set r = item[0] %}
+      <article class="reach-card">
+        <p class="reach-num"><b>{{ r.total }}</b> <span>{{ i18n[item[1]][lang] }}</span></p>
+        <div class="reach-bar" aria-hidden="true">{% for t in r.byType %}<span class="rb-{{ t.type }}" style="flex: {{ t.n }}"></span>{% endfor %}</div>
+        <ul class="reach-legend">
+          {%- for t in r.byType %}<li><i class="rb-{{ t.type }}"></i><b>{{ t.n }}</b> {{ i18n.reach_types[t.type][lang] | lower if lang == "id" else i18n.reach_types[t.type][lang] }}</li>{% endfor %}
+        </ul>
+        <p class="reach-flags"><span>{{ i18n.reach_in_countries[lang] | fmt({ n: r.countries.length }) }}</span>
+          {%- for c in r.countries %}<img class="flag" src="/assets/flags/{{ c | lower }}.svg" alt="{{ countries[c][lang] }}" title="{{ countries[c][lang] }}" width="20" height="15">{% endfor %}</p>
+        <a class="reach-link" href="{{ item[2] | lurl(lang) }}">{{ i18n[item[3]][lang] }}</a>
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="note">{{ i18n.reach_lede[lang] }}</p>
+  </div>
+</section>
