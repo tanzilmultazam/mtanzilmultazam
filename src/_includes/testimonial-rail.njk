@@ -1,12 +1,12 @@
 {#- Testimonial rail on every page: docked in the right margin on wide screens, a small
     floating card (minimised by default) on medium screens, hidden on phones.
-    Slides move from bottom to top. Position and minimised state carry over between pages. -#}
+    Two testimonials show at once; every 10 seconds they move up by one. Position and minimised state carry over between pages. -#}
 {%- set items = (sheetTestimonials | reverse).concat(testimonials | where("verified", true)) -%}
 {%- if items.length %}
 <aside class="rail" data-rail aria-label="{{ i18n.rail_label[lang] }}" hidden>
   <div class="rail-head">
     <span class="rail-title">{{ i18n.rail_heading[lang] }}</span>
-    <span class="rail-count" data-rail-count aria-hidden="true">1 / {{ items.length }}</span>
+    <span class="rail-count" data-rail-count aria-hidden="true">{{ "1–2" if items.length > 1 else "1" }} / {{ items.length }}</span>
     <button type="button" class="rail-min" data-rail-min aria-label="{{ i18n.rail_hide[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12" stroke="currentColor" stroke-width="2"/></svg></button>
   </div>
   <div class="rail-window" data-rail-window>
@@ -46,13 +46,18 @@
   let timer = null, paused = false, away = false;
   const minimised = () => (wide.matches ? st.minWide === true : st.minFloat !== false);
 
-  // A copy of the first card at the end keeps the motion upward when the slides loop.
-  if (n > 1) { const c = cards[0].cloneNode(true); c.setAttribute("aria-hidden", "true"); c.inert = true; track.append(c); }
+  // Two cards are visible at once; copies of the first two at the end keep the motion upward
+  // when the slides loop.
+  const SHOW = Math.min(2, n);
+  if (n > SHOW) cards.slice(0, SHOW).forEach((c0) => { const c = c0.cloneNode(true); c.setAttribute("aria-hidden", "true"); c.inert = true; track.append(c); });
+  rail.style.setProperty("--rail-show", SHOW);
+  const step = () => cards[0].offsetHeight;
   const place = (i, animate) => {
     track.style.transition = animate && !reduce ? "" : "none";
-    track.style.transform = `translateY(${-i * win.clientHeight}px)`;
-    cards.forEach((c, k) => { c.inert = k !== i % n; });
-    counter.textContent = `${(i % n) + 1} / ${n}`;
+    track.style.transform = `translateY(${-i * step()}px)`;
+    const a = i % n;
+    cards.forEach((c, k) => { c.inert = !(k === a || (SHOW > 1 && k === (a + 1) % n)); });
+    counter.textContent = SHOW > 1 ? `${a + 1}–${((a + 1) % n) + 1} / ${n}` : `${a + 1} / ${n}`;
   };
   const go = (i) => {
     if (i < 0) { place(n, false); void track.offsetHeight; i = n - 1; }
@@ -66,7 +71,7 @@
   const stop = () => { clearInterval(timer); timer = null; };
   const start = () => {
     stop();
-    if (n > 1 && !reduce && !paused && !rail.hidden && !document.hidden) timer = setInterval(() => go(index + 1), 7000);
+    if (n > SHOW && !reduce && !paused && !rail.hidden && !document.hidden) timer = setInterval(() => go(index + 1), 10000);
   };
   const layout = () => {
     const on = medium.matches && !away;
