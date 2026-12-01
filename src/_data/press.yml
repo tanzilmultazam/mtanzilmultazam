@@ -226,3 +226,30 @@
   activity: act-2024-10-unja-fgd
   summary: Universitas Jambi's report on the Faculty of Law and APJHI focus group on a code of ethics for Indonesian law journals (24 October 2024), naming me among the five speakers.
   summary_id: Laporan Universitas Jambi tentang FGD Fakultas Hukum UNJA dan APJHI mengenai kode etik pengelolaan jurnal hukum Indonesia (24 Oktober 2024), yang menyebut saya di antara lima narasumber.
+- id: press-2022-06-mkri-consrev
+  outlet: Mahkamah Konstitusi Republik Indonesia
+  outlet_type: institution
+  title: "Perjalanan Constitutional Review MK Hingga Terindeks Scopus"
+  author: Humas MKRI
+  date: '2022-06'
+  url: https://www.mkri.id/index.php?page=web.Berita&id=18261&menu=2
+  lang: id
+  perma: https://perma.cc/P5TL-JTFZ
+  wayback:
+  activity: act-arsip-40
+  summary: The Constitutional Court's report on its workshop with APJHI in Malang (3–4 June 2022), describing my technical training on managing Open Journal Systems, from article metadata and copyright licences to editorial workflow and review discussion.
+  summary_id: Laporan Mahkamah Konstitusi tentang lokakarya bersama APJHI di Malang (3–4 Juni 2022), yang menguraikan pelatihan teknis saya tentang pengelolaan Open Journal Systems, mulai dari metadata artikel dan lisensi hak cipta hingga alur editorial dan diskusi reviu.
+  quote: "Jurnal itu sifatnya majalah tapi ilmiah, sehingga ada rubrik-rubriknya yang dapat dibagi pada fokus-fokusnya seperti sains, sosial, hukum, dan lainnya …"
+# The USU page carries no publication date; the date below is the month of the event.
+- id: press-2020-11-usu-eworkshop
+  outlet: ep.usu.ac.id (Universitas Sumatera Utara)
+  outlet_type: institution
+  title: "E-Workshop Peningkatan Kompetensi Penelitian"
+  date: '2020-11'
+  url: https://ep.usu.ac.id/index.php/pengumuman/211-e-workshop-peningkatan-kompetensi-penelitian.html
+  lang: id
+  perma: https://perma.cc/BUH3-FZ89
+  wayback:
+  activity: act-2020-11-usu-eworkshop
+  summary: Universitas Sumatera Utara's page for its research-competence e-workshop, listing me as one of the two speakers with a link to my slides.
+  summary_id: Laman Universitas Sumatera Utara untuk e-workshop peningkatan kompetensi penelitian, yang mencantumkan saya sebagai salah satu dari dua narasumber beserta tautan materi saya.

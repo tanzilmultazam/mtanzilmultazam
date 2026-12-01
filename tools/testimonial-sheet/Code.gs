@@ -127,6 +127,7 @@ function setupBerita() {
       ["https://riaureview.com/news/detail/2897/pendidikan/adv/pekanbaru/rektor-unilak-sambut-hangat-rektor-sampoerna-university-hadir", "https://perma.cc/X4MK-U8TD", ""],
       ["https://andri.staff.ut.ac.id/lppm-ut-genjot-publikasi-ilmiah/", "https://perma.cc/5MWN-QAUT", ""],
       ["https://www.ihdn.ac.id/berita-ihdn/institut-hindu-dharma-negeri-denpasar-tuan-rumah-munas-relawan-jurnal-indonesia-rji-2019/", "https://perma.cc/7UH8-FB5M", ""],
+      ["https://www.mkri.id/index.php?page=web.Berita&id=18261&menu=2", "https://perma.cc/P5TL-JTFZ", ""],
     ];
     sh.getRange(2, 1, seed.length, 3).setValues(seed);
   }
