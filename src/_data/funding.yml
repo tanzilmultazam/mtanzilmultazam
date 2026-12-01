@@ -2,7 +2,21 @@
 # Grant titles stay in their original language (title); title_en is the English
 # translation, shown only on the English site.
 grants:
+  - id: grant-2026-inspire21
+    inst: [eagi, eu-eacea]
+    partners: [zhezu, ssuv, au-plovdiv, urk, tsue, tus, upi]
+    title: "INSPIRE 21: Empowering International Cooperation and Skills for Sustainable Growth in the 21st Century"
+    funder: "European Union, Erasmus+ Capacity Building in Higher Education (ERASMUS-EDU-2026-CBHE), project 101323465; coordinated by the A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan"
+    funder_id: "Uni Eropa, Erasmus+ Capacity Building in Higher Education (ERASMUS-EDU-2026-CBHE), proyek 101323465; dikoordinasikan oleh A.K. Kussayinov Eurasian Humanities Institute, Kazakhstan"
+    role: Partner coordinator and LEAR (Legal Entity Appointed Representative) for Universitas Muhammadiyah Sidoarjo, one of nine partners from six countries
+    role_id: Koordinator mitra dan LEAR (Legal Entity Appointed Representative) Universitas Muhammadiyah Sidoarjo, salah satu dari sembilan mitra dari enam negara
+    start: 2026-11
+    end: 2029-10
+    type: grant
+    url: https://egi.edu.kz/en/2026/10/30/eagi-stal-koordinatorom-novogo-proekta-erasmus-cbhe-inspire-21/
+    sources: [proposal-101323465, berita-eagi-2026-10-30]
   - id: grant-2023-aml-blockchain
+    inst: [umsida]
     title: Pola pencucian uang pada ekosistem blockchain sebagai penunjang Program MBKM di Mata Kuliah Kejahatan Teknologi Informasi
     title_en: Money laundering patterns in the blockchain ecosystem, supporting the MBKM programme in the Information Technology Crime course
     funder: Universitas Muhammadiyah Sidoarjo
@@ -11,6 +25,7 @@ grants:
     type: grant
     sources: [orcid]
   - id: grant-2022-blockchain-audit
+    inst: [umsida]
     title: Audit hukum pada usaha berbasis blockchain sebagai pendukung Problem Based Learning pada Program Merdeka Belajar-Kampus Merdeka di Mata Kuliah Hukum Cyber
     title_en: Legal audit of blockchain-based businesses, supporting problem-based learning in the Cyber Law course
     funder: Universitas Muhammadiyah Sidoarjo
@@ -19,6 +34,7 @@ grants:
     type: grant
     sources: [orcid]
   - id: grant-2017-bumdes
+    inst: [kemdikti]
     title: Konstruksi hukum Badan Usaha Milik Desa di Indonesia untuk meningkatkan kesejahteraan masyarakat desa
     title_en: Legal construction of village-owned enterprises (BUMDes) to improve village welfare
     funder: Directorate General of Higher Education
@@ -28,6 +44,7 @@ grants:
     type: contract
     sources: [orcid]
   - id: grant-2017-ibm-kerupuk
+    inst: [kemdikti]
     title: IbM Pengrajin Kerupuk Ikan Desa Sawohan
     title_en: Community service for fish-cracker producers, Sawohan Village
     funder: Directorate General of Higher Education
@@ -37,6 +54,7 @@ grants:
     type: contract
     sources: [orcid]
   - id: grant-2016-rechtsidee
+    inst: [kemdikti]
     title: "Bantuan Tata Kelola Jurnal Elektronik: Rechtsidee Journal"
     title_en: "Electronic journal governance assistance: Rechtsidee"
     funder: Ministry of Research, Technology and Higher Education
@@ -46,6 +64,7 @@ grants:
     type: contract
     sources: [orcid]
   - id: grant-2016-verlijden
+    inst: [kemdikti]
     title: Verlijden dalam pembuatan akta notaris di Kabupaten Sidoarjo
     title_en: Verlijden in the making of notarial deeds in Sidoarjo Regency
     funder: Ministry of Research, Technology and Higher Education
@@ -55,6 +74,7 @@ grants:
     type: grant
     sources: [orcid]
   - id: grant-2015-village-autonomy
+    inst: [umsida]
     title: The shifting of village autonomy concept in Indonesia
     funder: Universitas Muhammadiyah Sidoarjo
     start: 2015-12
@@ -62,6 +82,7 @@ grants:
     type: grant
     sources: [orcid]
   - id: grant-2015-bnpt
+    inst: [bnpt]
     title: Potensi radikal terorisme di Provinsi Jawa Timur
     title_en: Potential for radicalism and terrorism in East Java Province
     funder: National Counter Terrorism Agency (BNPT)
@@ -73,6 +94,7 @@ grants:
 
 awards:
   - id: honor-2026-esil
+    inst: [esil]
     title: Honorary Professor
     title_id: Honorary Professor (gelar kehormatan)
     org: Esil University, Astana, Kazakhstan
@@ -82,6 +104,7 @@ awards:
     note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 Oktober 2026 (Risalah No. 2).
     sources: [diploma]
   - id: honor-2026-eagi
+    inst: [eagi]
     title: Honorary Professor
     title_id: Honorary Professor (gelar kehormatan)
     org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
@@ -91,6 +114,7 @@ awards:
     note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 September 2026 (Protokol No. 1).
     sources: [attestat]
   - id: award-2022-hsbc-psf-recognition
+    inst: [hsbc, psf, sampoerna-univ]
     title: Letter of Recognition, HSBC-PSF Project
     title_id: Surat Pengakuan (Letter of Recognition), HSBC-PSF Project
     org: HSBC Indonesia, Putera Sampoerna Foundation and Sampoerna University
@@ -100,6 +124,7 @@ awards:
     note_id: Diterbitkan oleh manajer proyek atas kontribusi pada program pendidikan tinggi dan UMKM HSBC-PSF di Indonesia, 2017–2020.
     sources: [letter-of-recognition-hsbc-psf-2022]
   - id: award-2018-best-lecturer
+    inst: [umsida]
     title: Best Lecturer, university level
     title_id: Dosen Terbaik Tingkat Universitas
     org: Universitas Muhammadiyah Sidoarjo

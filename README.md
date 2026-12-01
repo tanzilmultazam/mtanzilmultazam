@@ -156,3 +156,12 @@ Setiap build menghasilkan profil ringkas bertab (Ringkasan, Publikasi, Kegiatan 
 Skrip kecil itu menyesuaikan tinggi iframe dengan isinya. Jika WordPress menghapus tag `<script>`, iframe tetap tampil dengan tinggi 900 px dan bilah gulir.
 
 **Cara 2, tempel HTML:** salin isi `snippet.html` ke blok *Custom HTML*. Isinya tidak ikut terbarui; tempel ulang setiap ada perubahan.
+## Jejaring institusi
+
+Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman Kegiatan, dan *Dipercaya oleh* di halaman Pengabdian Profesi dihitung otomatis dari `src/_data/institutions.yml`.
+
+- Setiap institusi ditulis sekali, dengan `type` (`univ`, `gov`, `assoc`, `intl`, `corp`) dan `country`. Fakultas, LPPM, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya.
+- Kegiatan, kunjungan, jabatan, peran layanan, mitra bestari, penghargaan, dan hibah ditautkan dengan `inst: [id, id]`. Kegiatan bersama boleh punya beberapa id.
+- `own: true` (UMSIDA, Silkroad Research Network) tetap tercatat tetapi tidak dihitung.
+- "Dipercaya oleh" = institusi yang muncul di jabatan, peran layanan, mitra bestari, penghargaan, atau hibah. "Telah bekerja sama" = semua institusi yang tertaut ke mana pun.
+- Pemeriksaan data menghentikan build bila ada `inst` yang tidak terdaftar.

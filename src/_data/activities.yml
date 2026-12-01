@@ -6,6 +6,7 @@
 # Titles stay in their original language; title_en is the English translation.
 
 - id: act-2026-11-esil
+  inst: [esil]
   type: invited-talk
   scope: international
   title: 'The Transparent Researcher: Governing Generative AI in Academic Publishing through Observable Workflows'
@@ -19,6 +20,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-1
+  inst: [zarmed]
   archive_id: '1'
   type: workshop
   scope: international
@@ -32,6 +34,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t11
+  inst: [apjhi, uinmalang]
   archive_id: T11
   type: workshop
   scope: national
@@ -47,6 +50,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-2
+  inst: [utm]
   archive_id: '2'
   type: workshop
   scope: national
@@ -62,12 +66,14 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-3
+  inst: [ojk, muhammadiyah]
+  funded_by: [muhammadiyah]
   archive_id: '3'
   type: meeting
   scope: national
   title: Pengembangan AKD Syariah
   title_en: Developing sharia-compliant digital financial assets
-  event: Kajian Pemenuhan Prinsip Syariah atas Aset Keuangan Digital dan Aset Kripto
+  event: Konsinyering Kajian Pemenuhan Prinsip Syariah atas Aset Keuangan Digital dan Aset Kripto, mewakili Majelis Tarjih dan Tajdid PP Muhammadiyah
   host: Otoritas Jasa Keuangan, Jakarta
   date: '2026-07-01'
   city: Jakarta
@@ -77,7 +83,9 @@
   sources:
   - arsip-peta-2026
   - undangan-ojk-2026
+  - pernyataan-pembiayaan-2026-12
 - id: act-arsip-4
+  inst: [ub]
   archive_id: '4'
   type: workshop
   scope: national
@@ -94,6 +102,8 @@
   - arsip-peta-2026
   - undangan-ub-scopus-2026
 - id: act-arsip-5
+  inst: [smu]
+  funded_by: [crossref]
   archive_id: '5'
   type: invited-talk
   scope: international
@@ -107,7 +117,9 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t10
+  inst: [iainmanado, rji]
   archive_id: T10
   type: workshop
   scope: national
@@ -123,6 +135,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-6
+  inst: [ky]
   archive_id: '6'
   type: meeting
   scope: international
@@ -149,6 +162,7 @@
   sources:
   - orcid
 - id: act-2026-03-crypto-halal
+  inst: [umsida]
   type: invited-talk
   scope: national
   title: 'Kehalalan kripto menurut Muhammadiyah: Penjelasan dan penerapannya untuk praktisi Web3'
@@ -162,6 +176,7 @@
   sources:
   - orcid
 - id: act-arsip-7
+  inst: [muhammadiyah]
   archive_id: '7'
   type: invited-talk
   scope: national
@@ -178,6 +193,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-8
+  inst: [icar-iihr]
   archive_id: '8'
   type: invited-talk
   scope: international
@@ -194,6 +210,8 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-9
+  inst: [charleston]
+  funded_by: [crossref]
   archive_id: '9'
   type: invited-talk
   scope: international
@@ -207,7 +225,9 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-10-11
+  inst: [muhammadiyah]
   archive_id: 10,11
   type: meeting
   scope: national
@@ -225,6 +245,7 @@
   - arsip-peta-2026
   - undangan-majelis-tarjih-2025
 - id: act-arsip-12
+  inst: [rji]
   archive_id: '12'
   type: workshop
   scope: national
@@ -239,6 +260,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-13
+  inst: [auezov]
   archive_id: '13'
   type: invited-talk
   scope: international
@@ -253,6 +275,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-14
+  inst: [kemenag]
   archive_id: '14'
   type: meeting
   scope: national
@@ -268,6 +291,8 @@
   - arsip-peta-2026
   - undangan-bimas-hindu-2025
 - id: act-arsip-15
+  inst: [eagi]
+  funded_by: [eagi]
   archive_id: '15'
   type: invited-talk
   scope: international
@@ -281,7 +306,9 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t09
+  inst: [crossref, rji]
   archive_id: T09
   type: invited-talk
   scope: national
@@ -298,6 +325,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-16-17
+  inst: [umsida, peradi]
   archive_id: 16,17
   type: lecture
   scope: local
@@ -314,6 +342,7 @@
   - arsip-peta-2026
   - undangan-pkpa-2025
 - id: act-arsip-18
+  inst: [rji]
   archive_id: '18'
   type: workshop
   scope: national
@@ -328,6 +357,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-19
+  inst: [burapha]
   archive_id: '19'
   type: lecture
   scope: international
@@ -341,6 +371,8 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-20
+  inst: [tsue]
+  funded_by: [tsue]
   archive_id: '20'
   type: workshop
   scope: international
@@ -356,6 +388,8 @@
   - arsip-peta-2026
   - undangan-sbtsue-2025
 - id: act-arsip-21
+  inst: [rsc]
+  funded_by: [rsc]
   archive_id: '21'
   type: invited-talk
   scope: international
@@ -369,7 +403,9 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t07
+  inst: [umi]
   archive_id: T07
   type: workshop
   scope: national
@@ -385,6 +421,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t08
+  inst: [akba]
   archive_id: T08
   type: invited-talk
   scope: international
@@ -400,20 +437,25 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-22
+  inst: [nazarbayev]
   archive_id: '22'
   type: invited-talk
   scope: international
   title: 'From Research to Citability: Publication Strategies for Achieving Career Excellence'
-  event: Global Knowledge Week 2024 – the first international educational event in Central Asia
+  event: World Knowledge Week, Nobel Fest x Teacher's Summit 2024
   host: Nobel Fest and Nazarbayev University Kazakhstan
   date: '2024-11-21'
   city: Astana
   countries:
   - KZ
   mode: null
+  url: https://library.umsida.ac.id/prestasi-global-perpustakaan-umsida-direktur-diundang-sebagai-pembicara-di-nobel-fest-2024/
   sources:
   - arsip-peta-2026
+  - laman-perpustakaan-2024-11-22
 - id: act-arsip-23
+  inst: [eagi]
+  funded_by: [eagi]
   archive_id: '23'
   type: lecture
   scope: international
@@ -429,6 +471,7 @@
   - arsip-peta-2026
   - undangan-eagi-2024
 - id: act-arsip-t12
+  inst: [isft]
   archive_id: T12
   type: invited-talk
   scope: international
@@ -445,6 +488,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-24
+  inst: [uinsa]
   archive_id: '24'
   type: workshop
   scope: local
@@ -460,6 +504,7 @@
   - arsip-peta-2026
   - undangan-uinsa-2024
 - id: act-arsip-25
+  inst: [mk]
   archive_id: '25'
   type: workshop
   scope: national
@@ -476,6 +521,7 @@
   - arsip-peta-2026
   - undangan-mkri-2024
 - id: act-arsip-26
+  inst: [apjhi]
   archive_id: '26'
   type: invited-talk
   scope: national
@@ -492,6 +538,7 @@
   - arsip-peta-2026
   - undangan-apjhi-yogyakarta-2024
 - id: act-arsip-t06
+  inst: [rji, pkp]
   archive_id: T06
   type: workshop
   scope: national
@@ -506,6 +553,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-27
+  inst: [umsida]
   archive_id: '27'
   type: invited-talk
   scope: local
@@ -521,6 +569,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-28
+  inst: [apjhi, ung]
   archive_id: '28'
   type: workshop
   scope: national
@@ -537,6 +586,7 @@
   - arsip-peta-2026
   - undangan-apjhi-munas-2024
 - id: act-arsip-29
+  inst: [umgo]
   archive_id: '29'
   type: lecture
   scope: national
@@ -552,6 +602,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-30
+  inst: [apjhi]
   archive_id: '30'
   type: invited-talk
   scope: national
@@ -567,6 +618,7 @@
   - arsip-peta-2026
   - undangan-apjhi-webinar-2024
 - id: act-arsip-31
+  inst: [aptisi]
   archive_id: '31'
   type: invited-talk
   scope: international
@@ -582,6 +634,7 @@
   - arsip-peta-2026
   - undangan-aptisi-solo-2024
 - id: act-arsip-32
+  inst: [aiu]
   archive_id: '32'
   type: invited-talk
   scope: international
@@ -596,6 +649,8 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t05
+  inst: [uaemex]
+  funded_by: [science-europe]
   archive_id: T05
   type: invited-talk
   scope: international
@@ -610,7 +665,9 @@
   url: https://library.umsida.ac.id/kepala-perpustakaan-umsida-mengemukakan-kunci-keberhasilan-akses-terbuka-pada-global-summit-di-mexico/
   sources:
   - arsip-peta-2026
+  - konfirmasi-email-pembiayaan
 - id: act-arsip-t04
+  inst: [uinjkt, rji]
   archive_id: T04
   type: workshop
   scope: national
@@ -627,6 +684,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-33
+  inst: [unmer]
   archive_id: '33'
   type: workshop
   scope: local
@@ -643,6 +701,7 @@
   - arsip-peta-2026
   - undangan-unmer-2023
 - id: act-arsip-34
+  inst: [umsida]
   archive_id: '34'
   type: lecture
   scope: national
@@ -657,6 +716,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-35
+  inst: [rji]
   archive_id: '35'
   type: workshop
   scope: national
@@ -671,6 +731,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-36
+  inst: [kemenkum]
   archive_id: '36'
   type: meeting
   scope: national
@@ -685,6 +746,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-37
+  inst: [unmer]
   archive_id: '37'
   type: workshop
   scope: national
@@ -700,6 +762,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-38
+  inst: [stikes-hangtuah]
   archive_id: '38'
   type: invited-talk
   scope: local
@@ -716,6 +779,7 @@
   - arsip-peta-2026
   - undangan-stikes-hangtuah-2022
 - id: act-arsip-39
+  inst: [kemenkum]
   archive_id: '39'
   type: meeting
   scope: national
@@ -730,6 +794,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-40
+  inst: [mk, apjhi]
   archive_id: '40'
   type: workshop
   scope: national
@@ -746,6 +811,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-41
+  inst: [umsida, uhamka]
   archive_id: '41'
   type: lecture
   scope: international
@@ -760,6 +826,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-42
+  inst: [umsida]
   archive_id: '42'
   type: invited-talk
   scope: national
@@ -775,6 +842,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-43
+  inst: [muhammadiyah]
   archive_id: '43'
   type: invited-talk
   scope: local
@@ -790,6 +858,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-44
+  inst: [uht]
   archive_id: '44'
   type: workshop
   scope: local
@@ -805,6 +874,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-45
+  inst: [iainkudus]
   archive_id: '45'
   type: workshop
   scope: local
@@ -844,6 +914,7 @@
   sources:
   - orcid
 - id: act-arsip-t03
+  inst: [unpatti]
   archive_id: T03
   type: invited-talk
   scope: national
@@ -859,6 +930,8 @@
   sources:
   - arsip-peta-2026
 - id: act-2019-hsbc-educenter-denpasar
+  inst: [hsbc, psf, unmas]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -873,7 +946,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-makassar
+  inst: [hsbc, psf, nitro]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -888,7 +964,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-sidoarjo
+  inst: [hsbc, psf, umsida]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -903,7 +982,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-balikpapan
+  inst: [hsbc, psf, uniba]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -918,7 +1000,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-batam
+  inst: [hsbc, psf, unrika]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -933,7 +1018,10 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-medan
+  inst: [hsbc, psf, usu]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Market Intelligence for Local Market Needs
@@ -948,7 +1036,9 @@
   sources:
   - tor-hsbc-educenter-2019
   - letter-of-recognition-hsbc-psf-2022
+  - pernyataan-pembiayaan-2026-12
 - id: act-2019-02-ut-pendampingan
+  inst: [ut]
   type: workshop
   scope: national
   title: Pendampingan Penulisan Artikel Ilmiah Bereputasi
@@ -963,6 +1053,7 @@
   sources:
   - undangan-lppm-ut-7132-2019
 - id: act-arsip-t02
+  inst: [rji]
   archive_id: T02
   type: workshop
   scope: national
@@ -978,6 +1069,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t01
+  inst: [wiraraja]
   archive_id: T01
   type: invited-talk
   scope: national
@@ -997,6 +1089,7 @@
 
 # ---- Added from invitation letters and certificates in the project files (November 2026) ----
 - id: act-2016-10-orcid-itb
+  inst: [orcid, itb]
   type: presentation
   scope: national
   title: ORCID in publishing workflow
@@ -1008,6 +1101,7 @@
   mode: null
   sources: [undangan-orcid-itb-2016]
 - id: act-2016-12-rji-munas
+  inst: [rji, ugm]
   type: presentation
   scope: national
   title: Academic Account in Publishing Workflow
@@ -1020,6 +1114,7 @@
   mode: null
   sources: [sertifikat-munas-rji-2016]
 - id: act-2017-01-umpo
+  inst: [umpo, rji]
   type: presentation
   scope: national
   title: Sarasehan Pengelola Jurnal Perguruan Tinggi se-Karesidenan Madiun
@@ -1032,6 +1127,7 @@
   mode: null
   sources: [sertifikat-umpo-2017]
 - id: act-2017-02-atma-luhur
+  inst: [atmaluhur]
   type: workshop
   scope: national
   title: Pelatihan Jurnal Elektronik menggunakan Open Journal System (OJS)
@@ -1043,6 +1139,7 @@
   mode: null
   sources: [undangan-atma-luhur-2017]
 - id: act-2017-03-ikip-jember
+  inst: [ikip-jember, rji]
   type: workshop
   scope: national
   title: Pelatihan Manajemen Jurnal Ilmiah dan Pengelolaan Open Journal System (OJS)
@@ -1055,6 +1152,7 @@
   mode: null
   sources: [undangan-ikip-pgri-jember-2017, foto-ikip-pgri-jember-2017]
 - id: act-2017-04-rji-rakernas
+  inst: [rji, umsida]
   type: workshop
   scope: national
   title: Series Workshop Jurnal Elektronik
@@ -1068,6 +1166,7 @@
   mode: null
   sources: [undangan-rakernas-rji-2017]
 - id: act-2017-05-stie-dewantara
+  inst: [stie-dewantara, rji]
   type: workshop
   scope: national
   title: Workshop Online Submission & Review
@@ -1080,6 +1179,7 @@
   mode: null
   sources: [sertifikat-stie-dewantara-2017]
 - id: act-2017-07-jkbk-um
+  inst: [um]
   type: workshop
   scope: national
   title: Peningkatan Mutu Pengelolaan Jurnal Elektronik
@@ -1092,6 +1192,7 @@
   mode: null
   sources: [undangan-jkbk-um-2017]
 - id: act-2017-07-pens
+  inst: [pens]
   type: workshop
   scope: national
   title: Pelatihan Maintain OJS dan Penggunaan Software Antiplagiarisme
@@ -1104,6 +1205,7 @@
   mode: null
   sources: [undangan-pens-2017, sertifikat-pens-2017]
 - id: act-2017-08-rji-maluku
+  inst: [rji, unpatti]
   type: workshop
   scope: national
   title: Manajemen Pengelolaan Jurnal dan Pelatihan Penggunaan OJS
@@ -1117,6 +1219,8 @@
   mode: null
   sources: [undangan-rji-maluku-2017]
 - id: act-2017-08-hsbc-padang
+  inst: [hsbc, psf, sampoerna-univ, rji, unand]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Indeksasi dan penataan pangkalan data jurnal elektronik
@@ -1128,8 +1232,9 @@
   city: Padang
   countries: [ID]
   mode: null
-  sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017]
+  sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017, pernyataan-pembiayaan-2026-12]
 - id: act-2017-11-meulaboh
+  inst: [stain-meulaboh, rji]
   type: workshop
   scope: national
   title: Workshop Open Journal System (OJS)
@@ -1142,6 +1247,7 @@
   mode: null
   sources: [sertifikat-stain-meulaboh-2017]
 - id: act-2018-01-stikes-soetomo
+  inst: [stikes-soetomo]
   type: workshop
   scope: national
   title: Pengelolaan Jurnal Online
@@ -1153,6 +1259,8 @@
   mode: null
   sources: [sertifikat-stikes-soetomo-2018]
 - id: act-2018-07-hsbc-banyuwangi
+  inst: [hsbc, psf, rji, untag-bwi]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Teknik submit, review, dan similarity check dalam publikasi ilmiah
@@ -1164,8 +1272,9 @@
   city: Banyuwangi
   countries: [ID]
   mode: null
-  sources: [undangan-hsbc-banyuwangi-2018]
+  sources: [undangan-hsbc-banyuwangi-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-07-case-bogor
+  inst: [adei, ipb, case, apame]
   type: workshop
   scope: international
   title: 'Major services of Crossref: DOI, Cited-by, Crossmark, Funder Registry and Similarity Check'
@@ -1177,6 +1286,7 @@
   mode: null
   sources: [undangan-adei-case-2018]
 - id: act-2018-10-uncen
+  inst: [uncen]
   type: workshop
   scope: national
   title: Manajemen penerbitan menggunakan OJS dan persiapan pengajuan akreditasi jurnal
@@ -1189,6 +1299,8 @@
   mode: null
   sources: [undangan-uncen-2018]
 - id: act-2018-11-him-sumba
+  inst: [hsbc, psf, sampoerna-univ, ukww, rji]
+  funded_by: [hsbc, psf]
   type: workshop
   scope: national
   title: Teknik Memilih Jurnal Ilmiah Internasional Bereputasi dan Pencegahan Plagiasi
@@ -1200,8 +1312,9 @@
   city: Waingapu
   countries: [ID]
   mode: null
-  sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018]
+  sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-11-unand
+  inst: [unand]
   type: workshop
   scope: national
   title: 'Latihan Jurnal Wilayah X: lisensi Creative Commons, bedah jurnal untuk akreditasi dan DOAJ, OJS, dan menuju Scopus'
@@ -1213,6 +1326,7 @@
   mode: null
   sources: [undangan-unand-2018]
 - id: act-2018-12-polije
+  inst: [polije]
   type: workshop
   scope: national
   title: Pengembangan Sistem dan Manajemen Jurnal Kesehatan
@@ -1224,6 +1338,7 @@
   mode: null
   sources: [undangan-polije-2018]
 - id: act-2019-03-uns-apjhi
+  inst: [uns, apjhi]
   type: workshop
   scope: national
   title: Pelatihan dan Bimbingan Publikasi Jurnal Nasional dan Jurnal Internasional
@@ -1237,6 +1352,8 @@
   mode: null
   sources: [undangan-fh-uns-2019]
 - id: act-2019-05-akreditasi-surabaya
+  inst: [kemdikti, umsida]
+  funded_by: [kemdikti]
   type: workshop
   scope: national
   title: Evaluasi Kesiapan Standar dan Manajemen Website, serta Pendaftaran Akreditasi Jurnal Nasional; Bedah Jurnal
@@ -1248,8 +1365,9 @@
   city: Surabaya
   countries: [ID]
   mode: null
-  sources: [undangan-kemenristekdikti-surabaya-2019]
+  sources: [undangan-kemenristekdikti-surabaya-2019, pernyataan-pembiayaan-2026-12]
 - id: act-2019-07-yuridika-wos
+  inst: [unair]
   type: workshop
   scope: national
   title: Submit Indexing Web of Science Jurnal Yuridika
@@ -1261,6 +1379,7 @@
   mode: null
   sources: [undangan-fh-unair-2019]
 - id: act-2020-02-bpsdmp-kominfo
+  inst: [komdigi]
   type: workshop
   scope: national
   title: Simulasi manajemen penerbitan jurnal melalui OJS; langkah editor mereview naskah dan Similarity Check
@@ -1273,6 +1392,7 @@
   mode: null
   sources: [undangan-bpsdmp-kominfo-2020]
 - id: act-2020-08-unja
+  inst: [unja]
   type: invited-talk
   scope: national
   title: Penguatan Jurnal Ilmiah Menuju Jurnal Nasional Terakreditasi dan Persiapan Reakreditasi Jurnal
@@ -1284,6 +1404,7 @@
   mode: online
   sources: [undangan-unja-2020]
 - id: act-2021-04-uns-reviewer
+  inst: [uns, apjhi]
   type: workshop
   scope: national
   title: Workshop reviewer jurnal hukum
@@ -1295,6 +1416,7 @@
   mode: online
   sources: [undangan-fh-uns-2021]
 - id: act-2021-11-iain-kediri
+  inst: [iainkediri]
   type: workshop
   scope: national
   title: Telaah Substansi Jurnal (Strategi Meningkatkan Kualitas Artikel)
@@ -1307,6 +1429,7 @@
   mode: null
   sources: [undangan-iain-kediri-2021]
 - id: act-2022-02-yuridika-ojs
+  inst: [unair]
   type: workshop
   scope: national
   title: Penataan OJS Jurnal Yuridika
@@ -1317,6 +1440,7 @@
   mode: online
   sources: [undangan-yuridika-2022]
 - id: act-2022-03-upn-jatim
+  inst: [upnjatim]
   type: workshop
   scope: national
   title: Strategi Peningkatan Akreditasi Jurnal
@@ -1329,6 +1453,7 @@
   mode: null
   sources: [undangan-upn-jatim-2022]
 - id: act-2023-10-isi-padangpanjang
+  inst: [isipp]
   type: workshop
   scope: national
   title: Lokakarya Konferensi Internasional Terindeks
@@ -1340,6 +1465,7 @@
   mode: null
   sources: [undangan-isi-padangpanjang-2023]
 - id: act-2023-11-unnes-apjhi
+  inst: [apjhi, unnes]
   type: workshop
   scope: national
   title: Pendampingan Tata Kelola Jurnal Menuju Scopus dan Pendampingan Penulisan Artikel Ilmiah
@@ -1353,6 +1479,7 @@
   mode: null
   sources: [undangan-unnes-apjhi-2023]
 - id: act-2024-10-unja-fgd
+  inst: [unja, apjhi]
   type: invited-talk
   scope: national
   title: Kode Etik Pengelolaan Jurnal Hukum Indonesia
@@ -1376,6 +1503,7 @@
   mode: null
   sources: [undangan-bedah-jurnal-malang-2024]
 - id: act-2025-01-bsk-ojs
+  inst: [kemenkum, apjhi]
   type: workshop
   scope: national
   title: Pengelolaan Open Journal System (OJS)
@@ -1387,6 +1515,7 @@
   mode: null
   sources: [penugasan-apjhi-2025]
 - id: act-2025-03-iain-palangkaraya
+  inst: [iainpky]
   type: workshop
   scope: national
   title: Workshop Migrasi OJS 2
@@ -1397,6 +1526,7 @@
   mode: online
   sources: [undangan-iain-palangkaraya-2025]
 - id: act-2025-06-apjhi-pasundan
+  inst: [unpas, apjhi]
   type: presentation
   scope: national
   title: Pemanfaatan AI dalam Penulisan Artikel
@@ -1410,6 +1540,7 @@
   mode: null
   sources: [undangan-apjhi-pasundan-2025]
 - id: act-2026-09-upnvj-qs
+  inst: [upnvj]
   type: invited-talk
   scope: national
   title: Strategi peningkatan QS World University Rankings
@@ -1422,6 +1553,7 @@
   mode: null
   sources: [undangan-fk-upnvj-2026]
 - id: act-2026-09-fh-ub
+  inst: [ub]
   type: workshop
   scope: national
   title: Workshop Penulisan Karya Ilmiah, Tesis dan Artikel
@@ -1433,6 +1565,7 @@
   mode: null
   sources: [undangan-fh-ub-2026]
 - id: act-2026-10-unsika
+  inst: [unsika]
   type: workshop
   scope: national
   title: 'Akselerasi Publikasi Internasional: Strategi Penulisan Artikel Ilmiah Terindeks Scopus yang Terintegrasi Kecerdasan Buatan'
@@ -1445,6 +1578,7 @@
   mode: null
   sources: [undangan-fh-unsika-2026]
 - id: act-2026-10-apjhi-unram
+  inst: [unram, apjhi]
   type: presentation
   scope: national
   title: Etika Publikasi dalam Pemanfaatan Kecerdasan Buatan untuk Penyusunan Artikel Hukum
@@ -1458,6 +1592,7 @@
   mode: null
   sources: [undangan-fh-unram-apjhi-2026]
 - id: act-2026-11-stmm
+  inst: [stmm]
   type: invited-talk
   scope: national
   title: Strategi Pengelolaan dan Optimalisasi Publikasi Artikel PkM
@@ -1471,6 +1606,7 @@
   mode: null
   sources: [undangan-stmm-2026]
 - id: act-2026-11-putm
+  inst: [muhammadiyah]
   type: lecture
   scope: national
   title: Kripto dan Aset Digital
@@ -1483,6 +1619,7 @@
   mode: null
   sources: [undangan-putm-2026]
 - id: act-2026-11-eagi-lecture
+  inst: [eagi]
   type: lecture
   scope: international
   title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
@@ -1494,6 +1631,7 @@
   mode: null
   sources: [sertifikat-eagi-2026]
 - id: act-2026-11-eagi-roundtable
+  inst: [eagi]
   type: presentation
   scope: international
   title: 'When AI Does Business: Who Is Legally Responsible?'
@@ -1504,3 +1642,91 @@
   countries: [KZ]
   mode: null
   sources: [sertifikat-eagi-2026]
+
+- id: act-2024-10-esil-esnrg
+  inst: [esil, silkroad-rn]
+  funded_by: [esil]
+  type: keynote
+  scope: international
+  title: Keynote, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
+  title_id: Pembicara utama, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
+  event: Esil University 25th anniversary (guest of honour) and ESNRG 2024
+  host: Esil University, with Silkroad Research Network
+  host_id: Esil University, bersama Silkroad Research Network
+  date: '2024-10-03'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
+  sources: [laman-perpustakaan-2024-10-03]
+- id: act-2024-10-esil-training
+  inst: [esil]
+  funded_by: [esil]
+  type: workshop
+  scope: international
+  title: Training on writing scientific articles and submitting to Scopus- and Web of Science-indexed journals
+  title_id: Pelatihan penulisan artikel ilmiah dan submisi ke jurnal terindeks Scopus dan Web of Science
+  host: Esil University
+  date: '2024-10-04'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
+  sources: [laman-perpustakaan-2024-10-03]
+- id: act-2024-08-rji-kalsel
+  inst: [rji, stikes-suaka-insan]
+  type: workshop
+  scope: national
+  title: Pengenalan Sistem World Class University RJI
+  title_en: Introducing RJI's World Class University system
+  event: Master Class Optimalisasi Peringkat Jurnal
+  host: Relawan Jurnal Indonesia, Pengurus Daerah Kalimantan Selatan, at STIKES Suaka Insan
+  host_id: Relawan Jurnal Indonesia Pengurus Daerah Kalimantan Selatan, di STIKES Suaka Insan
+  date: '2024-08-08'
+  city: Banjarmasin
+  countries: [ID]
+  mode: null
+  sources: [flyer-rji-kalsel-2024]
+- id: act-2019-06-rji-samarinda
+  inst: [unmul, rji]
+  type: workshop
+  scope: national
+  title: Standar Pengelolaan Jurnal Ilmiah
+  title_en: Standards for scholarly journal management
+  event: Semiloka Akreditasi Jurnal Ilmiah dan Ulang Tahun ke-3 RJI
+  host: Universitas Mulawarman and Relawan Jurnal Indonesia
+  host_id: Universitas Mulawarman dan Relawan Jurnal Indonesia
+  date: '2019-06-28'
+  city: Samarinda
+  countries: [ID]
+  mode: null
+  sources: [flyer-rji-samarinda-2019]
+- id: act-2024-08-crossref-jakarta
+  inst: [crossref, rji, pkp]
+  funded_by: [crossref]
+  type: presentation
+  scope: international
+  title: Metadata and open scholarly communications
+  event: Crossref Jakarta, two-day event
+  host: Crossref, with Relawan Jurnal Indonesia and the Public Knowledge Project
+  host_id: Crossref, bersama Relawan Jurnal Indonesia dan Public Knowledge Project
+  date: '2024-08-19'
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [flyer-crossref-jakarta-2024, konfirmasi-email-pembiayaan]
+- id: act-2024-09-rji-uwgm
+  inst: [rji, uwgm]
+  type: presentation
+  scope: national
+  title: 'Transformasi Jurnal: Integrasi AI dan Strategi Menuju Indeksasi Global'
+  title_en: 'Transforming journals: integrating AI and strategies for global indexing'
+  event: Workshop Relawan Jurnal Indonesia
+  host: Relawan Jurnal Indonesia and Universitas Widya Gama Mahakam
+  host_id: Relawan Jurnal Indonesia dan Universitas Widya Gama Mahakam
+  date: '2024-09-27'
+  city: Samarinda
+  countries: [ID]
+  mode: null
+  url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
+  sources: [berita-rji-2024-09-28, foto-rji-uwgm-2024]

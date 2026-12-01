@@ -1,0 +1,47 @@
+# Photos for the gallery and the talk cards. Files live in src/assets/photos/ as
+# NAME.jpg (1600 px) and NAME-640.jpg (thumbnail), with location data removed.
+# kind: event (on stage, at work; shown on the talk card) or candid (between sessions; gallery only).
+# Link a photo to activity: <id> or visit: <id>. credit: who took it, when it was not you.
+- file: 2026-02-bengaluru-diamond-oa
+  activity: act-arsip-8
+  kind: event
+  date: '2026-02'
+  city: Bengaluru
+  caption: Speaking on open peer review, "valuing the filter over the creator", at the 3rd Global Summit on Diamond Open Access
+  caption_id: Berbicara tentang open peer review, "valuing the filter over the creator", di 3rd Global Summit on Diamond Open Access
+  credit: Johan Rooryck, via LinkedIn
+- file: 2026-01-bangkok-charleston-qa
+  activity: act-arsip-9
+  kind: event
+  date: '2026-01'
+  city: Bangkok
+  caption: A question from the floor at the Charleston Conference Asia
+  caption_id: Menanggapi diskusi di Charleston Conference Asia
+- file: 2026-01-bangkok-charleston-dinner
+  activity: act-arsip-9
+  kind: candid
+  date: '2026-01-27'
+  city: Bangkok
+  caption: Dinner with fellow Charleston Conference Asia speakers by the Chao Phraya River
+  caption_id: Makan malam bersama sesama pembicara Charleston Conference Asia di tepi Sungai Chao Phraya
+- file: 2026-08-samarkand-zarmed-crossref
+  activity: act-arsip-1
+  kind: event
+  date: '2026-08'
+  city: Samarkand
+  caption: Walking colleagues at Zarmed University through Crossref's Metadata Manager
+  caption_id: Memperagakan Metadata Manager Crossref bersama kolega di Zarmed University
+- file: 2026-08-tashkent-tstu-crossref
+  visit: visit-2026-08-crossref
+  kind: event
+  date: '2026-08'
+  city: Tashkent
+  caption: Working through Crossref registration with staff of Tashkent State Transport University
+  caption_id: Mendampingi staf Tashkent State Transport University dalam registrasi Crossref
+- file: 2025-07-samarkand-tsue-scopus-camp
+  activity: act-arsip-20
+  kind: event
+  date: '2025-07'
+  city: Samarkand
+  caption: Journal policy session at the Scopus Camp and DOAJ Workshop, Samarkand Branch of Tashkent State University of Economics
+  caption_id: Sesi kebijakan jurnal di Scopus Camp dan DOAJ Workshop, Samarkand Branch of Tashkent State University of Economics

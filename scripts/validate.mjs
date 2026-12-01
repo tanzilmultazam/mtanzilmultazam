@@ -71,6 +71,45 @@ for (const t of load("testimonials.yml") ?? []) {
   if (t.verified === true && !t.consent) err("testimonials.yml", t.id, "a verified testimonial needs a consent record");
   if (t.country && !countries[t.country]) err("testimonials.yml", t.id, `country code ${t.country} is not in countries.yml`);
 }
+// Institution links: every inst id must exist in institutions.yml.
+const insts = load("institutions.yml");
+const INST_TYPES = ["univ", "gov", "assoc", "intl", "corp"];
+for (const [id, i] of Object.entries(insts)) {
+  if (!i.name) err("institutions.yml", id, "missing name");
+  if (!INST_TYPES.includes(i.type)) err("institutions.yml", id, `type must be one of ${INST_TYPES.join(", ")}`);
+  if (!countries[i.country]) err("institutions.yml", id, `country code ${i.country} is not in countries.yml`);
+}
+const checkInst = (file, rec) => {
+  for (const id of [].concat(rec.inst ?? [])) if (!insts[id]) err(file, rec.id ?? rec.name, `inst "${id}" is not in institutions.yml`);
+};
+for (const a of load("activities.yml")) {
+  checkInst("activities.yml", a);
+  for (const id of [].concat(a.funded_by ?? [])) if (!insts[id]) err("activities.yml", a.id, `funded_by "${id}" is not in institutions.yml`);
+}
+for (const v of load("visits.yml")) {
+  checkInst("visits.yml", v);
+  for (const id of [].concat(v.funded_by ?? [])) if (!insts[id]) err("visits.yml", v.id, `funded_by "${id}" is not in institutions.yml`);
+}
+for (const r of load("positions.yml")) checkInst("positions.yml", r);
+for (const g of ["governance", "community", "editorial", "advisory", "reviewer"]) for (const r of service[g] ?? []) checkInst(`service.yml ${g}`, r);
+for (const g of ["grants", "awards"]) for (const r of funding[g] ?? []) {
+  checkInst(`funding.yml ${g}`, r);
+  for (const id of [].concat(r.partners ?? [])) if (!insts[id]) err(`funding.yml ${g}`, r.id, `partner "${id}" is not in institutions.yml`);
+}
+
+// Photos: both sizes exist, and the linked talk or visit exists.
+const actIdSet = new Set(load("activities.yml").map((a) => a.id));
+const visitIdSet = new Set(load("visits.yml").map((v) => v.id));
+for (const p of load("photos.yml") ?? []) {
+  for (const suffix of ["", "-640"]) {
+    if (!fs.existsSync(new URL(`../src/assets/photos/${p.file}${suffix}.jpg`, import.meta.url))) err("photos.yml", p.file, `missing src/assets/photos/${p.file}${suffix}.jpg`);
+  }
+  if (!["event", "candid"].includes(p.kind)) err("photos.yml", p.file, "kind must be event or candid");
+  if (p.activity && !actIdSet.has(p.activity)) err("photos.yml", p.file, `activity "${p.activity}" not found`);
+  if (p.visit && !visitIdSet.has(p.visit)) err("photos.yml", p.file, `visit "${p.visit}" not found`);
+  if (!p.caption) err("photos.yml", p.file, "needs a caption (it is also the alt text)");
+}
+
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
 }
