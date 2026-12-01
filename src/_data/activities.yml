@@ -1673,3 +1673,17 @@
   mode: null
   url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
   sources: [laman-perpustakaan-2024-10-03]
+- id: act-2024-08-rji-kalsel
+  inst: [rji, stikes-suaka-insan]
+  type: workshop
+  scope: national
+  title: Pengenalan Sistem World Class University RJI
+  title_en: Introducing RJI's World Class University system
+  event: Master Class Optimalisasi Peringkat Jurnal
+  host: Relawan Jurnal Indonesia, Pengurus Daerah Kalimantan Selatan, at STIKES Suaka Insan
+  host_id: Relawan Jurnal Indonesia Pengurus Daerah Kalimantan Selatan, di STIKES Suaka Insan
+  date: '2024-08-08'
+  city: Banjarmasin
+  countries: [ID]
+  mode: null
+  sources: [flyer-rji-kalsel-2024]

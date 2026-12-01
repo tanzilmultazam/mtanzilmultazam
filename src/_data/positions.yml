@@ -74,16 +74,16 @@
 
 - id: pos-crossref-gls-consultant
   inst: [crossref]
-  title: Consultant, Grant Linking System (Asia)
-  title_id: Konsultan Grant Linking System (Asia)
+  title: Engagement Consultant, Grant Linking System (Asia)
+  title_id: Engagement Consultant, Grant Linking System (Asia)
   org: Crossref
   location: Remote
   location_id: Jarak jauh
   start: 2026-03
   end: 2026-10
-  summary: Engagement with research funders in Asia on registering grants and linking them to publications.
-  summary_id: Pendampingan lembaga pendana riset di Asia untuk mendaftarkan hibah dan menautkannya ke publikasi.
-  sources: [orcid, library, kontrak-kontraktor-crossref-2026-03-16]
+  summary: Selected through Crossref's open request for services in early 2026. Engagement with research funders in Asia on registering grants and linking them to publications.
+  summary_id: Terpilih melalui permintaan jasa terbuka Crossref pada awal 2026. Pendampingan lembaga pendana riset di Asia untuk mendaftarkan hibah dan menautkannya ke publikasi.
+  sources: [orcid, library, kontrak-kontraktor-crossref-2026-03-16, crossref-request-for-services-2026-01-26]
 
 - id: pos-umsida-publication-center
   inst: [umsida]

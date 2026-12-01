@@ -52,6 +52,7 @@ unmer: { name: "Universitas Merdeka Malang", type: univ, country: ID }
 unpas: { name: "Universitas Pasundan", type: univ, country: ID }
 uht: { name: "Universitas Hang Tuah", type: univ, country: ID }
 stikes-hangtuah: { name: "STIKES Hang Tuah Surabaya", type: univ, country: ID }
+stikes-suaka-insan: { name: "STIKES Suaka Insan", type: univ, country: ID }
 stikes-soetomo: { name: "STIKES Yayasan RS Dr. Soetomo", type: univ, country: ID }
 wiraraja: { name: "Universitas Wiraraja", type: univ, country: ID }
 akba: { name: "Universitas Teknologi AKBA Makassar", type: univ, country: ID }

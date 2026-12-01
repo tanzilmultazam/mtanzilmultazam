@@ -30,6 +30,14 @@ governance:
     start: 2017
     end: 2022
     sources: [library]
+  - id: svc-rji-supervisory-secretary
+    inst: [rji]
+    role: Secretary and Deputy of the Supervisory Board
+    role_id: Sekretaris merangkap Wakil Dewan Pengawas
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2022
+    end: 2026
+    sources: [chat-2026-12-01, flyer-rji-kalsel-2024, undangan-crossref-25-rji-2025]
   - id: svc-rji-product
     inst: [rji]
     role: Head of Product Development
