@@ -18,6 +18,12 @@
  * Repository access: only tanzilmultazam/mtanzilmultazam. Permissions: Actions = Read and write.
  * Then in Apps Script: Project Settings > Script Properties > add GITHUB_TOKEN = the token.
  *
+ * News links (tab "Berita"): run setupBerita() once. Paste every news link that names you in
+ * column A, and its Perma.cc and/or Wayback link in columns B and C. Rows with no archive yet
+ * are shaded. The website reads this tab at every build (/exec?list=press); the Catatan column
+ * stays private. New links appear on the website after they are added to press.yml (ask Claude
+ * to "proses berita"); until then they are listed on /press-status/ as waiting.
+ *
  * After changing this file, update the deployment: Deploy > Manage deployments > edit (pencil)
  * > Version: New version > Deploy. The /exec URL stays the same.
  */
@@ -27,6 +33,8 @@ const HOURLY_LIMIT = 30; // rows per hour, a guard against floods
 const STATUS = { pending: "Menunggu verifikasi", approved: "Disetujui", rejected: "Ditolak" };
 const REPO = "tanzilmultazam/mtanzilmultazam";
 const WORKFLOW = "pages.yml";
+const PRESS_SHEET = "Berita";
+const PRESS_HEAD = ["URL berita", "Perma.cc", "Wayback Machine", "Catatan (tidak dipublikasikan)"];
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
@@ -55,6 +63,7 @@ function doPost(e) {
 // /exec shows that the endpoint is alive; /exec?list=approved returns approved testimonials
 // (no email addresses) for the website build.
 function doGet(e) {
+  if (e && e.parameter && e.parameter.list === "press") return pressList_();
   if (!(e && e.parameter && e.parameter.list === "approved")) return reply_(true, "ready");
   const rows = sheet_().getDataRange().getValues();
   const head = rows.shift().map(String);
@@ -87,6 +96,42 @@ function setup() {
   const rule = SpreadsheetApp.newDataValidation().requireValueInList([STATUS.pending, STATUS.approved, STATUS.rejected], true).build();
   sh.getRange(2, col, sh.getMaxRows() - 1, 1).setDataValidation(rule);
   sh.setFrozenRows(1);
+  setupBerita();
+}
+
+// Run once: creates the "Berita" tab for news links and their archive copies.
+function setupBerita() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(PRESS_SHEET);
+  if (!sh) sh = ss.insertSheet(PRESS_SHEET);
+  sh.getRange(1, 1, 1, PRESS_HEAD.length).setValues([PRESS_HEAD]).setFontWeight("bold");
+  sh.setFrozenRows(1);
+  sh.setColumnWidth(1, 420); sh.setColumnWidth(2, 220); sh.setColumnWidth(3, 320); sh.setColumnWidth(4, 260);
+  if (sh.getLastRow() < 2) {
+    sh.getRange(2, 1, 3, 3).setValues([
+      ["https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/", "", ""],
+      ["https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/", "", ""],
+      ["https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/", "", "https://web.archive.org/web/20261201073210/https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/"],
+    ]);
+  }
+  // Shade rows that have a news link but neither archive yet.
+  const range = sh.getRange("A2:D1000");
+  const rule = SpreadsheetApp.newConditionalFormatRule()
+    .whenFormulaSatisfied('=AND($A2<>"",$B2="",$C2="")').setBackground("#FCE8C8").setRanges([range]).build();
+  sh.setConditionalFormatRules([rule]);
+}
+
+// /exec?list=press: news links with their archive copies. The Catatan column is never shared.
+function pressList_() {
+  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(PRESS_SHEET);
+  const out = [];
+  if (sh && sh.getLastRow() > 1) {
+    sh.getRange(2, 1, sh.getLastRow() - 1, 3).getValues().forEach((r, i) => {
+      const url = String(r[0]).trim();
+      if (/^https?:\/\//.test(url)) out.push({ row: i + 2, url: url, perma: String(r[1]).trim(), wayback: String(r[2]).trim() });
+    });
+  }
+  return ContentService.createTextOutput(JSON.stringify({ ok: true, items: out })).setMimeType(ContentService.MimeType.JSON);
 }
 
 function onOpen() {

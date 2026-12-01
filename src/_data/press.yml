@@ -10,9 +10,13 @@
 #   author       byline as published ("Redaksi" when unsigned)
 #   date         publication date, quoted 'YYYY-MM-DD'
 #   url          original link
-#   archive      Perma.cc link (https://perma.cc/XXXX-XXXX). Leave empty until made; the build warns.
+#   lang         language of the article: id | en
+#   perma        Perma.cc link (https://perma.cc/XXXX-XXXX)
+#   wayback      Wayback Machine link (https://web.archive.org/web/YYYYMMDDhhmmss/...)
+#                Both may stay empty here: links pasted in the Google Sheet tab "Berita" are
+#                matched by URL at build time and take precedence. /press-status/ shows the gaps.
 #   activity     id in activities.yml that the article reports, if any
-#   summary / summary_en   one sentence written by us, describing what the article says about him
+#   summary / summary_id   one sentence (English / Indonesian) written by us, describing what the article says about me (first person, as elsewhere on the site)
 #   quote        optional; only words printed inside quotation marks in the article, copied verbatim
 - id: press-2026-03-muhammadiyah-kripto
   outlet: muhammadiyah.or.id
@@ -21,10 +25,12 @@
   author: ilham
   date: '2026-03-01'
   url: https://muhammadiyah.or.id/2026/03/menimbang-rasionalitas-investasi-kripto-antara-inovasi-teknologi-dan-risiko-spekulasi/
-  archive:
+  lang: id
+  perma:
+  wayback:
   activity: act-arsip-7
-  summary: Liputan Halaqah Nasional Hukum Investasi Kripto di Universitas Ahmad Dahlan, memuat paparan tentang aspek praktis investasi dan trading aset kripto serta risikonya.
-  summary_en: Report on the national halaqah on crypto-investment law at Universitas Ahmad Dahlan, covering his talk on the practical side and risks of crypto-asset investment and trading.
+  summary: Report on the national halaqah on crypto-investment law at Universitas Ahmad Dahlan, covering my talk on the practical side and risks of crypto-asset investment and trading.
+  summary_id: Liputan Halaqah Nasional Hukum Investasi Kripto di Universitas Ahmad Dahlan, memuat paparan tentang aspek praktis investasi dan trading aset kripto serta risikonya.
   quote: "Keinginan kaya instan melalui kripto justru sering berakhir bangkrut instan"
 - id: press-2025-12-ibtimes-kripto
   outlet: IBTimes.ID
@@ -33,7 +39,22 @@
   author: Redaksi IBTimes.ID
   date: '2025-12-21'
   url: https://ibtimes.id/muhammadiyah-mulai-mengkaji-cryptocurrency-dan-blockchain/
-  archive:
+  lang: id
+  perma:
+  wayback:
   activity: act-arsip-10-11
-  summary: Liputan kajian Majelis Tarjih dan Tajdid PP Muhammadiyah tentang kripto dan blockchain; meringkas pandangannya bahwa kripto lebih tepat dipahami sebagai aset digital, bukan uang, dan bahwa risiko keamanan terbesar ada pada pengelolaan kunci privat oleh pengguna.
-  summary_en: Report on the Muhammadiyah Tarjih Council's study of cryptocurrency and blockchain, summarising his view that crypto is better understood as a digital asset than as money, and that the largest security risk lies in how users keep their private keys.
+  summary: Report on the Muhammadiyah Tarjih Council's study of cryptocurrency and blockchain, summarising my view that crypto is better understood as a digital asset than as money, and that the largest security risk lies in how users keep their private keys.
+  summary_id: Liputan kajian Majelis Tarjih dan Tajdid PP Muhammadiyah tentang kripto dan blockchain; meringkas pandangannya bahwa kripto lebih tepat dipahami sebagai aset digital, bukan uang, dan bahwa risiko keamanan terbesar ada pada pengelolaan kunci privat oleh pengguna.
+- id: press-2026-10-unram-apjhi
+  outlet: Universitas Mataram
+  outlet_type: institution
+  title: "Unram Hosts APJHI 2026 Annual Meeting and International Seminar to Strengthen the Integrity of Indonesian Law Journals"
+  author: Humas
+  date: '2026-10-15'
+  url: https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/
+  lang: en
+  perma:
+  wayback: https://web.archive.org/web/20261201073210/https://unram.ac.id/en/news/unram-hosts-apjhi-2026-annual-meeting-and-international-seminar-to-strengthen-the-integrity-of-indonesian-law-journals/
+  activity: act-2026-10-apjhi-unram
+  summary: Universitas Mataram's report on the APJHI 2026 annual meeting and seminar, listing me among the nine seminar speakers.
+  summary_id: Laporan Universitas Mataram tentang Pertemuan Tahunan dan Seminar APJHI 2026; menyebut saya di antara sembilan pembicara seminar.

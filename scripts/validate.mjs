@@ -117,14 +117,16 @@ for (const m of load("metrics.yml")) {
 const warnings = [];
 const pressIds = new Set();
 for (const pr of load("press.yml") ?? []) {
-  for (const k of ["id", "outlet", "outlet_type", "title", "date", "url", "summary", "summary_en"]) if (!pr[k]) err("press.yml", pr.id, `missing ${k}`);
+  for (const k of ["id", "outlet", "outlet_type", "title", "date", "url", "summary", "summary_id"]) if (!pr[k]) err("press.yml", pr.id, `missing ${k}`);
   if (pressIds.has(pr.id)) err("press.yml", pr.id, "duplicate id"); pressIds.add(pr.id);
   if (!["organization", "media", "institution"].includes(pr.outlet_type)) err("press.yml", pr.id, `unknown outlet_type "${pr.outlet_type}"`);
   if (typeof pr.date !== "string" || !DAY.test(pr.date)) err("press.yml", pr.id, "date must be quoted 'YYYY-MM-DD'");
   if (pr.activity && !actIdSet.has(pr.activity)) err("press.yml", pr.id, `activity "${pr.activity}" not found`);
   if (/umsida\.ac\.id/.test(pr.url ?? "")) err("press.yml", pr.id, "UMSIDA's own releases are not press coverage");
-  if (pr.archive && !/^https:\/\/perma\.cc\/[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(pr.archive)) err("press.yml", pr.id, `archive must be a Perma.cc link like https://perma.cc/ABCD-1234`);
-  if (!pr.archive) warnings.push(`press.yml [${pr.id}]: no Perma.cc archive yet`);
+  if (!["id", "en"].includes(pr.lang)) err("press.yml", pr.id, "lang must be id or en");
+  if (pr.perma && !/^https:\/\/perma\.cc\/[A-Z0-9]{4}-[A-Z0-9]{4}\/?$/.test(pr.perma)) err("press.yml", pr.id, "perma must look like https://perma.cc/ABCD-1234");
+  if (pr.wayback && !/^https?:\/\/web\.archive\.org\/web\/\d{4,14}[a-z_]*\/\S+$/.test(pr.wayback)) err("press.yml", pr.id, "wayback must look like https://web.archive.org/web/20261201073210/https://...");
+  if (pr.archive !== undefined) err("press.yml", pr.id, "use perma: and wayback: instead of archive:");
 }
 if (warnings.length) console.warn(`Data check warnings (${warnings.length}):\n- ` + warnings.join("\n- "));
 
