@@ -1729,18 +1729,3 @@
   mode: null
   url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
   sources: [berita-rji-2024-09-28, foto-rji-uwgm-2024]
-- id: act-2024-09-rji-uwgm
-  inst: [rji, uwgm]
-  type: presentation
-  scope: national
-  title: 'Transformasi Jurnal: Integrasi AI dan Strategi Menuju Indeksasi Global'
-  title_en: 'Journal transformation: integrating AI and strategies for global indexing'
-  event: Workshop Relawan Jurnal Indonesia
-  host: Relawan Jurnal Indonesia and Universitas Widya Gama Mahakam
-  host_id: Relawan Jurnal Indonesia dan Universitas Widya Gama Mahakam
-  date: '2024-09-27'
-  city: Samarinda
-  countries: [ID]
-  mode: null
-  url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
-  sources: [berita-rji-2024-09, foto-rji-uwgm-2024]
