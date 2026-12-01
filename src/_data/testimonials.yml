@@ -22,6 +22,24 @@
 #   consent: where the consent is recorded
 #   verified: false
 
+- id: testi-2026-rooryck
+  name: Johan Rooryck
+  role: Co-coordinator, European Diamond Capacity Hub
+  source: Public LinkedIn post on the 3rd Global Summit on Diamond Open Access, Bengaluru, November 2026
+  source_id: Unggahan LinkedIn publik tentang 3rd Global Summit on Diamond Open Access, Bengaluru, November 2026
+  date: '2026-11'
+  lang: en
+  quote: >-
+    Mochammad Tanzil Multazam speaking on the importance of (Open) Peer Review at the 3rd Global
+    Summit on Diamond Open Access, using the catchy phrase 'valuing the filter over the creator'.
+    Indeed, a good review is as important as the paper, and should be recognized as such.
+  quote_id: >-
+    Mochammad Tanzil Multazam berbicara tentang pentingnya (Open) Peer Review di 3rd Global Summit on
+    Diamond Open Access, dengan ungkapan yang mudah diingat, 'valuing the filter over the creator'.
+    Memang, telaah yang baik sama pentingnya dengan artikelnya, dan layak diakui demikian.
+  consent: Public LinkedIn post (visible to anyone), quoted word for word; Tanzil approved its use on 1 December 2026
+  verified: true
+
 - id: testi-2026-lammey
   name: Rachael Lammey
   role: Senior Project Manager, One Big Circle Ltd; formerly at Crossref
