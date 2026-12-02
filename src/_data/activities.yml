@@ -102,15 +102,15 @@
   - arsip-peta-2026
   - undangan-ub-scopus-2026
 - id: act-arsip-5
-  inst: [smu]
+  inst: [smu, crossref, doaj, pkp]
   funded_by: [crossref]
   archive_id: '5'
   type: invited-talk
   scope: international
-  title: The Role and Accessibility of Open Scholarly Infrastructure in Asia
-  event: FORCE11 (Future of Research Communications and e-Scholarship), 2026
+  title: 'Panel discussion: The role and accessibility of open scholarly infrastructure in Asia'
+  event: FORCE2026, the FORCE11 (Future of Research Communications and e-Scholarship) conference; panel with Crossref, DOAJ, PKP and Sin-Chn Scientific Press, Ngee Ann Kongsi Auditorium
   host: Singapore Management University, Singapore
-  date: '2026-06-03'
+  date: '2026-06-04'
   city: Singapura
   countries:
   - SG
@@ -118,6 +118,7 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - flyer-force2026-panel
 - id: act-arsip-t10
   inst: [iainmanado, rji]
   archive_id: T10
@@ -389,14 +390,14 @@
   - arsip-peta-2026
   - undangan-sbtsue-2025
 - id: act-arsip-21
-  inst: [rsc]
+  inst: [rsc, iupac, rji]
   funded_by: [rsc]
   archive_id: '21'
   type: invited-talk
   scope: international
   title: Relawan Jurnal Indonesia and Open Research Landscape in Indonesia
-  event: IUPAC 2025-RSC Forum on Open Knowledge Dissemination
-  host: Royal Society Chemistry
+  event: "IUPAC 2025 World Chemistry Congress, Thematic Session TS10, RSC Forum on Open Knowledge Dissemination: Spotlight on Open Knowledge Dissemination in Asia (with Arbain, Indonesia; Christine Luscombe, Japan; Noorsaadah Abd Rahman, Malaysia; Karen Wilson, Australia), Kuala Lumpur Convention Centre"
+  host: Royal Society of Chemistry
   date: '2025-07-15'
   city: Kuala Lumpur
   countries:
@@ -405,6 +406,8 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - flyer-iupac2025-rsc
+  - 'linkedin: https://lnkd.in/p/ePQ_vBar'
 - id: act-arsip-t07
   inst: [umi]
   archive_id: T07
@@ -1756,15 +1759,16 @@
   inst: [rji, doaj, cc-indonesia]
   type: meeting
   scope: international
-  title: Penjajakan kolaborasi Relawan Jurnal Indonesia dan DOAJ
-  title_en: Exploring collaboration between Relawan Jurnal Indonesia and DOAJ
-  event: Diskusi publikasi karya ilmiah daring bersama Tom Olijhoek (DOAJ), Creative Commons Indonesia, dan INA-Rxiv
+  title: Penjajakan kolaborasi Relawan Jurnal Indonesia dan DOAJ; atas permintaan DOAJ, mengusulkan 10–12 nama dari RJI untuk peran Associate Editor dan Ambassador DOAJ
+  title_en: Exploring collaboration between Relawan Jurnal Indonesia and DOAJ; at DOAJ's request, recommended 10–12 RJI colleagues for DOAJ Associate Editor and Ambassador roles
+  event: Diskusi bersama Tom Olijhoek (DOAJ), Dasapta Erwin Irawan, dan Creative Commons Indonesia di sela Joint Convention APAME–CASE 2018
   host: Relawan Jurnal Indonesia
-  date: '2018-07'
+  date: '2018-07-18'
   city: Bogor
   countries: [ID]
   mode: null
-  sources: [chat-2026-12-01, press-2018-07-ccid-doaj]
+  url: https://lnkd.in/p/eg-bbyAC
+  sources: [chat-2026-12-01, press-2018-07-ccid-doaj, linkedin-tanzil-doaj-2026]
 - id: act-2019-04-ut-batch2
   inst: [ut]
   type: workshop
@@ -1847,3 +1851,17 @@
   countries: [ID]
   mode: online
   sources: [chat-2026-12-01, press-2020-11-usu-eworkshop, flyer-usu-ep-2020]
+- id: act-2024-07-orcid-roundtable-ui
+  inst: [orcid, pkp, ui, rji, unpad, brin]
+  type: meeting
+  scope: international
+  title: Usulan kerja sama ORCID dengan Perpusnas (ORCID iD saat pendaftaran ISBN), sinkronisasi data penulis OJS dengan ORCID, dan integrasi ORCID dengan SINTA
+  title_en: Proposals for ORCID to work with the National Library (ORCID iDs at ISBN registration), to sync OJS author data with ORCID, and to integrate ORCID with SINTA
+  event: ORCID community roundtable on scholarly communication in Indonesia, with ORCID (Estelle Cheng), PKP (Maria Lamury), Relawan Jurnal Indonesia, Universitas Padjadjaran and BRIN
+  host: ORCID, Public Knowledge Project and Universitas Indonesia
+  date: '2024-07-17'
+  city: Depok
+  countries: [ID]
+  mode: null
+  url: https://library.umsida.ac.id/perpustakaan-universitas-muhammadiyah-sidoarjo-berpartisipasi-dalam-roundtable-meeting-scholarly-communication/
+  sources: [chat-2026-12-02, berita-perpustakaan-umsida-2024-07-17, 'linkedin: https://lnkd.in/p/eq_78nWh', 'linkedin: https://lnkd.in/p/eWpZHDQz']

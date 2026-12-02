@@ -16,6 +16,10 @@
   country: ID
   lat: 0.54
   lon: 123.06
+- name: Depok
+  country: ID
+  lat: -6.36
+  lon: 106.83
 - name: Jakarta
   country: ID
   lat: -6.21

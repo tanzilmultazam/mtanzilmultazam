@@ -93,7 +93,8 @@ community:
     org: Directory of Open Access Journals
     start: 2018
     end: 2026
-    sources: [orcid, library]
+    url: https://lnkd.in/p/eg-bbyAC
+    sources: [orcid, library, sertifikat-doaj-ambassador-2026]
   - id: svc-crossref-ambassador
     inst: [crossref]
     role: Crossref Ambassador for Indonesia

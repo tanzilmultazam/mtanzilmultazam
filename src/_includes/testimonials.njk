@@ -21,7 +21,7 @@
             {%- if lang == "id" and t.quote_id and t.lang != "id" %}<details class="testi-trans" lang="id"><summary>{{ i18n.show_translation[lang] }}</summary><p>{{ t.quote_id }}</p></details>{% endif %}</blockquote>
           <figcaption>
             {%- if t.country %}<img class="flag" src="/assets/flags/{{ t.country | lower }}.svg" alt="" width="20" height="15">{% endif %}
-            <span><strong>{{ t.name }}</strong><br>{{ t.role }}{% set src = t | tr("source", lang) %}{% if src %}<br><span class="testi-ctx">{{ src }}</span>{% endif %}</span>
+            <span><strong>{{ t.name }}</strong><br>{{ t.role }}{% set src = t | tr("source", lang) %}{% if src %}<br><span class="testi-ctx">{% if t.url %}<a href="{{ t.url }}">{{ src }}</a>{% else %}{{ src }}{% endif %}</span>{% endif %}</span>
           </figcaption>
         </figure>
         {%- endfor %}

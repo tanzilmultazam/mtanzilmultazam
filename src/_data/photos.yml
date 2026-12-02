@@ -45,3 +45,33 @@
   city: Samarkand
   caption: Journal policy session at the Scopus Camp and DOAJ Workshop, Samarkand Branch of Tashkent State University of Economics
   caption_id: Sesi kebijakan jurnal di Scopus Camp dan DOAJ Workshop, Samarkand Branch of Tashkent State University of Economics
+- file: 2018-07-bogor-doaj-rji
+  activity: act-2018-07-doaj-bogor
+  kind: event
+  date: '2018-07-18'
+  city: Bogor
+  caption: Relawan Jurnal Indonesia and Creative Commons Indonesia with Tom Olijhoek of DOAJ, Bogor, 2018
+  caption_id: Relawan Jurnal Indonesia dan Creative Commons Indonesia bersama Tom Olijhoek dari DOAJ, Bogor, 2018
+- file: 2024-07-depok-orcid-roundtable
+  activity: act-2024-07-orcid-roundtable-ui
+  kind: event
+  date: '2024-07-17'
+  city: Depok
+  caption: ORCID community roundtable on scholarly communication at Universitas Indonesia
+  caption_id: Roundtable komunitas ORCID tentang komunikasi ilmiah di Universitas Indonesia
+- file: 2025-07-kuala-lumpur-iupac-rsc-talk
+  activity: act-arsip-21
+  kind: event
+  date: '2025-07-15'
+  city: Kuala Lumpur
+  caption: Presenting Indonesia's policy ecosystem for scholarly articles at the Royal Society of Chemistry forum, IUPAC 2025
+  caption_id: Memaparkan ekosistem kebijakan artikel ilmiah Indonesia di forum Royal Society of Chemistry, IUPAC 2025
+  credit: Royal Society of Chemistry, via LinkedIn
+- file: 2025-07-kuala-lumpur-iupac-rsc-panel
+  activity: act-arsip-21
+  kind: event
+  date: '2025-07-15'
+  city: Kuala Lumpur
+  caption: Speakers and participants of the RSC session on open knowledge dissemination in Asia, IUPAC 2025
+  caption_id: Pembicara dan peserta sesi RSC tentang diseminasi pengetahuan terbuka di Asia, IUPAC 2025
+  credit: Royal Society of Chemistry, via LinkedIn
