@@ -145,6 +145,7 @@ pkp: { name: "Public Knowledge Project", type: intl, country: CA }
 case: { name: "Council of Asian Science Editors (CASE)", type: intl, country: KR }
 apame: { name: "Asia Pacific Association of Medical Journal Editors (APAME)", type: intl, country: SG }
 rsc: { name: "Royal Society of Chemistry", type: intl, country: GB }
+iupac: { name: "International Union of Pure and Applied Chemistry (IUPAC)", type: intl, country: US }
 charleston: { name: "Charleston Hub (Charleston Conference)", type: intl, country: US }
 
 # --- Companies ---

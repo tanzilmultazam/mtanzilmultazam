@@ -390,14 +390,14 @@
   - arsip-peta-2026
   - undangan-sbtsue-2025
 - id: act-arsip-21
-  inst: [rsc]
+  inst: [rsc, iupac, rji]
   funded_by: [rsc]
   archive_id: '21'
   type: invited-talk
   scope: international
   title: Relawan Jurnal Indonesia and Open Research Landscape in Indonesia
-  event: IUPAC 2025-RSC Forum on Open Knowledge Dissemination
-  host: Royal Society Chemistry
+  event: "IUPAC 2025 World Chemistry Congress, Thematic Session TS10, RSC Forum on Open Knowledge Dissemination: Spotlight on Open Knowledge Dissemination in Asia (with Arbain, Indonesia; Christine Luscombe, Japan; Noorsaadah Abd Rahman, Malaysia; Karen Wilson, Australia), Kuala Lumpur Convention Centre"
+  host: Royal Society of Chemistry
   date: '2025-07-15'
   city: Kuala Lumpur
   countries:
@@ -406,6 +406,8 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - flyer-iupac2025-rsc
+  - 'linkedin: https://lnkd.in/p/ePQ_vBar'
 - id: act-arsip-t07
   inst: [umi]
   archive_id: T07
