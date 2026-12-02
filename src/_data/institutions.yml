@@ -20,6 +20,7 @@ usu: { name: "Universitas Sumatera Utara", type: univ, country: ID }
 unja: { name: "Universitas Jambi", type: univ, country: ID }
 unri: { name: "Universitas Riau", type: univ, country: ID }
 unpad: { name: "Universitas Padjadjaran", type: univ, country: ID }
+ui: { name: "Universitas Indonesia", type: univ, country: ID }
 unhas: { name: "Universitas Hasanuddin", type: univ, country: ID }
 unram: { name: "Universitas Mataram", type: univ, country: ID }
 uwgm: { name: "Universitas Widya Gama Mahakam", type: univ, country: ID }
@@ -150,3 +151,4 @@ charleston: { name: "Charleston Hub (Charleston Conference)", type: intl, countr
 hsbc: { name: "HSBC Indonesia", type: corp, country: ID }
 psf: { name: "Putera Sampoerna Foundation", type: corp, country: ID }
 cc-indonesia: { name: "Creative Commons Indonesia", type: assoc, country: ID }
+brin: { name: "Badan Riset dan Inovasi Nasional (BRIN)", name_en: "National Research and Innovation Agency (BRIN)", type: gov, country: ID }

@@ -1849,3 +1849,17 @@
   countries: [ID]
   mode: online
   sources: [chat-2026-12-01, press-2020-11-usu-eworkshop, flyer-usu-ep-2020]
+- id: act-2024-07-orcid-roundtable-ui
+  inst: [orcid, pkp, ui, rji, unpad, brin]
+  type: meeting
+  scope: international
+  title: Usulan kerja sama ORCID dengan Perpusnas (ORCID iD saat pendaftaran ISBN), sinkronisasi data penulis OJS dengan ORCID, dan integrasi ORCID dengan SINTA
+  title_en: Proposals for ORCID to work with the National Library (ORCID iDs at ISBN registration), to sync OJS author data with ORCID, and to integrate ORCID with SINTA
+  event: ORCID community roundtable on scholarly communication in Indonesia, with ORCID (Estelle Cheng), PKP (Maria Lamury), Relawan Jurnal Indonesia, Universitas Padjadjaran and BRIN
+  host: ORCID, Public Knowledge Project and Universitas Indonesia
+  date: '2024-07-17'
+  city: Depok
+  countries: [ID]
+  mode: null
+  url: https://library.umsida.ac.id/perpustakaan-universitas-muhammadiyah-sidoarjo-berpartisipasi-dalam-roundtable-meeting-scholarly-communication/
+  sources: [chat-2026-12-02, berita-perpustakaan-umsida-2024-07-17, 'linkedin: https://lnkd.in/p/eq_78nWh', 'linkedin: https://lnkd.in/p/eWpZHDQz']
