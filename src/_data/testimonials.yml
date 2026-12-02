@@ -195,3 +195,31 @@
     berterima kasih atas bantuannya yang memberi dampak pada program-program kami di sana.
   consent: Signed letter addressed "To Whom It May Concern", 4 July 2022
   verified: true
+
+- id: testi-2026-buttrick
+  name: Adam Buttrick
+  role: Product Manager, ROR (Research Organization Registry)
+  source: Public LinkedIn post on ROR's data release and Indonesian coverage, after FORCE11 2026 in Singapore
+  source_id: Unggahan LinkedIn publik tentang rilis data ROR dan cakupan Indonesia, setelah FORCE11 2026 di Singapura
+  date: '2026-09'
+  lang: en
+  quote: >-
+    At FORCE11 in Singapore, I had the chance to meet Mochammad Tanzil Multazam of Relawan Jurnal
+    Indonesia. He had reviewed ROR's coverage of Indonesia and, comparing it against their own account
+    of Indonesian research organization publishers, flagged some sizeable gaps in our data. … As a
+    result, we added nearly 1,400 new Indonesian records in this release, providing a far more
+    comprehensive picture of the country's research landscape, and better matching for the many
+    downstream services that rely on ROR to identify organizations and funders. Thanks to Mochammad
+    and the team at Relawan Jurnal Indonesia for assembling this dataset and bringing it to our
+    attention!
+  quote_id: >-
+    Di FORCE11 di Singapura, saya berkesempatan bertemu Mochammad Tanzil Multazam dari Relawan Jurnal
+    Indonesia. Ia telah menelaah cakupan ROR atas Indonesia dan, dengan membandingkannya dengan
+    catatan mereka sendiri tentang organisasi riset penerbit di Indonesia, menemukan sejumlah
+    kekosongan yang cukup besar dalam data kami. … Hasilnya, kami menambahkan hampir 1.400 rekaman
+    baru dari Indonesia dalam rilis ini, sehingga gambaran lanskap riset negara ini jauh lebih
+    lengkap, dan pencocokan lebih baik bagi banyak layanan hilir yang mengandalkan ROR untuk
+    mengidentifikasi organisasi dan penyandang dana. Terima kasih kepada Mochammad dan tim Relawan
+    Jurnal Indonesia yang telah menyusun dataset ini dan menyampaikannya kepada kami!
+  consent: Public LinkedIn post (visible to anyone), quoted word for word from a screenshot supplied by Tanzil on 2 December 2026; date estimated from "3mo" on that screenshot
+  verified: true
