@@ -102,15 +102,15 @@
   - arsip-peta-2026
   - undangan-ub-scopus-2026
 - id: act-arsip-5
-  inst: [smu]
+  inst: [smu, crossref, doaj, pkp]
   funded_by: [crossref]
   archive_id: '5'
   type: invited-talk
   scope: international
-  title: The Role and Accessibility of Open Scholarly Infrastructure in Asia
-  event: FORCE11 (Future of Research Communications and e-Scholarship), 2026
+  title: 'Panel discussion: The role and accessibility of open scholarly infrastructure in Asia'
+  event: FORCE2026, the FORCE11 (Future of Research Communications and e-Scholarship) conference; panel with Crossref, DOAJ, PKP and Sin-Chn Scientific Press, Ngee Ann Kongsi Auditorium
   host: Singapore Management University, Singapore
-  date: '2026-06-03'
+  date: '2026-06-04'
   city: Singapura
   countries:
   - SG
@@ -118,6 +118,7 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - flyer-force2026-panel
 - id: act-arsip-t10
   inst: [iainmanado, rji]
   archive_id: T10

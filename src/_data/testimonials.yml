@@ -3,6 +3,7 @@
 # quote is a word-for-word excerpt from the source, in its original language.
 # "…" marks a cut. Never reword a quote; to shorten it, cut whole sentences.
 # quote_id / quote_en hold a translation, shown on the other-language site.
+# url (optional) links the source line to the original post.
 # consent records why publishing is allowed (public post, letter to third
 # parties, or the writer's written agreement).
 #
@@ -202,6 +203,7 @@
   source: Public LinkedIn post on ROR's data release and Indonesian coverage, after FORCE11 2026 in Singapore
   source_id: Unggahan LinkedIn publik tentang rilis data ROR dan cakupan Indonesia, setelah FORCE11 2026 di Singapura
   date: '2026-09'
+  url: https://lnkd.in/p/eu4Qry6m
   lang: en
   quote: >-
     At FORCE11 in Singapore, I had the chance to meet Mochammad Tanzil Multazam of Relawan Jurnal
