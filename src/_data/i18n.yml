@@ -322,3 +322,6 @@ post_translation: { en: "Read this in Indonesian", id: "Baca versi bahasa Inggri
 post_lang:
   id: { en: "In Indonesian", id: "Bahasa Indonesia" }
   en: { en: "English", id: "Dalam bahasa Inggris" }
+topic_other: { en: "Other", id: "Lainnya" }
+focus_writing: { en: "{n} pieces of writing", id: "{n} tulisan" }
+focus_videos: { en: "{n} videos", id: "{n} video" }

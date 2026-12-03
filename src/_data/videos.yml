@@ -1,11 +1,13 @@
 # YouTube videos in which you speak or teach, newest first. One entry per video.
 #   youtube:  the 11-character ID after "watch?v=" (or after youtu.be/)
+#   topic:    blockchain | cybercrime | scholcomm (the research areas in profile.yml)
 #   activity: id from activities.yml (optional); the video then plays on that talk's card
 #   date:     date of the talk, 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes
 #   title stays in its original language; title_en is the English translation (optional).
 # Every video is also listed in Gallery > Videos.
 
 - youtube: wS2IgfRgzxg
+  topic: blockchain
   activity: act-arsip-42
   date: '2021-12-01'          # date of the talk; uploaded to YouTube on 2022-03-10
   title: Blockchain dan Digitalisasi Notaris di Indonesia

@@ -598,3 +598,11 @@ p { margin: 0 0 0.9em; }
 .prose .yt { margin: 1.25rem 0; }
 .post-related { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.95rem; color: var(--muted); }
 .post-related p { margin: 0.3rem 0; }
+
+/* Grouping by research area */
+.count { font-family: var(--sans); font-weight: 400; font-size: 0.85em; color: var(--muted); }
+.vid-topic { scroll-margin-top: 5rem; }
+.topic-head { font-size: 1.35rem; margin: 2.25rem 0 0.25rem; scroll-margin-top: 5rem; }
+.topic-head:first-child { margin-top: 0; }
+.focus-links { font-size: 0.9rem; margin-top: 0.75rem; }
+a.type-tag { text-decoration: none; }

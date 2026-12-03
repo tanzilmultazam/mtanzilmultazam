@@ -47,21 +47,17 @@ eleventyComputed:
   <div class="wrap">
     <h2>{{ i18n.gallery_videos[lang] }}</h2>
     <p class="lede">{{ i18n.videos_lede[lang] }}</p>
-    {%- set singles = videos | sortByDate("date") %}
-    {%- if singles.length %}
-    <div class="vid-grid">
-      {%- for v in singles %}
-      {%- set rec = (activities | where("id", v.activity))[0] if v.activity else null %}
-      <figure class="vid" id="v-{{ v.youtube }}">
-        {% set yt = { id: v.youtube, label: v.title } %}{% include "yt-embed.njk" %}
-        <figcaption>
-          <span class="g-cap">{{ v.title }}{% if lang == "en" and v.title_en %} <span class="pub-trans">[{{ v.title_en }}]</span>{% endif %}</span>
-          <span class="g-meta">{{ v.date | date(lang) }}
-            {%- if rec %} · <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ i18n.photo_see_talk[lang] }}</a>{% endif %}</span>
-        </figcaption>
-      </figure>
-      {%- endfor %}
-    </div>
+    {%- for f in profile.research_focus %}
+    {%- set group = videos | where("topic", f.key) | sortByDate("date") %}
+    {%- if group.length %}
+    <h3 class="mt vid-topic" id="videos-{{ f.key }}">{{ f | tr("title", lang) }} <span class="count">({{ group.length }})</span></h3>
+    <div class="vid-grid">{% for v in group %}{% include "video-card.njk" %}{% endfor %}</div>
+    {%- endif %}
+    {%- endfor %}
+    {%- set other = videos | without("topic") | sortByDate("date") %}
+    {%- if other.length %}
+    <h3 class="mt vid-topic" id="videos-other">{{ i18n.topic_other[lang] }} <span class="count">({{ other.length }})</span></h3>
+    <div class="vid-grid">{% for v in other %}{% include "video-card.njk" %}{% endfor %}</div>
     {%- endif %}
   </div>
 </section>

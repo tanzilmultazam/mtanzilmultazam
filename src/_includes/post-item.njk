@@ -11,7 +11,6 @@
     <p class="act-place">
       {%- if d.external_url and d.outlet %}<span class="type-tag">{{ i18n.post_published_in[lang] | fmt({ x: d.outlet }) }}</span>{% endif %}
       {%- if d.lang != lang %}<span class="badge">{{ i18n.post_lang[d.lang][lang] }}</span>{% endif %}
-      {%- for t in d.topics or [] %} <span class="type-tag">{{ t }}</span>{% endfor %}
     </p>
   </div>
 </li>

@@ -2,13 +2,14 @@
 layout: base.njk
 ---
 {%- set rec = (activities | where("id", activity))[0] if activity else null -%}
+{%- set area = (profile.research_focus | where("key", topic))[0] if topic else null -%}
 <article class="band">
   <div class="wrap post">
     <p class="post-back"><a href="{{ '/writing/' | lurl(lang) }}">← {{ i18n.nav.writing[lang] }}</a></p>
     <h1>{{ title }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | isoDay }}">{{ page.date | dayDate(lang) }}</time>
-      {%- for t in topics or [] %} <span class="type-tag">{{ t }}</span>{% endfor %}
+      {%- if area %} <a class="type-tag" href="{{ '/writing/' | lurl(lang) }}#{{ area.key }}">{{ area | tr("title", lang) }}</a>{% endif %}
     </p>
     <div class="prose">
       {{ content | safe }}

@@ -1,0 +1,9 @@
+{#- One video in the Gallery. Expects `v` (an entry of videos.yml). -#}
+{%- set rec = (activities | where("id", v.activity))[0] if v.activity else null %}
+<figure class="vid" id="v-{{ v.youtube }}">
+  {% set yt = { id: v.youtube, label: v.title } %}{% include "yt-embed.njk" %}
+  <figcaption>
+    <span class="g-cap">{{ v.title }}{% if lang == "en" and v.title_en %} <span class="pub-trans">[{{ v.title_en }}]</span>{% endif %}</span>
+    <span class="g-meta">{{ v.date | date(lang) }}{% if rec %} · <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ i18n.photo_see_talk[lang] }}</a>{% endif %}</span>
+  </figcaption>
+</figure>

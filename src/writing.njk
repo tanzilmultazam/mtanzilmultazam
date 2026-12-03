@@ -9,7 +9,7 @@ eleventyComputed:
   title: "{{ i18n.writing_title[lang] }}"
   description: "{{ i18n.writing_lede[lang] }}"
 ---
-{%- set posts = collections.posts | reverse -%}
+{%- set posts = (collections.posts or []) | reverse -%}
 <section class="band page-head">
   <div class="wrap">
     <h1>{{ i18n.writing_title[lang] }}</h1>
@@ -19,9 +19,18 @@ eleventyComputed:
 <section class="band">
   <div class="wrap">
     {%- if posts.length %}
-    <ol class="act-list">
-      {%- for p in posts %}{% include "post-item.njk" %}{% endfor %}
-    </ol>
+    {%- for f in profile.research_focus %}
+    {%- set group = posts | whereData("topic", f.key) %}
+    {%- if group.length %}
+    <h2 class="topic-head" id="{{ f.key }}">{{ f | tr("title", lang) }} <span class="count">({{ group.length }})</span></h2>
+    <ol class="act-list">{% for p in group %}{% include "post-item.njk" %}{% endfor %}</ol>
+    {%- endif %}
+    {%- endfor %}
+    {%- set other = posts | whereData("topic", undefined) %}
+    {%- if other.length %}
+    <h2 class="topic-head" id="other">{{ i18n.topic_other[lang] }} <span class="count">({{ other.length }})</span></h2>
+    <ol class="act-list">{% for p in other %}{% include "post-item.njk" %}{% endfor %}</ol>
+    {%- endif %}
     {%- else %}
     <p>{{ i18n.writing_empty[lang] }}</p>
     {%- endif %}

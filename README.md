@@ -48,12 +48,18 @@ Tambahkan satu entri per video di `src/_data/videos.yml`. Isi `activity:` dengan
 
 ```yaml
 - youtube: abcdefghijk        # 11 karakter setelah watch?v= atau youtu.be/
+  topic: blockchain           # blockchain | cybercrime | scholcomm
   activity: act-arsip-1       # opsional
   date: '2021-03'             # tanggal kegiatan
   title: Judul video
 ```
 
 Video baru dimuat dari YouTube (domain youtube-nocookie.com) setelah tombol putar ditekan, sehingga halaman tetap ringan.
+
+Video dan tulisan dikelompokkan menurut tiga bidang riset di `profile.yml` (`research_focus`):
+`blockchain` (regulasi blockchain dan aset digital), `cybercrime` (kejahatan siber dan bukti digital),
+dan `scholcomm` (infrastruktur komunikasi ilmiah). Yang tidak diberi `topic:` masuk kelompok **Lainnya**.
+Kartu bidang riset di Beranda menautkan ke video dan tulisan di bidang itu.
 
 ## Tulisan
 

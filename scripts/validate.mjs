@@ -110,6 +110,11 @@ for (const p of load("photos.yml") ?? []) {
   if (!p.caption) err("photos.yml", p.file, "needs a caption (it is also the alt text)");
 }
 
+// Research areas: videos and writing are grouped under these keys.
+const topicKeys = new Set((load("profile.yml").research_focus ?? []).map((f) => f.key));
+for (const f of load("profile.yml").research_focus ?? []) if (!f.key) err("profile.yml research_focus", f.title, "missing key");
+const okTopic = (t) => t === undefined || topicKeys.has(t);
+
 // Videos: well-formed YouTube IDs, known talks, no duplicates.
 const ytSeen = new Set();
 for (const v of load("videos.yml") ?? []) {
@@ -118,6 +123,7 @@ for (const v of load("videos.yml") ?? []) {
   if (!v.title) err("videos.yml", v.youtube, "missing title");
   if (typeof v.date !== "string" || !DAY.test(v.date)) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
   if (v.activity && !actIdSet.has(v.activity)) err("videos.yml", v.youtube, `activity "${v.activity}" not found`);
+  if (!okTopic(v.topic)) err("videos.yml", v.youtube, `topic must be one of ${[...topicKeys].join(", ")}`);
 }
 
 // Writing: front matter of every Markdown file in src/posts/.
@@ -139,6 +145,8 @@ for (const slug of postSlugs) {
   if (d.activity && !actIdSet.has(d.activity)) err("src/posts", slug, `activity "${d.activity}" not found`);
   if (d.doi && !/^10\.\d{4,9}\/\S+$/.test(d.doi)) err("src/posts", slug, `DOI looks malformed: ${d.doi}`);
   if (d.translation && !postSlugs.has(d.translation)) err("src/posts", slug, `translation "${d.translation}" is not a file in src/posts/`);
+  if (!okTopic(d.topic)) err("src/posts", slug, `topic must be one of ${[...topicKeys].join(", ")}`);
+  if (d.topics !== undefined) err("src/posts", slug, "use topic: (one of the research areas) instead of topics:");
   if (d.tags !== undefined) err("src/posts", slug, "use topics: instead of tags: (tags is reserved by the site builder)");
 }
 

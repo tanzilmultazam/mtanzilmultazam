@@ -7,7 +7,7 @@ title: Judul tulisan
 date: 2026-12-03            # YYYY-MM-DD
 lang: id                    # id atau en: bahasa tulisan ini
 summary: Satu atau dua kalimat ringkasan. Tampil di daftar tulisan dan di hasil pencarian.
-topics: [Hukum Blockchain]  # opsional, 1–3 tema
+topic: blockchain           # blockchain | cybercrime | scholcomm (bidang riset di profile.yml)
 
 # Opsional:
 # activity: act-2026-11-esil        # id kegiatan terkait di activities.yml

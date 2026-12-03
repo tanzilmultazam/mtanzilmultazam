@@ -46,6 +46,15 @@ pageClass: home
       <article class="focus">
         <h3>{{ f | tr("title", lang) }}</h3>
         <p>{{ f | tr("text", lang) }}</p>
+        {%- set nv = videos | where("topic", f.key) | length %}
+        {%- set nw = collections.posts | whereData("topic", f.key) | length %}
+        {%- if nv or nw %}
+        <p class="focus-links">
+          {%- if nw %}<a href="{{ '/writing/' | lurl(lang) }}#{{ f.key }}">{{ i18n.focus_writing[lang] | fmt({ n: nw }) }}</a>{% endif %}
+          {%- if nw and nv %} · {% endif %}
+          {%- if nv %}<a href="{{ '/photos/' | lurl(lang) }}#videos-{{ f.key }}">{{ i18n.focus_videos[lang] | fmt({ n: nv }) }}</a>{% endif %}
+        </p>
+        {%- endif %}
       </article>
       {%- endfor %}
     </div>
@@ -90,7 +99,7 @@ pageClass: home
 
 {% include "testimonials.njk" %}
 
-{%- set recentPosts = collections.posts | reverse | limit(3) %}
+{%- set recentPosts = (collections.posts or []) | reverse | limit(3) %}
 {%- if recentPosts.length %}
 <section class="band">
   <div class="wrap">
