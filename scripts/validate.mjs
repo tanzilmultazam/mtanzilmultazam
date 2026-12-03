@@ -128,7 +128,7 @@ for (const v of load("videos.yml") ?? []) {
   if (!/^[A-Za-z0-9_-]{11}$/.test(v.youtube ?? "")) err("videos.yml", v.youtube, "youtube must be the 11-character ID after watch?v=");
   if (ytSeen.has(v.youtube)) err("videos.yml", v.youtube, "duplicate video"); ytSeen.add(v.youtube);
   if (!v.title) err("videos.yml", v.youtube, "missing title");
-  if (typeof v.date !== "string" || !DAY.test(v.date)) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
+  if (v.date !== undefined && (typeof v.date !== "string" || !DAY.test(v.date))) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
   if (v.activity && !actIdSet.has(v.activity)) err("videos.yml", v.youtube, `activity "${v.activity}" not found`);
   checkTopics("videos.yml", v.youtube, v);
 }
