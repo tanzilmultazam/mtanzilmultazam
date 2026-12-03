@@ -877,6 +877,20 @@
   mode: null
   sources:
   - arsip-peta-2026
+- id: act-2021-11-difoss
+  type: invited-talk
+  scope: national
+  title: Potensi dan Peluang Repositori Institusi dengan Teknologi Blockchain
+  title_en: Institutional repositories and blockchain technology, potential and opportunities
+  event: Soft launching DIFOSS Framework Digital Repository
+  host: Tim Pengembang DIFOSS
+  date: '2021-11'   # month of the DIFOSS release report (28 Nov 2021); the report gives no event date
+  countries:
+  - ID
+  mode: online
+  url: https://setiadifoss.org/soft-launching-difoss-framework-digital-repository-2/
+  sources:
+  - chat
 - id: act-arsip-43
   inst: [muhammadiyah]
   archive_id: '43'

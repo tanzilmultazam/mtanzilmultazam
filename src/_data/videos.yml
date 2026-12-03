@@ -81,15 +81,18 @@
   title_en: 'National webinar: Blockchain from legal and business perspectives (full recording)'
   channel: hukum umsida
 
-# Not yet linked to a talk and no date: check against activities.yml.
+# UMSIDA Menyapa: UMSIDA's regular podcast (guest appearance, not an invited talk).
 - youtube: kEQw573YPLI
   topics: [business, cyber]
+  date: '2021-03-16'
   title: 'UMSIDA Menyapa: Blockchain dan Dampaknya terhadap Masa Depan Hukum Bisnis di Indonesia'
   title_en: 'UMSIDA Menyapa: Blockchain and the future of business law in Indonesia'
   channel: UMSIDA 1912
 
 - youtube: K1-5vrnJaPw
-  topics: [scholcomm]
-  title: Webinar Rilis Difoss Framework Digital Repository
-  title_en: Launch webinar for the Difoss digital repository framework
+  topics: [scholcomm, cyber]
+  activity: act-2021-11-difoss
+  date: '2021-11'
+  title: 'Webinar Rilis DIFOSS Framework Digital Repository: Potensi dan Peluang Repositori Institusi dengan Teknologi Blockchain'
+  title_en: 'DIFOSS digital repository launch webinar: Institutional repositories and blockchain technology'
   channel: DIFOSS HOLDING
