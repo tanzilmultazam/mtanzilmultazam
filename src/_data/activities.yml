@@ -1815,13 +1815,14 @@
   sources: [sertifikat-eagi-2026]
 
 - id: act-2024-10-esil-esnrg
+  topics: [cyber, business]
   inst: [esil, silkroad-rn]
   funded_by: [esil]
   type: keynote
   scope: international
-  title: Keynote, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
-  title_id: Pembicara utama, Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024)
-  event: Esil University 25th anniversary (guest of honour) and ESNRG 2024
+  # Title as announced by Esil University on Instagram; the talk itself covered "The Dynamic of DeFi as Financial Alternative Today".
+  title: Blockchain and DeFi Technologies for Enhancing Transparency in Natural Resource Governance
+  event: Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024), Esil University 25th anniversary (guest of honour)
   host: Esil University, with Silkroad Research Network
   host_id: Esil University, bersama Silkroad Research Network
   date: '2024-10-03'
