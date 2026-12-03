@@ -57,12 +57,7 @@ pubs_note:
 orcid_record: { en: "ORCID record", id: "rekaman ORCID" }
 filter_label: { en: "Filter publications", id: "Saring publikasi" }
 filter_type: { en: "Type", id: "Jenis" }
-filter_area: { en: "Area", id: "Bidang" }
 filter_all: { en: "All", id: "Semua" }
-filter_all_areas: { en: "All areas", id: "Semua bidang" }
-area_law: { en: "Law and technology", id: "Hukum dan teknologi" }
-area_schol: { en: "Scholarly communication", id: "Komunikasi ilmiah" }
-area_inter: { en: "Interdisciplinary collaborations", id: "Kolaborasi lintas bidang" }
 filter_status: { en: "Showing {n} of {t} publications.", id: "Menampilkan {n} dari {t} publikasi." }
 journal_site: { en: "Journal site", id: "Laman jurnal" }
 export_title: { en: "Download all publications", id: "Unduh seluruh publikasi" }
@@ -241,6 +236,11 @@ reach_types:
 hosts_heading: { en: "Hosts and partners", id: "Tuan rumah dan mitra" }
 hosts_lede: { en: "{n} institutions from {c} countries, with how often we have worked together. Joint events count for every host.", id: "{n} institusi dari {c} negara, beserta seberapa sering kami bekerja sama. Kegiatan bersama dihitung untuk setiap penyelenggara." }
 trusted_heading: { en: "Entrusted by", id: "Dipercaya oleh" }
+svc_tab_summary: { en: "Summary", id: "Ringkasan" }
+svc_tab_governance: { en: "Governance & community", id: "Tata kelola & komunitas" }
+svc_tab_editorial: { en: "Editorial & peer review", id: "Redaksi & mitra bestari" }
+svc_tab_proceedings: { en: "Proceedings", id: "Prosiding" }
+svc_tab_advisory: { en: "Advisory & memberships", id: "Penasihat & keanggotaan" }
 trusted_lede: { en: "{n} institutions that have given me a formal role, an honour, a grant, funded travel or a reviewer seat.", id: "{n} institusi yang memberi saya peran resmi, penghargaan, hibah, pembiayaan perjalanan, atau kursi mitra bestari." }
 reach_acts: { en: "{n} talks", id: "{n} kegiatan" }
 reach_act_one: { en: "1 talk", id: "1 kegiatan" }
@@ -325,9 +325,10 @@ post_translation: { en: "Read this in Indonesian", id: "Baca versi bahasa Inggri
 post_lang:
   id: { en: "In Indonesian", id: "Bahasa Indonesia" }
   en: { en: "English", id: "Dalam bahasa Inggris" }
-topic_other: { en: "Other", id: "Lainnya" }
+topic_other: { en: "Interdisciplinary", id: "Interdisipliner" }
 topic_also: { en: "Also in:", id: "Juga di:" }
 tabs_by_area: { en: "Research areas", id: "Bidang riset" }
+focus_pubs: { en: "Publications", id: "Publikasi" }
 focus_talks: { en: "Talks", id: "Kegiatan" }
 focus_videos_label: { en: "Videos", id: "Video" }
 focus_writing_label: { en: "Writing", id: "Tulisan" }

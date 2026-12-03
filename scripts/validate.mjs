@@ -13,14 +13,13 @@ const okDate = (v) => v === null || v === undefined || DATE.test(String(v));
 const pubs = load("publications.yml");
 const TYPES = ["journal-article", "conference-paper", "book", "chapter", "preprint"];
 const STATUS = ["published", "in press", "accepted", "under review"];
-const FIELDS = ["law", "scholarly-communication", "interdisciplinary"];
 const seen = new Set(), dois = new Set();
 for (const p of pubs) {
-  for (const k of ["id", "type", "title", "authors", "year", "status", "field"]) if (p[k] === undefined || p[k] === "") err("publications.yml", p.id, `missing ${k}`);
+  for (const k of ["id", "type", "title", "authors", "year", "status"]) if (p[k] === undefined || p[k] === "") err("publications.yml", p.id, `missing ${k}`);
   if (seen.has(p.id)) err("publications.yml", p.id, "duplicate id"); seen.add(p.id);
   if (!TYPES.includes(p.type)) err("publications.yml", p.id, `unknown type "${p.type}"`);
   if (!STATUS.includes(p.status)) err("publications.yml", p.id, `unknown status "${p.status}"`);
-  if (!FIELDS.includes(p.field)) err("publications.yml", p.id, `unknown field "${p.field}"`);
+  if (p.field !== undefined) err("publications.yml", p.id, "field: is replaced by topics: [business | cyber | scholcomm]; leave topics out for interdisciplinary work");
   if (!Array.isArray(p.authors) || !p.authors.some((a) => a.startsWith("Multazam,"))) err("publications.yml", p.id, "authors must be a list that includes Multazam, M. T.");
   if (p.doi) {
     if (!/^10\.\d{4,9}\/\S+$/.test(p.doi)) err("publications.yml", p.id, `DOI looks malformed: ${p.doi}`);
@@ -123,6 +122,7 @@ const checkTopics = (file, id, rec) => {
 };
 
 for (const a of load("activities.yml")) checkTopics("activities.yml", a.id, a);
+for (const p of pubs) checkTopics("publications.yml", p.id, p);
 
 // Videos: well-formed YouTube IDs, known talks, no duplicates.
 const ytSeen = new Set();

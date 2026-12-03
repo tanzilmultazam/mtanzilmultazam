@@ -61,8 +61,8 @@ Video dan tulisan dikelompokkan menurut tiga bidang riset di `profile.yml` (`res
 (infrastruktur komunikasi ilmiah). Satu video atau tulisan boleh masuk lebih dari satu bidang:
 tulis bidang utamanya di depan, misalnya `topics: [cyber, business]` untuk materi tentang perusahaan
 berbasis blockchain. Materi itu tampil di kedua kelompok, dengan label "Juga di:" yang menunjuk ke
-bidang lainnya. Yang tidak diberi `topics:` masuk kelompok **Lainnya**. Kegiatan di `activities.yml` memakai
-`topics:` yang sama. Halaman **Kegiatan**, **Media → Video**, dan **Tulisan** memakai tab per bidang
+bidang lainnya. Yang tidak diberi `topics:` masuk kelompok **Interdisipliner**. Publikasi di `publications.yml` dan kegiatan di `activities.yml` memakai
+`topics:` yang sama. Halaman **Publikasi**, **Kegiatan**, **Media → Video**, dan **Tulisan** memakai tab per bidang
 (di halaman Kegiatan, tiap tab tetap dikelompokkan per tahun). Kartu bidang riset di Beranda
 menampilkan jumlah kegiatan, video, dan tulisan per bidang, serta kegiatan terbarunya.
 Tautan ke `/talks/#cyber`, `/photos/#videos-cyber`, atau `/talks/#<id-kegiatan>` langsung membuka tab yang tepat.

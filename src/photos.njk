@@ -59,7 +59,7 @@ eleventyComputed:
         {%- set vareas = [] %}
         {%- for f in profile.research_focus %}{% set list = videos | inTopic(f.key) %}{% if list.length %}{% set vareas = (vareas.push({ key: f.key, label: f | tr("title", lang), list: list }), vareas) %}{% endif %}{% endfor %}
         {%- set vrest = videos | inTopic(false) %}
-        {%- if vrest.length %}{% set vareas = (vareas.push({ key: "other", label: i18n.topic_other[lang], list: vrest }), vareas) %}{% endif %}
+        {%- if vrest.length %}{% set vareas = (vareas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: vrest }), vareas) %}{% endif %}
         <div class="tabs" data-tabs>
           <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
             {%- for ar in vareas %}
@@ -69,7 +69,7 @@ eleventyComputed:
           {%- for ar in vareas %}
           <div class="tabpanel" role="tabpanel" id="videos-{{ ar.key }}" aria-labelledby="tab-videos-{{ ar.key }}">
             <h3 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h3>
-            <div class="vid-grid">{% set here = (ar.key if ar.key != "other" else null) %}{% for v in ar.list | sortByDate("date") %}{% include "video-card.njk" %}{% endfor %}</div>
+            <div class="vid-grid">{% set here = (ar.key if ar.key != "interdisciplinary" else null) %}{% for v in ar.list | sortByDate("date") %}{% include "video-card.njk" %}{% endfor %}</div>
           </div>
           {%- endfor %}
         </div>

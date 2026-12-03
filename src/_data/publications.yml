@@ -1,9 +1,12 @@
 # Publications. One entry per work. Edit here; the website rebuilds from this file.
 # type: journal-article | conference-paper | book | chapter | preprint
 # status: published | in press | accepted | under review  (write it exactly as it is)
+# topics: research areas from profile.yml (business | cyber | scholcomm), main area first; leave out for
+#   interdisciplinary work. The Publications page has one tab per area.
 # verification: verified (DOI/Scopus/publisher) | self-reported
 
 - id: pub-2026-cyberstalking-in-mobile-repair-services
+  topics: [cyber]
   type: conference-paper
   title: Cyberstalking in mobile repair services and associated legal risks
   authors:
@@ -19,12 +22,12 @@
   pages: '060007'
   doi: 10.1063/5.0296084
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-105027749389
   verification: verified
 - id: pub-2026-legal-challenges-in-nft-ownership-and-us
+  topics: [cyber]
   type: conference-paper
   title: Legal challenges in NFT ownership and user rights on splinterlands
   authors:
@@ -40,7 +43,6 @@
   pages: '060006'
   doi: 10.1063/5.0296083
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-105027764792
@@ -62,7 +64,6 @@
   pages: '040046'
   doi: 10.1063/5.0317111
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-105036069082
@@ -83,12 +84,12 @@
   pages: '040045'
   doi: 10.1063/5.0317518
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-105035991373
   verification: verified
 - id: pub-2026-regulatory-challenges-and-legal-authorit
+  topics: [cyber]
   type: conference-paper
   title: Regulatory Challenges and Legal Authority in Blockchain-Based Electronic Transactions
   authors:
@@ -105,12 +106,12 @@
   pages: '040028'
   doi: 10.1063/5.0317043
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-105035996201
   verification: verified
 - id: pub-2026-regulatory-technology-regtech-and-legal
+  topics: [cyber]
   type: conference-paper
   title: Regulatory Technology (RegTech) and Legal Implications of Hidden CCTV Surveillance
   authors:
@@ -127,7 +128,6 @@
   pages: '040025'
   doi: 10.1063/5.0317031
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-105035992873
@@ -146,11 +146,11 @@
   - orcid
   - scholar
   status: published
-  field: law
   verification: verified
   pages: ''
   id: pub-2025-misuse-of-ambulances-for-nonmedical-purp
 - id: pub-2025-urgency-of-mutual-insurance-policy-guara
+  topics: [business]
   type: conference-paper
   title: Urgency of Mutual Insurance Policy Guarantee Program in Indonesia
   authors:
@@ -164,7 +164,6 @@
   pages: '04005'
   doi: 10.1051/e3sconf/202562204005
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-105003911570
@@ -185,10 +184,11 @@
   - publisher-pdf
   - scholar
   status: published
-  field: law
   verification: verified
   id: pub-2024-kelemahan-kontrak-pintar-risiko-konsumen
+  topics: [cyber, business]
 - id: pub-2024-securing-blockchain-enterprises-legal-du
+  topics: [cyber, business]
   type: journal-article
   title: 'Securing Blockchain Enterprises: Legal Due Diligence Amidst Rising Cyber Threats'
   authors:
@@ -204,12 +204,12 @@
   pages: 26–52
   doi: 10.22304/pjih.v11n1.a2
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-85191342232
   verification: verified
 - id: pub-2024-the-international-arbitration-award-as-a
+  topics: [business]
   type: journal-article
   title: The International Arbitration Award as a Simple Proof Requirement in Bankruptcy
   authors:
@@ -225,7 +225,6 @@
   pages: 1–28
   doi: 10.15294/lslr.v8i1.14056
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-85206581564
@@ -245,12 +244,12 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   volume: ''
   issue: ''
   pages: ''
   id: pub-2023-buku-ajar-hukum-perusahaan
+  topics: [business]
 - id: pub-2024-managing-business-ecosystems
   type: book
   edited: true          # an edited volume: the names are editors, cited as (Eds.)
@@ -271,9 +270,9 @@
   sources:
   - publisher
   status: published
-  field: interdisciplinary
   verification: publisher-page
 - id: pub-2023-is-it-legal-to-provide-liquidity-on-the
+  topics: [cyber]
   type: journal-article
   title: Is It Legal to Provide Liquidity on the Vexanium Decentralized Exchange in Indonesia?
   authors:
@@ -288,7 +287,6 @@
   pages: 29–46
   doi: 10.20961/yustisia.v12i1.69007
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-85173968651
@@ -302,7 +300,6 @@
   - Multazam, M. T.
   container: UMSIDA Press
   doi: 10.21070/2023/978-623-464-069-4
-  field: scholarly-communication
   sources:
   - orcid
   - scholar
@@ -313,6 +310,7 @@
   issue: ''
   pages: ''
   id: pub-2023-manajemen-backlink-konteks-webometrics
+  topics: [scholcomm]
 - type: journal-article
   year: 2023
   title: 'Virtual land: Deciphering blockchain-based property transactions and their legal implications'
@@ -329,9 +327,9 @@
   - publisher-pdf
   - scholar
   status: published
-  field: law
   verification: verified
   id: pub-2023-virtual-land-deciphering-blockchain-base
+  topics: [cyber, business]
 - type: book
   year: 2022
   title: Buku Ajar Hukum Lingkungan
@@ -346,7 +344,6 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   volume: ''
   issue: ''
@@ -368,9 +365,9 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   id: pub-2022-exploring-the-legal-and-policy-implicati
+  topics: [cyber]
 - type: journal-article
   year: 2022
   title: 'Standards for conducting legal due diligence: Current developments'
@@ -387,11 +384,11 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   issue: ''
   pages: ''
   id: pub-2022-standards-for-conducting-legal-due-dilig
+  topics: [business]
 - type: book
   year: 2022
   title: Teknologi Blockchain dan Implementasinya
@@ -415,12 +412,12 @@
   - project-doc
   verification: self-reported
   status: published
-  field: law
   volume: ''
   issue: ''
   pages: ''
   doi: ''
   id: pub-2022-teknologi-blockchain-dan-implementasinya
+  topics: [cyber]
 - type: journal-article
   year: 2021
   title: The Government of Indonesia's accountability against forest degradation due to deforestation based on the Paris Agreement to the United Nations Framework Convention on Climate Change
@@ -435,7 +432,6 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   issue: ''
   pages: ''
@@ -455,10 +451,10 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   doi: ''
   id: pub-2021-unleashing-the-potential-of-defi-a-compr
+  topics: [cyber, business]
 - id: pub-2020-correlation-of-internal-enterprise-adequ
   type: journal-article
   title: Correlation of internal enterprise adequacy factors in supporting corporate social responsibility activity performance
@@ -474,7 +470,6 @@
   pages: 33–36
   doi: ''
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85096680190
@@ -494,8 +489,8 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
+  topics: [cyber]
   id: pub-2020-revolutionizing-legal-education-embracin
 - id: pub-2019-assessment-for-good-university-governanc
   type: conference-paper
@@ -512,7 +507,6 @@
   pages: '012204'
   doi: 10.1088/1742-6596/1175/1/012204
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85067832169
@@ -533,7 +527,6 @@
   pages: '066054'
   doi: 10.1088/1742-6596/1402/6/066054
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85077823902
@@ -550,7 +543,6 @@
   volume: '5'
   pages: e47232
   doi: 10.3897/rio.5.e47232
-  field: scholarly-communication
   sources:
   - orcid
   - scholar
@@ -559,6 +551,7 @@
   verification: verified
   issue: ''
   id: pub-2019-go-pub-open-select-submit
+  topics: [scholcomm]
 - id: pub-2019-gost-enhancement-key-processing-with-tri
   type: conference-paper
   title: GOST enhancement key processing with Triple Transposition Key
@@ -573,7 +566,6 @@
   pages: '066093'
   doi: 10.1088/1742-6596/1402/6/066093
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85077823478
@@ -592,7 +584,6 @@
   pages: '066028'
   doi: 10.1088/1742-6596/1402/6/066028
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85077814981
@@ -611,7 +602,6 @@
   pages: 723–726
   doi: ''
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85071562293
@@ -633,10 +623,10 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   pages: ''
   id: pub-2019-legal-validity-of-grace-period-renewal-o
+  topics: [business]
 - id: pub-2019-puzzle-game-solving-with-breadth-first-s
   type: conference-paper
   title: Puzzle game solving with breadth first search algorithm
@@ -653,7 +643,6 @@
   pages: '066040'
   doi: 10.1088/1742-6596/1402/6/066040
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85077818824
@@ -676,7 +665,6 @@
   pages: '012162'
   doi: 10.1088/1757-899x/288/1/012162
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85041638406
@@ -698,7 +686,6 @@
   pages: '012161'
   doi: 10.1088/1757-899x/288/1/012161
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85041644956
@@ -722,7 +709,6 @@
   issue: '2'
   pages: 133–147
   doi: 10.22146/bip.32920
-  field: scholarly-communication
   sources:
   - orcid
   - scholar
@@ -730,6 +716,7 @@
   status: published
   verification: verified
   id: pub-2018-era-baru-publikasi-di-indonesia-status-j
+  topics: [scholcomm]
 - id: pub-2018-green-chemistry-principles-an-alternativ
   type: conference-paper
   title: 'Green Chemistry Principles: An Alternative Approach to Practice Laboratory Safety and Health'
@@ -746,7 +733,6 @@
   pages: '012001'
   doi: 10.1088/1757-899x/288/1/012001
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85041638497
@@ -768,12 +754,12 @@
   pages: '012159'
   doi: 10.1088/1757-899x/288/1/012159
   status: published
-  field: interdisciplinary
   sources:
   - scopus
   scopus_eid: 2-s2.0-85041683936
   verification: verified
 - id: pub-2018-the-law-of-zakah-for-indebted-company
+  topics: [business]
   type: journal-article
   title: The law of Zakah for indebted company
   authors:
@@ -789,7 +775,6 @@
   pages: 1769–1786
   doi: ''
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-85063284017
@@ -807,7 +792,6 @@
   pages: 2865–2885
   doi: ''
   status: published
-  field: law
   sources:
   - scopus
   scopus_eid: 2-s2.0-85061528209
@@ -828,9 +812,9 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   id: pub-2018-verlijden-pada-jabatan-notaris-di-indone
+  topics: [business]
 - type: journal-article
   year: 2017
   title: Penerapan Open Science di Indonesia agar riset lebih terbuka, mudah diakses, dan meningkatkan dampak saintifik
@@ -852,7 +836,6 @@
   issue: '1'
   pages: 25–36
   doi: 10.22146/bip.17054
-  field: scholarly-communication
   sources:
   - orcid
   - scholar
@@ -860,6 +843,7 @@
   status: published
   verification: verified
   id: pub-2017-penerapan-open-science-di-indonesia-agar
+  topics: [scholcomm]
 - type: journal-article
   year: 2015
   title: Labour Rights Protection of Foreign Workers After Enactment of Law Number 6 of 2012 in Sidoarjo Regency
@@ -877,9 +861,9 @@
   - scholar
   - library
   status: published
-  field: law
   verification: verified
   id: pub-2015-labour-rights-protection-of-foreign-work
+  topics: [business]
 - type: journal-article
   year: 2014
   title: The Authority of Notary as Public Official in The Making of Land Deed and Auction Minutes Deed According to The Law Number 30 of 2004 on Notary
@@ -894,6 +878,6 @@
   - orcid
   - scholar
   status: published
-  field: law
   verification: verified
   id: pub-2014-the-authority-of-notary-as-public-offici
+  topics: [business]

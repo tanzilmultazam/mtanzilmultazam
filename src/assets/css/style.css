@@ -611,7 +611,7 @@ a.type-tag { text-decoration: none; }
 .vid { scroll-margin-top: 5rem; }
 
 /* Tabs (research areas; photo/video). Without JavaScript every panel shows with its heading. */
-.tablist { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--rule); margin: 0 0 1.5rem; overflow-x: auto; scrollbar-width: thin; }
+.tablist { display: flex; flex-wrap: wrap; gap: 0 0.25rem; border-bottom: 1px solid var(--rule); margin: 0 0 1.5rem; }
 .tablist [role="tab"] { font: 600 0.95rem var(--sans); color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 0.7rem 0.9rem 0.6rem; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.45rem; margin-bottom: -1px; }
 .tablist [role="tab"]:hover { color: var(--lapis); }
 .tablist [role="tab"][aria-selected="true"] { color: var(--lapis); border-bottom-color: var(--tile); }
@@ -632,7 +632,7 @@ a.type-tag { text-decoration: none; }
 .focus-latest { font-size: 0.86rem; color: var(--muted); margin: 0 0 1rem; line-height: 1.45; }
 .focus-latest a { color: var(--ink); }
 .focus-latest-date { white-space: nowrap; }
-.focus-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.focus-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
 .focus-stats div { display: flex; flex-direction: column-reverse; }
 .focus-stats dd { margin: 0; font: 600 1.6rem/1.1 var(--serif); color: var(--lapis); }
 .focus-stats dt { font-size: 0.82rem; }
@@ -645,3 +645,11 @@ a.type-tag { text-decoration: none; }
   .tablist-buttons [role="tab"] { flex: 1; justify-content: center; }
   .focus-stats dd { font-size: 1.4rem; }
 }
+
+/* Professional service: summary figures */
+.svc-stats { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.75rem; }
+.svc-stats a { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.9rem 1rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--card); text-decoration: none; color: var(--ink); height: 100%; }
+.svc-stats a:hover { border-color: var(--lapis); }
+.svc-stats strong { font: 600 1.6rem/1.1 var(--serif); color: var(--lapis); }
+.svc-stats span { font-size: 0.86rem; color: var(--muted); }
+.tabpanel > h3:first-of-type, #trusted > h3 { margin-top: 0; }
