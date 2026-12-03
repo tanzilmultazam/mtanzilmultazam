@@ -19,6 +19,8 @@ membangun ulang situs dalam 1–2 menit.
 | Organisasi, editor, reviewer, editor prosiding, asesor | `src/_data/service.yml` |
 | Hibah dan penghargaan | `src/_data/funding.yml` |
 | Berita di situs lain (Di media) | `src/_data/press.yml` |
+| Video YouTube dan playlist | `src/_data/videos.yml` |
+| Tulisan (blog, opini) | satu file per tulisan di `src/posts/` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
 | Foto profil | `src/assets/img/portrait.jpg` |
 
@@ -39,6 +41,27 @@ Buka `src/_data/activities.yml` di GitHub, klik ikon pensil, lalu tambahkan di p
 ```
 
 Klik **Commit changes**. Tab **Actions** akan menampilkan proses build; centang hijau berarti situs sudah diperbarui.
+
+## Video YouTube
+
+`src/_data/videos.yml` punya dua bagian.
+
+- `series`: playlist YouTube Anda. Setiap playlist tampil di **Galeri → Video** sebagai pemutar playlist.
+- `videos`: video satuan. Isi `activity:` dengan id kegiatan dari `activities.yml` agar video tampil di kartu kegiatan itu (halaman Kegiatan dan Beranda).
+
+```yaml
+- youtube: abcdefghijk        # 11 karakter setelah watch?v= atau youtu.be/
+  series: scientific-journal-class
+  activity: act-arsip-1       # opsional
+  date: '2021-03'
+  title: Judul video
+```
+
+Video baru dimuat dari YouTube (domain youtube-nocookie.com) setelah tombol putar ditekan, sehingga halaman tetap ringan.
+
+## Tulisan
+
+Salin `docs/contoh-tulisan.md` ke `src/posts/nama-pendek.md`, isi bagian atasnya, lalu tulis teksnya dalam Markdown. Menu **Tulisan** baru muncul di navigasi setelah ada minimal satu tulisan. Tulisan yang terbit di media lain cukup diisi `external_url` dan `outlet`; daftar tulisan akan menautkannya ke sumber asli.
 
 ## Peta dan statistik ceramah
 

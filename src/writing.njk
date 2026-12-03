@@ -1,0 +1,29 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/writing/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ i18n.writing_title[lang] }}"
+  description: "{{ i18n.writing_lede[lang] }}"
+---
+{%- set posts = collections.posts | reverse -%}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>{{ i18n.writing_title[lang] }}</h1>
+    <p class="lede">{{ i18n.writing_lede[lang] }}</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {%- if posts.length %}
+    <ol class="act-list">
+      {%- for p in posts %}{% include "post-item.njk" %}{% endfor %}
+    </ol>
+    {%- else %}
+    <p>{{ i18n.writing_empty[lang] }}</p>
+    {%- endif %}
+  </div>
+</section>

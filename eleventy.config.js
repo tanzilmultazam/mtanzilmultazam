@@ -9,7 +9,7 @@ const i18n = yaml.load(fs.readFileSync(new URL("./src/_data/i18n.yml", import.me
 // "2023-03" -> "Mar 2023" (en) or "Mar 2023" / "Agu 2023" (id); 2016 -> "2016"; null -> ""
 function formatDate(value, lang = "en") {
   if (value === null || value === undefined || value === "") return "";
-  const s = String(value);
+  const s = value instanceof Date ? value.toISOString().slice(0, 10) : String(value);
   const m = s.match(/^(\d{4})(?:-(\d{2}))?/);
   if (!m) return s;
   const months = i18n.months[lang] ?? i18n.months.en;
@@ -54,6 +54,15 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addFilter("date", formatDate);
+  // Writing dates: "2026-12-03" or a Date -> "3 Dec 2026" / "3 Des 2026"
+  const isoDay = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? "").slice(0, 10));
+  eleventyConfig.addFilter("isoDay", isoDay);
+  eleventyConfig.addFilter("dayDate", (value, lang = "en") => {
+    const m = isoDay(value).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return formatDate(value, lang);
+    const months = i18n.months[lang] ?? i18n.months.en;
+    return `${Number(m[3])} ${months[Number(m[2]) - 1]} ${m[1]}`;
+  });
   eleventyConfig.addFilter("year", yearOf);
 
   // Localized text: {{ profile.intro | L(lang) }}
@@ -146,5 +155,7 @@ export default function (eleventyConfig) {
     pathPrefix: process.env.PATH_PREFIX || "/",
     templateFormats: ["njk", "md", "11ty.js"],
     htmlTemplateEngine: "njk",
+    // Writing in src/posts/ is plain Markdown: braces in the text are never read as template code.
+    markdownTemplateEngine: false,
   };
 }

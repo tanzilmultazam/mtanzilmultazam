@@ -1,0 +1,16 @@
+{#- Swaps a .yt placeholder for the YouTube player when it is clicked. -#}
+<script>
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest(".yt-play"); if (!btn) return;
+  const box = btn.closest(".yt");
+  const { ytId, ytList, ytTitle } = box.dataset;
+  const src = ytId
+    ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0`
+    : `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(ytList)}&autoplay=1&rel=0`;
+  const f = document.createElement("iframe");
+  f.src = src; f.title = ytTitle || "YouTube";
+  f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+  box.replaceChildren(f); box.classList.add("yt-on");
+});
+</script>

@@ -110,6 +110,45 @@ for (const p of load("photos.yml") ?? []) {
   if (!p.caption) err("photos.yml", p.file, "needs a caption (it is also the alt text)");
 }
 
+// Videos: well-formed YouTube IDs, known playlists and talks, no duplicates.
+const vids = load("videos.yml") ?? {};
+const seriesKeys = new Set(Object.keys(vids.series ?? {}));
+for (const [k, sr] of Object.entries(vids.series ?? {})) {
+  if (!sr.title) err("videos.yml series", k, "missing title");
+  if (!/^[A-Za-z0-9_-]{13,64}$/.test(sr.playlist ?? "")) err("videos.yml series", k, "playlist must be the ID after list= in the playlist link");
+}
+const ytSeen = new Set();
+for (const v of vids.videos ?? []) {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(v.youtube ?? "")) err("videos.yml", v.youtube, "youtube must be the 11-character ID after watch?v=");
+  if (ytSeen.has(v.youtube)) err("videos.yml", v.youtube, "duplicate video"); ytSeen.add(v.youtube);
+  if (!v.title) err("videos.yml", v.youtube, "missing title");
+  if (typeof v.date !== "string" || !DAY.test(v.date)) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
+  if (v.series && !seriesKeys.has(v.series)) err("videos.yml", v.youtube, `series "${v.series}" is not in the series list`);
+  if (v.activity && !actIdSet.has(v.activity)) err("videos.yml", v.youtube, `activity "${v.activity}" not found`);
+}
+
+// Writing: front matter of every Markdown file in src/posts/.
+const postsDir = new URL("../src/posts/", import.meta.url);
+const postSlugs = new Set(fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter((f) => f.endsWith(".md")).map((f) => f.slice(0, -3)) : []);
+for (const slug of postSlugs) {
+  const text = fs.readFileSync(new URL(`${slug}.md`, postsDir), "utf8");
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!fm) { err("src/posts", slug, "must start with front matter between --- lines"); continue; }
+  let d; try { d = yaml.load(fm[1]) ?? {}; } catch (e) { err("src/posts", slug, `front matter is not valid YAML: ${e.message.split("\n")[0]}`); continue; }
+  const date = d.date instanceof Date ? d.date.toISOString().slice(0, 10) : String(d.date ?? "");
+  if (!d.title) err("src/posts", slug, "missing title");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) err("src/posts", slug, "date must be YYYY-MM-DD");
+  if (!["id", "en"].includes(d.lang)) err("src/posts", slug, "lang must be id or en");
+  if (!d.summary) err("src/posts", slug, "missing summary (one or two sentences; it is shown in the list and in search results)");
+  if (d.external_url && !/^https?:\/\//.test(d.external_url)) err("src/posts", slug, "external_url must start with https://");
+  if (d.external_url && !d.outlet) err("src/posts", slug, "a piece published elsewhere needs outlet (where it was published)");
+  if (!d.external_url && !fm[2].trim()) err("src/posts", slug, "has no text; add the text or external_url");
+  if (d.activity && !actIdSet.has(d.activity)) err("src/posts", slug, `activity "${d.activity}" not found`);
+  if (d.doi && !/^10\.\d{4,9}\/\S+$/.test(d.doi)) err("src/posts", slug, `DOI looks malformed: ${d.doi}`);
+  if (d.translation && !postSlugs.has(d.translation)) err("src/posts", slug, `translation "${d.translation}" is not a file in src/posts/`);
+  if (d.tags !== undefined) err("src/posts", slug, "use topics: instead of tags: (tags is reserved by the site builder)");
+}
+
 for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
 }

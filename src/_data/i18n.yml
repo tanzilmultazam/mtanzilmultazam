@@ -13,6 +13,7 @@ nav_main: { en: "Main", id: "Menu utama" }
 nav:
   home: { en: "Home", id: "Beranda" }
   publications: { en: "Publications", id: "Publikasi" }
+  writing: { en: "Writing", id: "Tulisan" }
   talks: { en: "Talks", id: "Kegiatan" }
   experience: { en: "Experience", id: "Pengalaman" }
   service: { en: "Service", id: "Pengabdian Profesi" }
@@ -213,7 +214,9 @@ travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
 reach_projects: { en: "{n} joint projects", id: "{n} proyek bersama" }
 reach_project_one: { en: "1 joint project", id: "1 proyek bersama" }
 gallery_title: { en: "Gallery", id: "Galeri" }
-gallery_lede: { en: "Moments from talks, workshops and visits, and a few from the hours in between.", id: "Momen dari ceramah, lokakarya, dan kunjungan, serta sedikit dari waktu di sela-selanya." }
+gallery_lede: { en: "Moments from talks, workshops and visits, a few from the hours in between, and recordings of talks and classes.", id: "Momen dari ceramah, lokakarya, dan kunjungan, sedikit dari waktu di sela-selanya, serta rekaman ceramah dan kelas." }
+gallery_photos: { en: "Photos", id: "Foto" }
+gallery_videos: { en: "Videos", id: "Video" }
 gallery_all: { en: "All", id: "Semua" }
 gallery_event: { en: "At work", id: "Saat berkegiatan" }
 gallery_candid: { en: "In between", id: "Di sela perjalanan" }
@@ -301,3 +304,25 @@ press_types:
   media: { en: "News outlet", id: "Media daring" }
   institution: { en: "Institution website", id: "Situs institusi" }
   blog: { en: "Staff blog", id: "Blog staf" }
+
+# Videos (YouTube, loaded only when played)
+videos_lede: { en: "Recordings of talks and classes in which I speak or teach. A video starts loading from YouTube only when you press play.", id: "Rekaman ceramah dan kelas yang saya bawakan. Video baru dimuat dari YouTube setelah tombol putar ditekan." }
+videos_series: { en: "Playlists", id: "Playlist" }
+videos_listed: { en: "{n} listed here", id: "{n} tercantum di sini" }
+videos_on_youtube: { en: "Open on YouTube", id: "Buka di YouTube" }
+video_play: { en: "Play video: {x}", id: "Putar video: {x}" }
+video_playlist_play: { en: "Play the playlist", id: "Putar playlist" }
+
+# Writing
+writing_title: { en: "Writing", id: "Tulisan" }
+writing_lede: { en: "Essays, commentary and op-eds on law, technology and scholarly publishing. Pieces published elsewhere link to the original.", id: "Esai, catatan, dan opini tentang hukum, teknologi, dan penerbitan ilmiah. Tulisan yang terbit di tempat lain ditautkan ke sumber aslinya." }
+writing_empty: { en: "No writing published yet.", id: "Belum ada tulisan." }
+recent_writing: { en: "Recent writing", id: "Tulisan terbaru" }
+all_writing: { en: "All writing", id: "Semua tulisan" }
+post_published_in: { en: "Published in {x}", id: "Terbit di {x}" }
+post_related_talk: { en: "Related talk", id: "Kegiatan terkait" }
+post_related_doi: { en: "Related publication", id: "Publikasi terkait" }
+post_translation: { en: "Read this in Indonesian", id: "Baca versi bahasa Inggris" }
+post_lang:
+  id: { en: "In Indonesian", id: "Bahasa Indonesia" }
+  en: { en: "English", id: "Dalam bahasa Inggris" }
