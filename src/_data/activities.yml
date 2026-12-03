@@ -1814,13 +1814,25 @@
   mode: null
   sources: [sertifikat-eagi-2026]
 
+- id: act-2024-10-eagi-lecture
+  topics: [scholcomm]
+  inst: [eagi]
+  type: lecture
+  scope: international
+  title: Language, Technology, and the Quest for Understanding
+  event: Guest lecture
+  host: A.K. Kussayinov Eurasian Humanities Institute
+  date: '2024-10-02'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  sources: [laporan-kegiatan-2024-10]
 - id: act-2024-10-esil-esnrg
   topics: [cyber, business]
   inst: [esil, silkroad-rn]
   funded_by: [esil]
   type: keynote
   scope: international
-  # Title as announced by Esil University on Instagram; the talk itself covered "The Dynamic of DeFi as Financial Alternative Today".
   title: Blockchain and DeFi Technologies for Enhancing Transparency in Natural Resource Governance
   event: Global Conference on Environmental Sustainability and Natural Resource Governance (ESNRG 2024), Esil University 25th anniversary (guest of honour)
   host: Esil University, with Silkroad Research Network
@@ -1830,7 +1842,7 @@
   countries: [KZ]
   mode: null
   url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
-  sources: [laman-perpustakaan-2024-10-03]
+  sources: [laman-perpustakaan-2024-10-03, undangan-esil-2024-09-25, instagram-esil-university, laporan-kegiatan-2024-10]
 - id: act-2024-10-esil-training
   topics: [scholcomm]
   inst: [esil]
@@ -1839,13 +1851,14 @@
   scope: international
   title: Training on writing scientific articles and submitting to Scopus- and Web of Science-indexed journals
   title_id: Pelatihan penulisan artikel ilmiah dan submisi ke jurnal terindeks Scopus dan Web of Science
+  event: 'Three-day training for lecturers and staff, 3–5 October 2024, with Robby Rahim. Sessions: the publication process in Scopus and Web of Science journals; systematic literature review and bibliometrics; citation and originality'
   host: Esil University
-  date: '2024-10-04'
+  date: '2024-10-03'   # first day of 3–5 October 2024
   city: Astana
   countries: [KZ]
   mode: null
   url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
-  sources: [laman-perpustakaan-2024-10-03]
+  sources: [laman-perpustakaan-2024-10-03, undangan-esil-2024-09-25, program-pelatihan-esil-2024, laporan-kegiatan-2024-10]
 - id: act-2024-08-rji-kalsel
   topics: [scholcomm]
   inst: [rji, stikes-suaka-insan]
