@@ -273,7 +273,7 @@
   city: Yogyakarta
   countries:
   - ID
-  mode: null
+  mode: hybrid
   doi: 10.5281/zenodo.17970008
   sources:
   - arsip-peta-2026

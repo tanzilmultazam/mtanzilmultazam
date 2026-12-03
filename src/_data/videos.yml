@@ -50,6 +50,13 @@
   title_en: 'Is providing liquidity on Vexanium DEX legal? An Indonesian law perspective'
   channel: UMSIDA Library
 
+- youtube: Zej_CHVYUHk
+  topics: [cyber]
+  activity: act-arsip-43
+  date: '2021-11-29'
+  title: 'Legalitas aset kripto di Indonesia: Cryptocurrency Haram?'
+  title_en: 'The legality of crypto assets in Indonesia: Is cryptocurrency haram?'
+
 - youtube: 7q12Ehmjquc
   topics: [cyber]
   activity: act-arsip-10-11
@@ -64,3 +71,25 @@
   date: '2021-12-01'          # date of the talk; uploaded to YouTube on 2022-03-10
   title: Blockchain dan Digitalisasi Notaris di Indonesia
   title_en: Blockchain and the digitalisation of notaries in Indonesia
+
+# Full recording of the same webinar as the clip above (the clip stays on the talk card).
+- youtube: PnzYFbaOMF4
+  topics: [cyber, business]
+  activity: act-arsip-42
+  date: '2021-12-01'
+  title: 'Webinar Nasional: Blockchain dalam Perspektif Hukum dan Bisnis (rekaman lengkap)'
+  title_en: 'National webinar: Blockchain from legal and business perspectives (full recording)'
+  channel: hukum umsida
+
+# Not yet linked to a talk and no date: check against activities.yml.
+- youtube: kEQw573YPLI
+  topics: [business, cyber]
+  title: 'UMSIDA Menyapa: Blockchain dan Dampaknya terhadap Masa Depan Hukum Bisnis di Indonesia'
+  title_en: 'UMSIDA Menyapa: Blockchain and the future of business law in Indonesia'
+  channel: UMSIDA 1912
+
+- youtube: K1-5vrnJaPw
+  topics: [scholcomm]
+  title: Webinar Rilis Difoss Framework Digital Repository
+  title_en: Launch webinar for the Difoss digital repository framework
+  channel: DIFOSS HOLDING
