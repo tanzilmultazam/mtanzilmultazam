@@ -1,0 +1,54 @@
+{#- Tabs: <div class="tabs" data-tabs> holding a [role=tablist] of [role=tab] buttons and [role=tabpanel] panels.
+    Without JavaScript every panel is shown with its own heading. A link to #id opens every tab
+    around that element (tabs can be nested), so links into the page keep working. -#}
+<script>
+(() => {
+  const groups = [...document.querySelectorAll("[data-tabs]")];
+  if (!groups.length) return;
+  document.documentElement.classList.add("tabs-on");
+  const tabsOf = (g) => [...g.querySelector(":scope > [role=tablist]").querySelectorAll("[role=tab]")];
+  const select = (tab, focus) => {
+    const g = tab.closest("[data-tabs]");
+    for (const t of tabsOf(g)) {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    }
+    if (focus) tab.focus();
+  };
+  // Open every tab panel that contains `el`, outermost first.
+  const reveal = (el) => {
+    const panels = [];
+    for (let p = el.closest("[role=tabpanel]"); p; p = p.parentElement.closest("[role=tabpanel]")) panels.unshift(p);
+    for (const p of panels) select(document.querySelector(`[role=tab][aria-controls="${p.id}"]`));
+    return panels.length > 0;
+  };
+  for (const g of groups) {
+    const tabs = tabsOf(g);
+    select(tabs.find((t) => t.getAttribute("aria-selected") === "true") || tabs[0]);
+    g.querySelector(":scope > [role=tablist]").addEventListener("click", (e) => {
+      const t = e.target.closest("[role=tab]"); if (!t) return;
+      select(t);
+      history.replaceState(null, "", "#" + t.getAttribute("aria-controls"));
+    });
+    g.querySelector(":scope > [role=tablist]").addEventListener("keydown", (e) => {
+      const i = tabs.indexOf(document.activeElement); if (i < 0) return;
+      const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (next === undefined) return;
+      e.preventDefault(); select(tabs[(next + tabs.length) % tabs.length], true);
+    });
+  }
+  const follow = () => {
+    const id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
+    const el = document.getElementById(id); if (!el) return;
+    if (!reveal(el)) return;
+    // A link to a whole tab shows its tab bar; a link to an item inside goes to the item.
+    (el.getAttribute("role") === "tabpanel" ? el.closest("[data-tabs]") : el).scrollIntoView();
+  };
+  follow();
+  // The browser jumps to the #target itself once the page has loaded; place it again after that.
+  window.addEventListener("load", () => requestAnimationFrame(follow));
+  window.addEventListener("hashchange", follow);
+})();
+</script>

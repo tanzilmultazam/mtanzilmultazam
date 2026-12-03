@@ -46,15 +46,24 @@ pageClass: home
       <article class="focus">
         <h3>{{ f | tr("title", lang) }}</h3>
         <p>{{ f | tr("text", lang) }}</p>
-        {%- set nv = videos | inTopic(f.key) | length %}
-        {%- set nw = collections.posts | inTopic(f.key) | length %}
-        {%- if nv or nw %}
-        <p class="focus-links">
-          {%- if nw %}<a href="{{ '/writing/' | lurl(lang) }}#{{ f.key }}">{{ i18n.focus_writing[lang] | fmt({ n: nw }) }}</a>{% endif %}
-          {%- if nw and nv %} · {% endif %}
-          {%- if nv %}<a href="{{ '/photos/' | lurl(lang) }}#videos-{{ f.key }}">{{ i18n.focus_videos[lang] | fmt({ n: nv }) }}</a>{% endif %}
-        </p>
+        {%- set fa = activities | inTopic(f.key) | sortByDate %}
+        {%- set fv = videos | inTopic(f.key) %}
+        {%- set fw = collections.posts | inTopic(f.key) %}
+        {%- if fa.length %}{% set last = fa[0] %}
+        <p class="focus-latest"><span>{{ i18n.focus_latest[lang] }}</span> <a href="{{ '/talks/' | lurl(lang) }}#{{ last.id }}">{{ last.title }}</a> <span class="focus-latest-date">({{ last.date | date(lang) }})</span></p>
         {%- endif %}
+        <dl class="focus-stats">
+          {%- for st in [
+            { n: fa.length, label: i18n.focus_talks[lang], href: ('/talks/' | lurl(lang)) ~ '#' ~ f.key },
+            { n: fv.length, label: i18n.focus_videos_label[lang], href: ('/photos/' | lurl(lang)) ~ '#videos-' ~ f.key },
+            { n: fw.length, label: i18n.focus_writing_label[lang], href: ('/writing/' | lurl(lang)) ~ '#' ~ f.key }
+          ] %}
+          <div class="{{ 'is-empty' if not st.n }}">
+            <dt>{% if st.n %}<a href="{{ st.href }}">{{ st.label }}</a>{% else %}{{ st.label }}{% endif %}</dt>
+            <dd>{{ st.n }}</dd>
+          </div>
+          {%- endfor %}
+        </dl>
       </article>
       {%- endfor %}
     </div>

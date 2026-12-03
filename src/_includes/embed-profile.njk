@@ -153,7 +153,7 @@
         <ol class="mtm-list">
           {%- for p in items %}
           <li><span class="mtm-tag">{{ i18n.types[p.type][L] }}</span>{% if p.doi %}<a class="mtm-t" href="https://doi.org/{{ p.doi }}" {{ link | safe }}>{{ p.title }}</a>{% elif p.url %}<a class="mtm-t" href="{{ p.url }}" {{ link | safe }}>{{ p.title }}</a>{% else %}<span class="mtm-t">{{ p.title }}</span>{% endif %}{% if p.status != "published" %} <span class="mtm-tag">{{ p.status }}</span>{% endif %}
-            <span class="mtm-m">{{ p.authors | apaAuthors | safe }}. <em>{{ p.container }}</em>{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.</span></li>
+            <span class="mtm-m">{{ p.authors | apaAuthors | safe }}{% if p.edited %} ({{ "Eds." if p.authors.length > 1 else "Ed." }}){% endif %}. <em>{{ p.container }}</em>{% if p.volume %}, {{ p.volume }}{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.</span></li>
           {%- endfor %}
         </ol>
       </details>

@@ -76,6 +76,7 @@ stiem-bongaya: { name: "STIEM Bongaya", type: univ, country: ID }
 stmm: { name: "Sekolah Tinggi Multi Media", type: univ, country: ID }
 esil: { name: "Esil University", type: univ, country: KZ }
 eagi: { name: "A.K. Kussayinov Eurasian Humanities Institute", type: univ, country: KZ }
+alem: { name: "Alem University", type: univ, country: KZ }
 auezov: { name: "M. Auezov South Kazakhstan University", type: univ, country: KZ }
 aiu: { name: "Astana International University", type: univ, country: KZ }
 nazarbayev: { name: "Nazarbayev University", type: univ, country: KZ }

@@ -75,3 +75,39 @@
   caption: Speakers and participants of the RSC session on open knowledge dissemination in Asia, IUPAC 2025
   caption_id: Pembicara dan peserta sesi RSC tentang diseminasi pengetahuan terbuka di Asia, IUPAC 2025
   credit: Royal Society of Chemistry, via LinkedIn
+- file: 2024-10-astana-esil-esnrg-panel
+  activity: act-2024-10-esil-esnrg
+  kind: event
+  date: '2024-10-03'
+  city: Astana
+  caption: At the lectern during the ESNRG 2024 conference at Esil University
+  caption_id: Di podium saat konferensi ESNRG 2024 di Esil University
+- file: 2024-10-astana-esil-esnrg
+  activity: act-2024-10-esil-esnrg
+  kind: event
+  date: '2024-10-03'
+  city: Astana
+  caption: Keynote on blockchain and DeFi for transparency in natural resource governance, ESNRG 2024 at Esil University
+  caption_id: Pidato utama tentang blockchain dan DeFi untuk transparansi tata kelola sumber daya alam, ESNRG 2024 di Esil University
+  credit: Esil University, via Instagram
+- file: 2024-10-astana-eagi-lecture
+  activity: act-2024-10-eagi-lecture
+  kind: event
+  date: '2024-10-02'
+  city: Astana
+  caption: Guest lecture "Language, Technology, and the Quest for Understanding" at the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Kuliah tamu "Language, Technology, and the Quest for Understanding" di A.K. Kussayinov Eurasian Humanities Institute
+- file: 2024-10-astana-esil-training
+  activity: act-2024-10-esil-training
+  kind: event
+  date: '2024-10'
+  city: Astana
+  caption: Article-writing training for lecturers and staff of Esil University
+  caption_id: Pelatihan penulisan artikel ilmiah untuk dosen dan staf Esil University
+- file: 2024-10-astana-alem-moa
+  visit: visit-2024-10-astana
+  kind: event
+  date: '2024-10-02'
+  city: Astana
+  caption: Signing the library MoA with Alem University's founder, Gulmira Kurganbaeva, in Astana
+  caption_id: Penandatanganan MoA perpustakaan bersama pendiri Alem University, Gulmira Kurganbaeva, di Astana

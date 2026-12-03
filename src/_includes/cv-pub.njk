@@ -1,4 +1,4 @@
-<li>{{ p.authors | apaAuthors | safe }} ({{ p.year }}). {{ p.title }}{% if lang == "en" and p.title_en %} [{{ p.title_en }}]{% endif %}.
+<li>{{ p.authors | apaAuthors | safe }}{% if p.edited %} ({{ "Eds." if p.authors.length > 1 else "Ed." }}).{% endif %} ({{ p.year }}). {{ p.title }}{% if lang == "en" and p.title_en %} [{{ p.title_en }}]{% endif %}.
 {%- if p.type == "book" %} {{ p.container }}.{% else %} <em>{{ p.container }}</em>{% if p.volume %}, <em>{{ p.volume }}</em>{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.{% endif %}
 {%- if p.status != "published" %} {{ p.status | capitalize }}.{% endif %}
 {%- if p.doi %} https://doi.org/{{ p.doi }}{% elif p.url %} {{ p.url }}{% endif %}</li>

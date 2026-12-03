@@ -1,7 +1,8 @@
 {%- set ctry = countries[a.countries[0]] if a.countries and a.countries.length else null -%}
 {%- set aph = (photos | where("activity", a.id) | where("kind", "event"))[0] -%}
 {%- set avid = (videos | where("activity", a.id))[0] -%}
-<li class="act{% if aph or avid %} has-photo{% endif %}" id="{{ a.id }}">
+{%- set mainArea = (a.topics or ["other"])[0] -%}
+<li class="act{% if aph or avid %} has-photo{% endif %}"{% if not here or here == mainArea %} id="{{ a.id }}"{% endif %}>
   <p class="act-date">{{ a.date | date(lang) }}</p>
   <div>
     <p class="act-title">{{ a.title }}{% if lang == "en" and a.title_en %} <span class="pub-trans">[{{ a.title_en }}]</span>{% endif %}</p>
@@ -12,7 +13,8 @@
       {%- if a.city %}{{ a.city }}, {% endif %}{% for code in a.countries or [] %}{{ countries[code][lang] }}{% if not loop.last %}, {% endif %}{% endfor %}
       {%- if a.mode %} <span class="badge">{{ i18n[a.mode][lang] }}</span>{% endif %}
       {%- if a.funded_by %}{% set fx = [] %}{% for fid in a.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %} <span class="badge badge-funded">{{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}</span>{% endif %}
-      {%- for pr in coverage.items | where("activity", a.id) %} <a class="badge badge-press" href="{{ '/talks/' | lurl(lang) }}#{{ pr.id }}">{{ i18n.press_badge[lang] | fmt({ x: pr.outlet }) }}</a>{% endfor %}
+      {%- for pr in coverage.items | where("activity", a.id) %} <a class="badge badge-press" href="{{ '/photos/' | lurl(lang) }}#{{ pr.id }}">{{ i18n.press_badge[lang] | fmt({ x: pr.outlet }) }}</a>{% endfor %}
+      {%- if here and a.topics and a.topics.length > 1 %}{% set tl = a.topics %}{% set tbase = '#' %} <span class="also">{{ i18n.topic_also[lang] }}</span>{% include "topic-tags.njk" %}{% endif %}
       {%- if a.doi %} <a class="pid" href="https://doi.org/{{ a.doi }}">{{ i18n.slides[lang] }}</a>{% elif a.url %} <a class="pid" href="{{ a.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
   </div>
   {%- if aph or avid %}<div class="act-photo">

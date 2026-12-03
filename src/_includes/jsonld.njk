@@ -28,7 +28,7 @@
       "datePublished": "{{ p.year }}",
       {%- if p.doi %}"identifier": "https://doi.org/{{ p.doi }}", "url": "https://doi.org/{{ p.doi }}",{% endif %}
       {%- if p.container %}"isPartOf": {{ p.container | json | safe }},{% endif %}
-      "author": [{% for a in p.authors %}{% if a.startsWith("Multazam,") %}{ "@id": "{{ site.url }}{{ "/" | url }}#person" }{% else %}{ "@type": "Person", "name": {{ a | json | safe }} }{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}]
+      "{{ "editor" if p.edited else "author" }}": [{% for a in p.authors %}{% if a.startsWith("Multazam,") %}{ "@id": "{{ site.url }}{{ "/" | url }}#person" }{% else %}{ "@type": "Person", "name": {{ a | json | safe }} }{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}]
     }{% if not loop.last %},{% endif %}
   {%- endfor %}
   ]

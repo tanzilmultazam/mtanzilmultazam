@@ -18,45 +18,33 @@ eleventyComputed:
 </section>
 <section class="band">
   <div class="wrap">
-    {%- for group in activities | sortByDate | groupByYear("date") %}
-    <div class="year-group">
-      <h2 class="year">{{ group[0] }}</h2>
-      <ol class="act-list">
-        {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
-      </ol>
-    </div>
-    {%- endfor %}
-  </div>
-</section>
-{%- if coverage.items.length %}
-<section class="band band-alt" id="press" aria-labelledby="press-heading">
-  <div class="wrap">
-    <h2 id="press-heading">{{ i18n.press_heading[lang] }}</h2>
-    <p class="lede">{{ i18n.press_lede[lang] }}</p>
-    <ol class="press-list">
-      {%- for pr in coverage.items | sortByDate %}
-      {%- set pa = (activities | where("id", pr.activity))[0] if pr.activity else null %}
-      <li class="press-item" id="{{ pr.id }}">
-        <p class="act-date">{{ pr.date | date(lang) }}</p>
-        <div>
-          <p class="press-outlet">{{ pr.outlet }} <span class="press-type">{{ i18n.press_types[pr.outlet_type][lang] }}</span></p>
-          <p class="act-title"><a href="{{ pr.url }}" lang="{{ pr.lang or 'id' }}">{{ pr.title }}</a></p>
-          <p class="act-meta">{{ pr | tr("summary", lang) }}</p>
-          {%- if pr.quote %}
-          <blockquote class="press-quote" lang="{{ pr.lang or 'id' }}"><p>&ldquo;{{ pr.quote }}&rdquo;</p><footer>{{ i18n.press_quoted[lang] }}</footer></blockquote>
-          {%- endif %}
-          <p class="act-place">
-            <a class="pid" href="{{ pr.url }}">{{ i18n.press_read[lang] }}</a>
-            {%- if pr.perma %} <a class="pid" href="{{ pr.perma }}">{{ i18n.press_archive_perma[lang] }}</a>{% endif %}
-            {%- if pr.wayback %} <a class="pid" href="{{ pr.wayback }}">{{ i18n.press_archive_wayback[lang] }}</a>{% endif %}
-            {%- if pa %} <a class="pid" href="#{{ pa.id }}">{{ i18n.press_see_talk[lang] }}</a>{% endif %}</p>
+    {%- set areas = [] %}
+    {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
+    {%- set rest = activities | inTopic(false) %}
+    {%- if rest.length %}{% set areas = (areas.push({ key: "other", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
+        {%- for ar in areas %}
+        <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
+        {%- endfor %}
+      </div>
+      {%- for ar in areas %}
+      <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
+        <h2 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h2>
+        {%- set here = ar.key %}
+        {%- for group in ar.list | sortByDate | groupByYear("date") %}
+        <div class="year-group">
+          <h3 class="year">{{ group[0] }}</h3>
+          <ol class="act-list">
+            {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
+          </ol>
         </div>
-      </li>
+        {%- endfor %}
+      </div>
       {%- endfor %}
-    </ol>
+    </div>
   </div>
 </section>
-{%- endif %}
 <section class="band" id="institutions">
   <div class="wrap">
     <h2>{{ i18n.hosts_heading[lang] }}</h2>
