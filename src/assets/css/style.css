@@ -632,7 +632,7 @@ a.type-tag { text-decoration: none; }
 .focus-latest { font-size: 0.86rem; color: var(--muted); margin: 0 0 1rem; line-height: 1.45; }
 .focus-latest a { color: var(--ink); }
 .focus-latest-date { white-space: nowrap; }
-.focus-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.focus-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
 .focus-stats div { display: flex; flex-direction: column-reverse; }
 .focus-stats dd { margin: 0; font: 600 1.6rem/1.1 var(--serif); color: var(--lapis); }
 .focus-stats dt { font-size: 0.82rem; }
