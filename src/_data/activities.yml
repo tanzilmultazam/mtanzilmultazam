@@ -1851,7 +1851,9 @@
   scope: international
   title: Training on writing scientific articles and submitting to Scopus- and Web of Science-indexed journals
   title_id: Pelatihan penulisan artikel ilmiah dan submisi ke jurnal terindeks Scopus dan Web of Science
-  event: 'Three-day training for lecturers and staff, 3–5 October 2024, with Robby Rahim. Sessions: the publication process in Scopus and Web of Science journals; systematic literature review and bibliometrics; citation and originality'
+  # Sessions (with Robby Rahim): the publication process in Scopus and Web of Science journals;
+  # systematic literature review and bibliometrics; citation and originality.
+  event: Training for lecturers and staff, 3–5 October 2024
   host: Esil University
   date: '2024-10-03'   # first day of 3–5 October 2024
   city: Astana
