@@ -21,7 +21,7 @@ eleventyComputed:
     {%- set areas = [] %}
     {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
     {%- set rest = activities | inTopic(false) %}
-    {%- if rest.length %}{% set areas = (areas.push({ key: "other", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
+    {%- if rest.length %}{% set areas = (areas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
     <div class="tabs" data-tabs>
       <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
         {%- for ar in areas %}

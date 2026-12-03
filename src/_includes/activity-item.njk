@@ -1,7 +1,7 @@
 {%- set ctry = countries[a.countries[0]] if a.countries and a.countries.length else null -%}
 {%- set aph = (photos | where("activity", a.id) | where("kind", "event"))[0] -%}
 {%- set avid = (videos | where("activity", a.id))[0] -%}
-{%- set mainArea = (a.topics or ["other"])[0] -%}
+{%- set mainArea = (a.topics or ["interdisciplinary"])[0] -%}
 <li class="act{% if aph or avid %} has-photo{% endif %}"{% if not here or here == mainArea %} id="{{ a.id }}"{% endif %}>
   <p class="act-date">{{ a.date | date(lang) }}</p>
   <div>

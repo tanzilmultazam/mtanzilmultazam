@@ -43,13 +43,6 @@ eleventyComputed:
         <label><input type="radio" name="type" value="{{ t }}"> {{ i18n.types_plural[t][lang] }} ({{ publications | count("type", t) }})</label>
         {%- endfor %}
       </fieldset>
-      <fieldset>
-        <legend>{{ i18n.filter_area[lang] }}</legend>
-        <label><input type="radio" name="field" value="all" checked> {{ i18n.filter_all_areas[lang] }}</label>
-        <label><input type="radio" name="field" value="law"> {{ i18n.area_law[lang] }}</label>
-        <label><input type="radio" name="field" value="scholarly-communication"> {{ i18n.area_schol[lang] }}</label>
-        <label><input type="radio" name="field" value="interdisciplinary"> {{ i18n.area_inter[lang] }}</label>
-      </fieldset>
     </form>
     <p class="filter-status" aria-live="polite" data-template="{{ i18n.filter_status[lang] }}"></p>
   </div>
@@ -57,14 +50,31 @@ eleventyComputed:
 
 <section class="band">
   <div class="wrap">
-    {%- for group in publications | groupByYear %}
-    <div class="year-group">
-      <h2 class="year">{{ group[0] }}</h2>
-      <ol class="pub-list">
-        {%- for p in group[1] %}{% include "pub-item.njk" %}{% endfor %}
-      </ol>
+    {%- set pubAreas = [] %}
+    {%- for f in profile.research_focus %}{% set list = publications | inTopic(f.key) %}{% if list.length %}{% set pubAreas = (pubAreas.push({ key: f.key, label: f | tr("title", lang), list: list }), pubAreas) %}{% endif %}{% endfor %}
+    {%- set prest = publications | inTopic(false) %}
+    {%- if prest.length %}{% set pubAreas = (pubAreas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: prest }), pubAreas) %}{% endif %}
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
+        {%- for ar in pubAreas %}
+        <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
+        {%- endfor %}
+      </div>
+      {%- for ar in pubAreas %}
+      <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
+        <h2 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h2>
+        {%- set here = ar.key %}
+        {%- for group in ar.list | groupByYear %}
+        <div class="year-group">
+          <h3 class="year">{{ group[0] }}</h3>
+          <ol class="pub-list">
+            {%- for p in group[1] %}{% include "pub-item.njk" %}{% endfor %}
+          </ol>
+        </div>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
     </div>
-    {%- endfor %}
     <p class="note">{{ i18n.pubs_note[lang] }} <a href="{{ orcid.url }}">{{ i18n.orcid_record[lang] }}</a>.</p>
   </div>
 </section>
@@ -75,15 +85,17 @@ eleventyComputed:
   const status = document.querySelector(".filter-status");
   const items = [...document.querySelectorAll(".pub")];
   const groups = [...document.querySelectorAll(".year-group")];
-  form.addEventListener("change", () => {
-    const type = form.elements.type.value, field = form.elements.field.value;
-    let shown = 0;
-    for (const li of items) {
-      const ok = (type === "all" || li.dataset.type === type) && (field === "all" || li.dataset.field === field);
-      li.hidden = !ok; if (ok) shown++;
-    }
+  // Counts the open research-area tab (a work can sit under two areas).
+  const update = () => {
+    const type = form.elements.type.value;
+    for (const li of items) li.hidden = !(type === "all" || li.dataset.type === type);
     for (const g of groups) g.hidden = !g.querySelector(".pub:not([hidden])");
-    status.textContent = status.dataset.template.replace("{n}", shown).replace("{t}", items.length);
-  });
+    const panel = document.querySelector(".tabpanel:not([hidden])") || document;
+    const inTab = panel.querySelectorAll(".pub").length;
+    const shown = panel.querySelectorAll(".pub:not([hidden])").length;
+    status.textContent = type === "all" ? "" : status.dataset.template.replace("{n}", shown).replace("{t}", inTab);
+  };
+  form.addEventListener("change", update);
+  document.querySelector("[data-tabs] [role=tablist]").addEventListener("click", () => setTimeout(update));
 })();
 </script>

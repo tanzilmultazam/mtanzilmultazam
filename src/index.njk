@@ -46,6 +46,7 @@ pageClass: home
       <article class="focus">
         <h3>{{ f | tr("title", lang) }}</h3>
         <p>{{ f | tr("text", lang) }}</p>
+        {%- set fp = publications | inTopic(f.key) %}
         {%- set fa = activities | inTopic(f.key) | sortByDate %}
         {%- set fv = videos | inTopic(f.key) %}
         {%- set fw = collections.posts | inTopic(f.key) %}
@@ -54,6 +55,7 @@ pageClass: home
         {%- endif %}
         <dl class="focus-stats">
           {%- for st in [
+            { n: fp.length, label: i18n.focus_pubs[lang], href: ('/publications/' | lurl(lang)) ~ '#' ~ f.key },
             { n: fa.length, label: i18n.focus_talks[lang], href: ('/talks/' | lurl(lang)) ~ '#' ~ f.key },
             { n: fv.length, label: i18n.focus_videos_label[lang], href: ('/photos/' | lurl(lang)) ~ '#videos-' ~ f.key },
             { n: fw.length, label: i18n.focus_writing_label[lang], href: ('/writing/' | lurl(lang)) ~ '#' ~ f.key }

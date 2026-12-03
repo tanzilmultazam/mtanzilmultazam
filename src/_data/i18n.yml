@@ -57,12 +57,7 @@ pubs_note:
 orcid_record: { en: "ORCID record", id: "rekaman ORCID" }
 filter_label: { en: "Filter publications", id: "Saring publikasi" }
 filter_type: { en: "Type", id: "Jenis" }
-filter_area: { en: "Area", id: "Bidang" }
 filter_all: { en: "All", id: "Semua" }
-filter_all_areas: { en: "All areas", id: "Semua bidang" }
-area_law: { en: "Law and technology", id: "Hukum dan teknologi" }
-area_schol: { en: "Scholarly communication", id: "Komunikasi ilmiah" }
-area_inter: { en: "Interdisciplinary collaborations", id: "Kolaborasi lintas bidang" }
 filter_status: { en: "Showing {n} of {t} publications.", id: "Menampilkan {n} dari {t} publikasi." }
 journal_site: { en: "Journal site", id: "Laman jurnal" }
 export_title: { en: "Download all publications", id: "Unduh seluruh publikasi" }
@@ -325,9 +320,10 @@ post_translation: { en: "Read this in Indonesian", id: "Baca versi bahasa Inggri
 post_lang:
   id: { en: "In Indonesian", id: "Bahasa Indonesia" }
   en: { en: "English", id: "Dalam bahasa Inggris" }
-topic_other: { en: "Other", id: "Lainnya" }
+topic_other: { en: "Interdisciplinary", id: "Interdisipliner" }
 topic_also: { en: "Also in:", id: "Juga di:" }
 tabs_by_area: { en: "Research areas", id: "Bidang riset" }
+focus_pubs: { en: "Publications", id: "Publikasi" }
 focus_talks: { en: "Talks", id: "Kegiatan" }
 focus_videos_label: { en: "Videos", id: "Video" }
 focus_writing_label: { en: "Writing", id: "Tulisan" }

@@ -1,7 +1,7 @@
 {#- One video in the Gallery. Expects `v` (an entry of videos.yml). -#}
 {%- set rec = (activities | where("id", v.activity))[0] if v.activity else null %}
 {%- set vpub = (publications | where("id", v.publication))[0] if v.publication else null %}
-{%- set vMain = (v.topics or ["other"])[0] %}
+{%- set vMain = (v.topics or ["interdisciplinary"])[0] %}
 <figure class="vid"{% if not here or here == vMain %} id="v-{{ v.youtube }}"{% endif %}>
   {% set yt = { id: v.youtube, label: v.title } %}{% include "yt-embed.njk" %}
   <figcaption>
