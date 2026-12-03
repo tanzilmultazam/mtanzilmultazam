@@ -15,45 +15,74 @@ eleventyComputed:
     <p class="lede">{{ i18n.svc_lede[lang] }}</p>
   </div>
 </section>
-<section class="band" id="trusted">
-  <div class="wrap">
-    <h2>{{ i18n.trusted_heading[lang] }}</h2>
-    <p class="lede">{{ i18n.trusted_lede[lang] | fmt({ n: reach.trusted.total }) }}</p>
-    {%- set r = reach.trusted %}{% set mode = "trusted" %}{% include "reach-list.njk" %}
-  </div>
-</section>
-<section class="band band-alt">
-  <div class="wrap">
-    <h2>{{ i18n.governance[lang] }}</h2>
-    <ol class="role-list">{% for r in service.governance | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">{{ i18n.community[lang] }}</h2>
-    <ol class="role-list">{% for r in service.community | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-  </div>
-</section>
+{%- set nGov = service.governance.length + service.community.length %}
+{%- set nEd = service.editorial.length + service.reviewer.length %}
+{%- set nProc = service.proceedings.length %}
+{%- set nAdv = service.advisory.length + service.memberships.length %}
+{%- set svcTabs = [
+  { key: "summary", label: i18n.svc_tab_summary[lang], n: reach.trusted.total },
+  { key: "governance", label: i18n.svc_tab_governance[lang], n: nGov },
+  { key: "editorial", label: i18n.svc_tab_editorial[lang], n: nEd },
+  { key: "proceedings", label: i18n.svc_tab_proceedings[lang], n: nProc },
+  { key: "advisory", label: i18n.svc_tab_advisory[lang], n: nAdv }
+] %}
 <section class="band">
   <div class="wrap">
-    <h2>{{ i18n.editorial[lang] }}</h2>
-    <ol class="role-list">{% for r in service.editorial | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">{{ i18n.reviewer[lang] }}</h2>
-    <ul class="tags">{% for j in service.reviewer %}<li>{{ j.name }} ({{ i18n.since[lang] }} {{ j.since }})</li>{% endfor %}</ul>
-  </div>
-</section>
-<section class="band band-alt">
-  <div class="wrap">
-    <h2>{{ i18n.proceedings[lang] }}</h2>
-    <p class="lede">{{ i18n.proceedings_lede[lang] | fmt({ n: service.proceedings.length }) }}</p>
-    <ul class="proc-list">
-      {%- for p in service.proceedings | sortByDate("year") %}
-      <li><a href="{{ p.url }}">{{ p.name }}</a> <span>{{ p.publisher }}, {{ p.year }}</span></li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-<section class="band">
-  <div class="wrap">
-    <h2>{{ i18n.advisory[lang] }}</h2>
-    <ol class="role-list">{% for r in service.advisory | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
-    <h2 class="mt">{{ i18n.memberships[lang] }}</h2>
-    <ul class="plain-list">{% for m in service.memberships %}<li>{{ m | L(lang) }}</li>{% endfor %}</ul>
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="{{ i18n.svc_title[lang] }}">
+        {%- for t in svcTabs %}
+        <button type="button" role="tab" id="tab-{{ t.key }}" aria-controls="{{ t.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ t.label }} <span class="tab-count">{{ t.n }}</span></button>
+        {%- endfor %}
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="summary" aria-labelledby="tab-summary">
+        <h2 class="tab-head">{{ i18n.svc_tab_summary[lang] }}</h2>
+        <ul class="svc-stats">
+          {%- for t in svcTabs %}{% if not loop.first %}
+          <li><a href="#{{ t.key }}"><strong>{{ t.n }}</strong> <span>{{ t.label }}</span></a></li>
+          {%- endif %}{% endfor %}
+        </ul>
+        <div id="trusted">
+          <h3>{{ i18n.trusted_heading[lang] }}</h3>
+          <p class="lede">{{ i18n.trusted_lede[lang] | fmt({ n: reach.trusted.total }) }}</p>
+          {%- set r = reach.trusted %}{% set mode = "trusted" %}{% include "reach-list.njk" %}
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="governance" aria-labelledby="tab-governance">
+        <h2 class="tab-head">{{ i18n.svc_tab_governance[lang] }}</h2>
+        <h3>{{ i18n.governance[lang] }}</h3>
+        <ol class="role-list">{% for r in service.governance | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
+        <h3 class="mt">{{ i18n.community[lang] }}</h3>
+        <ol class="role-list">{% for r in service.community | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="editorial" aria-labelledby="tab-editorial">
+        <h2 class="tab-head">{{ i18n.svc_tab_editorial[lang] }}</h2>
+        <h3>{{ i18n.editorial[lang] }}</h3>
+        <ol class="role-list">{% for r in service.editorial | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
+        <h3 class="mt">{{ i18n.reviewer[lang] }}</h3>
+        <ul class="tags">{% for j in service.reviewer %}<li>{{ j.name }} ({{ i18n.since[lang] }} {{ j.since }})</li>{% endfor %}</ul>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="proceedings" aria-labelledby="tab-proceedings">
+        <h2 class="tab-head">{{ i18n.svc_tab_proceedings[lang] }}</h2>
+        <h3>{{ i18n.proceedings[lang] }}</h3>
+        <p class="lede">{{ i18n.proceedings_lede[lang] | fmt({ n: service.proceedings.length }) }}</p>
+        <ul class="proc-list">
+          {%- for p in service.proceedings | sortByDate("year") %}
+          <li><a href="{{ p.url }}">{{ p.name }}</a> <span>{{ p.publisher }}, {{ p.year }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="advisory" aria-labelledby="tab-advisory">
+        <h2 class="tab-head">{{ i18n.svc_tab_advisory[lang] }}</h2>
+        <h3>{{ i18n.advisory[lang] }}</h3>
+        <ol class="role-list">{% for r in service.advisory | sortByStart %}{% include "role-item.njk" %}{% endfor %}</ol>
+        <h3 class="mt">{{ i18n.memberships[lang] }}</h3>
+        <ul class="plain-list">{% for m in service.memberships %}<li>{{ m | L(lang) }}</li>{% endfor %}</ul>
+      </div>
+    </div>
   </div>
 </section>

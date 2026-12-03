@@ -490,6 +490,7 @@
   - library
   status: published
   verification: verified
+  topics: [cyber]
   id: pub-2020-revolutionizing-legal-education-embracin
 - id: pub-2019-assessment-for-good-university-governanc
   type: conference-paper
