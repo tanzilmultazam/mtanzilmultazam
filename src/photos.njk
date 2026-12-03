@@ -13,7 +13,9 @@ eleventyComputed:
   <div class="wrap">
     <h1>{{ i18n.gallery_title[lang] }}</h1>
     <p class="lede">{{ i18n.gallery_lede[lang] }}</p>
-    <p class="jump"><a href="#photos">{{ i18n.gallery_photos[lang] }} ({{ photos.length }})</a> · <a href="#videos">{{ i18n.gallery_videos[lang] }}</a></p>
+    {%- if videos.length %}
+    <p class="jump"><a href="#photos">{{ i18n.gallery_photos[lang] }} ({{ photos.length }})</a> · <a href="#videos">{{ i18n.gallery_videos[lang] }} ({{ videos.length }})</a></p>
+    {%- endif %}
   </div>
 </section>
 <section class="band" id="photos">
@@ -40,11 +42,12 @@ eleventyComputed:
     </div>
   </div>
 </section>
+{%- if videos.length %}
 <section class="band band-alt" id="videos">
   <div class="wrap">
     <h2>{{ i18n.gallery_videos[lang] }}</h2>
     <p class="lede">{{ i18n.videos_lede[lang] }}</p>
-    {%- set singles = videos.videos | sortByDate("date") %}
+    {%- set singles = videos | sortByDate("date") %}
     {%- if singles.length %}
     <div class="vid-grid">
       {%- for v in singles %}
@@ -53,27 +56,16 @@ eleventyComputed:
         {% set yt = { id: v.youtube, label: v.title } %}{% include "yt-embed.njk" %}
         <figcaption>
           <span class="g-cap">{{ v.title }}{% if lang == "en" and v.title_en %} <span class="pub-trans">[{{ v.title_en }}]</span>{% endif %}</span>
-          <span class="g-meta">{{ v.date | date(lang) }}{% if v.series and videos.series[v.series] %} · {{ videos.series[v.series].title }}{% endif %}
+          <span class="g-meta">{{ v.date | date(lang) }}
             {%- if rec %} · <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ i18n.photo_see_talk[lang] }}</a>{% endif %}</span>
         </figcaption>
       </figure>
       {%- endfor %}
     </div>
     {%- endif %}
-    <h3 class="mt">{{ i18n.videos_series[lang] }}</h3>
-    <div class="vid-grid">
-      {%- for key, sr in videos.series %}
-      <figure class="vid" id="s-{{ key }}">
-        {% set yt = { list: sr.playlist, label: sr.title } %}{% include "yt-embed.njk" %}
-        <figcaption>
-          <span class="g-cap">{{ sr.title }}</span>
-          <span class="g-meta">{% set n = videos.videos | where("series", key) | length %}{% if n %}{{ i18n.videos_listed[lang] | fmt({ n: n }) }} · {% endif %}<a href="https://www.youtube.com/playlist?list={{ sr.playlist }}">{{ i18n.videos_on_youtube[lang] }}</a></span>
-        </figcaption>
-      </figure>
-      {%- endfor %}
-    </div>
   </div>
 </section>
+{%- endif %}
 <script>
 (() => {
   const bar = document.querySelector("[data-gallery-filter]");

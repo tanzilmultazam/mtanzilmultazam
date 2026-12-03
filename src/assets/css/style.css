@@ -580,9 +580,6 @@ p { margin: 0 0 0.9em; }
 .yt-btn { position: relative; line-height: 0; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); transition: transform .15s; }
 .yt-play:hover .yt-btn, .yt-play:focus-visible .yt-btn { transform: scale(1.08); }
 .yt-play:focus-visible { outline: 3px solid var(--ochre); outline-offset: -3px; }
-.yt-list { background: linear-gradient(135deg, var(--lapis), color-mix(in srgb, var(--lapis) 55%, var(--tile))); }
-.yt-list .yt-play { grid-template-rows: auto auto; align-content: center; gap: 0.5rem; justify-items: center; }
-.yt-list-label { color: #fff; font-weight: 600; font-size: 0.9rem; }
 .act-photo .yt + .photo-link { margin-top: 0.5rem; }
 .vid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.25rem; margin-top: 1rem; }
 .vid { margin: 0; }

@@ -307,11 +307,7 @@ press_types:
 
 # Videos (YouTube, loaded only when played)
 videos_lede: { en: "Recordings of talks and classes in which I speak or teach. A video starts loading from YouTube only when you press play.", id: "Rekaman ceramah dan kelas yang saya bawakan. Video baru dimuat dari YouTube setelah tombol putar ditekan." }
-videos_series: { en: "Playlists", id: "Playlist" }
-videos_listed: { en: "{n} listed here", id: "{n} tercantum di sini" }
-videos_on_youtube: { en: "Open on YouTube", id: "Buka di YouTube" }
 video_play: { en: "Play video: {x}", id: "Putar video: {x}" }
-video_playlist_play: { en: "Play the playlist", id: "Putar playlist" }
 
 # Writing
 writing_title: { en: "Writing", id: "Tulisan" }

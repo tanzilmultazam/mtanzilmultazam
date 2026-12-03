@@ -1,11 +1,10 @@
 {#- A YouTube player that loads only when clicked (privacy-enhanced domain, no cookies before play).
-    Expects `yt` = { id, list, label }: id for one video, list for a playlist. -#}
+    Expects `yt` = { id, label }. -#}
 {%- set ytLabel = i18n.video_play[lang] | fmt({ x: yt.label }) -%}
-<div class="yt{% if not yt.id %} yt-list{% endif %}" data-yt-id="{{ yt.id or '' }}" data-yt-list="{{ yt.list or '' }}" data-yt-title="{{ yt.label }}">
+<div class="yt" data-yt-id="{{ yt.id }}" data-yt-title="{{ yt.label }}">
   <button type="button" class="yt-play" aria-label="{{ ytLabel }}">
-    {%- if yt.id %}<img src="https://i.ytimg.com/vi/{{ yt.id }}/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">{% endif %}
+    <img src="https://i.ytimg.com/vi/{{ yt.id }}/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
     <span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 68 48" width="56" height="40"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4A8.5 8.5 0 0 0 1.5 7.7C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#c4302b"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
-    {%- if not yt.id %}<span class="yt-list-label">{{ i18n.video_playlist_play[lang] }}</span>{% endif %}
   </button>
-  <noscript><a href="{{ ('https://www.youtube.com/watch?v=' ~ yt.id) if yt.id else ('https://www.youtube.com/playlist?list=' ~ yt.list) }}">{{ ytLabel }}</a></noscript>
+  <noscript><a href="https://www.youtube.com/watch?v={{ yt.id }}">{{ ytLabel }}</a></noscript>
 </div>

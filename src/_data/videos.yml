@@ -1,34 +1,10 @@
-# YouTube videos in which you speak or teach.
-#
-# series: your YouTube playlists. Each one is shown on the Gallery page (Videos) as a
-#   playlist player, so it works before you list any single video.
-#   playlist: the ID after "list=" in the playlist link.
-#
-# videos: single videos, newest first. Add one when you want it on a talk card or listed
-#   on its own in the Gallery.
+# YouTube videos in which you speak or teach, newest first. One entry per video.
 #   youtube:  the 11-character ID after "watch?v=" (or after youtu.be/)
-#   series:   key of a playlist above (optional)
 #   activity: id from activities.yml (optional); the video then plays on that talk's card
-#   date:     'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes
+#   date:     date of the talk, 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes
 #   title stays in its original language; title_en is the English translation (optional).
-#
-# Example:
-# - youtube: abcdefghijk
-#   series: scientific-journal-class
-#   activity: act-arsip-1
-#   date: '2021-03'
-#   title: Strategi Memilih Jurnal Bereputasi
-#   title_en: Choosing a reputable journal
+# Every video is also listed in Gallery > Videos.
 
-series:
-  scientific-journal-class:
-    title: Scientific Journal Class
-    playlist: PL5w60VmZF8H7cF7FzF1t5-PmBGT8cru-r
-  crypto:
-    title: Crypto
-    playlist: PL_jx-Th0JYftEMOZUxgKAp-yfYELKIlDy
-
-videos:
 - youtube: wS2IgfRgzxg
   activity: act-arsip-42
   date: '2021-12-01'          # date of the talk; uploaded to YouTube on 2022-03-10

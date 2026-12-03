@@ -110,20 +110,13 @@ for (const p of load("photos.yml") ?? []) {
   if (!p.caption) err("photos.yml", p.file, "needs a caption (it is also the alt text)");
 }
 
-// Videos: well-formed YouTube IDs, known playlists and talks, no duplicates.
-const vids = load("videos.yml") ?? {};
-const seriesKeys = new Set(Object.keys(vids.series ?? {}));
-for (const [k, sr] of Object.entries(vids.series ?? {})) {
-  if (!sr.title) err("videos.yml series", k, "missing title");
-  if (!/^[A-Za-z0-9_-]{13,64}$/.test(sr.playlist ?? "")) err("videos.yml series", k, "playlist must be the ID after list= in the playlist link");
-}
+// Videos: well-formed YouTube IDs, known talks, no duplicates.
 const ytSeen = new Set();
-for (const v of vids.videos ?? []) {
+for (const v of load("videos.yml") ?? []) {
   if (!/^[A-Za-z0-9_-]{11}$/.test(v.youtube ?? "")) err("videos.yml", v.youtube, "youtube must be the 11-character ID after watch?v=");
   if (ytSeen.has(v.youtube)) err("videos.yml", v.youtube, "duplicate video"); ytSeen.add(v.youtube);
   if (!v.title) err("videos.yml", v.youtube, "missing title");
   if (typeof v.date !== "string" || !DAY.test(v.date)) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
-  if (v.series && !seriesKeys.has(v.series)) err("videos.yml", v.youtube, `series "${v.series}" is not in the series list`);
   if (v.activity && !actIdSet.has(v.activity)) err("videos.yml", v.youtube, `activity "${v.activity}" not found`);
 }
 
