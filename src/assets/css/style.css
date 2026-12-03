@@ -604,9 +604,44 @@ p { margin: 0 0 0.9em; }
 .vid-topic { scroll-margin-top: 5rem; }
 .topic-head { font-size: 1.35rem; margin: 2.25rem 0 0.25rem; scroll-margin-top: 5rem; }
 .topic-head:first-child { margin-top: 0; }
-.focus-links { font-size: 0.9rem; margin-top: 0.75rem; }
 a.type-tag { text-decoration: none; }
 .area-tag { background: color-mix(in srgb, var(--tile) 12%, transparent); }
 .area-tag:hover { background: color-mix(in srgb, var(--tile) 22%, transparent); }
 .pub { scroll-margin-top: 5rem; }
 .vid { scroll-margin-top: 5rem; }
+
+/* Tabs (research areas; photo/video). Without JavaScript every panel shows with its heading. */
+.tablist { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--rule); margin: 0 0 1.5rem; overflow-x: auto; scrollbar-width: thin; }
+.tablist [role="tab"] { font: 600 0.95rem var(--sans); color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 0.7rem 0.9rem 0.6rem; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.45rem; margin-bottom: -1px; }
+.tablist [role="tab"]:hover { color: var(--lapis); }
+.tablist [role="tab"][aria-selected="true"] { color: var(--lapis); border-bottom-color: var(--tile); }
+.tab-count { font-size: 0.75rem; font-weight: 600; background: var(--paper-alt); color: var(--muted); border-radius: 999px; padding: 0.05rem 0.5rem; }
+[aria-selected="true"] > .tab-count { background: var(--tile); color: #fff; }
+.tabs-on .tab-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tabpanel { scroll-margin-top: 5rem; }
+.tabpanel[hidden] { display: none; }
+/* Photo / Video switch as buttons */
+.tablist-buttons { border: 0; gap: 0.6rem; margin-bottom: 1.75rem; }
+.tablist-buttons [role="tab"] { border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 6px; padding: 0.6rem 1.15rem; margin: 0; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); }
+.tablist-buttons [role="tab"]:hover { border-color: var(--lapis); color: var(--lapis); }
+.tablist-buttons [role="tab"][aria-selected="true"] { background: var(--lapis); border-color: var(--lapis); color: var(--paper); }
+.tablist-buttons [aria-selected="true"] > .tab-count { background: color-mix(in srgb, var(--paper) 25%, transparent); color: var(--paper); }
+.also { font-size: 0.8rem; margin-left: 0.25rem; }
+/* Research cards on the homepage */
+.focus { display: flex; flex-direction: column; }
+.focus-latest { font-size: 0.86rem; color: var(--muted); margin: 0 0 1rem; line-height: 1.45; }
+.focus-latest a { color: var(--ink); }
+.focus-latest-date { white-space: nowrap; }
+.focus-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: auto 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.focus-stats div { display: flex; flex-direction: column-reverse; }
+.focus-stats dd { margin: 0; font: 600 1.6rem/1.1 var(--serif); color: var(--lapis); }
+.focus-stats dt { font-size: 0.82rem; }
+.focus-stats .is-empty dd, .focus-stats .is-empty dt { color: var(--muted); opacity: 0.6; }
+[data-tabs], .act, .vid { scroll-margin-top: 5rem; }
+@media (max-width: 40rem) {
+  .tablist { flex-wrap: wrap; overflow: visible; gap: 0 0.25rem; }
+  .tablist [role="tab"] { padding: 0.55rem 0.6rem 0.5rem; font-size: 0.88rem; }
+  .tablist-buttons { flex-wrap: nowrap; }
+  .tablist-buttons [role="tab"] { flex: 1; justify-content: center; }
+  .focus-stats dd { font-size: 1.4rem; }
+}

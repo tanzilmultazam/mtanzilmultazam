@@ -4,8 +4,11 @@
 # date: YYYY, YYYY-MM or YYYY-MM-DD (always in quotes). city must exist in places.yml.
 # countries: country codes (ID, KZ, UZ, ...). mode: online | hybrid | null (in person or not recorded).
 # Titles stay in their original language; title_en is the English translation.
+# topics: research areas from profile.yml (business | cyber | scholcomm), main area first;
+#   the talk is listed under each of them on the Talks page. Leave out when none fits.
 
 - id: act-2026-03-aik-ramadan
+  topics: [cyber, business]
   inst: [umsida]
   type: invited-talk
   scope: local
@@ -22,6 +25,7 @@
   sources:
   - chat
 - id: act-2023-06-burapha-ip
+  topics: [cyber, business]
   inst: [umsida, burapha]
   type: lecture
   scope: international
@@ -38,6 +42,7 @@
   sources:
   - chat
 - id: act-2026-11-esil
+  topics: [scholcomm]
   inst: [esil]
   type: invited-talk
   scope: international
@@ -52,6 +57,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-1
+  topics: [scholcomm]
   inst: [zarmed]
   archive_id: '1'
   type: workshop
@@ -66,6 +72,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t11
+  topics: [scholcomm]
   inst: [apjhi, uinmalang]
   archive_id: T11
   type: workshop
@@ -82,6 +89,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-2
+  topics: [scholcomm]
   inst: [utm]
   archive_id: '2'
   type: workshop
@@ -98,6 +106,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-3
+  topics: [cyber, business]
   inst: [ojk, muhammadiyah]
   funded_by: [muhammadiyah]
   archive_id: '3'
@@ -117,6 +126,7 @@
   - undangan-ojk-2026
   - pernyataan-pembiayaan-2026-12
 - id: act-arsip-4
+  topics: [scholcomm]
   inst: [ub]
   archive_id: '4'
   type: workshop
@@ -134,6 +144,7 @@
   - arsip-peta-2026
   - undangan-ub-scopus-2026
 - id: act-arsip-5
+  topics: [scholcomm]
   inst: [smu, crossref, doaj, pkp]
   funded_by: [crossref]
   archive_id: '5'
@@ -152,6 +163,7 @@
   - konfirmasi-email-pembiayaan
   - flyer-force2026-panel
 - id: act-arsip-t10
+  topics: [scholcomm]
   inst: [iainmanado, rji]
   archive_id: T10
   type: workshop
@@ -168,6 +180,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-6
+  topics: [scholcomm]
   inst: [ky]
   archive_id: '6'
   type: meeting
@@ -183,6 +196,7 @@
   sources:
   - arsip-peta-2026
 - id: act-2026-04-gls
+  topics: [scholcomm]
   type: invited-talk
   scope: national
   title: 'Grant Linking System: Menghubungkan artikel, pendanaan riset, dan akuntabilitas ilmiah'
@@ -195,6 +209,7 @@
   sources:
   - orcid
 - id: act-2026-03-crypto-halal
+  topics: [cyber]
   inst: [umsida]
   type: invited-talk
   scope: national
@@ -209,6 +224,7 @@
   sources:
   - orcid
 - id: act-arsip-7
+  topics: [cyber, business]
   inst: [muhammadiyah, uad]
   archive_id: '7'
   type: invited-talk
@@ -227,6 +243,7 @@
   - arsip-peta-2026
   - press-2026-03-muhammadiyah-kripto
 - id: act-arsip-8
+  topics: [scholcomm]
   inst: [icar-iihr]
   archive_id: '8'
   type: invited-talk
@@ -244,6 +261,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-9
+  topics: [scholcomm]
   inst: [charleston]
   funded_by: [crossref]
   archive_id: '9'
@@ -261,6 +279,7 @@
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
 - id: act-arsip-10-11
+  topics: [cyber]
   inst: [muhammadiyah]
   archive_id: 10,11
   type: meeting
@@ -279,6 +298,7 @@
   - arsip-peta-2026
   - undangan-majelis-tarjih-2025
 - id: act-arsip-12
+  topics: [scholcomm]
   inst: [rji]
   archive_id: '12'
   type: workshop
@@ -294,6 +314,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-13
+  topics: [scholcomm]
   inst: [auezov]
   archive_id: '13'
   type: invited-talk
@@ -309,6 +330,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-14
+  topics: [scholcomm]
   inst: [kemenag]
   archive_id: '14'
   type: meeting
@@ -325,6 +347,7 @@
   - arsip-peta-2026
   - undangan-bimas-hindu-2025
 - id: act-arsip-15
+  topics: [cyber]
   inst: [eagi]
   funded_by: [eagi]
   archive_id: '15'
@@ -342,6 +365,7 @@
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
 - id: act-arsip-t09
+  topics: [scholcomm]
   inst: [crossref, rji]
   archive_id: T09
   type: invited-talk
@@ -359,6 +383,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-16-17
+  topics: [cyber]
   inst: [umsida, peradi]
   archive_id: 16,17
   type: lecture
@@ -376,6 +401,7 @@
   - arsip-peta-2026
   - undangan-pkpa-2025
 - id: act-arsip-18
+  topics: [scholcomm]
   inst: [rji]
   archive_id: '18'
   type: workshop
@@ -391,6 +417,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-19
+  topics: [business, cyber]
   inst: [burapha]
   archive_id: '19'
   type: lecture
@@ -405,6 +432,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-20
+  topics: [scholcomm]
   inst: [tsue]
   funded_by: [tsue]
   archive_id: '20'
@@ -422,6 +450,7 @@
   - arsip-peta-2026
   - undangan-sbtsue-2025
 - id: act-arsip-21
+  topics: [scholcomm]
   inst: [rsc, iupac, rji]
   funded_by: [rsc]
   archive_id: '21'
@@ -441,6 +470,7 @@
   - flyer-iupac2025-rsc
   - 'linkedin: https://lnkd.in/p/ePQ_vBar'
 - id: act-arsip-t07
+  topics: [scholcomm]
   inst: [umi]
   archive_id: T07
   type: workshop
@@ -457,6 +487,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t08
+  topics: [scholcomm]
   inst: [akba]
   archive_id: T08
   type: invited-talk
@@ -473,6 +504,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-22
+  topics: [scholcomm]
   inst: [nazarbayev]
   archive_id: '22'
   type: invited-talk
@@ -490,6 +522,7 @@
   - arsip-peta-2026
   - laman-perpustakaan-2024-11-22
 - id: act-arsip-23
+  topics: [scholcomm]
   inst: [eagi]
   funded_by: [eagi]
   archive_id: '23'
@@ -507,6 +540,7 @@
   - arsip-peta-2026
   - undangan-eagi-2024
 - id: act-arsip-t12
+  topics: [scholcomm]
   inst: [isft]
   archive_id: T12
   type: invited-talk
@@ -524,6 +558,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-24
+  topics: [scholcomm]
   inst: [uinsa]
   archive_id: '24'
   type: workshop
@@ -540,6 +575,7 @@
   - arsip-peta-2026
   - undangan-uinsa-2024
 - id: act-arsip-25
+  topics: [scholcomm]
   inst: [mk]
   archive_id: '25'
   type: workshop
@@ -557,6 +593,7 @@
   - arsip-peta-2026
   - undangan-mkri-2024
 - id: act-arsip-26
+  topics: [scholcomm]
   inst: [apjhi]
   archive_id: '26'
   type: invited-talk
@@ -574,6 +611,7 @@
   - arsip-peta-2026
   - undangan-apjhi-yogyakarta-2024
 - id: act-arsip-t06
+  topics: [scholcomm]
   inst: [rji, pkp]
   archive_id: T06
   type: workshop
@@ -589,6 +627,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-27
+  topics: [cyber]
   inst: [umsida]
   archive_id: '27'
   type: invited-talk
@@ -605,6 +644,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-28
+  topics: [scholcomm]
   inst: [apjhi, ung]
   archive_id: '28'
   type: workshop
@@ -622,6 +662,7 @@
   - arsip-peta-2026
   - undangan-apjhi-munas-2024
 - id: act-arsip-29
+  topics: [scholcomm]
   inst: [umgo]
   archive_id: '29'
   type: lecture
@@ -638,6 +679,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-30
+  topics: [scholcomm]
   inst: [apjhi]
   archive_id: '30'
   type: invited-talk
@@ -654,6 +696,7 @@
   - arsip-peta-2026
   - undangan-apjhi-webinar-2024
 - id: act-arsip-31
+  topics: [scholcomm]
   inst: [aptisi]
   archive_id: '31'
   type: invited-talk
@@ -670,6 +713,7 @@
   - arsip-peta-2026
   - undangan-aptisi-solo-2024
 - id: act-arsip-32
+  topics: [scholcomm]
   inst: [aiu]
   archive_id: '32'
   type: invited-talk
@@ -685,6 +729,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t05
+  topics: [scholcomm]
   inst: [uaemex]
   funded_by: [science-europe]
   archive_id: T05
@@ -703,6 +748,7 @@
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
 - id: act-arsip-t04
+  topics: [scholcomm]
   inst: [uinjkt, rji]
   archive_id: T04
   type: workshop
@@ -720,6 +766,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-33
+  topics: [scholcomm]
   inst: [unmer]
   archive_id: '33'
   type: workshop
@@ -737,6 +784,7 @@
   - arsip-peta-2026
   - undangan-unmer-2023
 - id: act-arsip-34
+  topics: [business]
   inst: [umsida]
   archive_id: '34'
   type: lecture
@@ -752,6 +800,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-35
+  topics: [scholcomm]
   inst: [rji]
   archive_id: '35'
   type: workshop
@@ -767,6 +816,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-36
+  topics: [scholcomm]
   inst: [kemenkum]
   archive_id: '36'
   type: meeting
@@ -782,6 +832,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-37
+  topics: [scholcomm]
   inst: [unmer]
   archive_id: '37'
   type: workshop
@@ -798,6 +849,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-38
+  topics: [scholcomm]
   inst: [stikes-hangtuah]
   archive_id: '38'
   type: invited-talk
@@ -815,6 +867,7 @@
   - arsip-peta-2026
   - undangan-stikes-hangtuah-2022
 - id: act-arsip-39
+  topics: [scholcomm]
   inst: [kemenkum]
   archive_id: '39'
   type: meeting
@@ -830,6 +883,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-40
+  topics: [scholcomm]
   inst: [mk, apjhi]
   archive_id: '40'
   type: workshop
@@ -847,6 +901,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-41
+  topics: [cyber, business]
   inst: [umsida, uhamka]
   archive_id: '41'
   type: lecture
@@ -862,6 +917,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-42
+  topics: [cyber, business]
   inst: [umsida]
   archive_id: '42'
   type: invited-talk
@@ -878,6 +934,7 @@
   sources:
   - arsip-peta-2026
 - id: act-2021-11-difoss
+  topics: [scholcomm, cyber]
   type: invited-talk
   scope: national
   title: Potensi dan Peluang Repositori Institusi dengan Teknologi Blockchain
@@ -892,6 +949,7 @@
   sources:
   - chat
 - id: act-arsip-43
+  topics: [cyber]
   inst: [muhammadiyah]
   archive_id: '43'
   type: invited-talk
@@ -908,6 +966,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-44
+  topics: [scholcomm]
   inst: [uht]
   archive_id: '44'
   type: workshop
@@ -924,6 +983,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-45
+  topics: [scholcomm]
   inst: [iainkudus]
   archive_id: '45'
   type: workshop
@@ -940,6 +1000,7 @@
   sources:
   - arsip-peta-2026
 - id: act-2021-retraction
+  topics: [scholcomm]
   type: workshop
   scope: national
   title: Mekanisme retraction, corrigendum, dan erratum pada jurnal ilmiah
@@ -952,6 +1013,7 @@
   sources:
   - orcid
 - id: act-2021-doi-ojs
+  topics: [scholcomm]
   type: workshop
   scope: national
   title: Pemaparan fungsi DOI dan ragam identifier, serta implementasinya di OJS
@@ -964,6 +1026,7 @@
   sources:
   - orcid
 - id: act-arsip-t03
+  topics: [scholcomm]
   inst: [unpatti]
   archive_id: T03
   type: invited-talk
@@ -980,6 +1043,7 @@
   sources:
   - arsip-peta-2026
 - id: act-2019-hsbc-educenter-denpasar
+  topics: [business]
   inst: [hsbc, psf, unmas]
   funded_by: [hsbc, psf]
   type: workshop
@@ -998,6 +1062,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-makassar
+  topics: [business]
   inst: [hsbc, psf, nitro]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1016,6 +1081,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-sidoarjo
+  topics: [business]
   inst: [hsbc, psf, umsida]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1034,6 +1100,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-balikpapan
+  topics: [business]
   inst: [hsbc, psf, uniba]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1052,6 +1119,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-batam
+  topics: [business]
   inst: [hsbc, psf, unrika]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1070,6 +1138,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-hsbc-educenter-medan
+  topics: [business]
   inst: [hsbc, psf, sampoerna-univ, rji, usu]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1092,6 +1161,7 @@
   - letter-of-recognition-hsbc-psf-2022
   - pernyataan-pembiayaan-2026-12
 - id: act-2019-02-ut-pendampingan
+  topics: [scholcomm]
   inst: [ut]
   type: workshop
   scope: national
@@ -1108,6 +1178,7 @@
   - undangan-lppm-ut-7132-2019
   - press-2019-02-ut-batch1
 - id: act-arsip-t02
+  topics: [scholcomm]
   inst: [rji]
   archive_id: T02
   type: workshop
@@ -1124,6 +1195,7 @@
   sources:
   - arsip-peta-2026
 - id: act-arsip-t01
+  topics: [scholcomm]
   inst: [wiraraja]
   archive_id: T01
   type: invited-talk
@@ -1144,6 +1216,7 @@
 
 # ---- Added from invitation letters and certificates in the project files (November 2026) ----
 - id: act-2016-10-orcid-itb
+  topics: [scholcomm]
   inst: [orcid, itb]
   type: presentation
   scope: national
@@ -1156,6 +1229,7 @@
   mode: null
   sources: [undangan-orcid-itb-2016]
 - id: act-2016-12-rji-munas
+  topics: [scholcomm]
   inst: [rji, ugm]
   type: presentation
   scope: national
@@ -1169,6 +1243,7 @@
   mode: null
   sources: [sertifikat-munas-rji-2016, press-2016-12-unida-munas-rji]
 - id: act-2017-01-umpo
+  topics: [scholcomm]
   inst: [umpo, rji]
   type: presentation
   scope: national
@@ -1182,6 +1257,7 @@
   mode: null
   sources: [sertifikat-umpo-2017]
 - id: act-2017-02-atma-luhur
+  topics: [scholcomm]
   inst: [atmaluhur]
   type: workshop
   scope: national
@@ -1194,6 +1270,7 @@
   mode: null
   sources: [undangan-atma-luhur-2017]
 - id: act-2017-03-ikip-jember
+  topics: [scholcomm]
   inst: [ikip-jember, rji]
   type: workshop
   scope: national
@@ -1207,6 +1284,7 @@
   mode: null
   sources: [undangan-ikip-pgri-jember-2017, foto-ikip-pgri-jember-2017]
 - id: act-2017-04-rji-rakernas
+  topics: [scholcomm]
   inst: [rji, umsida]
   type: workshop
   scope: national
@@ -1221,6 +1299,7 @@
   mode: null
   sources: [undangan-rakernas-rji-2017]
 - id: act-2017-05-stie-dewantara
+  topics: [scholcomm]
   inst: [stie-dewantara, rji]
   type: workshop
   scope: national
@@ -1234,6 +1313,7 @@
   mode: null
   sources: [sertifikat-stie-dewantara-2017]
 - id: act-2017-07-jkbk-um
+  topics: [scholcomm]
   inst: [um]
   type: workshop
   scope: national
@@ -1247,6 +1327,7 @@
   mode: null
   sources: [undangan-jkbk-um-2017]
 - id: act-2017-07-pens
+  topics: [scholcomm]
   inst: [pens]
   type: workshop
   scope: national
@@ -1260,6 +1341,7 @@
   mode: null
   sources: [undangan-pens-2017, sertifikat-pens-2017]
 - id: act-2017-08-rji-maluku
+  topics: [scholcomm]
   inst: [rji, unpatti]
   type: workshop
   scope: national
@@ -1274,6 +1356,7 @@
   mode: null
   sources: [undangan-rji-maluku-2017]
 - id: act-2017-08-hsbc-padang
+  topics: [scholcomm]
   inst: [hsbc, psf, sampoerna-univ, rji, unand]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1290,6 +1373,7 @@
   url: https://perma.cc/C3RH-NMKE
   sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017, pernyataan-pembiayaan-2026-12]
 - id: act-2017-11-meulaboh
+  topics: [scholcomm]
   inst: [stain-meulaboh, rji]
   type: workshop
   scope: national
@@ -1303,6 +1387,7 @@
   mode: null
   sources: [sertifikat-stain-meulaboh-2017]
 - id: act-2018-01-stikes-soetomo
+  topics: [scholcomm]
   inst: [stikes-soetomo]
   type: workshop
   scope: national
@@ -1315,6 +1400,7 @@
   mode: null
   sources: [sertifikat-stikes-soetomo-2018]
 - id: act-2018-07-hsbc-banyuwangi
+  topics: [scholcomm]
   inst: [hsbc, psf, rji, untag-bwi]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1330,6 +1416,7 @@
   mode: null
   sources: [undangan-hsbc-banyuwangi-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-07-case-bogor
+  topics: [scholcomm]
   inst: [adei, ipb, case, apame]
   type: workshop
   scope: international
@@ -1342,6 +1429,7 @@
   mode: null
   sources: [undangan-adei-case-2018]
 - id: act-2018-10-uncen
+  topics: [scholcomm]
   inst: [uncen]
   type: workshop
   scope: national
@@ -1355,6 +1443,7 @@
   mode: null
   sources: [undangan-uncen-2018]
 - id: act-2018-11-him-sumba
+  topics: [scholcomm]
   inst: [hsbc, psf, sampoerna-univ, ukww, rji]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1370,6 +1459,7 @@
   mode: null
   sources: [penawaran-rji-him-sumba-2018, flier-him-sumba-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-11-unand
+  topics: [scholcomm]
   inst: [unand]
   type: workshop
   scope: national
@@ -1382,6 +1472,7 @@
   mode: null
   sources: [undangan-unand-2018]
 - id: act-2018-12-polije
+  topics: [scholcomm]
   inst: [polije]
   type: workshop
   scope: national
@@ -1394,6 +1485,7 @@
   mode: null
   sources: [undangan-polije-2018]
 - id: act-2019-03-uns-apjhi
+  topics: [scholcomm]
   inst: [uns, apjhi]
   type: workshop
   scope: national
@@ -1408,6 +1500,7 @@
   mode: null
   sources: [undangan-fh-uns-2019]
 - id: act-2019-05-akreditasi-surabaya
+  topics: [scholcomm]
   inst: [kemdikti, umsida]
   funded_by: [kemdikti]
   type: workshop
@@ -1423,6 +1516,7 @@
   mode: null
   sources: [undangan-kemenristekdikti-surabaya-2019, pernyataan-pembiayaan-2026-12]
 - id: act-2019-07-yuridika-wos
+  topics: [scholcomm]
   inst: [unair]
   type: workshop
   scope: national
@@ -1435,6 +1529,7 @@
   mode: null
   sources: [undangan-fh-unair-2019]
 - id: act-2020-02-bpsdmp-kominfo
+  topics: [scholcomm]
   inst: [komdigi]
   type: workshop
   scope: national
@@ -1448,6 +1543,7 @@
   mode: null
   sources: [undangan-bpsdmp-kominfo-2020]
 - id: act-2020-08-unja
+  topics: [scholcomm]
   inst: [unja]
   type: invited-talk
   scope: national
@@ -1460,6 +1556,7 @@
   mode: online
   sources: [undangan-unja-2020]
 - id: act-2021-04-uns-reviewer
+  topics: [scholcomm]
   inst: [uns, apjhi]
   type: workshop
   scope: national
@@ -1472,6 +1569,7 @@
   mode: online
   sources: [undangan-fh-uns-2021]
 - id: act-2021-11-iain-kediri
+  topics: [scholcomm]
   inst: [iainkediri]
   type: workshop
   scope: national
@@ -1485,6 +1583,7 @@
   mode: null
   sources: [undangan-iain-kediri-2021]
 - id: act-2022-02-yuridika-ojs
+  topics: [scholcomm]
   inst: [unair]
   type: workshop
   scope: national
@@ -1496,6 +1595,7 @@
   mode: online
   sources: [undangan-yuridika-2022]
 - id: act-2022-03-upn-jatim
+  topics: [scholcomm]
   inst: [upnjatim]
   type: workshop
   scope: national
@@ -1509,6 +1609,7 @@
   mode: null
   sources: [undangan-upn-jatim-2022]
 - id: act-2023-10-isi-padangpanjang
+  topics: [scholcomm]
   inst: [isipp]
   type: workshop
   scope: national
@@ -1521,6 +1622,7 @@
   mode: null
   sources: [undangan-isi-padangpanjang-2023]
 - id: act-2023-11-unnes-apjhi
+  topics: [scholcomm]
   inst: [apjhi, unnes]
   type: workshop
   scope: national
@@ -1535,6 +1637,7 @@
   mode: null
   sources: [undangan-unnes-apjhi-2023]
 - id: act-2024-10-unja-fgd
+  topics: [scholcomm]
   inst: [unja, apjhi]
   type: invited-talk
   scope: national
@@ -1549,6 +1652,7 @@
   mode: null
   sources: [sertifikat-fh-unja-2024]
 - id: act-2024-12-malang-bedah-jurnal
+  topics: [scholcomm]
   type: workshop
   scope: national
   title: Pelatihan Pendampingan dan Bedah Jurnal
@@ -1559,6 +1663,7 @@
   mode: null
   sources: [undangan-bedah-jurnal-malang-2024]
 - id: act-2025-01-bsk-ojs
+  topics: [scholcomm]
   inst: [kemenkum, apjhi]
   type: workshop
   scope: national
@@ -1571,6 +1676,7 @@
   mode: null
   sources: [penugasan-apjhi-2025]
 - id: act-2025-03-iain-palangkaraya
+  topics: [scholcomm]
   inst: [iainpky]
   type: workshop
   scope: national
@@ -1582,6 +1688,7 @@
   mode: online
   sources: [undangan-iain-palangkaraya-2025]
 - id: act-2025-06-apjhi-pasundan
+  topics: [scholcomm]
   inst: [unpas, apjhi]
   type: presentation
   scope: national
@@ -1596,6 +1703,7 @@
   mode: null
   sources: [undangan-apjhi-pasundan-2025]
 - id: act-2026-09-upnvj-qs
+  topics: [scholcomm]
   inst: [upnvj]
   type: invited-talk
   scope: national
@@ -1609,6 +1717,7 @@
   mode: null
   sources: [undangan-fk-upnvj-2026]
 - id: act-2026-09-fh-ub
+  topics: [scholcomm]
   inst: [ub]
   type: workshop
   scope: national
@@ -1621,6 +1730,7 @@
   mode: null
   sources: [undangan-fh-ub-2026]
 - id: act-2026-10-unsika
+  topics: [scholcomm]
   inst: [unsika]
   type: workshop
   scope: national
@@ -1634,6 +1744,7 @@
   mode: null
   sources: [undangan-fh-unsika-2026]
 - id: act-2026-10-apjhi-unram
+  topics: [scholcomm]
   inst: [unram, apjhi]
   type: presentation
   scope: national
@@ -1648,6 +1759,7 @@
   mode: null
   sources: [undangan-fh-unram-apjhi-2026]
 - id: act-2026-11-stmm
+  topics: [scholcomm]
   inst: [stmm]
   type: invited-talk
   scope: national
@@ -1662,6 +1774,7 @@
   mode: null
   sources: [undangan-stmm-2026]
 - id: act-2026-11-putm
+  topics: [cyber]
   inst: [muhammadiyah]
   type: lecture
   scope: national
@@ -1675,6 +1788,7 @@
   mode: null
   sources: [undangan-putm-2026]
 - id: act-2026-11-eagi-lecture
+  topics: [cyber, business]
   inst: [eagi]
   type: lecture
   scope: international
@@ -1687,6 +1801,7 @@
   mode: null
   sources: [sertifikat-eagi-2026]
 - id: act-2026-11-eagi-roundtable
+  topics: [business, cyber]
   inst: [eagi]
   type: presentation
   scope: international
@@ -1716,6 +1831,7 @@
   url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
   sources: [laman-perpustakaan-2024-10-03]
 - id: act-2024-10-esil-training
+  topics: [scholcomm]
   inst: [esil]
   funded_by: [esil]
   type: workshop
@@ -1730,6 +1846,7 @@
   url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-hadiri-ulang-tahun-ke-25-esil-university-dan-konferensi-internasional-di-kazakhstan-sebagai-tamu-kehormatan-dan-pembicara-utama/
   sources: [laman-perpustakaan-2024-10-03]
 - id: act-2024-08-rji-kalsel
+  topics: [scholcomm]
   inst: [rji, stikes-suaka-insan]
   type: workshop
   scope: national
@@ -1744,6 +1861,7 @@
   mode: null
   sources: [flyer-rji-kalsel-2024]
 - id: act-2019-06-rji-samarinda
+  topics: [scholcomm]
   inst: [unmul, rji]
   type: workshop
   scope: national
@@ -1758,6 +1876,7 @@
   mode: null
   sources: [flyer-rji-samarinda-2019]
 - id: act-2024-08-crossref-jakarta
+  topics: [scholcomm]
   inst: [crossref, rji, pkp]
   funded_by: [crossref]
   type: presentation
@@ -1772,6 +1891,7 @@
   mode: null
   sources: [flyer-crossref-jakarta-2024, konfirmasi-email-pembiayaan]
 - id: act-2024-09-rji-uwgm
+  topics: [scholcomm]
   inst: [rji, uwgm]
   type: presentation
   scope: national
@@ -1787,6 +1907,7 @@
   url: https://relawanjurnal.id/integrasi-ai-dan-strategi-indeksasi-global/
   sources: [berita-rji-2024-09-28, foto-rji-uwgm-2024]
 - id: act-2018-02-hsbc-ambon
+  topics: [scholcomm]
   inst: [hsbc, psf, rji, unpatti]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1802,6 +1923,7 @@
   url: https://perma.cc/323R-JV3S
   sources: [chat-2026-12-01, berita-ccid-ambon-2018, pernyataan-pembiayaan-2026-12]
 - id: act-2018-07-doaj-bogor
+  topics: [scholcomm]
   inst: [rji, doaj, cc-indonesia]
   type: meeting
   scope: international
@@ -1816,6 +1938,7 @@
   url: https://lnkd.in/p/eg-bbyAC
   sources: [chat-2026-12-01, press-2018-07-ccid-doaj, linkedin-tanzil-doaj-2026]
 - id: act-2019-04-ut-batch2
+  topics: [scholcomm]
   inst: [ut]
   type: workshop
   scope: national
@@ -1829,6 +1952,7 @@
   mode: null
   sources: [chat-2026-12-01, press-2019-05-ut-batch2]
 - id: act-2019-10-ut-batch4
+  topics: [scholcomm]
   inst: [ut]
   type: workshop
   scope: national
@@ -1842,6 +1966,7 @@
   mode: null
   sources: [chat-2026-12-01, press-2019-10-ut-batch4]
 - id: act-2020-03-unida-gontor
+  topics: [scholcomm]
   inst: [unida-gontor]
   type: workshop
   scope: national
@@ -1855,6 +1980,7 @@
   mode: null
   sources: [chat-2026-12-01, press-2020-03-unida-gontor]
 - id: act-2018-09-hsbc-unilak
+  topics: [scholcomm]
   inst: [hsbc, psf, sampoerna-univ, rji, unilak]
   funded_by: [hsbc, psf]
   type: workshop
@@ -1870,6 +1996,7 @@
   mode: null
   sources: [chat-2026-12-01, press-2018-09-riaureview-unilak, pernyataan-pembiayaan-2026-12]
 - id: act-2019-10-rji-munas
+  topics: [scholcomm]
   inst: [rji, uhn-sugriwa]
   type: meeting
   scope: national
@@ -1884,6 +2011,7 @@
   mode: null
   sources: [chat-2026-12-01, press-2019-10-ihdn-munas-rji, relawanjurnal-dewan-pengawas]
 - id: act-2020-11-usu-eworkshop
+  topics: [scholcomm]
   inst: [usu]
   type: workshop
   scope: national
@@ -1898,6 +2026,7 @@
   mode: online
   sources: [chat-2026-12-01, press-2020-11-usu-eworkshop, flyer-usu-ep-2020]
 - id: act-2024-07-orcid-roundtable-ui
+  topics: [scholcomm]
   inst: [orcid, pkp, ui, rji, unpad, brin]
   type: meeting
   scope: international

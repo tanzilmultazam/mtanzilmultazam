@@ -122,6 +122,8 @@ const checkTopics = (file, id, rec) => {
   if (new Set(rec.topics).size !== rec.topics.length) err(file, id, "a topic is listed twice");
 };
 
+for (const a of load("activities.yml")) checkTopics("activities.yml", a.id, a);
+
 // Videos: well-formed YouTube IDs, known talks, no duplicates.
 const ytSeen = new Set();
 for (const v of load("videos.yml") ?? []) {

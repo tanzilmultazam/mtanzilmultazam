@@ -18,14 +18,31 @@ eleventyComputed:
 </section>
 <section class="band">
   <div class="wrap">
-    {%- for group in activities | sortByDate | groupByYear("date") %}
-    <div class="year-group">
-      <h2 class="year">{{ group[0] }}</h2>
-      <ol class="act-list">
-        {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
-      </ol>
+    {%- set areas = [] %}
+    {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
+    {%- set rest = activities | inTopic(false) %}
+    {%- if rest.length %}{% set areas = (areas.push({ key: "other", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
+        {%- for ar in areas %}
+        <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
+        {%- endfor %}
+      </div>
+      {%- for ar in areas %}
+      <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
+        <h2 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h2>
+        {%- set here = ar.key %}
+        {%- for group in ar.list | sortByDate | groupByYear("date") %}
+        <div class="year-group">
+          <h3 class="year">{{ group[0] }}</h3>
+          <ol class="act-list">
+            {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
+          </ol>
+        </div>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
     </div>
-    {%- endfor %}
   </div>
 </section>
 {%- if coverage.items.length %}

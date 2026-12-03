@@ -326,5 +326,8 @@ post_lang:
   en: { en: "English", id: "Dalam bahasa Inggris" }
 topic_other: { en: "Other", id: "Lainnya" }
 topic_also: { en: "Also in:", id: "Juga di:" }
-focus_writing: { en: "{n} pieces of writing", id: "{n} tulisan" }
-focus_videos: { en: "{n} videos", id: "{n} video" }
+tabs_by_area: { en: "Research areas", id: "Bidang riset" }
+focus_talks: { en: "Talks", id: "Kegiatan" }
+focus_videos_label: { en: "Videos", id: "Video" }
+focus_writing_label: { en: "Writing", id: "Tulisan" }
+focus_latest: { en: "Latest talk:", id: "Kegiatan terbaru:" }

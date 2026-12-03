@@ -19,18 +19,23 @@ eleventyComputed:
 <section class="band">
   <div class="wrap">
     {%- if posts.length %}
-    {%- for f in profile.research_focus %}
-    {%- set group = posts | inTopic(f.key) %}
-    {%- if group.length %}
-    <h2 class="topic-head" id="{{ f.key }}">{{ f | tr("title", lang) }} <span class="count">({{ group.length }})</span></h2>
-    <ol class="act-list">{% set here = f.key %}{% for p in group %}{% include "post-item.njk" %}{% endfor %}</ol>
-    {%- endif %}
-    {%- endfor %}
-    {%- set other = posts | inTopic(false) %}
-    {%- if other.length %}
-    <h2 class="topic-head" id="other">{{ i18n.topic_other[lang] }} <span class="count">({{ other.length }})</span></h2>
-    <ol class="act-list">{% set here = null %}{% for p in other %}{% include "post-item.njk" %}{% endfor %}</ol>
-    {%- endif %}
+    {%- set pareas = [] %}
+    {%- for f in profile.research_focus %}{% set list = posts | inTopic(f.key) %}{% if list.length %}{% set pareas = (pareas.push({ key: f.key, label: f | tr("title", lang), list: list }), pareas) %}{% endif %}{% endfor %}
+    {%- set prest = posts | inTopic(false) %}
+    {%- if prest.length %}{% set pareas = (pareas.push({ key: "other", label: i18n.topic_other[lang], list: prest }), pareas) %}{% endif %}
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
+        {%- for ar in pareas %}
+        <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
+        {%- endfor %}
+      </div>
+      {%- for ar in pareas %}
+      <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
+        <h2 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h2>
+        <ol class="act-list">{% set here = (ar.key if ar.key != "other" else null) %}{% for p in ar.list %}{% include "post-item.njk" %}{% endfor %}</ol>
+      </div>
+      {%- endfor %}
+    </div>
     {%- else %}
     <p>{{ i18n.writing_empty[lang] }}</p>
     {%- endif %}
