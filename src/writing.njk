@@ -20,16 +20,16 @@ eleventyComputed:
   <div class="wrap">
     {%- if posts.length %}
     {%- for f in profile.research_focus %}
-    {%- set group = posts | whereData("topic", f.key) %}
+    {%- set group = posts | inTopic(f.key) %}
     {%- if group.length %}
     <h2 class="topic-head" id="{{ f.key }}">{{ f | tr("title", lang) }} <span class="count">({{ group.length }})</span></h2>
-    <ol class="act-list">{% for p in group %}{% include "post-item.njk" %}{% endfor %}</ol>
+    <ol class="act-list">{% set here = f.key %}{% for p in group %}{% include "post-item.njk" %}{% endfor %}</ol>
     {%- endif %}
     {%- endfor %}
-    {%- set other = posts | whereData("topic", undefined) %}
+    {%- set other = posts | inTopic(false) %}
     {%- if other.length %}
     <h2 class="topic-head" id="other">{{ i18n.topic_other[lang] }} <span class="count">({{ other.length }})</span></h2>
-    <ol class="act-list">{% for p in other %}{% include "post-item.njk" %}{% endfor %}</ol>
+    <ol class="act-list">{% set here = null %}{% for p in other %}{% include "post-item.njk" %}{% endfor %}</ol>
     {%- endif %}
     {%- else %}
     <p>{{ i18n.writing_empty[lang] }}</p>

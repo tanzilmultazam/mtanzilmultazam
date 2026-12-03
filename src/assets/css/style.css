@@ -606,3 +606,5 @@ p { margin: 0 0 0.9em; }
 .topic-head:first-child { margin-top: 0; }
 .focus-links { font-size: 0.9rem; margin-top: 0.75rem; }
 a.type-tag { text-decoration: none; }
+.area-tag { background: color-mix(in srgb, var(--tile) 12%, transparent); }
+.area-tag:hover { background: color-mix(in srgb, var(--tile) 22%, transparent); }

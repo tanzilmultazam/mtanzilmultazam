@@ -5,5 +5,7 @@
   <figcaption>
     <span class="g-cap">{{ v.title }}{% if lang == "en" and v.title_en %} <span class="pub-trans">[{{ v.title_en }}]</span>{% endif %}</span>
     <span class="g-meta">{{ v.date | date(lang) }}{% if rec %} · <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ i18n.photo_see_talk[lang] }}</a>{% endif %}</span>
+    {%- set tl = v | topicsOf %}{% set tbase = '#videos-' %}
+    {%- if tl.length > (1 if here else 0) %}<span class="g-meta">{% if here %}{{ i18n.topic_also[lang] }}{% endif %}{% include "topic-tags.njk" %}</span>{% endif %}
   </figcaption>
 </figure>

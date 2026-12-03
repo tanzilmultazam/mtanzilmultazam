@@ -7,7 +7,7 @@ title: Judul tulisan
 date: 2026-12-03            # YYYY-MM-DD
 lang: id                    # id atau en: bahasa tulisan ini
 summary: Satu atau dua kalimat ringkasan. Tampil di daftar tulisan dan di hasil pencarian.
-topic: blockchain           # blockchain | cybercrime | scholcomm (bidang riset di profile.yml)
+topics: [cyber, business]   # business | cyber | scholcomm; bidang utama di depan. Boleh satu saja: [business]
 
 # Opsional:
 # activity: act-2026-11-esil        # id kegiatan terkait di activities.yml

@@ -323,5 +323,6 @@ post_lang:
   id: { en: "In Indonesian", id: "Bahasa Indonesia" }
   en: { en: "English", id: "Dalam bahasa Inggris" }
 topic_other: { en: "Other", id: "Lainnya" }
+topic_also: { en: "Also in:", id: "Juga di:" }
 focus_writing: { en: "{n} pieces of writing", id: "{n} tulisan" }
 focus_videos: { en: "{n} videos", id: "{n} video" }

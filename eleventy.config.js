@@ -124,10 +124,12 @@ export default function (eleventyConfig) {
     }));
 
   eleventyConfig.addFilter("where", (items, key, value) => items.filter((i) => i[key] === value));
-  eleventyConfig.addFilter("without", (items, key) => items.filter((i) => i[key] === undefined || i[key] === null || i[key] === ""));
-  // For collection items, whose fields sit under .data
-  eleventyConfig.addFilter("whereData", (items, key, value) =>
-    (items || []).filter((i) => (value === undefined ? !i.data[key] : i.data[key] === value)));
+  // Videos and writing can belong to several research areas (topics: [cyber, business]).
+  // Collection items keep their fields under .data, plain data entries do not.
+  const topicsOf = (i) => [].concat((i.data ? i.data.topics : i.topics) ?? []);
+  eleventyConfig.addFilter("inTopic", (items, key) =>
+    (items || []).filter((i) => (key ? topicsOf(i).includes(key) : topicsOf(i).length === 0)));
+  eleventyConfig.addFilter("topicsOf", topicsOf);
   eleventyConfig.addFilter("whereIn", (items, key, values) => items.filter((i) => values.includes(i[key])));
   eleventyConfig.addFilter("limit", (items, n) => items.slice(0, n));
   eleventyConfig.addFilter("count", (items, key, value) => items.filter((i) => i[key] === value).length);

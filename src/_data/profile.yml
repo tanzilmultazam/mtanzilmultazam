@@ -55,26 +55,28 @@ cv_summary:
     pengelolaan jurnal sejak 2014 hingga DOI, pengenal persisten, akses terbuka, dan etika
     publikasi, menjangkau Indonesia dan Asia Tengah.
 
-# key: used by videos.yml and src/posts/ (topic:) to group videos and writing under these areas.
+# key: used by videos.yml and src/posts/ (topics:) to group videos and writing under these areas.
 research_focus:
-  - key: blockchain
-    title: Blockchain and digital-asset regulation
-    title_id: Regulasi blockchain dan aset digital
+  - key: business
+    title: Business and corporate law
+    title_id: Hukum bisnis dan korporasi
     text: >-
-      Legal certainty for DeFi liquidity providers, smart-contract standard clauses,
-      NFT ownership and virtual land, and legal due diligence for blockchain enterprises.
+      Company law, legal due diligence, bankruptcy and arbitration, insurance and
+      employment agreements, and the notary's role in business transactions.
     text_id: >-
-      Kepastian hukum bagi penyedia likuiditas DeFi, klausula baku dalam kontrak pintar,
-      kepemilikan NFT dan tanah virtual, serta uji tuntas hukum bagi perusahaan blockchain.
-  - key: cybercrime
-    title: Cybercrime and digital evidence
-    title_id: Kejahatan siber dan bukti digital
+      Hukum perusahaan, uji tuntas hukum, kepailitan dan arbitrase, asuransi dan
+      perjanjian kerja, serta peran notaris dalam transaksi bisnis.
+  - key: cyber
+    title: Technology and cyber law
+    title_id: Hukum teknologi dan siber
     text: >-
-      Personal data protection, cyberstalking, deepfakes and money laundering patterns
-      in blockchain ecosystems, taught through cybercrime and digital forensics courses.
+      Blockchain and digital assets (DeFi, smart contracts, NFTs and virtual land),
+      personal data protection, cybercrime and digital evidence, and money laundering
+      patterns in blockchain ecosystems.
     text_id: >-
-      Pelindungan data pribadi, cyberstalking, deepfake, dan pola pencucian uang dalam
-      ekosistem blockchain, yang diajarkan melalui mata kuliah kejahatan siber dan forensik digital.
+      Blockchain dan aset digital (DeFi, kontrak pintar, NFT, dan tanah virtual),
+      pelindungan data pribadi, kejahatan siber dan bukti digital, serta pola pencucian
+      uang dalam ekosistem blockchain.
   - key: scholcomm
     title: Scholarly communication infrastructure
     title_id: Infrastruktur komunikasi ilmiah

@@ -1,0 +1,3 @@
+{#- Research-area tags for a video or piece of writing. Expects `tl` (list of keys), `here` (area being shown, or null)
+    and `tbase` (page that holds the groups, with anchor prefix). -#}
+{%- for k in tl %}{% if k != here %}{% set ar = (profile.research_focus | where("key", k))[0] %}{% if ar %} <a class="type-tag area-tag" href="{{ tbase }}{{ k }}">{{ ar | tr("title", lang) }}</a>{% endif %}{% endif %}{% endfor -%}
