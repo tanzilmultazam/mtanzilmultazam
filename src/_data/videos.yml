@@ -28,4 +28,9 @@ series:
     title: Crypto
     playlist: PL_jx-Th0JYftEMOZUxgKAp-yfYELKIlDy
 
-videos: []
+videos:
+- youtube: wS2IgfRgzxg
+  activity: act-arsip-42
+  date: '2021-12-01'          # date of the talk; uploaded to YouTube on 2022-03-10
+  title: Blockchain dan Digitalisasi Notaris di Indonesia
+  title_en: Blockchain and the digitalisation of notaries in Indonesia
