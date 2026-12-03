@@ -18,7 +18,7 @@ membangun ulang situs dalam 1–2 menit.
 | Pendidikan | `src/_data/education.yml` |
 | Organisasi, editor, reviewer, editor prosiding, asesor | `src/_data/service.yml` |
 | Hibah dan penghargaan | `src/_data/funding.yml` |
-| Berita di situs lain (Di media) | `src/_data/press.yml` |
+| Berita di situs lain (Media → Berita) | `src/_data/press.yml` |
 | Video YouTube | `src/_data/videos.yml` |
 | Tulisan (blog, opini) | satu file per tulisan di `src/posts/` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
@@ -44,7 +44,7 @@ Klik **Commit changes**. Tab **Actions** akan menampilkan proses build; centang 
 
 ## Video YouTube
 
-Tambahkan satu entri per video di `src/_data/videos.yml`. Isi `activity:` dengan id kegiatan dari `activities.yml` agar video tampil di kartu kegiatan itu (halaman Kegiatan dan Beranda). Semua video juga tampil di **Galeri → Video**.
+Tambahkan satu entri per video di `src/_data/videos.yml`. Isi `activity:` dengan id kegiatan dari `activities.yml` agar video tampil di kartu kegiatan itu (halaman Kegiatan dan Beranda). Semua video juga tampil di **Media → Video**.
 
 ```yaml
 - youtube: abcdefghijk        # 11 karakter setelah watch?v= atau youtu.be/
@@ -62,7 +62,7 @@ Video dan tulisan dikelompokkan menurut tiga bidang riset di `profile.yml` (`res
 tulis bidang utamanya di depan, misalnya `topics: [cyber, business]` untuk materi tentang perusahaan
 berbasis blockchain. Materi itu tampil di kedua kelompok, dengan label "Juga di:" yang menunjuk ke
 bidang lainnya. Yang tidak diberi `topics:` masuk kelompok **Lainnya**. Kegiatan di `activities.yml` memakai
-`topics:` yang sama. Halaman **Kegiatan**, **Galeri → Video**, dan **Tulisan** memakai tab per bidang
+`topics:` yang sama. Halaman **Kegiatan**, **Media → Video**, dan **Tulisan** memakai tab per bidang
 (di halaman Kegiatan, tiap tab tetap dikelompokkan per tahun). Kartu bidang riset di Beranda
 menampilkan jumlah kegiatan, video, dan tulisan per bidang, serta kegiatan terbarunya.
 Tautan ke `/talks/#cyber`, `/photos/#videos-cyber`, atau `/talks/#<id-kegiatan>` langsung membuka tab yang tepat.
@@ -127,7 +127,7 @@ Setelah testimoni masuk dan dikonfirmasi, salin ke `src/_data/testimonials.yml` 
 
 ## Di media (pemberitaan pihak ketiga)
 
-Berita di situs selain UMSIDA yang menyebut nama Anda tampil di bagian **Di media** pada halaman Talks. Kegiatan yang diberitakan mendapat lencana "Diberitakan …".
+Berita di situs selain UMSIDA yang menyebut nama Anda tampil di tab **Berita** pada halaman **Media** (alamatnya tetap `/photos/`). Kegiatan yang diberitakan mendapat lencana "Diberitakan …".
 
 **Tempat menaruh tautan:** tab **Berita** di Google Sheet "Testimoni Website".
 

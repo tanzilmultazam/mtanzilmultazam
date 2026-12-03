@@ -17,7 +17,7 @@ nav:
   talks: { en: "Talks", id: "Kegiatan" }
   experience: { en: "Experience", id: "Pengalaman" }
   service: { en: "Service", id: "Pengabdian Profesi" }
-  photos: { en: "Gallery", id: "Galeri" }
+  photos: { en: "Media", id: "Media" }
 
 btn_publications: { en: "Read the publications", id: "Lihat publikasi" }
 btn_cv: { en: "Download CV (PDF)", id: "Unduh CV (PDF)" }
@@ -213,8 +213,9 @@ travel_funding: { en: "Funded travel and invitations", id: "Perjalanan dan undan
 travel_role: { en: "Travel funding: {x}", id: "Pembiayaan perjalanan: {x}" }
 reach_projects: { en: "{n} joint projects", id: "{n} proyek bersama" }
 reach_project_one: { en: "1 joint project", id: "1 proyek bersama" }
-gallery_title: { en: "Gallery", id: "Galeri" }
-gallery_lede: { en: "Moments from talks, workshops and visits, a few from the hours in between, and recordings of talks and classes.", id: "Momen dari ceramah, lokakarya, dan kunjungan, sedikit dari waktu di sela-selanya, serta rekaman ceramah dan kelas." }
+gallery_title: { en: "Media", id: "Media" }
+gallery_lede: { en: "Photos from talks, workshops and visits, recordings of talks and classes, and news reports on other sites.", id: "Foto dari ceramah, lokakarya, dan kunjungan, rekaman ceramah dan kelas, serta pemberitaan di situs lain." }
+gallery_press: { en: "News", id: "Berita" }
 gallery_photos: { en: "Photos", id: "Foto" }
 gallery_videos: { en: "Videos", id: "Video" }
 gallery_all: { en: "All", id: "Semua" }

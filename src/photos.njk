@@ -23,6 +23,9 @@ eleventyComputed:
         {%- if videos.length %}
         <button type="button" role="tab" id="tab-videos" aria-controls="videos" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><rect x="2.8" y="5" width="18.4" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>{{ i18n.gallery_videos[lang] }} <span class="tab-count">{{ videos.length }}</span></button>
         {%- endif %}
+        {%- if coverage.items.length %}
+        <button type="button" role="tab" id="tab-press" aria-controls="press" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 5h13v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-4 0"/><path stroke="currentColor" stroke-width="1.8" d="M7 9h7M7 12.5h7M7 16h4"/></svg>{{ i18n.gallery_press[lang] }} <span class="tab-count">{{ coverage.items.length }}</span></button>
+        {%- endif %}
       </div>
 
       <div class="tabpanel" role="tabpanel" id="photos" aria-labelledby="tab-photos">
@@ -70,6 +73,33 @@ eleventyComputed:
           </div>
           {%- endfor %}
         </div>
+      </div>
+      {%- endif %}
+      {%- if coverage.items.length %}
+      <div class="tabpanel" role="tabpanel" id="press" aria-labelledby="tab-press">
+        <h2 class="tab-head">{{ i18n.press_heading[lang] }}</h2>
+        <p class="lede">{{ i18n.press_lede[lang] }}</p>
+        <ol class="press-list">
+          {%- for pr in coverage.items | sortByDate %}
+          {%- set pa = (activities | where("id", pr.activity))[0] if pr.activity else null %}
+          <li class="press-item" id="{{ pr.id }}">
+            <p class="act-date">{{ pr.date | date(lang) }}</p>
+            <div>
+              <p class="press-outlet">{{ pr.outlet }} <span class="press-type">{{ i18n.press_types[pr.outlet_type][lang] }}</span></p>
+              <p class="act-title"><a href="{{ pr.url }}" lang="{{ pr.lang or 'id' }}">{{ pr.title }}</a></p>
+              <p class="act-meta">{{ pr | tr("summary", lang) }}</p>
+              {%- if pr.quote %}
+              <blockquote class="press-quote" lang="{{ pr.lang or 'id' }}"><p>&ldquo;{{ pr.quote }}&rdquo;</p><footer>{{ i18n.press_quoted[lang] }}</footer></blockquote>
+              {%- endif %}
+              <p class="act-place">
+                <a class="pid" href="{{ pr.url }}">{{ i18n.press_read[lang] }}</a>
+                {%- if pr.perma %} <a class="pid" href="{{ pr.perma }}">{{ i18n.press_archive_perma[lang] }}</a>{% endif %}
+                {%- if pr.wayback %} <a class="pid" href="{{ pr.wayback }}">{{ i18n.press_archive_wayback[lang] }}</a>{% endif %}
+                {%- if pa %} <a class="pid" href="{{ '/talks/' | lurl(lang) }}#{{ pa.id }}">{{ i18n.press_see_talk[lang] }}</a>{% endif %}</p>
+            </div>
+          </li>
+          {%- endfor %}
+        </ol>
       </div>
       {%- endif %}
     </div>
