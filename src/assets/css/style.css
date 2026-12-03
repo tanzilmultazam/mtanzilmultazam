@@ -608,3 +608,5 @@ p { margin: 0 0 0.9em; }
 a.type-tag { text-decoration: none; }
 .area-tag { background: color-mix(in srgb, var(--tile) 12%, transparent); }
 .area-tag:hover { background: color-mix(in srgb, var(--tile) 22%, transparent); }
+.pub { scroll-margin-top: 5rem; }
+.vid { scroll-margin-top: 5rem; }

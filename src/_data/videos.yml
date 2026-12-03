@@ -5,6 +5,8 @@
 #   activity: id from activities.yml (optional); the video then plays on that talk's card
 #   date:     date of the talk, 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes (leave out when unknown)
 #   channel:  the YouTube channel that published it, when it is not your own
+#   publication: id from publications.yml (optional), for a video about one of your articles;
+#             the video and the article then link to each other
 #   title stays in its original language; title_en is the English translation (optional).
 # Every video is also listed in Gallery > Videos.
 
@@ -16,34 +18,42 @@
   title_en: 'Is crypto halal? The Muhammadiyah view and how it applies'
   channel: Sharia Crypto Indonesia
 
-# The five below are not yet linked to a talk and have no date: check them against activities.yml.
 - youtube: 5sXlVF19c-Y
   topics: [cyber, business]
+  activity: act-2026-03-aik-ramadan
+  date: '2026-03'
   title: Kripto, Saham, dan Transaksi Digital
   title_en: Crypto, shares and digital transactions
   channel: Direktorat AIK UMSIDA
 
+- youtube: 1gZ23SN0_9w
+  topics: [cyber, business]
+  activity: act-arsip-19
+  date: '2025-08-03'
+  title: International Class Prodi Hukum FBHIS UMSIDA with Burapha University Thailand
+  channel: hukum umsida
+
+# Podcast Biru: Bincang Riset UMSIDA, episodes on published articles. Release dates still to add.
+- youtube: X64-OCwz_wQ
+  topics: [cyber, business]
+  publication: pub-2024-securing-blockchain-enterprises-legal-du
+  title: 'Blockchain & Cyber Threats: Strategi Hukum untuk Keamanan Digital (Podcast Biru UMSIDA)'
+  title_en: 'Blockchain and cyber threats: Legal strategy for digital security'
+  channel: UMSIDA Library
+
+- youtube: 9T4lw2a9zak
+  topics: [cyber]
+  publication: pub-2023-is-it-legal-to-provide-liquidity-on-the
+  title: 'Legalitas Liquidity di Vexanium DEX: Perspektif Hukum Indonesia (Podcast Biru UMSIDA)'
+  title_en: 'Is providing liquidity on Vexanium DEX legal? An Indonesian law perspective'
+  channel: UMSIDA Library
+
+# Not yet linked to a talk and no date: check against activities.yml.
 - youtube: 7q12Ehmjquc
   topics: [cyber]
   title: 'Kajian Ketarjihan: Membaca Ulang Perkembangan Fintech: Blockchain/Crypto/Bitcoin'
   title_en: 'Tarjih study session: Rethinking fintech, blockchain, crypto and Bitcoin'
   channel: Tarjih Channel
-
-- youtube: 9T4lw2a9zak
-  topics: [cyber]
-  title: 'Legalitas Liquidity di Vexanium DEX: Perspektif Hukum Indonesia'
-  title_en: 'Is providing liquidity on Vexanium DEX legal? An Indonesian law perspective'
-  channel: UMSIDA Library
-
-- youtube: X64-OCwz_wQ
-  topics: [cyber, business]
-  title: 'Blockchain & Cyber Threats: Strategi Hukum untuk Keamanan Digital (Podcast Biru UMSIDA)'
-  title_en: 'Blockchain and cyber threats: Legal strategy for digital security'
-  channel: UMSIDA Library
-
-- youtube: 1gZ23SN0_9w
-  title: International Class Prodi Hukum FBHIS UMSIDA with Burapha University Thailand
-  channel: hukum umsida
 
 - youtube: wS2IgfRgzxg
   topics: [cyber, business]

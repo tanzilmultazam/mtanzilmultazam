@@ -131,6 +131,7 @@ for (const v of load("videos.yml") ?? []) {
   if (v.date !== undefined && (typeof v.date !== "string" || !DAY.test(v.date))) err("videos.yml", v.youtube, "date must be a quoted 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD'");
   if (v.activity && !actIdSet.has(v.activity)) err("videos.yml", v.youtube, `activity "${v.activity}" not found`);
   checkTopics("videos.yml", v.youtube, v);
+  if (v.publication && !seen.has(v.publication)) err("videos.yml", v.youtube, `publication "${v.publication}" not found in publications.yml`);
 }
 
 // Writing: front matter of every Markdown file in src/posts/.

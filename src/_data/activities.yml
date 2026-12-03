@@ -5,6 +5,22 @@
 # countries: country codes (ID, KZ, UZ, ...). mode: online | hybrid | null (in person or not recorded).
 # Titles stay in their original language; title_en is the English translation.
 
+- id: act-2026-03-aik-ramadan
+  inst: [umsida]
+  type: invited-talk
+  scope: local
+  title: Kripto, Saham, dan Transaksi Digital
+  title_en: Crypto, shares and digital transactions
+  event: Tausiyah Ramadan
+  host: Direktorat Al-Islam dan Kemuhammadiyahan (AIK), Universitas Muhammadiyah Sidoarjo
+  date: '2026-03'   # month of the UMSIDA news report (6 Mar 2026); the report gives no event date
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  url: https://umsida.ac.id/aset-kripto-tidak-selalu-haram-ini-penjelasannya/
+  sources:
+  - chat
 - id: act-2026-11-esil
   inst: [esil]
   type: invited-talk
