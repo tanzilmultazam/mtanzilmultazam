@@ -28,15 +28,16 @@
 
 - youtube: 1gZ23SN0_9w
   topics: [cyber, business]
-  activity: act-arsip-19
-  date: '2025-08-03'
+  activity: act-2023-06-burapha-ip
+  date: '2023-06-16'
   title: International Class Prodi Hukum FBHIS UMSIDA with Burapha University Thailand
   channel: hukum umsida
 
-# Podcast Biru: Bincang Riset UMSIDA, episodes on published articles. Release dates still to add.
+# Podcast Biru: Bincang Riset UMSIDA, episodes on published articles (date = release date).
 - youtube: X64-OCwz_wQ
   topics: [cyber, business]
   publication: pub-2024-securing-blockchain-enterprises-legal-du
+  date: '2025-08-23'
   title: 'Blockchain & Cyber Threats: Strategi Hukum untuk Keamanan Digital (Podcast Biru UMSIDA)'
   title_en: 'Blockchain and cyber threats: Legal strategy for digital security'
   channel: UMSIDA Library
@@ -44,6 +45,7 @@
 - youtube: 9T4lw2a9zak
   topics: [cyber]
   publication: pub-2023-is-it-legal-to-provide-liquidity-on-the
+  date: '2025-01-16'
   title: 'Legalitas Liquidity di Vexanium DEX: Perspektif Hukum Indonesia (Podcast Biru UMSIDA)'
   title_en: 'Is providing liquidity on Vexanium DEX legal? An Indonesian law perspective'
   channel: UMSIDA Library

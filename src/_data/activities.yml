@@ -21,6 +21,20 @@
   url: https://umsida.ac.id/aset-kripto-tidak-selalu-haram-ini-penjelasannya/
   sources:
   - chat
+- id: act-2023-06-burapha-ip
+  inst: [umsida, burapha]
+  type: lecture
+  scope: international
+  title: 'Understanding IP Law and Blockchain Business (NFT, Smart Contract, DeFi, and Crypto-asset)'
+  event: International class, Intellectual Property Rights course
+  host: Law Study Program, Universitas Muhammadiyah Sidoarjo, with Burapha University, Thailand
+  date: '2023-06-16'
+  city: Sidoarjo
+  countries:
+  - ID
+  mode: null
+  sources:
+  - chat
 - id: act-2026-11-esil
   inst: [esil]
   type: invited-talk
