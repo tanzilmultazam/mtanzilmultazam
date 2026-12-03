@@ -10,6 +10,8 @@ export default {
   nav: [
     { key: "home", url: "/" },
     { key: "publications", url: "/publications/" },
+    // Shown only once there is at least one piece of writing in src/posts/.
+    { key: "writing", url: "/writing/", needs: "posts" },
     { key: "talks", url: "/talks/" },
     { key: "experience", url: "/experience/" },
     { key: "service", url: "/service/" },

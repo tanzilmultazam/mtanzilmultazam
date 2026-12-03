@@ -1,0 +1,38 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/writing/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ i18n.writing_title[lang] }}"
+  description: "{{ i18n.writing_lede[lang] }}"
+---
+{%- set posts = (collections.posts or []) | reverse -%}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>{{ i18n.writing_title[lang] }}</h1>
+    <p class="lede">{{ i18n.writing_lede[lang] }}</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {%- if posts.length %}
+    {%- for f in profile.research_focus %}
+    {%- set group = posts | inTopic(f.key) %}
+    {%- if group.length %}
+    <h2 class="topic-head" id="{{ f.key }}">{{ f | tr("title", lang) }} <span class="count">({{ group.length }})</span></h2>
+    <ol class="act-list">{% set here = f.key %}{% for p in group %}{% include "post-item.njk" %}{% endfor %}</ol>
+    {%- endif %}
+    {%- endfor %}
+    {%- set other = posts | inTopic(false) %}
+    {%- if other.length %}
+    <h2 class="topic-head" id="other">{{ i18n.topic_other[lang] }} <span class="count">({{ other.length }})</span></h2>
+    <ol class="act-list">{% set here = null %}{% for p in other %}{% include "post-item.njk" %}{% endfor %}</ol>
+    {%- endif %}
+    {%- else %}
+    <p>{{ i18n.writing_empty[lang] }}</p>
+    {%- endif %}
+  </div>
+</section>

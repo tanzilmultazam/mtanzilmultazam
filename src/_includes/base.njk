@@ -7,9 +7,12 @@
   <title>{% if title %}{{ title }} | {% endif %}{{ profile.name }}</title>
   <meta name="description" content="{{ pageDesc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | url }}">
+  {%- set altPage = altUrl if altUrl is defined else (page.url | otherLang) %}
+  {%- if altPage %}
   <link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ page.url | url }}">
-  <link rel="alternate" hreflang="{{ 'id' if lang == 'en' else 'en' }}" href="{{ site.url }}{{ page.url | otherLang | url }}">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ (page.url if lang == 'en' else page.url | otherLang) | url }}">
+  <link rel="alternate" hreflang="{{ 'id' if lang == 'en' else 'en' }}" href="{{ site.url }}{{ altPage | url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ (page.url if lang == 'en' else altPage) | url }}">
+  {%- endif %}
   <meta property="og:type" content="{{ 'profile' if page.url == '/' or page.url == '/id/' else 'website' }}">
   <meta property="og:title" content="{{ title or profile.name }}">
   <meta property="og:description" content="{{ pageDesc }}">
@@ -30,13 +33,16 @@
       <nav aria-label="{{ i18n.nav_main[lang] }}">
         <ul>
           {%- for item in site.nav %}
+          {%- if not item.needs or collections[item.needs].length %}
           {%- set href = item.url | lurl(lang) %}
           <li><a href="{{ href }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ i18n.nav[item.key][lang] }}</a></li>
+          {%- endif %}
           {%- endfor %}
           <li class="lang-switch">
             <div class="lang-seg" role="group" aria-label="{{ i18n.lang_label[lang] }}">
-              {%- set idUrl = page.url if lang == "id" else page.url | otherLang %}
-              {%- set enUrl = page.url if lang == "en" else page.url | otherLang %}
+              {%- set switchTo = altPage or (altIndex | lurl("id" if lang == "en" else "en")) %}
+              {%- set idUrl = page.url if lang == "id" else switchTo %}
+              {%- set enUrl = page.url if lang == "en" else switchTo %}
               <a href="{{ idUrl }}" hreflang="id" lang="id"{% if lang == "id" %} aria-current="true"{% endif %}><span aria-hidden="true">ID</span><span class="sr-only">Bahasa Indonesia</span></a>
               <a href="{{ enUrl }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %}><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
             </div>
@@ -78,5 +84,6 @@
   {% include "testimonial-rail.njk" %}
   {% include "lightbox.njk" %}
   {% include "copy-email.njk" %}
+  {% include "yt-script.njk" %}
 </body>
 </html>

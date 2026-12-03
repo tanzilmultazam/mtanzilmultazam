@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{%- set rec = (activities | where("id", activity))[0] if activity else null -%}
+<article class="band">
+  <div class="wrap post">
+    <p class="post-back"><a href="{{ '/writing/' | lurl(lang) }}">← {{ i18n.nav.writing[lang] }}</a></p>
+    <h1>{{ title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | isoDay }}">{{ page.date | dayDate(lang) }}</time>
+      {%- set tl = topics or [] %}{% set here = null %}{% set tbase = ('/writing/' | lurl(lang)) ~ '#' %}{% include "topic-tags.njk" %}
+    </p>
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+    {%- if rec or doi or translation %}
+    <aside class="post-related">
+      {%- if rec %}<p>{{ i18n.post_related_talk[lang] }}: <a href="{{ '/talks/' | lurl(lang) }}#{{ rec.id }}">{{ rec.title }}</a>{% if rec.event %}, {{ rec.event }}{% endif %} ({{ rec.date | date(lang) }})</p>{% endif %}
+      {%- if doi %}<p>{{ i18n.post_related_doi[lang] }}: <a class="pid" href="https://doi.org/{{ doi }}">https://doi.org/{{ doi }}</a></p>{% endif %}
+      {%- if translation %}<p><a href="{{ altUrl }}" hreflang="{{ 'en' if lang == 'id' else 'id' }}">{{ i18n.post_translation[lang] }}</a></p>{% endif %}
+    </aside>
+    {%- endif %}
+  </div>
+</article>

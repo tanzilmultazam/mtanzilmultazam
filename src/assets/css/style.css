@@ -570,3 +570,43 @@ p { margin: 0 0 0.9em; }
 .press-quote footer { font-size: .8rem; color: var(--muted); margin-top: .2rem; }
 .press-item .pid + .pid { margin-left: .8rem; }
 @media (max-width: 40rem) { .press-item { grid-template-columns: 1fr; } }
+
+/* Videos: a placeholder until play is pressed, then the YouTube player */
+.jump { margin: 0.6rem 0 0; font-size: 0.95rem; }
+.yt { position: relative; aspect-ratio: 16 / 9; background: var(--lapis); border: 1px solid var(--rule); overflow: hidden; }
+.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-play { all: unset; position: absolute; inset: 0; cursor: pointer; display: grid; place-items: center; }
+.yt-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.yt-btn { position: relative; line-height: 0; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); transition: transform .15s; }
+.yt-play:hover .yt-btn, .yt-play:focus-visible .yt-btn { transform: scale(1.08); }
+.yt-play:focus-visible { outline: 3px solid var(--ochre); outline-offset: -3px; }
+.act-photo .yt + .photo-link { margin-top: 0.5rem; }
+.vid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+.vid { margin: 0; }
+.vid figcaption { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.45rem 0.1rem 0; font-size: 0.86rem; }
+@media (max-width: 40rem) { .act-photo .yt { max-width: 100%; } }
+
+/* Writing */
+.post { max-width: calc(var(--measure) + 4rem); }
+.post-back { font-size: 0.9rem; margin: 0 0 1rem; }
+.post-meta { color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0 0 1.75rem; }
+.prose { max-width: var(--measure); font-size: 1.08rem; line-height: 1.7; }
+.prose h2 { font-size: 1.4rem; margin-top: 2rem; }
+.prose h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+.prose blockquote { margin: 1.25rem 0; padding: 0.1rem 0 0.1rem 1rem; border-left: 3px solid var(--tile); color: var(--muted); }
+.prose img { max-width: 100%; height: auto; }
+.prose .yt { margin: 1.25rem 0; }
+.post-related { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.95rem; color: var(--muted); }
+.post-related p { margin: 0.3rem 0; }
+
+/* Grouping by research area */
+.count { font-family: var(--sans); font-weight: 400; font-size: 0.85em; color: var(--muted); }
+.vid-topic { scroll-margin-top: 5rem; }
+.topic-head { font-size: 1.35rem; margin: 2.25rem 0 0.25rem; scroll-margin-top: 5rem; }
+.topic-head:first-child { margin-top: 0; }
+.focus-links { font-size: 0.9rem; margin-top: 0.75rem; }
+a.type-tag { text-decoration: none; }
+.area-tag { background: color-mix(in srgb, var(--tile) 12%, transparent); }
+.area-tag:hover { background: color-mix(in srgb, var(--tile) 22%, transparent); }
+.pub { scroll-margin-top: 5rem; }
+.vid { scroll-margin-top: 5rem; }

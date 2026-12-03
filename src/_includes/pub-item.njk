@@ -1,4 +1,4 @@
-<li class="pub" data-type="{{ p.type }}" data-field="{{ p.field }}">
+<li class="pub" id="{{ p.id }}" data-type="{{ p.type }}" data-field="{{ p.field }}">
   <p class="pub-cite">
     {{ p.authors | apaAuthors | safe }} ({{ p.year }}).
     <span class="pub-title">{{ p.title }}</span>{% if lang == "en" and p.title_en %} <span class="pub-trans" lang="en">[{{ p.title_en }}]</span>{% endif %}.
@@ -11,6 +11,7 @@
     <span>{{ i18n.types[p.type][lang] }}</span>
     {%- if p.doi %} <a class="pid" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>
     {%- elif p.url %} <a class="pid" href="{{ p.url }}">{{ i18n.journal_site[lang] }}</a>{% endif %}
+    {%- for v in videos | where("publication", p.id) %} <a class="pid" href="{{ '/photos/' | lurl(lang) }}#v-{{ v.youtube }}">▶ {{ i18n.pub_video[lang] }}</a>{% endfor %}
   </p>
   <span class="Z3988" title="{{ p | coins | safe }}"></span>
 </li>

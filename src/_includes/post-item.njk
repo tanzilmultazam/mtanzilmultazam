@@ -1,0 +1,19 @@
+{#- One piece of writing in a list. Expects `p` (an item of collections.posts). -#}
+{%- set d = p.data -%}
+<li class="act">
+  <p class="act-date"><time datetime="{{ p.date | isoDay }}">{{ p.date | dayDate(lang) }}</time></p>
+  <div>
+    <p class="act-title">
+      {%- if d.external_url %}<a href="{{ d.external_url }}">{{ d.title }}</a> <span aria-hidden="true">↗</span>
+      {%- else %}<a href="{{ p.url }}">{{ d.title }}</a>{% endif %}
+    </p>
+    {%- if d.summary %}<p class="act-meta">{{ d.summary }}</p>{% endif %}
+    <p class="act-place">
+      {%- if d.external_url and d.outlet %}<span class="type-tag">{{ i18n.post_published_in[lang] | fmt({ x: d.outlet }) }}</span>{% endif %}
+      {%- if d.lang != lang %}<span class="badge">{{ i18n.post_lang[d.lang][lang] }}</span>{% endif %}
+      {%- set tl = p | topicsOf %}{% set tbase = ('/writing/' | lurl(lang)) ~ '#' %}
+      {%- if here is not defined %}{% set here = null %}{% endif %}
+      {%- if tl.length > (1 if here else 0) %}{% if here %} <span>{{ i18n.topic_also[lang] }}</span>{% endif %}{% include "topic-tags.njk" %}{% endif %}
+    </p>
+  </div>
+</li>

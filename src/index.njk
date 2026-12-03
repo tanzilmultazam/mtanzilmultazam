@@ -46,6 +46,15 @@ pageClass: home
       <article class="focus">
         <h3>{{ f | tr("title", lang) }}</h3>
         <p>{{ f | tr("text", lang) }}</p>
+        {%- set nv = videos | inTopic(f.key) | length %}
+        {%- set nw = collections.posts | inTopic(f.key) | length %}
+        {%- if nv or nw %}
+        <p class="focus-links">
+          {%- if nw %}<a href="{{ '/writing/' | lurl(lang) }}#{{ f.key }}">{{ i18n.focus_writing[lang] | fmt({ n: nw }) }}</a>{% endif %}
+          {%- if nw and nv %} · {% endif %}
+          {%- if nv %}<a href="{{ '/photos/' | lurl(lang) }}#videos-{{ f.key }}">{{ i18n.focus_videos[lang] | fmt({ n: nv }) }}</a>{% endif %}
+        </p>
+        {%- endif %}
       </article>
       {%- endfor %}
     </div>
@@ -89,6 +98,21 @@ pageClass: home
 </section>
 
 {% include "testimonials.njk" %}
+
+{%- set recentPosts = (collections.posts or []) | reverse | limit(3) %}
+{%- if recentPosts.length %}
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{{ i18n.recent_writing[lang] }}</h2>
+      <a href="{{ '/writing/' | lurl(lang) }}">{{ i18n.all_writing[lang] }}</a>
+    </div>
+    <ol class="act-list">
+      {%- for p in recentPosts %}{% include "post-item.njk" %}{% endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
 
 <section class="band band-alt">
   <div class="wrap">
