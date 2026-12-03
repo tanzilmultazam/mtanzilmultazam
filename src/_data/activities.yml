@@ -32,7 +32,9 @@
   city: Sidoarjo
   countries:
   - ID
-  mode: null
+  - TH
+  mode: online
+  url: https://drive.google.com/file/d/1KvzeQ2ajQjdU0I4oASqa5-j4KwSVpWSW/view
   sources:
   - chat
 - id: act-2026-11-esil

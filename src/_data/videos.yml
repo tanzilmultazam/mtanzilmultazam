@@ -50,9 +50,10 @@
   title_en: 'Is providing liquidity on Vexanium DEX legal? An Indonesian law perspective'
   channel: UMSIDA Library
 
-# Not yet linked to a talk and no date: check against activities.yml.
 - youtube: 7q12Ehmjquc
   topics: [cyber]
+  activity: act-arsip-10-11
+  date: '2025-12-14'
   title: 'Kajian Ketarjihan: Membaca Ulang Perkembangan Fintech: Blockchain/Crypto/Bitcoin'
   title_en: 'Tarjih study session: Rethinking fintech, blockchain, crypto and Bitcoin'
   channel: Tarjih Channel
