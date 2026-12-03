@@ -251,6 +251,28 @@
   issue: ''
   pages: ''
   id: pub-2023-buku-ajar-hukum-perusahaan
+- id: pub-2024-managing-business-ecosystems
+  type: book
+  edited: true          # an edited volume: the names are editors, cited as (Eds.)
+  year: 2024
+  title: Managing Business Ecosystems
+  authors:
+  - Abdurakhmanov, K. H.
+  - Hidayatullah
+  - Multazam, M. T.
+  container: Plekhanov Russian University of Economics; UMSIDA Press
+  isbn: [978-5-7307-2094-7, 978-5-7307-2095-4]
+  # The press page lists DOI 10.21070/Full_Book_978-5-7307-2094-7, but it did not resolve at doi.org
+  # or in Crossref on 2026-12-03, so the entry links to the press page until the DOI is registered.
+  url: https://press.umsida.ac.id/index.php/umsidapress/article/view/1481
+  pages: ''
+  volume: ''
+  issue: ''
+  sources:
+  - publisher
+  status: published
+  field: interdisciplinary
+  verification: publisher-page
 - id: pub-2023-is-it-legal-to-provide-liquidity-on-the
   type: journal-article
   title: Is It Legal to Provide Liquidity on the Vexanium Decentralized Exchange in Indonesia?

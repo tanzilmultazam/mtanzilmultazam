@@ -331,3 +331,4 @@ focus_talks: { en: "Talks", id: "Kegiatan" }
 focus_videos_label: { en: "Videos", id: "Video" }
 focus_writing_label: { en: "Writing", id: "Tulisan" }
 focus_latest: { en: "Latest talk:", id: "Kegiatan terbaru:" }
+publisher_site: { en: "Publisher's page", id: "Laman penerbit" }
