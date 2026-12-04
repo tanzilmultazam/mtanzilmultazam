@@ -641,8 +641,8 @@ a.type-tag { text-decoration: none; }
 @media (max-width: 40rem) {
   .tablist { flex-wrap: wrap; overflow: visible; gap: 0 0.25rem; }
   .tablist [role="tab"] { padding: 0.55rem 0.6rem 0.5rem; font-size: 0.88rem; }
-  .tablist-buttons { flex-wrap: nowrap; }
-  .tablist-buttons [role="tab"] { flex: 1; justify-content: center; }
+  .tablist-buttons { flex-wrap: wrap; gap: 0.5rem; }
+  .tablist-buttons [role="tab"] { flex: 1 1 auto; justify-content: center; padding: 0.55rem 0.8rem; }
   .focus-stats dd { font-size: 1.4rem; }
 }
 
@@ -653,3 +653,6 @@ a.type-tag { text-decoration: none; }
 .svc-stats strong { font: 600 1.6rem/1.1 var(--serif); color: var(--lapis); }
 .svc-stats span { font-size: 0.86rem; color: var(--muted); }
 .tabpanel > h3:first-of-type, #trusted > h3 { margin-top: 0; }
+
+.svc-stats-areas strong { color: var(--tile); }
+#institutions > h3:first-child { margin-top: 2rem; }
