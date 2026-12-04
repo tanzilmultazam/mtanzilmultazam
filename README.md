@@ -12,7 +12,7 @@ membangun ulang situs dalam 1–2 menit.
 | Publikasi | `src/_data/publications.yml` |
 | Talk, keynote, workshop | `src/_data/activities.yml` |
 | Kota di peta (koordinat) | `src/_data/places.yml` |
-| Kunjungan akademik tanpa ceramah | `src/_data/visits.yml` |
+| Kunjungan akademik dan kemitraan (MoU, MoA) tanpa ceramah | `src/_data/visits.yml` (Kegiatan → Kunjungan dan kemitraan) |
 | Nama negara (EN/ID) | `src/_data/countries.yml` |
 | Jabatan dan pekerjaan | `src/_data/positions.yml` |
 | Pendidikan | `src/_data/education.yml` |
@@ -226,7 +226,7 @@ Skrip kecil itu menyesuaikan tinggi iframe dengan isinya. Jika WordPress menghap
 **Cara 2, tempel HTML:** salin isi `snippet.html` ke blok *Custom HTML*. Isinya tidak ikut terbarui; tempel ulang setiap ada perubahan.
 ## Jejaring institusi
 
-Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman Kegiatan, dan *Dipercaya oleh* di halaman Pengabdian Profesi dihitung otomatis dari `src/_data/institutions.yml`.
+Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman Kegiatan → Ringkasan, dan *Dipercaya oleh* di halaman Pengabdian Profesi dihitung otomatis dari `src/_data/institutions.yml`.
 
 - Setiap institusi ditulis sekali, dengan `type` (`univ`, `gov`, `assoc`, `intl`, `corp`) dan `country`. Fakultas, LPPM, cabang, dan jurnal digabung ke universitasnya; direktorat dan badan digabung ke kementeriannya.
 - Kegiatan, kunjungan, jabatan, peran layanan, mitra bestari, penghargaan, dan hibah ditautkan dengan `inst: [id, id]`. Kegiatan bersama boleh punya beberapa id.

@@ -181,6 +181,13 @@ online: { en: "Online", id: "Daring" }
 hybrid: { en: "Hybrid", id: "Hibrida" }
 local: { en: "Local", id: "Lokal" }
 visits_title: { en: "Academic visits and partnerships", id: "Kunjungan akademik dan kemitraan" }
+talks_tab_summary: { en: "Summary", id: "Ringkasan" }
+talks_tab_activities: { en: "Talks", id: "Kegiatan" }
+talks_tab_visits: { en: "Visits and partnerships", id: "Kunjungan dan kemitraan" }
+talks_sum_intl: { en: "International", id: "Internasional" }
+talks_sum_inst: { en: "Hosts and partners", id: "Tuan rumah dan mitra" }
+talks_sum_countries: { en: "Countries", id: "Negara" }
+talks_sum_by_area: { en: "Talks by research area", id: "Kegiatan per bidang riset" }
 visits_lede:
   en: Partnership visits, agreements and recognition that did not include a talk. They are not counted as talks.
   id: Kunjungan kemitraan, perjanjian kerja sama, dan penghargaan yang tidak disertai ceramah. Kegiatan ini tidak dihitung sebagai ceramah.

@@ -18,61 +18,89 @@ eleventyComputed:
 </section>
 <section class="band">
   <div class="wrap">
-    {%- set areas = [] %}
-    {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
-    {%- set rest = activities | inTopic(false) %}
-    {%- if rest.length %}{% set areas = (areas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
     <div class="tabs" data-tabs>
-      <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
-        {%- for ar in areas %}
-        <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
-        {%- endfor %}
+      <div class="tablist tablist-buttons" role="tablist" aria-label="{{ i18n.talks_title[lang] }}">
+        <button type="button" role="tab" id="tab-summary" aria-controls="summary" aria-selected="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>{{ i18n.talks_tab_summary[lang] }}</button>
+        <button type="button" role="tab" id="tab-activities" aria-controls="activities" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="4" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" d="M12 16v4M8 20h8"/></svg>{{ i18n.talks_tab_activities[lang] }} <span class="tab-count">{{ activities.length }}</span></button>
+        <button type="button" role="tab" id="tab-visits" aria-controls="visits" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M8.5 12.5 11 15l4.5-5M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0"/></svg>{{ i18n.talks_tab_visits[lang] }} <span class="tab-count">{{ visits.length }}</span></button>
       </div>
-      {%- for ar in areas %}
-      <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
-        <h2 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h2>
-        {%- set here = ar.key %}
-        {%- for group in ar.list | sortByDate | groupByYear("date") %}
-        <div class="year-group">
-          <h3 class="year">{{ group[0] }}</h3>
-          <ol class="act-list">
-            {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
-          </ol>
+
+      <div class="tabpanel" role="tabpanel" id="summary" aria-labelledby="tab-summary">
+        <h2 class="tab-head">{{ i18n.talks_tab_summary[lang] }}</h2>
+        <ul class="svc-stats">
+          <li><a href="#activities"><strong>{{ activities.length }}</strong> <span>{{ i18n.talks_tab_activities[lang] }}</span></a></li>
+          <li><a href="#activities"><strong>{{ intl.length }}</strong> <span>{{ i18n.talks_sum_intl[lang] }}</span></a></li>
+          <li><a href="#institutions"><strong>{{ reach.interacted.total }}</strong> <span>{{ i18n.talks_sum_inst[lang] }}</span></a></li>
+          <li><a href="#institutions"><strong>{{ reach.interacted.countries.length }}</strong> <span>{{ i18n.talks_sum_countries[lang] }}</span></a></li>
+          <li><a href="#visits"><strong>{{ visits.length }}</strong> <span>{{ i18n.talks_tab_visits[lang] }}</span></a></li>
+        </ul>
+        <h3>{{ i18n.talks_sum_by_area[lang] }}</h3>
+        <ul class="svc-stats svc-stats-areas">
+          {%- for f in profile.research_focus %}{% set n = activities | inTopic(f.key) | length %}{% if n %}
+          <li><a href="#{{ f.key }}"><strong>{{ n }}</strong> <span>{{ f | tr("title", lang) }}</span></a></li>
+          {%- endif %}{% endfor %}
+          {%- set nrest = activities | inTopic(false) | length %}{% if nrest %}
+          <li><a href="#interdisciplinary"><strong>{{ nrest }}</strong> <span>{{ i18n.topic_other[lang] }}</span></a></li>
+          {%- endif %}
+        </ul>
+        <div id="institutions">
+          <h3>{{ i18n.hosts_heading[lang] }}</h3>
+          <p class="lede">{{ i18n.hosts_lede[lang] | fmt({ n: reach.interacted.total, c: reach.interacted.countries.length }) }}</p>
+          {%- set r = reach.interacted %}{% set mode = "hosts" %}{% include "reach-list.njk" %}
+          <p class="note">{{ i18n.reach_lede[lang] }}</p>
         </div>
-        {%- endfor %}
       </div>
-      {%- endfor %}
+
+      <div class="tabpanel" role="tabpanel" id="activities" aria-labelledby="tab-activities">
+        <h2 class="tab-head">{{ i18n.talks_tab_activities[lang] }}</h2>
+        {%- set areas = [] %}
+        {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
+        {%- set rest = activities | inTopic(false) %}
+        {%- if rest.length %}{% set areas = (areas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: rest }), areas) %}{% endif %}
+        <div class="tabs" data-tabs>
+          <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
+            {%- for ar in areas %}
+            <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
+            {%- endfor %}
+          </div>
+          {%- for ar in areas %}
+          <div class="tabpanel" role="tabpanel" id="{{ ar.key }}" aria-labelledby="tab-{{ ar.key }}">
+            <h3 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h3>
+            {%- set here = ar.key %}
+            {%- for group in ar.list | sortByDate | groupByYear("date") %}
+            <div class="year-group">
+              <h4 class="year">{{ group[0] }}</h4>
+              <ol class="act-list">
+                {%- for a in group[1] %}{% include "activity-item.njk" %}{% endfor %}
+              </ol>
+            </div>
+            {%- endfor %}
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="visits" aria-labelledby="tab-visits">
+        <h2 class="tab-head">{{ i18n.visits_title[lang] }}</h2>
+        <p class="lede">{{ i18n.visits_lede[lang] }}</p>
+        <ol class="act-list">
+          {%- for v in visits | sortByDate %}
+          {%- set vph = (photos | where("visit", v.id) | where("kind", "event"))[0] %}
+          <li class="act{% if vph %} has-photo{% endif %}" id="{{ v.id }}">
+            <p class="act-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</p>
+            <div>
+              <p class="act-title">{{ v | tr("title", lang) }}</p>
+              {%- set sm = v | tr("summary", lang) %}{% if sm %}<p class="act-meta">{{ sm }}</p>{% endif %}
+              <p class="act-place">
+                {%- for name in v.cities %}{% set pl = places | where("name", name) | first %}<img class="flag" src="/assets/flags/{{ pl.country | lower }}.svg" alt="" width="20" height="15"> {{ name }}, {{ countries[pl.country][lang] }}{% if not loop.last %}; {% endif %} {% endfor %}
+                {%- if v.funded_by %}{% set fx = [] %}{% for fid in v.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %} <span class="badge badge-funded">{{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}</span>{% endif %}
+                {%- if v.url %} <a class="pid" href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
+            </div>
+            {%- if vph %}{% set ph = vph %}<div class="act-photo">{% include "photo-thumb.njk" %}</div>{% endif %}
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
     </div>
-  </div>
-</section>
-<section class="band" id="institutions">
-  <div class="wrap">
-    <h2>{{ i18n.hosts_heading[lang] }}</h2>
-    <p class="lede">{{ i18n.hosts_lede[lang] | fmt({ n: reach.interacted.total, c: reach.interacted.countries.length }) }}</p>
-    {%- set r = reach.interacted %}{% set mode = "hosts" %}{% include "reach-list.njk" %}
-    <p class="note">{{ i18n.reach_lede[lang] }}</p>
-  </div>
-</section>
-<section class="band band-alt">
-  <div class="wrap">
-    <h2>{{ i18n.visits_title[lang] }}</h2>
-    <p class="lede">{{ i18n.visits_lede[lang] }}</p>
-    <ol class="act-list">
-      {%- for v in visits | sortByDate %}
-      {%- set vph = (photos | where("visit", v.id) | where("kind", "event"))[0] %}
-      <li class="act{% if vph %} has-photo{% endif %}" id="{{ v.id }}">
-        <p class="act-date">{{ (v.date | date(lang)) or i18n.undated[lang] }}</p>
-        <div>
-          <p class="act-title">{{ v | tr("title", lang) }}</p>
-          {%- set sm = v | tr("summary", lang) %}{% if sm %}<p class="act-meta">{{ sm }}</p>{% endif %}
-          <p class="act-place">
-            {%- for name in v.cities %}{% set pl = places | where("name", name) | first %}<img class="flag" src="/assets/flags/{{ pl.country | lower }}.svg" alt="" width="20" height="15"> {{ name }}, {{ countries[pl.country][lang] }}{% if not loop.last %}; {% endif %} {% endfor %}
-            {%- if v.funded_by %}{% set fx = [] %}{% for fid in v.funded_by %}{% set fi = institutions[fid] %}{% set fx = (fx.push(fi.name_en if (lang == "en" and fi.name_en) else fi.name), fx) %}{% endfor %} <span class="badge badge-funded">{{ i18n.funded_by[lang] | fmt({ x: fx | join(", ") }) }}</span>{% endif %}
-            {%- if v.url %} <a class="pid" href="{{ v.url }}">{{ i18n.source_link[lang] }}</a>{% endif %}</p>
-        </div>
-        {%- if vph %}{% set ph = vph %}<div class="act-photo">{% include "photo-thumb.njk" %}</div>{% endif %}
-      </li>
-      {%- endfor %}
-    </ol>
   </div>
 </section>
