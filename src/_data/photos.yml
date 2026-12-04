@@ -111,3 +111,17 @@
   city: Astana
   caption: Signing the library MoA with Alem University's founder, Gulmira Kurganbaeva, in Astana
   caption_id: Penandatanganan MoA perpustakaan bersama pendiri Alem University, Gulmira Kurganbaeva, di Astana
+- file: 2026-11-astana-eagi-lecture
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: Guest lecture on governing the AI economy for students of the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Kuliah tamu tentang tata kelola ekonomi kecerdasan artifisial bagi mahasiswa A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-11-astana-eagi-group
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: With students and speakers after the guest lecture at the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Bersama mahasiswa dan narasumber setelah kuliah tamu di A.K. Kussayinov Eurasian Humanities Institute
