@@ -2,6 +2,34 @@
 # NAME.jpg (1600 px) and NAME-640.jpg (thumbnail), with location data removed.
 # kind: event (on stage, at work; shown on the talk card) or candid (between sessions; gallery only).
 # Link a photo to activity: <id> or visit: <id>. credit: who took it, when it was not you.
+- file: 2023-10-toluca-diamond-oa-plenary
+  activity: act-arsip-t05
+  kind: event
+  date: '2023-10-26'
+  city: Toluca
+  caption: 'Presenting "Govern Diamond Open Access: Indonesia Case" in the governance plenary of the Global Summit on Diamond Open Access'
+  caption_id: 'Memaparkan "Govern Diamond Open Access: Indonesia Case" di sesi pleno tata kelola Global Summit on Diamond Open Access'
+- file: 2023-10-toluca-uaemex-library
+  visit: visit-2023-10-uaemex-library
+  kind: event
+  date: '2023-10-25'
+  city: Toluca
+  caption: Presenting a UMSIDA memento to the library of Universidad Autónoma del Estado de México
+  caption_id: Menyerahkan cendera mata UMSIDA kepada perpustakaan Universidad Autónoma del Estado de México
+- file: 2023-10-mexico-city-kbri-umsida
+  visit: visit-2023-10-mexico-embassy
+  kind: event
+  date: '2023-10-27'
+  city: Kota Meksiko
+  caption: Presenting a UMSIDA memento to the Indonesian Embassy in Mexico City
+  caption_id: Menyerahkan cendera mata UMSIDA kepada KBRI Mexico City
+- file: 2023-10-mexico-city-kbri-gift
+  visit: visit-2023-10-mexico-embassy
+  kind: candid
+  date: '2023-10-27'
+  city: Kota Meksiko
+  caption: Receiving a memento from the Indonesian Embassy in Mexico City for UMSIDA
+  caption_id: Menerima cendera mata dari KBRI Mexico City untuk UMSIDA
 - file: 2026-02-bengaluru-diamond-oa
   activity: act-arsip-8
   kind: event

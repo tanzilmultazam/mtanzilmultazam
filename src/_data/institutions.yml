@@ -140,6 +140,8 @@ lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country:
 # --- International ---
 eu-eacea: { name: "European Union, through the European Education and Culture Executive Agency (EACEA)", type: intl, country: BE }
 science-europe: { name: "Science Europe", type: intl, country: BE }
+coalition-s: { name: "cOAlition S", type: intl, country: BE }
+esf: { name: "European Science Foundation", type: intl, country: FR }
 crossref: { name: "Crossref", type: intl, country: US }
 doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB }
 orcid: { name: "ORCID", type: intl, country: US }

@@ -752,14 +752,15 @@
 - id: act-arsip-t05
   topics: [scholcomm]
   inst: [uaemex]
-  funded_by: [science-europe]
+  # Report: the visit was supported by grants from the European Science Foundation, Science Europe and cOAlition S.
+  funded_by: [science-europe, coalition-s, esf]
   archive_id: T05
   type: invited-talk
   scope: international
   title: Governance and Global Federation of Diamond Open Access
-  event: Panellist, Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)
+  event: 'Panellist in the plenary "Governance and Global Federation of Diamond Open Access", moderated by UNESCO, with Lyrasis, Érudit, SciELO and cOAlition S, presenting "Govern Diamond Open Access: Indonesia Case", Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)'
   host: Universidad Autónoma del Estado de México
-  date: '2023-10-26'
+  date: '2023-10-26'   # plenary at 14.30 CST; the summit ran 23–27 October 2023
   city: Toluca
   countries:
   - MX
@@ -768,6 +769,8 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - laporan-global-summit-diamond-oa-toluca-2023
+  - programme-diamond-oa-toluca-2023
 - id: act-arsip-t04
   topics: [scholcomm]
   inst: [uinjkt, rji]
