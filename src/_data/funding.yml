@@ -99,20 +99,22 @@ awards:
     title_id: Honorary Professor (gelar kehormatan)
     org: Esil University, Astana, Kazakhstan
     year: 2026
-    date: 2026-10
-    note: Conferred by decision of the Academic Council, 1 October 2026 (Minutes No. 2).
-    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 Oktober 2026 (Risalah No. 2).
-    sources: [diploma]
+    date: 2026-11
+    note: Conferred in Astana on 18 November 2026, by decision of the Academic Council of 1 October 2026 (Minutes No. 2).
+    note_id: Diserahkan di Astana pada 18 November 2026, berdasarkan keputusan Dewan Akademik 1 Oktober 2026 (Risalah No. 2).
+    url: https://umsida.ac.id/dosen-umsida-raih-2-gelar-honorary-professor/
+    sources: [diploma, umsida-news-2026-11-25]
   - id: honor-2026-eagi
     inst: [eagi]
     title: Honorary Professor
     title_id: Honorary Professor (gelar kehormatan)
     org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
     year: 2026
-    date: 2026-09
-    note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
-    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 September 2026 (Protokol No. 1).
-    sources: [attestat]
+    date: 2026-11
+    note: Conferred in Astana on 20 November 2026, by decision of the Academic Council of 1 September 2026 (Protocol No. 1).
+    note_id: Diserahkan di Astana pada 20 November 2026, berdasarkan keputusan Dewan Akademik 1 September 2026 (Protokol No. 1).
+    url: https://umsida.ac.id/dosen-umsida-raih-2-gelar-honorary-professor/
+    sources: [attestat, umsida-news-2026-11-25]
   - id: award-2025-iet-tsuc
     inst: [tsuc]
     title: Certificate of Appreciation

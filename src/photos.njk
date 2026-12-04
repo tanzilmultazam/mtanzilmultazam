@@ -82,6 +82,7 @@ eleventyComputed:
         <ol class="press-list">
           {%- for pr in coverage.items | sortByDate %}
           {%- set pa = (activities | where("id", pr.activity))[0] if pr.activity else null %}
+          {%- set paw = (funding.awards | where("id", pr.award[0]))[0] if pr.award else null %}
           <li class="press-item" id="{{ pr.id }}">
             <p class="act-date">{{ pr.date | date(lang) }}</p>
             <div>
@@ -95,7 +96,8 @@ eleventyComputed:
                 <a class="pid" href="{{ pr.url }}">{{ i18n.press_read[lang] }}</a>
                 {%- if pr.perma %} <a class="pid" href="{{ pr.perma }}">{{ i18n.press_archive_perma[lang] }}</a>{% endif %}
                 {%- if pr.wayback %} <a class="pid" href="{{ pr.wayback }}">{{ i18n.press_archive_wayback[lang] }}</a>{% endif %}
-                {%- if pa %} <a class="pid" href="{{ '/talks/' | lurl(lang) }}#{{ pa.id }}">{{ i18n.press_see_talk[lang] }}</a>{% endif %}</p>
+                {%- if pa %} <a class="pid" href="{{ '/talks/' | lurl(lang) }}#{{ pa.id }}">{{ i18n.press_see_talk[lang] }}</a>{% endif %}
+                {%- if paw %} <a class="pid" href="{{ '/experience/' | lurl(lang) }}#{{ paw.id }}">{{ i18n.press_see_award[lang] }}</a>{% endif %}</p>
             </div>
           </li>
           {%- endfor %}

@@ -16,8 +16,23 @@
 #                Both may stay empty here: links pasted in the Google Sheet tab "Berita" are
 #                matched by URL at build time and take precedence. /press-status/ shows the gaps.
 #   activity     id in activities.yml that the article reports, if any
+#   award        list of ids in funding.yml (awards) that the article reports, if any: [honor-2026-esil]
 #   summary / summary_id   one sentence (English / Indonesian) written by us, describing what the article says about me (first person, as elsewhere on the site)
 #   quote        optional; only words printed inside quotation marks in the article, copied verbatim
+- id: press-2026-11-pwmu-honorary-professor
+  outlet: PWMU.CO
+  outlet_type: media
+  title: "Dosen Umsida Raih Dua Gelar Honorary Professor dari Perguruan Tinggi Kazakhstan"
+  author: Dhona
+  date: '2026-11-25'
+  url: https://pwmu.co/dosen-umsida-raih-dua-gelar-honorary-professor-dari-perguruan-tinggi-kazakhstan/
+  lang: id
+  perma:
+  wayback:
+  award: [honor-2026-esil, honor-2026-eagi]
+  summary: Report on the two Honorary Professor titles conferred on me in Astana by Esil University and the A.K. Kussayinov Eurasian Humanities Institute in November 2026.
+  summary_id: Liputan dua gelar Honorary Professor yang diserahkan di Astana oleh Esil University dan A.K. Kussayinov Eurasian Humanities Institute pada November 2026.
+  quote: "Saya memandang gelar ini sebagai amanah untuk memperluas manfaat kolaborasi."
 - id: press-2026-03-muhammadiyah-kripto
   outlet: muhammadiyah.or.id
   outlet_type: organization

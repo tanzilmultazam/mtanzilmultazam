@@ -341,3 +341,5 @@ focus_videos_label: { en: "Videos", id: "Video" }
 focus_writing_label: { en: "Writing", id: "Tulisan" }
 focus_latest: { en: "Latest talk:", id: "Kegiatan terbaru:" }
 publisher_site: { en: "Publisher's page", id: "Laman penerbit" }
+press_see_award: { en: "See the award", id: "Lihat penghargaannya" }
+award_source: { en: "Announcement", id: "Pengumuman" }
