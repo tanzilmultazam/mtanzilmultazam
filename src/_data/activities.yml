@@ -137,9 +137,9 @@
   scope: national
   title: Indeksasi Scopus, bedah jurnal secara teknis, dan audit mandiri kesiapan Scopus
   title_en: Scopus indexing, technical journal review and a self-audit of Scopus readiness
-  event: Workshop dan Pendampingan Indeksasi Scopus bagi Jurnal di Universitas Brawijaya
+  event: Workshop dan Pendampingan Indeksasi Scopus bagi Jurnal di Universitas Brawijaya, for the editors of 47 SINTA 1–3 journals
   host: Pusat Publikasi Ilmiah dan Ketahanan Jurnal, Direktorat Riset dan Pengabdian kepada Masyarakat, Universitas Brawijaya
-  date: '2026-06-24'
+  date: '2026-06-24'   # 08.30–14.30, Gedung A, Fakultas Ilmu Budaya UB; co-speaker Dr. Muhammad Nur Hudha on OJS governance
   city: Malang
   countries:
   - ID
@@ -1830,26 +1830,30 @@
   scope: national
   title: Workshop Penulisan Karya Ilmiah, Tesis dan Artikel
   title_en: Workshop on writing theses and articles
+  # The speaker certificate names it "Workshop Penulisan Karya Tulis Artikel Hukum".
   host: Program Studi Magister Ilmu Hukum, Fakultas Hukum Universitas Brawijaya
-  date: '2026-09-25'
+  date: '2026-09-25'   # 09.00–13.00, Hall Rudi Margono dan Didik Farkhan, Gedung C lantai 10, FH UB
   city: Malang
   countries: [ID]
   mode: null
-  sources: [undangan-fh-ub-2026]
+  # Invitation no. 05946/DST/UN10.F0101/B/PP/2026 of 27 August 2026 from the Dean, Dr. Aan Eko Widiarto, S.H., M.Hum.,
+  # addressed to "Dr. Muhamad Tanzil, APJHI" (name and title as written by the sender).
+  sources: [undangan-fh-ub-2026, sertifikat-pemateri-mih-ub-2026]
 - id: act-2026-10-unsika
   topics: [scholcomm]
   inst: [unsika]
   type: workshop
   scope: national
-  title: 'Akselerasi Publikasi Internasional: Strategi Penulisan Artikel Ilmiah Terindeks Scopus yang Terintegrasi Kecerdasan Buatan'
-  title_en: 'Accelerating international publication: writing Scopus-indexed articles with AI'
-  event: Bootcamp Fakultas Hukum
+  title: 'Akselerasi Publikasi Internasional: Peningkatan Kapasitas Dosen melalui Strategi Penulisan Artikel Ilmiah Terindeks Scopus yang Terintegrasi Kecerdasan Buatan (AI)'
+  title_en: 'Accelerating international publication: building lecturers'' capacity to write Scopus-indexed articles with AI'
+  event: 'Three-day bootcamp for law lecturers (1–3 October 2026, Hotel Mercure Karawang): six workshop sessions taking one law article from choosing the target journal to preparing the submission, with the participant guide "Frame – Prompt – Verify" and a module on setting up ChatGPT and Codex for academic research'
   host: Fakultas Hukum Universitas Singaperbangsa Karawang
-  date: '2026-10-01'
+  date: '2026-10-01'   # first day; the bootcamp ran 1–3 October 2026
   city: Karawang
   countries: [ID]
   mode: null
-  sources: [undangan-fh-unsika-2026]
+  # Invitation no. 2389/UN64.1/TU/2026 of 24 September 2026 from the Dean, Dr. Imam Budi Santoso, S.H., M.H.
+  sources: [undangan-fh-unsika-2026, panduan-workshop-artikel-hukum-fh-unsika-2026, modul-setup-chatgpt-codex-2026]
 - id: act-2026-10-apjhi-unram
   topics: [scholcomm]
   inst: [unram, apjhi]

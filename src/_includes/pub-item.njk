@@ -15,5 +15,8 @@
     {%- if here and p.topics and p.topics.length > 1 %}{% set tl = p.topics %}{% set tbase = '#' %} <span class="also">{{ i18n.topic_also[lang] }}</span>{% include "topic-tags.njk" %}{% endif %}
     {%- for v in videos | where("publication", p.id) %} <a class="pid" href="{{ '/photos/' | lurl(lang) }}#v-{{ v.youtube }}">▶ {{ i18n.pub_video[lang] }}</a>{% endfor %}
   </p>
+  {%- if p.coauthor_inst and p.coauthor_inst.length %}
+  <p class="pub-collab">{{ i18n.collab_item[lang] }}: {% for id in p.coauthor_inst %}{% set ci = institutions[id] %}{{ ci.name_en if (lang == "en" and ci.name_en) else ci.name }}{% if ci.country != "ID" %} <img class="flag" src="/assets/flags/{{ ci.country | lower }}.svg" alt="{{ countries[ci.country][lang] }}" title="{{ countries[ci.country][lang] }}" width="16" height="12">{% endif %}{% if not loop.last %}; {% endif %}{% endfor %}</p>
+  {%- endif %}
   <span class="Z3988" title="{{ p | coins | safe }}"></span>
 </li>

@@ -50,6 +50,26 @@ eleventyComputed:
 
 <section class="band">
   <div class="wrap">
+    <section class="collab" aria-labelledby="collab-title">
+      <h2 id="collab-title">{{ i18n.collab_title[lang] }}</h2>
+      <ul class="svc-stats">
+        <li><a href="#collab-list"><strong>{{ coauthors.institutions }}</strong> <span>{{ i18n.collab_inst[lang] }}</span></a></li>
+        <li><a href="#collab-list"><strong>{{ coauthors.countries.length }}</strong> <span>{{ i18n.collab_countries[lang] }} ({{ coauthors.abroad }} {{ i18n.collab_abroad[lang] }})</span></a></li>
+        <li><a href="#collab-list"><strong>{{ coauthors.intlPubs }}</strong> <span>{{ i18n.collab_intl[lang] }}</span></a></li>
+      </ul>
+      <details id="collab-list" class="collab-list">
+        <summary>{{ i18n.collab_show[lang] }}</summary>
+        {%- for g in coauthors.groups %}
+        <h3 class="collab-country"><img class="flag" src="/assets/flags/{{ g.country | lower }}.svg" alt="" width="20" height="15"> {{ countries[g.country][lang] }} <span class="count">({{ g.items.length }})</span></h3>
+        <ul class="collab-inst">
+          {%- for r in g.items %}
+          <li>{{ r.name_en if (lang == "en" and r.name_en) else r.name }} <span class="collab-works">— {% for w in r.pubs %}<a href="#{{ w.id }}">{{ w.year }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></li>
+          {%- endfor %}
+        </ul>
+        {%- endfor %}
+        <p class="note">{{ i18n.collab_method[lang] | fmt({ n: coauthors.coauthoredPubs }) }}{% if coauthors.unknown %} {{ i18n.collab_unknown[lang] | fmt({ n: coauthors.unknown }) }}{% endif %}</p>
+      </details>
+    </section>
     {%- set pubAreas = [] %}
     {%- for f in profile.research_focus %}{% set list = publications | inTopic(f.key) %}{% if list.length %}{% set pubAreas = (pubAreas.push({ key: f.key, label: f | tr("title", lang), list: list }), pubAreas) %}{% endif %}{% endfor %}
     {%- set prest = publications | inTopic(false) %}
@@ -81,6 +101,10 @@ eleventyComputed:
 
 <script>
 (() => {
+  const collab = document.getElementById("collab-list");
+  const openCollab = () => { if (location.hash === "#collab-list") collab.open = true; };
+  document.querySelectorAll('a[href="#collab-list"]').forEach((a) => a.addEventListener("click", () => { collab.open = true; }));
+  openCollab(); window.addEventListener("hashchange", openCollab);
   const form = document.querySelector(".filters");
   const status = document.querySelector(".filter-status");
   const items = [...document.querySelectorAll(".pub")];

@@ -91,7 +91,7 @@ zarmed: { name: "Zarmed University", type: univ, country: UZ }
 isft: { name: "International School of Finance and Technology", type: univ, country: UZ }
 samsu: { name: "Samarkand State University", type: univ, country: UZ }
 silkroad-univ: { name: "Silkroad International University of Tourism and Cultural Heritage", type: univ, country: UZ }
-tuit: { name: "Tashkent University of Information Technologies, Samarkand branch", type: univ, country: UZ }
+tuit: { name: "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi, including its Samarkand and Fergana branches", type: univ, country: UZ }
 buxdu: { name: "Bukhara State University", type: univ, country: UZ }
 plekhanov-tashkent: { name: "Plekhanov Russian University of Economics, Tashkent branch", type: univ, country: UZ }
 alfraganus: { name: "Alfraganus University", type: univ, country: UZ }
@@ -109,6 +109,32 @@ upi: { name: "Universitas Pendidikan Indonesia", type: univ, country: ID }
 smu: { name: "Singapore Management University", type: univ, country: SG }
 burapha: { name: "Burapha University", type: univ, country: TH }
 uaemex: { name: "Universidad Autónoma del Estado de México", type: univ, country: MX }
+
+# --- Co-authors' institutions (publications.yml coauthor_inst), as printed in the published work ---
+umm: { name: "Universitas Muhammadiyah Malang", type: univ, country: ID }
+its: { name: "Institut Teknologi Sepuluh Nopember", type: univ, country: ID }
+unhan: { name: "Universitas Pertahanan Republik Indonesia", name_en: "Indonesia Defense University", type: univ, country: ID }
+univ45-sby: { name: "Universitas 45 Surabaya", type: univ, country: ID }
+stmik-ikmi: { name: "STMIK IKMI Cirebon", type: univ, country: ID }
+stts: { name: "Sekolah Tinggi Teknik Surabaya", type: univ, country: ID }
+ugn: { name: "Universitas Graha Nusantara Padangsidimpuan", type: univ, country: ID }
+polgan: { name: "Politeknik Ganesha Medan", type: univ, country: ID }
+stikom-indonesia: { name: "STMIK STIKOM Indonesia", type: univ, country: ID }
+unimed: { name: "Universitas Negeri Medan", type: univ, country: ID }
+unai: { name: "Universitas Advent Indonesia", type: univ, country: ID }
+unwidha: { name: "Universitas Widya Dharma Klaten", type: univ, country: ID }
+binus: { name: "Universitas Bina Nusantara", type: univ, country: ID }
+iain-cirebon: { name: "IAIN Syekh Nurjati Cirebon", type: univ, country: ID }
+untan: { name: "Universitas Tanjungpura", type: univ, country: ID }
+lipi: { name: "Lembaga Ilmu Pengetahuan Indonesia (kini bagian dari BRIN)", name_en: "Indonesian Institute of Sciences (LIPI, now part of BRIN)", type: gov, country: ID }
+springer-nature-id: { name: "Springer Nature Indonesia", type: corp, country: ID }
+ukm: { name: "Universiti Kebangsaan Malaysia", type: univ, country: MY }
+unimap: { name: "Universiti Malaysia Perlis", type: univ, country: MY }
+usyd: { name: "The University of Sydney", type: univ, country: AU }
+fergana-su: { name: "Fergana State University", type: univ, country: UZ }
+sies: { name: "Samarkand Institute of Economics and Service", type: univ, country: UZ }
+mamun: { name: "Mamun University", type: univ, country: UZ }
+termez-ues: { name: "Termez University of Economics and Service", type: univ, country: UZ }
 
 # --- Government ---
 kemdikti: { name: "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (dahulu Kemenristekdikti)", name_en: "Ministry of Higher Education, Science and Technology (formerly Ministry of Research, Technology and Higher Education)", type: gov, country: ID }
