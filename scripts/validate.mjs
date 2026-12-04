@@ -11,6 +11,7 @@ const DATE = /^\d{4}(-\d{2})?$/;
 const okDate = (v) => v === null || v === undefined || DATE.test(String(v));
 
 const pubs = load("publications.yml");
+const INSTS = load("institutions.yml");
 const TYPES = ["journal-article", "conference-paper", "book", "chapter", "preprint"];
 const STATUS = ["published", "in press", "accepted", "under review"];
 const seen = new Set(), dois = new Set();
@@ -19,6 +20,8 @@ for (const p of pubs) {
   if (seen.has(p.id)) err("publications.yml", p.id, "duplicate id"); seen.add(p.id);
   if (!TYPES.includes(p.type)) err("publications.yml", p.id, `unknown type "${p.type}"`);
   if (!STATUS.includes(p.status)) err("publications.yml", p.id, `unknown status "${p.status}"`);
+  for (const id of [].concat(p.coauthor_inst ?? [])) if (!INSTS[id]) err("publications.yml", p.id, `coauthor_inst "${id}" is not in institutions.yml`);
+  if (p.coauthor_inst !== undefined && !["scopus", "publisher", "book-biodata"].includes(p.coauthor_source)) err("publications.yml", p.id, "coauthor_source must be scopus | publisher | book-biodata");
   if (p.field !== undefined) err("publications.yml", p.id, "field: is replaced by topics: [business | cyber | scholcomm]; leave topics out for interdisciplinary work");
   if (!Array.isArray(p.authors) || !p.authors.some((a) => a.startsWith("Multazam,"))) err("publications.yml", p.id, "authors must be a list that includes Multazam, M. T.");
   if (p.doi) {

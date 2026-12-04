@@ -4,6 +4,12 @@
 # topics: research areas from profile.yml (business | cyber | scholcomm), main area first; leave out for
 #   interdisciplinary work. The Publications page has one tab per area.
 # verification: verified (DOI/Scopus/publisher) | self-reported
+# coauthor_inst: institutions of the co-authors, keys in institutions.yml, as printed in the published work
+#   (Scopus "Authors with affiliations", the publisher's article page, or the author biographies in a book).
+#   UMSIDA and any other affiliation I list myself on that work are left out; a branch counts as its university.
+#   [] means every co-author was at UMSIDA. Leave the field out for single-author works.
+# coauthor_source: scopus | publisher | book-biodata
+# coauthor_unknown: number of co-authors whose affiliation the source does not give
 
 - id: pub-2026-governing-the-ai-economy
   topics: [cyber, business]
@@ -40,6 +46,8 @@
   - scopus
   scopus_eid: 2-s2.0-105027749389
   verification: verified
+  coauthor_inst: [tuit]
+  coauthor_source: scopus
 - id: pub-2026-legal-challenges-in-nft-ownership-and-us
   topics: [cyber]
   type: conference-paper
@@ -61,6 +69,8 @@
   - scopus
   scopus_eid: 2-s2.0-105027764792
   verification: verified
+  coauthor_inst: [sies]
+  coauthor_source: scopus
 - id: pub-2026-neural-network-systems-for-cyber-attack
   type: conference-paper
   title: Neural Network Systems for Cyber Attack Detection
@@ -82,6 +92,8 @@
   - scopus
   scopus_eid: 2-s2.0-105036069082
   verification: verified
+  coauthor_inst: [tuit, fergana-su]
+  coauthor_source: scopus
 - id: pub-2026-rfid-based-virtual-guide-for-museums
   type: conference-paper
   title: RFID-Based Virtual Guide for Museums
@@ -102,6 +114,8 @@
   - scopus
   scopus_eid: 2-s2.0-105035991373
   verification: verified
+  coauthor_inst: [tstu, mamun, alfraganus, termez-ues]
+  coauthor_source: scopus
 - id: pub-2026-regulatory-challenges-and-legal-authorit
   topics: [cyber]
   type: conference-paper
@@ -124,6 +138,8 @@
   - scopus
   scopus_eid: 2-s2.0-105035996201
   verification: verified
+  coauthor_inst: [tstu]
+  coauthor_source: scopus
 - id: pub-2026-regulatory-technology-regtech-and-legal
   topics: [cyber]
   type: conference-paper
@@ -146,6 +162,8 @@
   - scopus
   scopus_eid: 2-s2.0-105035992873
   verification: verified
+  coauthor_inst: [fergana-su, tstu]
+  coauthor_source: scopus
 - type: journal-article
   year: 2025
   title: Misuse of ambulances for nonmedical purposes and legal consequences
@@ -163,6 +181,8 @@
   verification: verified
   pages: ''
   id: pub-2025-misuse-of-ambulances-for-nonmedical-purp
+  coauthor_inst: []
+  coauthor_source: publisher
 - id: pub-2025-urgency-of-mutual-insurance-policy-guara
   topics: [business]
   type: conference-paper
@@ -182,6 +202,8 @@
   - scopus
   scopus_eid: 2-s2.0-105003911570
   verification: verified
+  coauthor_inst: []
+  coauthor_source: scopus
 - type: journal-article
   year: 2024
   title: 'Kelemahan kontrak pintar: Risiko konsumen dalam blockchain'
@@ -201,6 +223,8 @@
   verification: verified
   id: pub-2024-kelemahan-kontrak-pintar-risiko-konsumen
   topics: [cyber, business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - id: pub-2024-securing-blockchain-enterprises-legal-du
   topics: [cyber, business]
   type: journal-article
@@ -222,6 +246,8 @@
   - scopus
   scopus_eid: 2-s2.0-85191342232
   verification: verified
+  coauthor_inst: [tsue]
+  coauthor_source: scopus
 - id: pub-2024-the-international-arbitration-award-as-a
   topics: [business]
   type: journal-article
@@ -243,6 +269,8 @@
   - scopus
   scopus_eid: 2-s2.0-85206581564
   verification: verified
+  coauthor_inst: [umm, ukm, ub]
+  coauthor_source: scopus
 - type: book
   year: 2023
   title: Buku Ajar Hukum Perusahaan
@@ -264,6 +292,8 @@
   pages: ''
   id: pub-2023-buku-ajar-hukum-perusahaan
   topics: [business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - id: pub-2024-managing-business-ecosystems
   type: book
   edited: true          # an edited volume: the names are editors, cited as (Eds.)
@@ -285,6 +315,8 @@
   - publisher
   status: published
   verification: publisher-page
+  coauthor_inst: [plekhanov-tashkent]
+  coauthor_source: publisher
 - id: pub-2023-is-it-legal-to-provide-liquidity-on-the
   topics: [cyber]
   type: journal-article
@@ -305,6 +337,8 @@
   - scopus
   scopus_eid: 2-s2.0-85173968651
   verification: verified
+  coauthor_inst: [umgo]
+  coauthor_source: publisher
 - type: book
   year: 2023
   title: Manajemen Backlink Konteks Webometrics
@@ -325,6 +359,8 @@
   pages: ''
   id: pub-2023-manajemen-backlink-konteks-webometrics
   topics: [scholcomm]
+  coauthor_inst: [unand]
+  coauthor_source: publisher
 - type: journal-article
   year: 2023
   title: 'Virtual land: Deciphering blockchain-based property transactions and their legal implications'
@@ -344,6 +380,8 @@
   verification: verified
   id: pub-2023-virtual-land-deciphering-blockchain-base
   topics: [cyber, business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: book
   year: 2022
   title: Buku Ajar Hukum Lingkungan
@@ -363,6 +401,8 @@
   issue: ''
   pages: ''
   id: pub-2022-buku-ajar-hukum-lingkungan
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: journal-article
   year: 2022
   title: Exploring the legal and policy implications of non-fungible tokens
@@ -403,6 +443,8 @@
   pages: ''
   id: pub-2022-standards-for-conducting-legal-due-dilig
   topics: [business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: book
   year: 2022
   title: Teknologi Blockchain dan Implementasinya
@@ -432,6 +474,9 @@
   doi: ''
   id: pub-2022-teknologi-blockchain-dan-implementasinya
   topics: [cyber]
+  coauthor_inst: [ugn, akba, polgan, stikom-indonesia, unimed, unai]
+  coauthor_source: book-biodata
+  coauthor_unknown: 2
 - type: journal-article
   year: 2021
   title: The Government of Indonesia's accountability against forest degradation due to deforestation based on the Paris Agreement to the United Nations Framework Convention on Climate Change
@@ -450,6 +495,8 @@
   issue: ''
   pages: ''
   id: pub-2021-the-government-of-indonesia-s-accountabi
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: journal-article
   year: 2021
   title: 'Unleashing the potential of DeFi: A comprehensive guide to maximizing rewards while mitigating risks'
@@ -488,6 +535,8 @@
   - scopus
   scopus_eid: 2-s2.0-85096680190
   verification: verified
+  coauthor_inst: [its]
+  coauthor_source: scopus
 - type: journal-article
   year: 2020
   title: 'Revolutionizing legal education: Embracing technology to equip students for success in the digital age'
@@ -525,6 +574,8 @@
   - scopus
   scopus_eid: 2-s2.0-85067832169
   verification: verified
+  coauthor_inst: [its]
+  coauthor_source: scopus
 - id: pub-2019-combination-base64-and-gost-algorithm-fo
   type: conference-paper
   title: Combination Base64 and GOST algorithm for security process
@@ -545,6 +596,8 @@
   - scopus
   scopus_eid: 2-s2.0-85077823902
   verification: verified
+  coauthor_inst: [unimap, unhan]
+  coauthor_source: scopus
 - type: journal-article
   year: 2019
   title: 'GO-PUB: Open-Select-Submit'
@@ -566,6 +619,8 @@
   issue: ''
   id: pub-2019-go-pub-open-select-submit
   topics: [scholcomm]
+  coauthor_inst: [itb, ugm, unwidha]
+  coauthor_source: publisher
 - id: pub-2019-gost-enhancement-key-processing-with-tri
   type: conference-paper
   title: GOST enhancement key processing with Triple Transposition Key
@@ -584,6 +639,8 @@
   - scopus
   scopus_eid: 2-s2.0-85077823478
   verification: verified
+  coauthor_inst: [unimap]
+  coauthor_source: scopus
 - id: pub-2019-index-group-optimization-based-on-automa
   type: conference-paper
   title: Index group optimization based on automatic clustering using K-Means genetic algorithm
@@ -602,6 +659,8 @@
   - scopus
   scopus_eid: 2-s2.0-85077814981
   verification: verified
+  coauthor_inst: []
+  coauthor_source: scopus
 - id: pub-2019-indonesian-experience-in-studying-capita
   type: journal-article
   title: 'Indonesian experience in studying capital structure of real estate firms: Applying finance theory to supply chain management'
@@ -620,6 +679,8 @@
   - scopus
   scopus_eid: 2-s2.0-85071562293
   verification: verified
+  coauthor_inst: []
+  coauthor_source: scopus
 - type: journal-article
   year: 2019
   title: 'Legal validity of grace period renewal of labour agreement in Indonesia: An example from PT. X in Sidoarjo'
@@ -641,6 +702,8 @@
   pages: ''
   id: pub-2019-legal-validity-of-grace-period-renewal-o
   topics: [business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - id: pub-2019-puzzle-game-solving-with-breadth-first-s
   type: conference-paper
   title: Puzzle game solving with breadth first search algorithm
@@ -661,6 +724,8 @@
   - scopus
   scopus_eid: 2-s2.0-85077818824
   verification: verified
+  coauthor_inst: [unimap, univ45-sby, stmik-ikmi]
+  coauthor_source: scopus
 - id: pub-2018-classification-of-indonesian-quote-on-tw
   type: conference-paper
   title: Classification of Indonesian quote on Twitter using Naïve Bayes
@@ -683,6 +748,8 @@
   - scopus
   scopus_eid: 2-s2.0-85041638406
   verification: verified
+  coauthor_inst: [stts, upi]
+  coauthor_source: scopus
 - id: pub-2018-effect-of-ginger-drinks-on-nausea-vomiti
   type: conference-paper
   title: Effect of Ginger Drinks on Nausea Vomiting in the First Trimester of Pregnancy
@@ -704,6 +771,8 @@
   - scopus
   scopus_eid: 2-s2.0-85041644956
   verification: verified
+  coauthor_inst: [upi]
+  coauthor_source: scopus
 - type: journal-article
   year: 2018
   title: 'Era baru publikasi di Indonesia: Status jurnal open access di Directory of Open Access Journal (DOAJ)'
@@ -731,6 +800,8 @@
   verification: verified
   id: pub-2018-era-baru-publikasi-di-indonesia-status-j
   topics: [scholcomm]
+  coauthor_inst: [itb, binus, unpad, iain-cirebon]
+  coauthor_source: publisher
 - id: pub-2018-green-chemistry-principles-an-alternativ
   type: conference-paper
   title: 'Green Chemistry Principles: An Alternative Approach to Practice Laboratory Safety and Health'
@@ -751,6 +822,8 @@
   - scopus
   scopus_eid: 2-s2.0-85041638497
   verification: verified
+  coauthor_inst: [upi]
+  coauthor_source: scopus
 - id: pub-2018-integration-telegram-bot-on-e-complaint
   type: conference-paper
   title: Integration Telegram Bot on E-Complaint Applications in College
@@ -772,6 +845,8 @@
   - scopus
   scopus_eid: 2-s2.0-85041683936
   verification: verified
+  coauthor_inst: [upi]
+  coauthor_source: scopus
 - id: pub-2018-the-law-of-zakah-for-indebted-company
   topics: [business]
   type: journal-article
@@ -793,6 +868,8 @@
   - scopus
   scopus_eid: 2-s2.0-85063284017
   verification: verified
+  coauthor_inst: [unair]
+  coauthor_source: scopus
 - id: pub-2018-the-shifting-of-village-autonomy-concept
   type: journal-article
   title: The shifting of village autonomy concept in Indonesia
@@ -810,6 +887,8 @@
   - scopus
   scopus_eid: 2-s2.0-85061528209
   verification: verified
+  coauthor_inst: []
+  coauthor_source: scopus
 - type: journal-article
   year: 2018
   title: Verlijden pada jabatan notaris di Indonesia (Bukti di Sidoarjo)
@@ -829,6 +908,8 @@
   verification: verified
   id: pub-2018-verlijden-pada-jabatan-notaris-di-indone
   topics: [business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: journal-article
   year: 2017
   title: Penerapan Open Science di Indonesia agar riset lebih terbuka, mudah diakses, dan meningkatkan dampak saintifik
@@ -858,6 +939,8 @@
   verification: verified
   id: pub-2017-penerapan-open-science-di-indonesia-agar
   topics: [scholcomm]
+  coauthor_inst: [itb, usyd, binus, untan, unpad, lipi, upi, ui, springer-nature-id]
+  coauthor_source: publisher
 - type: journal-article
   year: 2015
   title: Labour Rights Protection of Foreign Workers After Enactment of Law Number 6 of 2012 in Sidoarjo Regency
@@ -878,6 +961,8 @@
   verification: verified
   id: pub-2015-labour-rights-protection-of-foreign-work
   topics: [business]
+  coauthor_inst: []
+  coauthor_source: publisher
 - type: journal-article
   year: 2014
   title: The Authority of Notary as Public Official in The Making of Land Deed and Auction Minutes Deed According to The Law Number 30 of 2004 on Notary

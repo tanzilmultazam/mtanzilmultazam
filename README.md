@@ -159,6 +159,21 @@ Baris yang belum punya arsip Perma maupun Wayback otomatis berwarna oranye.
 2. Jalankan fungsi `setupBerita` sekali.
 3. Pilih Deploy → Manage deployments → ikon pensil → Version: New version → Deploy.
 
+## Kolaborasi penulisan (halaman Publikasi)
+
+Ringkasan di atas tab Publikasi (jumlah institusi rekan penulis, negara, dan karya dengan rekan penulis luar negeri) dihitung otomatis oleh `src/_data/coauthors.js` dari tiga field di setiap entri `publications.yml`:
+
+```yaml
+  coauthor_inst: [tstu, fergana-su]   # kunci di institutions.yml, sesuai afiliasi yang tercetak di karya
+  coauthor_source: scopus             # scopus | publisher | book-biodata
+  coauthor_unknown: 2                 # opsional: rekan penulis yang afiliasinya tidak tercantum
+```
+
+- UMSIDA dan afiliasi lain yang Bapak cantumkan sendiri pada karya itu (misalnya RJI) tidak dimasukkan.
+- `[]` berarti semua rekan penulis dari UMSIDA. Karya tunggal tidak diberi field ini.
+- Kampus cabang dihitung sebagai universitas induknya.
+- Afiliasi diambil dari karya yang terbit, bukan afiliasi rekan penulis saat ini.
+
 ## Dua bahasa
 
 Situs tersedia dalam bahasa Inggris (`/`) dan Indonesia (`/id/`), dengan tombol **ID/EN** di menu. Keduanya dibangun dari data yang sama.

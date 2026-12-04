@@ -343,3 +343,15 @@ focus_latest: { en: "Latest talk:", id: "Kegiatan terbaru:" }
 publisher_site: { en: "Publisher's page", id: "Laman penerbit" }
 press_see_award: { en: "See the award", id: "Lihat penghargaannya" }
 award_source: { en: "Announcement", id: "Pengumuman" }
+
+# Co-authorship summary on the Publications page
+collab_title: { en: "Co-authorship", id: "Kolaborasi penulisan" }
+collab_inst: { en: "co-authors' institutions", id: "institusi rekan penulis" }
+collab_countries: { en: "countries", id: "negara" }
+collab_abroad: { en: "outside Indonesia", id: "di luar Indonesia" }
+collab_intl: { en: "works with co-authors abroad", id: "karya dengan rekan penulis luar negeri" }
+collab_show: { en: "Institutions by country", id: "Institusi menurut negara" }
+collab_works: { en: "{n} work(s)", id: "{n} karya" }
+collab_method: { en: "Counted from the {n} works written with co-authors, using the affiliations printed in each work (Scopus, the publisher's page, or the author biographies in a book). My own institutions are not counted; a branch counts as its university.", id: "Dihitung dari {n} karya yang ditulis bersama rekan penulis, berdasarkan afiliasi yang tercetak pada tiap karya (Scopus, laman penerbit, atau biodata penulis dalam buku). Institusi saya sendiri tidak dihitung; kampus cabang dihitung sebagai universitas induknya." }
+collab_unknown: { en: "The source gives no affiliation for {n} co-author(s); they are not counted.", id: "Sumbernya tidak mencantumkan afiliasi {n} rekan penulis; mereka tidak dihitung." }
+collab_item: { en: "Co-authors from", id: "Rekan penulis dari" }

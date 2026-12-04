@@ -656,3 +656,15 @@ a.type-tag { text-decoration: none; }
 
 .svc-stats-areas strong { color: var(--tile); }
 #institutions > h3:first-child { margin-top: 2rem; }
+
+/* Co-authorship summary (Publications) */
+.collab { margin-bottom: 2rem; }
+.collab h2 { margin-top: 0; }
+.collab .svc-stats { margin-bottom: 1rem; }
+.collab-list summary { cursor: pointer; font-weight: 600; color: var(--lapis); }
+.collab-country { font-size: 1rem; margin: 1rem 0 0.4rem; display: flex; align-items: center; gap: 0.4rem; }
+.collab-inst { margin: 0; padding-left: 1.2rem; columns: 2 22rem; column-gap: 2rem; }
+.collab-inst li { break-inside: avoid; margin-bottom: 0.25rem; }
+.collab-works { color: var(--muted); font-size: 0.9em; }
+.pub-collab { margin: 0.2rem 0 0; font-size: 0.88rem; color: var(--muted); }
+.pub-collab .flag { width: 16px; height: 12px; vertical-align: -1px; }

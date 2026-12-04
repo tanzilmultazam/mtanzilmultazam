@@ -13,6 +13,7 @@ UZ: { en: Uzbekistan, id: Uzbekistan, iso_n3: "860" }
 # Countries of institutions only (not places visited)
 BE: { en: Belgium, id: Belgia, iso_n3: "056" }
 BG: { en: Bulgaria, id: Bulgaria, iso_n3: "100" }
+AU: { en: Australia, id: Australia, iso_n3: "036" }
 FR: { en: France, id: Prancis, iso_n3: "250" }
 IE: { en: Ireland, id: Irlandia, iso_n3: "372" }
 PL: { en: Poland, id: Polandia, iso_n3: "616" }
