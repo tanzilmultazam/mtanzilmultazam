@@ -29,8 +29,10 @@
   date: '2024-11'
   cities:
   - Samarkand
-  title: Award from the Samarkand Branch of Tashkent State University of Economics for work through the Silkroad Research Network
-  title_id: Penghargaan dari Samarkand Branch of Tashkent State University of Economics atas kontribusi melalui Silkroad Research Network
+  title: Silkroad Research Network delegation visit to the Samarkand Branch of Tashkent State University of Economics
+  title_id: Kunjungan delegasi Silkroad Research Network ke Samarkand Branch of Tashkent State University of Economics
+  summary: Led a delegation of Indonesian universities and received the university's international award (18 November 2024); see Honours and awards.
+  summary_id: Memimpin delegasi universitas Indonesia dan menerima penghargaan internasional dari universitas tersebut (18 November 2024); lihat Penghargaan dan gelar kehormatan.
   url: https://library.umsida.ac.id/direktur-perpustakaan-universitas-muhammadiyah-sidoarjo-terima-penghargaan-internasional-dari-samarkand-branch-of-tashkent-state-university-of-economics/
 - id: visit-2026-08-crossref
   inst: [crossref, tstu]

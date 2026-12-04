@@ -113,6 +113,17 @@ awards:
     note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
     note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 September 2026 (Protokol No. 1).
     sources: [attestat]
+  - id: award-2024-tsue-samarkand
+    inst: [tsue]
+    title: International award
+    title_id: Penghargaan internasional
+    org: Samarkand Branch of Tashkent State University of Economics, Uzbekistan
+    year: 2024
+    date: 2024-11
+    note: Presented on 18 November 2024 for advancing education and scientific research in Central Asia through the Silkroad Research Network.
+    note_id: Diserahkan pada 18 November 2024 atas kontribusi memajukan pendidikan dan riset ilmiah di Asia Tengah melalui Silkroad Research Network.
+    url: https://library.umsida.ac.id/direktur-perpustakaan-universitas-muhammadiyah-sidoarjo-terima-penghargaan-internasional-dari-samarkand-branch-of-tashkent-state-university-of-economics/
+    sources: [laman-perpustakaan-2024-11-18]
   - id: award-2022-hsbc-psf-recognition
     inst: [hsbc, psf, sampoerna-univ]
     title: Letter of Recognition, HSBC-PSF Project
