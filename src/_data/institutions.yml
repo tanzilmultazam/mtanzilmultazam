@@ -123,11 +123,11 @@ bnpt: { name: "Badan Nasional Penanggulangan Terorisme", name_en: "National Coun
 aml-academy: { name: "AML Academy", type: gov, country: KZ }
 history-museum-uz: { name: "State Museum of History of Uzbekistan", type: gov, country: UZ }
 icar-iihr: { name: "ICAR-Indian Institute of Horticultural Research", type: gov, country: IN }
+sph: { name: "Society for Promotion of Horticulture", type: assoc, country: IN }
 
 # --- Associations ---
 silkroad-rn: { name: "Silkroad Research Network", type: assoc, country: ID, own: true }
 rji: { name: "Relawan Jurnal Indonesia", type: assoc, country: ID }
-unesco: { name: "UNESCO", type: intl, country: FR }
 apjhi: { name: "Asosiasi Pengelola Jurnal Hukum Indonesia", type: assoc, country: ID }
 adei: { name: "Asosiasi Dewan Editor Indonesia", type: assoc, country: ID }
 aptisi: { name: "Asosiasi Perguruan Tinggi Swasta Indonesia (APTISI)", type: assoc, country: ID }

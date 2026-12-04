@@ -16,7 +16,6 @@ BG: { en: Bulgaria, id: Bulgaria, iso_n3: "100" }
 IE: { en: Ireland, id: Irlandia, iso_n3: "372" }
 PL: { en: Poland, id: Polandia, iso_n3: "616" }
 CA: { en: Canada, id: Kanada, iso_n3: "124" }
-FR: { en: France, id: Prancis, iso_n3: "250" }
 GB: { en: United Kingdom, id: Britania Raya, iso_n3: "826" }
 KR: { en: South Korea, id: Korea Selatan, iso_n3: "410" }
 US: { en: United States, id: Amerika Serikat, iso_n3: "840" }

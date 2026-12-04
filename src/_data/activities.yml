@@ -257,8 +257,11 @@
   - press-2026-03-muhammadiyah-kripto
 - id: act-arsip-8
   topics: [scholcomm]
-  inst: [icar-iihr]
-  funded_by: [unesco, rji]
+  inst: [sph, icar-iihr]
+  # Flight paid by Relawan Jurnal Indonesia; accommodation and local transport by the summit's
+  # organisers and sponsors (diamondoasummit.org: lead organiser Society for Promotion of Horticulture;
+  # sponsors include the Gates Foundation, ANR and cOAlition S). Which sponsor covered which cost is not stated.
+  funded_by: [rji, sph]
   archive_id: '8'
   type: invited-talk
   scope: international
