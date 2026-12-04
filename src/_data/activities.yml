@@ -94,10 +94,10 @@
   archive_id: '2'
   type: workshop
   scope: national
-  title: Standar Pengelolaan Jurnal Ilmiah
-  title_en: Standards for scholarly journal management
+  title: 'Standar tata kelola jurnal ilmiah (Permendiktisaintek No. 9 Tahun 2026) dan AI dalam akreditasi jurnal'
+  title_en: 'Standards for scholarly journal management (Ministerial Regulation No. 9 of 2026) and AI in journal accreditation'
   event: Workshop Pengelolaan Jurnal Ilmiah bagi Editor Jurnal FISIB Universitas Trunojoyo Madura
-  host: Universitas Trunojoyo Madura
+  host: Fakultas Ilmu Sosial dan Ilmu Budaya, Universitas Trunojoyo Madura
   date: '2026-07-30'
   city: Bangkalan
   countries:
@@ -105,6 +105,10 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-fisib-utm-2026
+  - tor-fisib-utm-2026
+  - surat-tugas-umsida-2725-2026
+  - sertifikat-fisib-utm-2026
 - id: act-arsip-3
   topics: [cyber, business]
   inst: [ojk, muhammadiyah]
@@ -131,10 +135,10 @@
   archive_id: '4'
   type: workshop
   scope: national
-  title: Indeksasi Scopus dan bedah jurnal
-  title_en: Scopus indexing and journal review
+  title: Indeksasi Scopus, bedah jurnal secara teknis, dan audit mandiri kesiapan Scopus
+  title_en: Scopus indexing, technical journal review and a self-audit of Scopus readiness
   event: Workshop dan Pendampingan Indeksasi Scopus bagi Jurnal di Universitas Brawijaya
-  host: Universitas Brawijaya, Malang
+  host: Pusat Publikasi Ilmiah dan Ketahanan Jurnal, Direktorat Riset dan Pengabdian kepada Masyarakat, Universitas Brawijaya
   date: '2026-06-24'
   city: Malang
   countries:
@@ -143,6 +147,8 @@
   sources:
   - arsip-peta-2026
   - undangan-ub-scopus-2026
+  - surat-tugas-umsida-1590-2026
+  - laporan-workshop-scopus-ub-2026
 - id: act-arsip-5
   topics: [scholcomm]
   inst: [smu, crossref, doaj, pkp]
@@ -160,6 +166,8 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - invitation-force2026-2026-03-30
+  - surat-tugas-umsida-1239-2026
   - konfirmasi-email-pembiayaan
   - flyer-force2026-panel
 - id: act-arsip-t10
@@ -181,20 +189,25 @@
   - arsip-peta-2026
 - id: act-arsip-6
   topics: [scholcomm]
-  inst: [ky]
+  inst: [ky, apjhi]
+  funded_by: [ky]
   archive_id: '6'
-  type: meeting
-  scope: international
-  title: 'Bedah Jurnal Yudisial: Koordinasi dan Persiapan Akreditasi'
-  title_en: 'Journal review for Jurnal Yudisial: coordination and accreditation preparation'
-  event: Koordinasi dan Konsultasi Persiapan Akreditasi Jurnal Yudisial
-  host: Komisi Yudisial
+  type: workshop
+  scope: national
+  title: 'Reviu OJS dan penilaian substansi: persiapan akreditasi Jurnal Yudisial'
+  title_en: 'OJS review and substance assessment: preparing Jurnal Yudisial for accreditation'
+  event: Koordinasi dan Konsultasi Persiapan Akreditasi Jurnal Yudisial dengan APJHI (6–7 April 2026), sebagai perwakilan APJHI
+  host: Pusat Analisis dan Layanan Informasi, Komisi Yudisial Republik Indonesia
   date: '2026-04-07'
+  city: Depok
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - sprin-ky-76-2026
+  - surat-tugas-umsida-1254-2026
+  - jadwal-ky-2026-04-07
 - id: act-2026-04-gls
   topics: [scholcomm]
   type: invited-talk
@@ -244,14 +257,18 @@
   - press-2026-03-muhammadiyah-kripto
 - id: act-arsip-8
   topics: [scholcomm]
-  inst: [icar-iihr]
+  inst: [sph, icar-iihr]
+  # Flight paid by Relawan Jurnal Indonesia; accommodation and local transport by the summit's
+  # organisers and sponsors (diamondoasummit.org: lead organiser Society for Promotion of Horticulture;
+  # sponsors include the Gates Foundation, ANR and cOAlition S). Which sponsor covered which cost is not stated.
+  funded_by: [rji, sph]
   archive_id: '8'
   type: invited-talk
   scope: international
   title: Building a Sustainable, High-Integrity, Article-Centric Diamond Open Access Ecosystem
-  event: 3rd Global Summit on Diamond Open Access
+  event: '3rd Global Summit on Diamond Open Access (after Toluca 2023 and Cape Town 2024), panellist in Plenary 3 "Building, Supporting and Sustaining Diamond OA Infrastructure", as Supervisor of Relawan Jurnal Indonesia'
   host: UNESCO-ICAR-Indian Institute of Horticultural Research, India
-  date: '2026-02-02'
+  date: '2026-02-04'   # Plenary 3, 09:30–11:00; the summit ran 2–6 February 2026
   city: Bengaluru
   countries:
   - IN
@@ -260,6 +277,10 @@
   url: https://diamondoasummit.org/venue-details/
   sources:
   - arsip-peta-2026
+  - surat-tugas-umsida-089-2025
+  - laporan-global-summit-diamond-oa-2026
+  - undangan-diamond-oa-2025-12-31
+  - programme-diamond-oa-bengaluru-2026
 - id: act-arsip-9
   topics: [scholcomm]
   inst: [charleston]
@@ -731,14 +752,17 @@
 - id: act-arsip-t05
   topics: [scholcomm]
   inst: [uaemex]
-  funded_by: [science-europe]
+  # Invitation of 25 Sep 2023 (Johan Rooryck, on behalf of the organising committee): cOAlition S fully
+  # covers travel, accommodation and subsistence. cOAlition S is hosted by the European Science Foundation.
+  # The activity report names ESF, Science Europe and cOAlition S; the invitation is the stronger source.
+  funded_by: [coalition-s]
   archive_id: T05
   type: invited-talk
   scope: international
   title: Governance and Global Federation of Diamond Open Access
-  event: Panelis Global Summit on Diamond Open Access
+  event: 'Invited speaker, as Head of Library, Universitas Muhammadiyah Sidoarjo, in the plenary "Governance and Global Federation of Diamond Open Access", moderated by UNESCO, with Lyrasis, Érudit, SciELO and cOAlition S, presenting "Govern Diamond Open Access: Indonesia Case", 2nd Diamond Open Access Conference (25–26 October), part of the Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)'
   host: Universidad Autónoma del Estado de México
-  date: '2023-10-26'
+  date: '2023-10-26'   # plenary at 14.30 CST; the summit ran 23–27 October 2023
   city: Toluca
   countries:
   - MX
@@ -747,6 +771,9 @@
   sources:
   - arsip-peta-2026
   - konfirmasi-email-pembiayaan
+  - laporan-global-summit-diamond-oa-toluca-2023
+  - programme-diamond-oa-toluca-2023
+  - undangan-diamond-oa-toluca-2023-09-25
 - id: act-arsip-t04
   topics: [scholcomm]
   inst: [uinjkt, rji]
@@ -1867,19 +1894,32 @@
   countries: [ID]
   mode: null
   sources: [undangan-putm-2026]
+- id: act-2026-11-eagi-readings
+  topics: [cyber, business]
+  inst: [eagi]
+  type: keynote
+  scope: international
+  title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
+  event: 'Key speaker, presenter and panellist, international conference "Kussayinov Readings: Science, Innovation and Artificial Intelligence"'
+  host: A.K. Kussayinov Eurasian Humanities Institute
+  date: '2026-11-20'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  sources: [laporan-kussayinov-readings-2026, materi-konferensi-kussayinov-readings-2026]
 - id: act-2026-11-eagi-lecture
   topics: [cyber, business]
   inst: [eagi]
   type: lecture
   scope: international
-  title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
-  event: Guest lecture during an academic visit, 16–22 November 2026
+  title: 'Governing the Artificial Intelligence Economy: Law, Innovation and Human Accountability'
+  event: Guest lecture for students, during an academic visit, 16–22 November 2026
   host: A.K. Kussayinov Eurasian Humanities Institute
-  date: '2026-11'
+  date: '2026-11-19'
   city: Astana
   countries: [KZ]
   mode: null
-  sources: [sertifikat-eagi-2026]
+  sources: [sertifikat-eagi-2026, laporan-kussayinov-readings-2026, jadwal-guest-lecture-2026]
 - id: act-2026-11-eagi-roundtable
   topics: [business, cyber]
   inst: [eagi]
@@ -1888,11 +1928,11 @@
   title: 'When AI Does Business: Who Is Legally Responsible?'
   event: 'Round table "Education Without Borders: A Dialogue Between the Universities of Kazakhstan, China, and Indonesia"'
   host: A.K. Kussayinov Eurasian Humanities Institute
-  date: '2026-11'
+  date: '2026-11-20'
   city: Astana
   countries: [KZ]
-  mode: null
-  sources: [sertifikat-eagi-2026]
+  mode: hybrid   # the schedule gives a Zoom link alongside the Small Conference Hall
+  sources: [sertifikat-eagi-2026, laporan-kussayinov-readings-2026, jadwal-guest-lecture-2026]
 
 - id: act-2024-10-eagi-lecture
   topics: [scholcomm]

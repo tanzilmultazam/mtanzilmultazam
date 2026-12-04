@@ -36,9 +36,14 @@ eleventyComputed:
     <h2>{{ i18n.honours[lang] }}</h2>
     <ol class="role-list">
       {%- for a in funding.awards %}
-      <li class="role">
+      <li class="role" id="{{ a.id }}">
         <p class="role-period">{{ (a.date or a.year) | date(lang) }}</p>
-        <div><p class="role-title">{{ a | tr("title", lang) }}</p><p class="role-org">{{ a.org }}</p>{% set n = a | tr("note", lang) %}{% if n %}<p class="role-note">{{ n }}</p>{% endif %}</div>
+        <div><p class="role-title">{{ a | tr("title", lang) }}</p><p class="role-org">{{ a.org }}</p>{% set n = a | tr("note", lang) %}{% if n %}<p class="role-note">{{ n }}</p>{% endif %}
+          {%- set apress = [] %}{% for pr in coverage.items %}{% if pr.award and (a.id in pr.award) %}{% set apress = (apress.push(pr), apress) %}{% endif %}{% endfor %}
+          {%- if a.url or apress.length %}<p class="role-note">
+            {%- if a.url %}<a class="pid" href="{{ a.url }}">{{ i18n.award_source[lang] }}</a>{% endif %}
+            {%- for pr in apress %} <a class="badge badge-press" href="{{ '/photos/' | lurl(lang) }}#{{ pr.id }}">{{ i18n.press_badge[lang] | fmt({ x: pr.outlet }) }}</a>{% endfor %}
+          </p>{% endif %}</div>
       </li>
       {%- endfor %}
     </ol>

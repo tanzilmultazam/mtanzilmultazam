@@ -2,6 +2,34 @@
 # NAME.jpg (1600 px) and NAME-640.jpg (thumbnail), with location data removed.
 # kind: event (on stage, at work; shown on the talk card) or candid (between sessions; gallery only).
 # Link a photo to activity: <id> or visit: <id>. credit: who took it, when it was not you.
+- file: 2023-10-toluca-diamond-oa-plenary
+  activity: act-arsip-t05
+  kind: event
+  date: '2023-10-26'
+  city: Toluca
+  caption: 'Presenting "Govern Diamond Open Access: Indonesia Case" in the governance plenary of the Global Summit on Diamond Open Access'
+  caption_id: 'Memaparkan "Govern Diamond Open Access: Indonesia Case" di sesi pleno tata kelola Global Summit on Diamond Open Access'
+- file: 2023-10-toluca-uaemex-library
+  visit: visit-2023-10-uaemex-library
+  kind: event
+  date: '2023-10-25'
+  city: Toluca
+  caption: Presenting a UMSIDA memento to the library of Universidad Autónoma del Estado de México
+  caption_id: Menyerahkan cendera mata UMSIDA kepada perpustakaan Universidad Autónoma del Estado de México
+- file: 2023-10-mexico-city-kbri-umsida
+  visit: visit-2023-10-mexico-embassy
+  kind: event
+  date: '2023-10-27'
+  city: Kota Meksiko
+  caption: Presenting a UMSIDA memento to the Indonesian Embassy in Mexico City
+  caption_id: Menyerahkan cendera mata UMSIDA kepada KBRI Mexico City
+- file: 2023-10-mexico-city-kbri-gift
+  visit: visit-2023-10-mexico-embassy
+  kind: candid
+  date: '2023-10-27'
+  city: Kota Meksiko
+  caption: Receiving a memento from the Indonesian Embassy in Mexico City for UMSIDA
+  caption_id: Menerima cendera mata dari KBRI Mexico City untuk UMSIDA
 - file: 2026-02-bengaluru-diamond-oa
   activity: act-arsip-8
   kind: event
@@ -111,3 +139,80 @@
   city: Astana
   caption: Signing the library MoA with Alem University's founder, Gulmira Kurganbaeva, in Astana
   caption_id: Penandatanganan MoA perpustakaan bersama pendiri Alem University, Gulmira Kurganbaeva, di Astana
+- file: 2024-11-samarkand-tsue-award
+  visit: visit-2024-11-samarkand-award
+  kind: event
+  date: '2024-11-18'
+  city: Samarkand
+  caption: Receiving the international award of the Samarkand Branch of Tashkent State University of Economics from Vice Rector Prof. Dr. Farhod Ahrorov
+  caption_id: Menerima penghargaan internasional Samarkand Branch of Tashkent State University of Economics dari Wakil Rektor Prof. Dr. Farhod Ahrorov
+- file: 2024-11-samarkand-tsue-panel
+  visit: visit-2024-11-samarkand-award
+  kind: event
+  date: '2024-11-18'
+  city: Samarkand
+  caption: Speaking for the Silkroad Research Network delegation at the Samarkand Branch of Tashkent State University of Economics
+  caption_id: Berbicara mewakili delegasi Silkroad Research Network di Samarkand Branch of Tashkent State University of Economics
+- file: 2024-11-samarkand-tsue-arrival
+  visit: visit-2024-11-samarkand-award
+  kind: candid
+  date: '2024-11-18'
+  city: Samarkand
+  caption: In conversation with Vice Rector Prof. Dr. Farhod Ahrorov on the campus of the Samarkand Branch of Tashkent State University of Economics
+  caption_id: Berdiskusi dengan Wakil Rektor Prof. Dr. Farhod Ahrorov di kampus Samarkand Branch of Tashkent State University of Economics
+- file: 2026-11-astana-eagi-lecture
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: Guest lecture on governing the AI economy for students of the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Kuliah tamu tentang tata kelola ekonomi kecerdasan artifisial bagi mahasiswa A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-11-astana-eagi-group
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: With students and speakers after the guest lecture at the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Bersama mahasiswa dan narasumber setelah kuliah tamu di A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-06-singapore-force2026-talk
+  activity: act-arsip-5
+  kind: event
+  date: '2026-06-04'
+  city: Singapura
+  caption: Opening the FORCE2026 panel on open scholarly infrastructure in Asia with the Indonesian case, Singapore Management University
+  caption_id: Membuka panel FORCE2026 tentang infrastruktur ilmiah terbuka di Asia dengan kasus Indonesia, Singapore Management University
+- file: 2026-06-singapore-force2026-panel
+  activity: act-arsip-5
+  kind: event
+  date: '2026-06-04'
+  city: Singapura
+  caption: FORCE2026 panel with Crossref, Sin-Chn Scientific Press, PKP and DOAJ, Ngee Ann Kongsi Auditorium
+  caption_id: Panel FORCE2026 bersama Crossref, Sin-Chn Scientific Press, PKP, dan DOAJ di Ngee Ann Kongsi Auditorium
+- file: 2026-06-singapore-force2026-panelists
+  activity: act-arsip-5
+  kind: candid
+  date: '2026-06-04'
+  city: Singapura
+  caption: With fellow panellists after the FORCE2026 session
+  caption_id: Bersama sesama panelis setelah sesi FORCE2026
+- file: 2026-07-bangkalan-fisib-utm-talk
+  activity: act-arsip-2
+  kind: event
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: Speaking at the journal management workshop for FISIB editors, Universitas Trunojoyo Madura
+  caption_id: Menjadi narasumber Workshop Pengelolaan Jurnal Ilmiah bagi editor jurnal FISIB, Universitas Trunojoyo Madura
+- file: 2026-07-bangkalan-fisib-utm-group
+  activity: act-arsip-2
+  kind: event
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: With the editors of FISIB journals after the workshop
+  caption_id: Bersama para editor jurnal FISIB setelah workshop
+- file: 2026-07-bangkalan-fisib-utm-plaque
+  activity: act-arsip-2
+  kind: candid
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: Receiving a token of appreciation from FISIB, Universitas Trunojoyo Madura
+  caption_id: Menerima cenderamata dari FISIB Universitas Trunojoyo Madura

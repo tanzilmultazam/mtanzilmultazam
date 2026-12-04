@@ -5,6 +5,20 @@
 #   interdisciplinary work. The Publications page has one tab per area.
 # verification: verified (DOI/Scopus/publisher) | self-reported
 
+- id: pub-2026-governing-the-ai-economy
+  topics: [cyber, business]
+  type: conference-paper
+  title: 'Governing the AI economy: Law, innovation, and human responsibility'
+  authors:
+  - Multazam, M. T.
+  container: 'Materials of the International Scientific and Practical Conference "Kussayinov Readings: Science, Innovation and Artificial Intelligence"'
+  publisher: A.K. Kussayinov Eurasian Humanities Institute
+  year: 2026
+  pages: 584–588
+  status: published
+  sources:
+  - proceedings-table-of-contents
+  verification: unverified
 - id: pub-2026-cyberstalking-in-mobile-repair-services
   topics: [cyber]
   type: conference-paper

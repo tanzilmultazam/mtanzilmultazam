@@ -7,9 +7,18 @@
   - Kota Meksiko
   title: Meeting at the Embassy of the Republic of Indonesia in Mexico City on academic activities and future cooperation
   title_id: Pertemuan di KBRI Mexico City tentang kegiatan akademik dan peluang kerja sama
-  summary: Meeting on 27 October 2023 with Minister Counsellors Bimo Ariawan and Anggraeni Widiastuti of the Indonesian Embassy accredited to Mexico, El Salvador, Belize and Guatemala.
-  summary_id: Pertemuan pada 27 Oktober 2023 dengan Minister Counsellor Bimo Ariawan dan Anggraeni Widiastuti dari KBRI untuk Meksiko, El Salvador, Belize, dan Guatemala.
+  summary: Meeting on 27 October 2023 with Minister Counsellors Bimo Ariawan and Anggraeni Widiastuti of the Indonesian Embassy accredited to Mexico, El Salvador, Belize and Guatemala, reporting on the academic activities in Mexico and on Indonesians in academia there, closing with an exchange of mementos.
+  summary_id: Pertemuan pada 27 Oktober 2023 dengan Minister Counsellor Bimo Ariawan dan Anggraeni Widiastuti dari KBRI untuk Meksiko, El Salvador, Belize, dan Guatemala, berisi laporan kegiatan akademik di Meksiko dan diskusi tentang kegiatan akademik warga Indonesia di sana, diakhiri pertukaran cendera mata.
   url: https://library.umsida.ac.id/pertemuan-kepala-perpustakaan-umsida-dengan-kedubes-ri-di-mexico-city-berbuah-diskusi-produktif/
+- id: visit-2023-10-uaemex-library
+  inst: [uaemex]
+  date: '2023-10'
+  cities:
+  - Toluca
+  title: Exploratory talks on library cooperation with the library of Universidad Autónoma del Estado de México
+  title_id: Penjajakan kerja sama dengan perpustakaan Universidad Autónoma del Estado de México
+  summary: On 25 October 2023, alongside the Global Summit on Diamond Open Access, on sharing library management experience and possible cooperation between the two libraries.
+  summary_id: Pada 25 Oktober 2023, di sela Global Summit on Diamond Open Access, tentang berbagi pengalaman pengelolaan perpustakaan dan peluang kerja sama antarperpustakaan.
 - id: visit-2023-08-silkroad
   inst: [samsu, zarmed, silkroad-univ, tsue, tuit, buxdu, tsuc]
   date: '2023-08'
@@ -29,8 +38,10 @@
   date: '2024-11'
   cities:
   - Samarkand
-  title: Award from the Samarkand Branch of Tashkent State University of Economics for work through the Silkroad Research Network
-  title_id: Penghargaan dari Samarkand Branch of Tashkent State University of Economics atas kontribusi melalui Silkroad Research Network
+  title: Silkroad Research Network delegation visit to the Samarkand Branch of Tashkent State University of Economics
+  title_id: Kunjungan delegasi Silkroad Research Network ke Samarkand Branch of Tashkent State University of Economics
+  summary: Led a delegation of Indonesian universities and received the university's international award (18 November 2024); see Honours and awards.
+  summary_id: Memimpin delegasi universitas Indonesia dan menerima penghargaan internasional dari universitas tersebut (18 November 2024); lihat Penghargaan dan gelar kehormatan.
   url: https://library.umsida.ac.id/direktur-perpustakaan-universitas-muhammadiyah-sidoarjo-terima-penghargaan-internasional-dari-samarkand-branch-of-tashkent-state-university-of-economics/
 - id: visit-2026-08-crossref
   inst: [crossref, tstu]
@@ -117,13 +128,6 @@
   title: MoA with Kokshetau University named after Abai Myrzakhmetov and a briefing for the leadership of Ualikhanov University.
   title_id: MoA dengan Kokshetau University Abai Myrzakhmetov dan pemaparan skema kolaborasi kepada pimpinan Ualikhanov University.
   url: https://library.umsida.ac.id/perpustakaan-umsida-jalin-kerjasama-dengan-universitas-di-kokshetau-perkuat-literasi-ilmiah-di-wilayah-utara-kazakhstan/
-- id: visit-2025-09-khujand
-  inst: [tsuc]
-  date: '2025-09'
-  cities:
-  - Khujand
-  title: Certificate of appreciation from IET TSUC for journal mentoring and academic partnership
-  title_id: Sertifikat apresiasi dari IET TSUC atas pendampingan jurnal dan kemitraan akademik
 - id: visit-2024-11-makassar
   inst: [stiem-bongaya]
   date: '2024-11'

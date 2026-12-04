@@ -123,6 +123,7 @@ bnpt: { name: "Badan Nasional Penanggulangan Terorisme", name_en: "National Coun
 aml-academy: { name: "AML Academy", type: gov, country: KZ }
 history-museum-uz: { name: "State Museum of History of Uzbekistan", type: gov, country: UZ }
 icar-iihr: { name: "ICAR-Indian Institute of Horticultural Research", type: gov, country: IN }
+sph: { name: "Society for Promotion of Horticulture", type: assoc, country: IN }
 
 # --- Associations ---
 silkroad-rn: { name: "Silkroad Research Network", type: assoc, country: ID, own: true }
@@ -139,6 +140,7 @@ lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country:
 # --- International ---
 eu-eacea: { name: "European Union, through the European Education and Culture Executive Agency (EACEA)", type: intl, country: BE }
 science-europe: { name: "Science Europe", type: intl, country: BE }
+coalition-s: { name: "cOAlition S (bernaung di European Science Foundation)", name_en: "cOAlition S (hosted by the European Science Foundation)", type: intl, country: FR }
 crossref: { name: "Crossref", type: intl, country: US }
 doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB }
 orcid: { name: "ORCID", type: intl, country: US }

@@ -99,20 +99,44 @@ awards:
     title_id: Honorary Professor (gelar kehormatan)
     org: Esil University, Astana, Kazakhstan
     year: 2026
-    date: 2026-10
-    note: Conferred by decision of the Academic Council, 1 October 2026 (Minutes No. 2).
-    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 Oktober 2026 (Risalah No. 2).
-    sources: [diploma]
+    date: 2026-11
+    note: Conferred in Astana on 18 November 2026, by decision of the Academic Council of 1 October 2026 (Minutes No. 2).
+    note_id: Diserahkan di Astana pada 18 November 2026, berdasarkan keputusan Dewan Akademik 1 Oktober 2026 (Risalah No. 2).
+    url: https://umsida.ac.id/dosen-umsida-raih-2-gelar-honorary-professor/
+    sources: [diploma, umsida-news-2026-11-25]
   - id: honor-2026-eagi
     inst: [eagi]
     title: Honorary Professor
     title_id: Honorary Professor (gelar kehormatan)
     org: A.K. Kussayinov Eurasian Humanities Institute, Astana, Kazakhstan
     year: 2026
-    date: 2026-09
-    note: Conferred by decision of the Academic Council, 1 September 2026 (Protocol No. 1).
-    note_id: Dianugerahkan berdasarkan keputusan Dewan Akademik, 1 September 2026 (Protokol No. 1).
-    sources: [attestat]
+    date: 2026-11
+    note: Conferred in Astana on 20 November 2026, by decision of the Academic Council of 1 September 2026 (Protocol No. 1).
+    note_id: Diserahkan di Astana pada 20 November 2026, berdasarkan keputusan Dewan Akademik 1 September 2026 (Protokol No. 1).
+    url: https://umsida.ac.id/dosen-umsida-raih-2-gelar-honorary-professor/
+    sources: [attestat, umsida-news-2026-11-25]
+  - id: award-2025-iet-tsuc
+    inst: [tsuc]
+    title: Certificate of Appreciation
+    title_id: Certificate of Appreciation (sertifikat apresiasi)
+    org: Institute of Economy and Trade, Tajik State University of Commerce, Khujand, Tajikistan
+    year: 2025
+    date: 2025-09
+    note: Signed by the Director, Jalilzoda Abdurashit Abdukhamidovich, for guiding the development of the institute's scientific journal and strengthening academic ties between Indonesia and Tajikistan.
+    note_id: Ditandatangani Direktur, Jalilzoda Abdurashit Abdukhamidovich, atas arahan dalam pengembangan jurnal ilmiah institut dan penguatan jejaring akademik Indonesia–Tajikistan.
+    url: https://library.umsida.ac.id/direktur-perpustakaan-umsida-raih-apresiasi-internasional-dari-tajikistan/
+    sources: [laman-perpustakaan-2025-09-12]
+  - id: award-2024-tsue-samarkand
+    inst: [tsue]
+    title: International award
+    title_id: Penghargaan internasional
+    org: Samarkand Branch of Tashkent State University of Economics, Uzbekistan
+    year: 2024
+    date: 2024-11
+    note: Presented on 18 November 2024 by Vice Rector Prof. Dr. Farhod Ahrorov, for advancing education and scientific research in Central Asia through the Silkroad Research Network.
+    note_id: Diserahkan pada 18 November 2024 oleh Wakil Rektor Prof. Dr. Farhod Ahrorov, atas kontribusi memajukan pendidikan dan riset ilmiah di Asia Tengah melalui Silkroad Research Network.
+    url: https://library.umsida.ac.id/direktur-perpustakaan-universitas-muhammadiyah-sidoarjo-terima-penghargaan-internasional-dari-samarkand-branch-of-tashkent-state-university-of-economics/
+    sources: [laman-perpustakaan-2024-11-18]
   - id: award-2022-hsbc-psf-recognition
     inst: [hsbc, psf, sampoerna-univ]
     title: Letter of Recognition, HSBC-PSF Project

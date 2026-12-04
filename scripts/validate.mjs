@@ -171,6 +171,7 @@ for (const pr of load("press.yml") ?? []) {
   if (!["organization", "media", "institution", "blog"].includes(pr.outlet_type)) err("press.yml", pr.id, `unknown outlet_type "${pr.outlet_type}"`);
   if (typeof pr.date !== "string" || !DAY.test(pr.date)) err("press.yml", pr.id, "date must be quoted 'YYYY-MM-DD' (or 'YYYY-MM' when the page shows no day)");
   if (pr.activity && !actIdSet.has(pr.activity)) err("press.yml", pr.id, `activity "${pr.activity}" not found`);
+  for (const aw of [].concat(pr.award ?? [])) if (!(funding.awards ?? []).some((a) => a.id === aw)) err("press.yml", pr.id, `award "${aw}" not found in funding.yml`);
   if (/umsida\.ac\.id/.test(pr.url ?? "")) err("press.yml", pr.id, "UMSIDA's own releases are not press coverage");
   if (!["id", "en"].includes(pr.lang)) err("press.yml", pr.id, "lang must be id or en");
   if (pr.perma && !/^https:\/\/perma\.cc\/[A-Z0-9]{4}-[A-Z0-9]{4}\/?$/.test(pr.perma)) err("press.yml", pr.id, "perma must look like https://perma.cc/ABCD-1234");
