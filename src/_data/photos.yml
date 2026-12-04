@@ -132,3 +132,17 @@
   city: Samarkand
   caption: In conversation with Vice Rector Prof. Dr. Farhod Ahrorov on the campus of the Samarkand Branch of Tashkent State University of Economics
   caption_id: Berdiskusi dengan Wakil Rektor Prof. Dr. Farhod Ahrorov di kampus Samarkand Branch of Tashkent State University of Economics
+- file: 2026-11-astana-eagi-lecture
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: Guest lecture on governing the AI economy for students of the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Kuliah tamu tentang tata kelola ekonomi kecerdasan artifisial bagi mahasiswa A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-11-astana-eagi-group
+  activity: act-2026-11-eagi-lecture
+  kind: event
+  date: '2026-11-19'
+  city: Astana
+  caption: With students and speakers after the guest lecture at the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Bersama mahasiswa dan narasumber setelah kuliah tamu di A.K. Kussayinov Eurasian Humanities Institute

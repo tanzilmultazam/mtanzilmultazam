@@ -181,20 +181,25 @@
   - arsip-peta-2026
 - id: act-arsip-6
   topics: [scholcomm]
-  inst: [ky]
+  inst: [ky, apjhi]
+  funded_by: [ky]
   archive_id: '6'
-  type: meeting
-  scope: international
-  title: 'Bedah Jurnal Yudisial: Koordinasi dan Persiapan Akreditasi'
-  title_en: 'Journal review for Jurnal Yudisial: coordination and accreditation preparation'
-  event: Koordinasi dan Konsultasi Persiapan Akreditasi Jurnal Yudisial
-  host: Komisi Yudisial
+  type: workshop
+  scope: national
+  title: 'Reviu OJS dan penilaian substansi: persiapan akreditasi Jurnal Yudisial'
+  title_en: 'OJS review and substance assessment: preparing Jurnal Yudisial for accreditation'
+  event: Koordinasi dan Konsultasi Persiapan Akreditasi Jurnal Yudisial dengan APJHI (6–7 April 2026), sebagai perwakilan APJHI
+  host: Pusat Analisis dan Layanan Informasi, Komisi Yudisial Republik Indonesia
   date: '2026-04-07'
+  city: Depok
   countries:
   - ID
   mode: null
   sources:
   - arsip-peta-2026
+  - sprin-ky-76-2026
+  - surat-tugas-umsida-1254-2026
+  - jadwal-ky-2026-04-07
 - id: act-2026-04-gls
   topics: [scholcomm]
   type: invited-talk
@@ -1787,19 +1792,32 @@
   countries: [ID]
   mode: null
   sources: [undangan-putm-2026]
+- id: act-2026-11-eagi-readings
+  topics: [cyber, business]
+  inst: [eagi]
+  type: keynote
+  scope: international
+  title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
+  event: 'Key speaker, presenter and panellist, international conference "Kussayinov Readings: Science, Innovation and Artificial Intelligence"'
+  host: A.K. Kussayinov Eurasian Humanities Institute
+  date: '2026-11-20'
+  city: Astana
+  countries: [KZ]
+  mode: null
+  sources: [laporan-kussayinov-readings-2026, materi-konferensi-kussayinov-readings-2026]
 - id: act-2026-11-eagi-lecture
   topics: [cyber, business]
   inst: [eagi]
   type: lecture
   scope: international
-  title: 'Governing the AI Economy: Law, Innovation, and Human Responsibility'
-  event: Guest lecture during an academic visit, 16–22 November 2026
+  title: 'Governing the Artificial Intelligence Economy: Law, Innovation and Human Accountability'
+  event: Guest lecture for students, during an academic visit, 16–22 November 2026
   host: A.K. Kussayinov Eurasian Humanities Institute
-  date: '2026-11'
+  date: '2026-11-19'
   city: Astana
   countries: [KZ]
   mode: null
-  sources: [sertifikat-eagi-2026]
+  sources: [sertifikat-eagi-2026, laporan-kussayinov-readings-2026, jadwal-guest-lecture-2026]
 - id: act-2026-11-eagi-roundtable
   topics: [business, cyber]
   inst: [eagi]
@@ -1808,11 +1826,11 @@
   title: 'When AI Does Business: Who Is Legally Responsible?'
   event: 'Round table "Education Without Borders: A Dialogue Between the Universities of Kazakhstan, China, and Indonesia"'
   host: A.K. Kussayinov Eurasian Humanities Institute
-  date: '2026-11'
+  date: '2026-11-20'
   city: Astana
   countries: [KZ]
-  mode: null
-  sources: [sertifikat-eagi-2026]
+  mode: hybrid   # the schedule gives a Zoom link alongside the Small Conference Hall
+  sources: [sertifikat-eagi-2026, laporan-kussayinov-readings-2026, jadwal-guest-lecture-2026]
 
 - id: act-2024-10-eagi-lecture
   topics: [scholcomm]
