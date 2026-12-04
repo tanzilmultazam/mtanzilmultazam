@@ -266,9 +266,9 @@
   type: invited-talk
   scope: international
   title: Building a Sustainable, High-Integrity, Article-Centric Diamond Open Access Ecosystem
-  event: 3rd Global Summit on Diamond Open Access
+  event: '3rd Global Summit on Diamond Open Access (after Toluca 2023 and Cape Town 2024), panellist in Plenary 3 "Building, Supporting and Sustaining Diamond OA Infrastructure", as Supervisor of Relawan Jurnal Indonesia'
   host: UNESCO-ICAR-Indian Institute of Horticultural Research, India
-  date: '2026-02-02'
+  date: '2026-02-04'   # Plenary 3, 09:30–11:00; the summit ran 2–6 February 2026
   city: Bengaluru
   countries:
   - IN
@@ -279,6 +279,8 @@
   - arsip-peta-2026
   - surat-tugas-umsida-089-2025
   - laporan-global-summit-diamond-oa-2026
+  - undangan-diamond-oa-2025-12-31
+  - programme-diamond-oa-bengaluru-2026
 - id: act-arsip-9
   topics: [scholcomm]
   inst: [charleston]
@@ -755,7 +757,7 @@
   type: invited-talk
   scope: international
   title: Governance and Global Federation of Diamond Open Access
-  event: Panelis Global Summit on Diamond Open Access
+  event: Panellist, Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)
   host: Universidad Autónoma del Estado de México
   date: '2023-10-26'
   city: Toluca
