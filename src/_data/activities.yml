@@ -1042,6 +1042,86 @@
   url: https://malukuexpress.com/pusat-manajemen-publikasi-universitas-pattimura-menggelar-webtalk-seri-2/pendidikan/
   sources:
   - arsip-peta-2026
+- id: act-2020-hsbc-bcc-yogyakarta
+  topics: [business]
+  inst: [hsbc, psf, ugm]
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: Business case analysis workshop
+  title_id: Lokakarya analisis kasus bisnis
+  event: HSBC Business Case Education Roadshow 2020
+  host: HSBC Indonesia and Putera Sampoerna Foundation, for teams from Universitas Gadjah Mada, Universitas Sebelas Maret and Universitas Katolik Atma Jaya Yogyakarta
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, untuk tim dari Universitas Gadjah Mada, Universitas Sebelas Maret, dan Universitas Katolik Atma Jaya Yogyakarta
+  date: '2020-02-03'
+  city: Yogyakarta
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-bcc-2020
+  - letter-of-recognition-hsbc-psf-2022
+  - chat
+- id: act-2020-hsbc-bcc-bandung
+  topics: [business]
+  inst: [hsbc, psf, itb]
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: Business case analysis workshop
+  title_id: Lokakarya analisis kasus bisnis
+  event: HSBC Business Case Education Roadshow 2020
+  host: HSBC Indonesia and Putera Sampoerna Foundation, for teams from SBM Institut Teknologi Bandung, Universitas Padjadjaran and Universitas Katolik Parahyangan
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, untuk tim dari SBM Institut Teknologi Bandung, Universitas Padjadjaran, dan Universitas Katolik Parahyangan
+  date: '2020-02-17'
+  city: Bandung
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-bcc-2020
+  - letter-of-recognition-hsbc-psf-2022
+  - chat
+- id: act-2020-hsbc-bcc-surabaya
+  topics: [business]
+  inst: [hsbc, psf, unair]
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: Business case analysis workshop
+  title_id: Lokakarya analisis kasus bisnis
+  event: HSBC Business Case Education Roadshow 2020
+  host: HSBC Indonesia and Putera Sampoerna Foundation, for teams from Universitas Airlangga, Universitas Brawijaya and Universitas Surabaya
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, untuk tim dari Universitas Airlangga, Universitas Brawijaya, dan Universitas Surabaya
+  date: '2020-03-02'
+  city: Surabaya
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-bcc-2020
+  - letter-of-recognition-hsbc-psf-2022
+  - chat
+- id: act-2020-hsbc-bcc-jakarta
+  topics: [business]
+  inst: [hsbc, psf, sampoerna-univ]
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: Business case analysis workshop
+  title_id: Lokakarya analisis kasus bisnis
+  event: HSBC Business Case Education Roadshow 2020
+  host: HSBC Indonesia and Putera Sampoerna Foundation, for teams from nine universities in the greater Jakarta area, including Sampoerna University
+  host_id: HSBC Indonesia dan Putera Sampoerna Foundation, untuk tim dari sembilan universitas di Jabodetabek, antara lain Sampoerna University
+  date: '2020-03-16'
+  city: Jakarta
+  countries:
+  - ID
+  mode: null
+  sources:
+  - tor-hsbc-bcc-2020
+  - letter-of-recognition-hsbc-psf-2022
+  - chat
 - id: act-2019-hsbc-educenter-denpasar
   topics: [business]
   inst: [hsbc, psf, unmas]
