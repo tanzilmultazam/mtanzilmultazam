@@ -111,3 +111,27 @@
   city: Astana
   caption: Signing the library MoA with Alem University's founder, Gulmira Kurganbaeva, in Astana
   caption_id: Penandatanganan MoA perpustakaan bersama pendiri Alem University, Gulmira Kurganbaeva, di Astana
+- file: 2024-11-samarkand-tsue-award
+  visit: visit-2024-11-samarkand-award
+  kind: event
+  date: '2024-11-18'
+  city: Samarkand
+  caption: Receiving the international award of the Samarkand Branch of Tashkent State University of Economics
+  caption_id: Menerima penghargaan internasional dari Samarkand Branch of Tashkent State University of Economics
+  credit: ZamaniBro
+- file: 2024-11-samarkand-tsue-panel
+  visit: visit-2024-11-samarkand-award
+  kind: event
+  date: '2024-11-18'
+  city: Samarkand
+  caption: Speaking for the Silkroad Research Network delegation at the Samarkand Branch of Tashkent State University of Economics
+  caption_id: Berbicara mewakili delegasi Silkroad Research Network di Samarkand Branch of Tashkent State University of Economics
+  credit: ZamaniBro
+- file: 2024-11-samarkand-tsue-arrival
+  visit: visit-2024-11-samarkand-award
+  kind: candid
+  date: '2024-11-18'
+  city: Samarkand
+  caption: Arriving at the Samarkand Branch of Tashkent State University of Economics with the delegation
+  caption_id: Tiba di Samarkand Branch of Tashkent State University of Economics bersama delegasi
+  credit: ZamaniBro
