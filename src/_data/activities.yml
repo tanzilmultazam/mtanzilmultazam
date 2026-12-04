@@ -1830,12 +1830,15 @@
   scope: national
   title: Workshop Penulisan Karya Ilmiah, Tesis dan Artikel
   title_en: Workshop on writing theses and articles
+  # The speaker certificate names it "Workshop Penulisan Karya Tulis Artikel Hukum".
   host: Program Studi Magister Ilmu Hukum, Fakultas Hukum Universitas Brawijaya
-  date: '2026-09-25'
+  date: '2026-09-25'   # 09.00–13.00, Hall Rudi Margono dan Didik Farkhan, Gedung C lantai 10, FH UB
   city: Malang
   countries: [ID]
   mode: null
-  sources: [undangan-fh-ub-2026]
+  # Invitation no. 05946/DST/UN10.F0101/B/PP/2026 of 27 August 2026 from the Dean, Dr. Aan Eko Widiarto, S.H., M.Hum.,
+  # addressed to "Dr. Muhamad Tanzil, APJHI" (name and title as written by the sender).
+  sources: [undangan-fh-ub-2026, sertifikat-pemateri-mih-ub-2026]
 - id: act-2026-10-unsika
   topics: [scholcomm]
   inst: [unsika]
