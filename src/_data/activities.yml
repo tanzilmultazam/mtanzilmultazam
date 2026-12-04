@@ -752,13 +752,15 @@
 - id: act-arsip-t05
   topics: [scholcomm]
   inst: [uaemex]
-  # Report: the visit was supported by grants from the European Science Foundation, Science Europe and cOAlition S.
-  funded_by: [science-europe, coalition-s, esf]
+  # Invitation of 25 Sep 2023 (Johan Rooryck, on behalf of the organising committee): cOAlition S fully
+  # covers travel, accommodation and subsistence. cOAlition S is hosted by the European Science Foundation.
+  # The activity report names ESF, Science Europe and cOAlition S; the invitation is the stronger source.
+  funded_by: [coalition-s]
   archive_id: T05
   type: invited-talk
   scope: international
   title: Governance and Global Federation of Diamond Open Access
-  event: 'Panellist in the plenary "Governance and Global Federation of Diamond Open Access", moderated by UNESCO, with Lyrasis, Érudit, SciELO and cOAlition S, presenting "Govern Diamond Open Access: Indonesia Case", Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)'
+  event: 'Invited speaker, as Head of Library, Universitas Muhammadiyah Sidoarjo, in the plenary "Governance and Global Federation of Diamond Open Access", moderated by UNESCO, with Lyrasis, Érudit, SciELO and cOAlition S, presenting "Govern Diamond Open Access: Indonesia Case", 2nd Diamond Open Access Conference (25–26 October), part of the Global Summit on Diamond Open Access (the first summit, followed by Cape Town 2024 and Bengaluru 2026)'
   host: Universidad Autónoma del Estado de México
   date: '2023-10-26'   # plenary at 14.30 CST; the summit ran 23–27 October 2023
   city: Toluca
@@ -771,6 +773,7 @@
   - konfirmasi-email-pembiayaan
   - laporan-global-summit-diamond-oa-toluca-2023
   - programme-diamond-oa-toluca-2023
+  - undangan-diamond-oa-toluca-2023-09-25
 - id: act-arsip-t04
   topics: [scholcomm]
   inst: [uinjkt, rji]
