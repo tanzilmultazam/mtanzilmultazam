@@ -116,9 +116,8 @@
   kind: event
   date: '2024-11-18'
   city: Samarkand
-  caption: Receiving the international award of the Samarkand Branch of Tashkent State University of Economics
-  caption_id: Menerima penghargaan internasional dari Samarkand Branch of Tashkent State University of Economics
-  credit: ZamaniBro
+  caption: Receiving the international award of the Samarkand Branch of Tashkent State University of Economics from Vice Rector Prof. Dr. Farhod Ahrorov
+  caption_id: Menerima penghargaan internasional Samarkand Branch of Tashkent State University of Economics dari Wakil Rektor Prof. Dr. Farhod Ahrorov
 - file: 2024-11-samarkand-tsue-panel
   visit: visit-2024-11-samarkand-award
   kind: event
@@ -126,12 +125,10 @@
   city: Samarkand
   caption: Speaking for the Silkroad Research Network delegation at the Samarkand Branch of Tashkent State University of Economics
   caption_id: Berbicara mewakili delegasi Silkroad Research Network di Samarkand Branch of Tashkent State University of Economics
-  credit: ZamaniBro
 - file: 2024-11-samarkand-tsue-arrival
   visit: visit-2024-11-samarkand-award
   kind: candid
   date: '2024-11-18'
   city: Samarkand
-  caption: Arriving at the Samarkand Branch of Tashkent State University of Economics with the delegation
-  caption_id: Tiba di Samarkand Branch of Tashkent State University of Economics bersama delegasi
-  credit: ZamaniBro
+  caption: In conversation with Vice Rector Prof. Dr. Farhod Ahrorov on the campus of the Samarkand Branch of Tashkent State University of Economics
+  caption_id: Berdiskusi dengan Wakil Rektor Prof. Dr. Farhod Ahrorov di kampus Samarkand Branch of Tashkent State University of Economics
