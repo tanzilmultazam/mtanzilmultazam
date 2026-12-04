@@ -127,6 +127,7 @@ icar-iihr: { name: "ICAR-Indian Institute of Horticultural Research", type: gov,
 # --- Associations ---
 silkroad-rn: { name: "Silkroad Research Network", type: assoc, country: ID, own: true }
 rji: { name: "Relawan Jurnal Indonesia", type: assoc, country: ID }
+unesco: { name: "UNESCO", type: intl, country: FR }
 apjhi: { name: "Asosiasi Pengelola Jurnal Hukum Indonesia", type: assoc, country: ID }
 adei: { name: "Asosiasi Dewan Editor Indonesia", type: assoc, country: ID }
 aptisi: { name: "Asosiasi Perguruan Tinggi Swasta Indonesia (APTISI)", type: assoc, country: ID }

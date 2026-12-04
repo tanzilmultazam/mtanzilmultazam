@@ -94,10 +94,10 @@
   archive_id: '2'
   type: workshop
   scope: national
-  title: Standar Pengelolaan Jurnal Ilmiah
-  title_en: Standards for scholarly journal management
+  title: 'Standar tata kelola jurnal ilmiah (Permendiktisaintek No. 9 Tahun 2026) dan AI dalam akreditasi jurnal'
+  title_en: 'Standards for scholarly journal management (Ministerial Regulation No. 9 of 2026) and AI in journal accreditation'
   event: Workshop Pengelolaan Jurnal Ilmiah bagi Editor Jurnal FISIB Universitas Trunojoyo Madura
-  host: Universitas Trunojoyo Madura
+  host: Fakultas Ilmu Sosial dan Ilmu Budaya, Universitas Trunojoyo Madura
   date: '2026-07-30'
   city: Bangkalan
   countries:
@@ -105,6 +105,10 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - undangan-fisib-utm-2026
+  - tor-fisib-utm-2026
+  - surat-tugas-umsida-2725-2026
+  - sertifikat-fisib-utm-2026
 - id: act-arsip-3
   topics: [cyber, business]
   inst: [ojk, muhammadiyah]
@@ -131,10 +135,10 @@
   archive_id: '4'
   type: workshop
   scope: national
-  title: Indeksasi Scopus dan bedah jurnal
-  title_en: Scopus indexing and journal review
+  title: Indeksasi Scopus, bedah jurnal secara teknis, dan audit mandiri kesiapan Scopus
+  title_en: Scopus indexing, technical journal review and a self-audit of Scopus readiness
   event: Workshop dan Pendampingan Indeksasi Scopus bagi Jurnal di Universitas Brawijaya
-  host: Universitas Brawijaya, Malang
+  host: Pusat Publikasi Ilmiah dan Ketahanan Jurnal, Direktorat Riset dan Pengabdian kepada Masyarakat, Universitas Brawijaya
   date: '2026-06-24'
   city: Malang
   countries:
@@ -143,6 +147,8 @@
   sources:
   - arsip-peta-2026
   - undangan-ub-scopus-2026
+  - surat-tugas-umsida-1590-2026
+  - laporan-workshop-scopus-ub-2026
 - id: act-arsip-5
   topics: [scholcomm]
   inst: [smu, crossref, doaj, pkp]
@@ -160,6 +166,8 @@
   mode: null
   sources:
   - arsip-peta-2026
+  - invitation-force2026-2026-03-30
+  - surat-tugas-umsida-1239-2026
   - konfirmasi-email-pembiayaan
   - flyer-force2026-panel
 - id: act-arsip-t10
@@ -250,6 +258,7 @@
 - id: act-arsip-8
   topics: [scholcomm]
   inst: [icar-iihr]
+  funded_by: [unesco, rji]
   archive_id: '8'
   type: invited-talk
   scope: international
@@ -265,6 +274,8 @@
   url: https://diamondoasummit.org/venue-details/
   sources:
   - arsip-peta-2026
+  - surat-tugas-umsida-089-2025
+  - laporan-global-summit-diamond-oa-2026
 - id: act-arsip-9
   topics: [scholcomm]
   inst: [charleston]

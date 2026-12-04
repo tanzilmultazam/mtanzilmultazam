@@ -146,3 +146,45 @@
   city: Astana
   caption: With students and speakers after the guest lecture at the A.K. Kussayinov Eurasian Humanities Institute
   caption_id: Bersama mahasiswa dan narasumber setelah kuliah tamu di A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-06-singapore-force2026-talk
+  activity: act-arsip-5
+  kind: event
+  date: '2026-06-04'
+  city: Singapura
+  caption: Opening the FORCE2026 panel on open scholarly infrastructure in Asia with the Indonesian case, Singapore Management University
+  caption_id: Membuka panel FORCE2026 tentang infrastruktur ilmiah terbuka di Asia dengan kasus Indonesia, Singapore Management University
+- file: 2026-06-singapore-force2026-panel
+  activity: act-arsip-5
+  kind: event
+  date: '2026-06-04'
+  city: Singapura
+  caption: FORCE2026 panel with Crossref, Sin-Chn Scientific Press, PKP and DOAJ, Ngee Ann Kongsi Auditorium
+  caption_id: Panel FORCE2026 bersama Crossref, Sin-Chn Scientific Press, PKP, dan DOAJ di Ngee Ann Kongsi Auditorium
+- file: 2026-06-singapore-force2026-panelists
+  activity: act-arsip-5
+  kind: candid
+  date: '2026-06-04'
+  city: Singapura
+  caption: With fellow panellists after the FORCE2026 session
+  caption_id: Bersama sesama panelis setelah sesi FORCE2026
+- file: 2026-07-bangkalan-fisib-utm-talk
+  activity: act-arsip-2
+  kind: event
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: Speaking at the journal management workshop for FISIB editors, Universitas Trunojoyo Madura
+  caption_id: Menjadi narasumber Workshop Pengelolaan Jurnal Ilmiah bagi editor jurnal FISIB, Universitas Trunojoyo Madura
+- file: 2026-07-bangkalan-fisib-utm-group
+  activity: act-arsip-2
+  kind: event
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: With the editors of FISIB journals after the workshop
+  caption_id: Bersama para editor jurnal FISIB setelah workshop
+- file: 2026-07-bangkalan-fisib-utm-plaque
+  activity: act-arsip-2
+  kind: candid
+  date: '2026-07-30'
+  city: Bangkalan
+  caption: Receiving a token of appreciation from FISIB, Universitas Trunojoyo Madura
+  caption_id: Menerima cenderamata dari FISIB Universitas Trunojoyo Madura
