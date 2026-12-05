@@ -174,6 +174,10 @@ Ringkasan di atas tab Publikasi (jumlah institusi rekan penulis, negara, dan kar
 - Kampus cabang dihitung sebagai universitas induknya.
 - Afiliasi diambil dari karya yang terbit, bukan afiliasi rekan penulis saat ini.
 
+## Statistik kunjungan
+
+Situs memakai [GoatCounter](https://tanzilmultazam.goatcounter.com) (tanpa cookie, tidak menyimpan alamat IP). Skripnya ada di akhir `src/_includes/base.njk`. Dasbor: https://tanzilmultazam.goatcounter.com. Pratinjau lokal (localhost) tidak dihitung.
+
 ## Dua bahasa
 
 Situs tersedia dalam bahasa Inggris (`/`) dan Indonesia (`/id/`), dengan tombol **ID/EN** di menu. Keduanya dibangun dari data yang sama.
