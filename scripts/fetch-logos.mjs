@@ -5,7 +5,9 @@
 //   1. Wikidata: the "logo image" (P154), else "seal image" (P158), of the Wikipedia article named in
 //      wiki: "lang:Title" (default: the institution name on Indonesian Wikipedia for ID, English otherwise);
 //      the file comes from Wikimedia Commons.
-//   2. The official site in domain:: its apple-touch-icon or another icon of at least 96 px.
+//   2. The lead image of that Wikipedia article, if its file name says logo, lambang, seal or emblem.
+//   3. The official site in domain:: its apple-touch-icon or another icon of at least 96 px.
+// logo_file: "Name.svg" (a Commons file) skips the search; logo_prop: P158 prefers the seal.
 // Every saved file is listed in sources.json with where it came from, for review.
 // Usage: node scripts/fetch-logos.mjs [--force] [id ...]
 import fs from "node:fs";
@@ -71,20 +73,55 @@ function pickClaim(claims) {
   return (live.find((c) => c.rank === "preferred") ?? live[0])?.mainsnak.datavalue.value ?? null;
 }
 
+// Wikipedia articles to try, as "lang:Title": wiki: (a string or a list), then the name on
+// Indonesian (for ID) and English Wikipedia.
+function titles(inst) {
+  const own = [].concat(inst.wiki ?? []);
+  const local = inst.country === "ID" ? [`id:${inst.name}`] : [];
+  return [...new Set([...own, ...local, `en:${inst.name_en ?? inst.name}`])].map((t) => {
+    const [lang, ...rest] = t.split(":");
+    return { lang, title: rest.join(":") };
+  });
+}
+
+const commons = async (file, source) => {
+  const name = file.replace(/ /g, "_");
+  const svg = /\.svg$/i.test(name);
+  const res = await get(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(name)}${svg ? "" : "?width=400"}`);
+  return { buf: Buffer.from(await res.arrayBuffer()), type: res.headers.get("content-type") ?? "", source: `${source} · Wikimedia Commons: File:${file}`, url: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}` };
+};
+
+// logo_file: a Commons file name chosen by hand.
+async function fromCommonsFile(inst) {
+  return inst.logo_file ? commons(inst.logo_file, "Chosen file") : null;
+}
+
+// Wikidata "logo image" (P154), else "seal image" (P158); logo_prop: P158 asks for the seal first.
 async function fromWikidata(inst) {
-  const [lang, ...rest] = (inst.wiki ?? `${inst.country === "ID" ? "id" : "en"}:${inst.country === "ID" ? inst.name : inst.name_en ?? inst.name}`).split(":");
-  const title = rest.join(":");
-  const api = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&sites=${lang}wiki&titles=${encodeURIComponent(title)}`;
-  const data = await (await get(api, "application/json")).json();
-  const entity = Object.values(data.entities ?? {}).find((e) => e.claims);
-  if (!entity) return null;
-  const file = pickClaim(entity.claims.P154) ?? pickClaim(entity.claims.P158);
-  if (!file) return null;
-  const svg = /\.svg$/i.test(file);
-  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replace(/ /g, "_"))}${svg ? "" : "?width=400"}`;
-  const res = await get(url);
-  const buf = Buffer.from(await res.arrayBuffer());
-  return { buf, type: res.headers.get("content-type") ?? "", source: `Wikidata ${entity.id} · Wikimedia Commons: File:${file}`, url: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, "_"))}` };
+  const props = inst.logo_prop ? [inst.logo_prop, "P154", "P158"] : ["P154", "P158"];
+  for (const { lang, title } of titles(inst)) {
+    const api = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&sites=${lang}wiki&titles=${encodeURIComponent(title)}`;
+    const data = await (await get(api, "application/json")).json();
+    const entity = Object.values(data.entities ?? {}).find((e) => e.claims);
+    if (!entity) continue;
+    for (const p of props) {
+      const file = pickClaim(entity.claims[p]);
+      if (file) return commons(file, `Wikidata ${entity.id} ${p}`);
+    }
+  }
+  return null;
+}
+
+// The lead image of the Wikipedia article, only when its file name says it is a logo or emblem.
+const LOGO_NAME = /logo|lambang|seal|emblem|coat.of.arms|crest|insignia|escudo|logotipo|герб|логотип/i;
+async function fromWikipedia(inst) {
+  for (const { lang, title } of titles(inst)) {
+    const api = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=name&titles=${encodeURIComponent(title)}`;
+    const data = await (await get(api, "application/json")).json();
+    const page = Object.values(data.query?.pages ?? {})[0];
+    if (page?.pageimage && LOGO_NAME.test(page.pageimage)) return commons(page.pageimage.replace(/_/g, " "), `${lang}.wikipedia: ${page.title}`);
+  }
+  return null;
 }
 
 async function fromSite(inst) {
@@ -124,7 +161,7 @@ for (const row of reach().carousel) {
   if (has(AUTO, id) && !force) { report.push(`${id}: already fetched`); continue; }
   const inst = insts[id];
   let got = null;
-  for (const step of [fromWikidata, fromSite]) {
+  for (const step of [fromCommonsFile, fromWikidata, fromWikipedia, fromSite]) {
     try { got = await step(inst); } catch (e) { report.push(`${id}: ${step.name} failed (${e.message})`); }
     if (got) {
       const kind = kindOf(got.buf, got.type);
