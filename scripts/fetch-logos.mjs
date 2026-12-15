@@ -59,7 +59,7 @@ function widthOf(buf) {
 }
 
 function kindOf(buf, type = "") {
-  const head = buf.toString("utf8", 0, 512).trimStart().toLowerCase();
+  const head = svgText(buf.subarray(0, 1024)).trimStart().toLowerCase();
   if (type.includes("svg") || head.startsWith("<svg") || (head.startsWith("<?xml") && head.includes("<svg"))) return "svg";
   if (buf.readUInt32BE(0) === 0x89504e47) return "png";
   if (buf.toString("ascii", 0, 4) === "RIFF") return "webp";
@@ -67,8 +67,15 @@ function kindOf(buf, type = "") {
   return null;
 }
 
+// Text of an SVG, also when it is saved as UTF-16 (some CorelDRAW exports), as UTF-8.
+function svgText(buf) {
+  if (buf[0] === 0xff && buf[1] === 0xfe) return buf.subarray(2).toString("utf16le");
+  if (buf[0] === 0xfe && buf[1] === 0xff) return Buffer.from(buf.subarray(2)).swap16().toString("utf16le");
+  return buf.toString("utf8").replace(/^\uFEFF/, "");
+}
 // SVGs are shown with <img>, which runs no scripts, but strip them anyway.
-const cleanSvg = (s) => s.replace(/<script[\s\S]*?<\/script>/gi, "").replace(/\son\w+="[^"]*"/gi, "");
+const cleanSvg = (s) => s.replace(/(<\?xml[^>]*encoding=)["'][^"']*["']/i, '$1"UTF-8"')
+  .replace(/<script[\s\S]*?<\/script>/gi, "").replace(/\son\w+="[^"]*"/gi, "");
 
 function pickClaim(claims) {
   const live = (claims ?? []).filter((c) => c.rank !== "deprecated" && c.mainsnak?.datavalue && !c.qualifiers?.P582);
@@ -92,10 +99,16 @@ const commons = async (file, source) => {
   const m = file.match(/^([a-z]{2,3}):(.+)$/);
   const host = m ? `${m[1]}.wikipedia.org` : "commons.wikimedia.org";
   const name = (m ? m[2] : file).replace(/ /g, "_");
-  const svg = /\.svg$/i.test(name);
-  const res = await get(`https://${host}/wiki/Special:FilePath/${encodeURIComponent(name)}${svg ? "" : "?width=400"}`);
+  const path = `https://${host}/wiki/Special:FilePath/${encodeURIComponent(name)}`;
+  let res = await get(/\.svg$/i.test(name) ? path : `${path}?width=400`);
+  let buf = Buffer.from(await res.arrayBuffer());
+  // Very large SVGs (traced emblems) load slowly; take the 400 px PNG that Wikimedia renders instead.
+  if (/\.svg$/i.test(name) && buf.length > 150_000) {
+    res = await get(`${path}?width=400`);
+    buf = Buffer.from(await res.arrayBuffer());
+  }
   const where = m ? `${m[1]}.wikipedia` : "Wikimedia Commons";
-  return { buf: Buffer.from(await res.arrayBuffer()), type: res.headers.get("content-type") ?? "", source: `${source} · ${where}: File:${name.replace(/_/g, " ")}`, url: `https://${host}/wiki/File:${encodeURIComponent(name)}` };
+  return { buf, type: res.headers.get("content-type") ?? "", source: `${source} · ${where}: File:${name.replace(/_/g, " ")}`, url: `https://${host}/wiki/File:${encodeURIComponent(name)}` };
 };
 // Logos of a faculty, school or event are not the institution's logo.
 const NOT_MAIN = /fakultas|faculty|\bFEB\b|\bFH\b|school.of|dies.natalis|milad|anniversary|\bHUT\b/i;
@@ -188,7 +201,7 @@ for (const row of reach().carousel) {
       const kind = kindOf(got.buf, got.type);
       if (!kind || (kind !== "svg" && (widthOf(got.buf) ?? MIN_PX) < MIN_PX)) { got = null; continue; }
       for (const x of EXT) fs.rmSync(new URL(`${id}.${x}`, AUTO), { force: true });
-      const data = kind === "svg" ? cleanSvg(got.buf.toString("utf8")) : got.buf;
+      const data = kind === "svg" ? cleanSvg(svgText(got.buf)) : got.buf;
       fs.writeFileSync(new URL(`${id}.${kind}`, AUTO), data);
       sources[id] = { file: `${id}.${kind}`, source: got.source, url: got.url, fetched: new Date().toISOString().slice(0, 10) };
       report.push(`${id}: ${got.source}`);

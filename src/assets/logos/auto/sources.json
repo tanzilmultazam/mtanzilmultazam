@@ -7,31 +7,31 @@
   },
   "bnpt": {
     "file": "bnpt.png",
-    "source": "Wikidata Q4121275 · Wikimedia Commons: File:Logo Badan Nasional Penanggulangan Terorisme.png",
+    "source": "Wikidata Q4121275 \u00b7 Wikimedia Commons: File:Logo Badan Nasional Penanggulangan Terorisme.png",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_Badan_Nasional_Penanggulangan_Terorisme.png",
     "fetched": "2026-12-15"
   },
   "burapha": {
     "file": "burapha.svg",
-    "source": "Wikidata Q458530 · Wikimedia Commons: File:BUU Logo.svg",
+    "source": "Wikidata Q458530 \u00b7 Wikimedia Commons: File:BUU Logo.svg",
     "url": "https://commons.wikimedia.org/wiki/File:BUU_Logo.svg",
     "fetched": "2026-12-15"
   },
   "buxdu": {
     "file": "buxdu.png",
-    "source": "Wikidata Q20536168 · Wikimedia Commons: File:Loguz buxdu.png",
+    "source": "Wikidata Q20536168 \u00b7 Wikimedia Commons: File:Loguz buxdu.png",
     "url": "https://commons.wikimedia.org/wiki/File:Loguz_buxdu.png",
     "fetched": "2026-12-15"
   },
   "crossref": {
     "file": "crossref.png",
-    "source": "Wikidata Q5188229 · Wikimedia Commons: File:Crossref Logo Stacked RGB SMALL.png",
+    "source": "Wikidata Q5188229 \u00b7 Wikimedia Commons: File:Crossref Logo Stacked RGB SMALL.png",
     "url": "https://commons.wikimedia.org/wiki/File:Crossref_Logo_Stacked_RGB_SMALL.png",
     "fetched": "2026-12-15"
   },
   "doaj": {
     "file": "doaj.svg",
-    "source": "Wikidata Q1227538 · Wikimedia Commons: File:DOAJ logo-colour.svg",
+    "source": "Wikidata Q1227538 \u00b7 Wikimedia Commons: File:DOAJ logo-colour.svg",
     "url": "https://commons.wikimedia.org/wiki/File:DOAJ_logo-colour.svg",
     "fetched": "2026-12-15"
   },
@@ -49,49 +49,37 @@
   },
   "hsbc": {
     "file": "hsbc.svg",
-    "source": "Wikidata Q190464 · Wikimedia Commons: File:HSBC logo (2018).svg",
+    "source": "Wikidata Q190464 \u00b7 Wikimedia Commons: File:HSBC logo (2018).svg",
     "url": "https://commons.wikimedia.org/wiki/File:HSBC_logo_(2018).svg",
     "fetched": "2026-12-15"
   },
   "itb": {
     "file": "itb.svg",
-    "source": "en.wikipedia article: Bandung Institute of Technology · en.wikipedia: File:Institut Teknologi Bandung logo.svg",
+    "source": "en.wikipedia article: Bandung Institute of Technology \u00b7 en.wikipedia: File:Institut Teknologi Bandung logo.svg",
     "url": "https://en.wikipedia.org/wiki/File:Institut_Teknologi_Bandung_logo.svg",
     "fetched": "2026-12-15"
   },
   "kemdikti": {
     "file": "kemdikti.svg",
-    "source": "en.wikipedia: Ministry of Higher Education, Science, and Technology (Indonesia) · Wikimedia Commons: File:Logo of Ministry of Education and Culture of Republic of Indonesia.svg",
+    "source": "en.wikipedia: Ministry of Higher Education, Science, and Technology (Indonesia) \u00b7 Wikimedia Commons: File:Logo of Ministry of Education and Culture of Republic of Indonesia.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg",
-    "fetched": "2026-12-15"
-  },
-  "kemenkum": {
-    "file": "kemenkum.svg",
-    "source": "Wikidata Q12490740 P154 · Wikimedia Commons: File:Logo of the Ministry of Law and Human Rights of the Republic of Indonesia.svg",
-    "url": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Ministry_of_Law_and_Human_Rights_of_the_Republic_of_Indonesia.svg",
     "fetched": "2026-12-15"
   },
   "ky": {
     "file": "ky.svg",
-    "source": "id.wikipedia: Komisi Yudisial Republik Indonesia · Wikimedia Commons: File:Insignia of the Judicial Commission of the Republic of Indonesia.svg",
+    "source": "id.wikipedia: Komisi Yudisial Republik Indonesia \u00b7 Wikimedia Commons: File:Insignia of the Judicial Commission of the Republic of Indonesia.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Insignia_of_the_Judicial_Commission_of_the_Republic_of_Indonesia.svg",
-    "fetched": "2026-12-15"
-  },
-  "mk": {
-    "file": "mk.svg",
-    "source": "id.wikipedia: Mahkamah Konstitusi Republik Indonesia · Wikimedia Commons: File:Lambang Mahkamah Konstitusi Republik Indonesia.svg",
-    "url": "https://commons.wikimedia.org/wiki/File:Lambang_Mahkamah_Konstitusi_Republik_Indonesia.svg",
     "fetched": "2026-12-15"
   },
   "muhammadiyah": {
     "file": "muhammadiyah.svg",
-    "source": "Wikidata Q1951917 · Wikimedia Commons: File:Muhammadiyah.svg",
+    "source": "Wikidata Q1951917 \u00b7 Wikimedia Commons: File:Muhammadiyah.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Muhammadiyah.svg",
     "fetched": "2026-12-15"
   },
   "orcid": {
     "file": "orcid.svg",
-    "source": "Wikidata Q51044 · Wikimedia Commons: File:ORCID logo.svg",
+    "source": "Wikidata Q51044 \u00b7 Wikimedia Commons: File:ORCID logo.svg",
     "url": "https://commons.wikimedia.org/wiki/File:ORCID_logo.svg",
     "fetched": "2026-12-15"
   },
@@ -103,19 +91,19 @@
   },
   "psf": {
     "file": "psf.png",
-    "source": "en.wikipedia: Putera Sampoerna Foundation · Wikimedia Commons: File:PSF Logo.png",
+    "source": "en.wikipedia: Putera Sampoerna Foundation \u00b7 Wikimedia Commons: File:PSF Logo.png",
     "url": "https://commons.wikimedia.org/wiki/File:PSF_Logo.png",
     "fetched": "2026-12-15"
   },
   "rsc": {
     "file": "rsc.svg",
-    "source": "Wikidata Q905549 · Wikimedia Commons: File:RSC-brand-guidelines-2019 tcm18-246471.svg",
+    "source": "Wikidata Q905549 \u00b7 Wikimedia Commons: File:RSC-brand-guidelines-2019 tcm18-246471.svg",
     "url": "https://commons.wikimedia.org/wiki/File:RSC-brand-guidelines-2019_tcm18-246471.svg",
     "fetched": "2026-12-15"
   },
   "sampoerna-univ": {
     "file": "sampoerna-univ.jpg",
-    "source": "id.wikipedia article: Sampoerna University · id.wikipedia: File:Logo USBI.jpg",
+    "source": "id.wikipedia article: Sampoerna University \u00b7 id.wikipedia: File:Logo USBI.jpg",
     "url": "https://id.wikipedia.org/wiki/File:Logo_USBI.jpg",
     "fetched": "2026-12-15"
   },
@@ -127,31 +115,31 @@
   },
   "tsue": {
     "file": "tsue.png",
-    "source": "en.wikipedia: Tashkent State University of Economics · Wikimedia Commons: File:Tsue logo en.png",
+    "source": "en.wikipedia: Tashkent State University of Economics \u00b7 Wikimedia Commons: File:Tsue logo en.png",
     "url": "https://commons.wikimedia.org/wiki/File:Tsue_logo_en.png",
     "fetched": "2026-12-15"
   },
   "uad": {
     "file": "uad.png",
-    "source": "id.wikipedia article: Universitas Ahmad Dahlan · id.wikipedia: File:Logo UAD.png",
+    "source": "id.wikipedia article: Universitas Ahmad Dahlan \u00b7 id.wikipedia: File:Logo UAD.png",
     "url": "https://id.wikipedia.org/wiki/File:Logo_UAD.png",
     "fetched": "2026-12-15"
   },
   "uaemex": {
     "file": "uaemex.svg",
-    "source": "es.wikipedia: Universidad Autónoma del Estado de México · Wikimedia Commons: File:Logo de la UAEMex.svg",
+    "source": "es.wikipedia: Universidad Aut\u00f3noma del Estado de M\u00e9xico \u00b7 Wikimedia Commons: File:Logo de la UAEMex.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_de_la_UAEMex.svg",
     "fetched": "2026-12-15"
   },
   "ub": {
     "file": "ub.svg",
-    "source": "Wikidata Q1336952 · Wikimedia Commons: File:Logo Universitas Brawijaya.svg",
+    "source": "Wikidata Q1336952 \u00b7 Wikimedia Commons: File:Logo Universitas Brawijaya.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_Universitas_Brawijaya.svg",
     "fetched": "2026-12-15"
   },
   "ugm": {
     "file": "ugm.svg",
-    "source": "en.wikipedia: Gadjah Mada University · Wikimedia Commons: File:Universitas Gadjah Mada emblem.svg",
+    "source": "en.wikipedia: Gadjah Mada University \u00b7 Wikimedia Commons: File:Universitas Gadjah Mada emblem.svg",
     "url": "https://commons.wikimedia.org/wiki/File:Universitas_Gadjah_Mada_emblem.svg",
     "fetched": "2026-12-15"
   },
@@ -163,25 +151,25 @@
   },
   "unair": {
     "file": "unair.png",
-    "source": "Wikidata Q1494353 · Wikimedia Commons: File:Logo-Branding-UNAIR-biru.png",
+    "source": "Wikidata Q1494353 \u00b7 Wikimedia Commons: File:Logo-Branding-UNAIR-biru.png",
     "url": "https://commons.wikimedia.org/wiki/File:Logo-Branding-UNAIR-biru.png",
     "fetched": "2026-12-15"
   },
   "unand": {
     "file": "unand.jpg",
-    "source": "Wikidata Q280361 · Wikimedia Commons: File:Lambang Unand.jpg",
+    "source": "Wikidata Q280361 \u00b7 Wikimedia Commons: File:Lambang Unand.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lambang_Unand.jpg",
     "fetched": "2026-12-15"
   },
   "unja": {
     "file": "unja.png",
-    "source": "en.wikipedia: University of Jambi · Wikimedia Commons: File:Logo Universitas Jambi terbaru.png",
+    "source": "en.wikipedia: University of Jambi \u00b7 Wikimedia Commons: File:Logo Universitas Jambi terbaru.png",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_Universitas_Jambi_terbaru.png",
     "fetched": "2026-12-15"
   },
   "unmer": {
     "file": "unmer.png",
-    "source": "id.wikipedia: Universitas Merdeka Malang · Wikimedia Commons: File:Logo Unmer resmi.png",
+    "source": "id.wikipedia: Universitas Merdeka Malang \u00b7 Wikimedia Commons: File:Logo Unmer resmi.png",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_Unmer_resmi.png",
     "fetched": "2026-12-15"
   },
@@ -193,13 +181,13 @@
   },
   "unpad": {
     "file": "unpad.svg",
-    "source": "en.wikipedia article: Padjadjaran University · en.wikipedia: File:Seal of UNPAD.svg",
+    "source": "en.wikipedia article: Padjadjaran University \u00b7 en.wikipedia: File:Seal of UNPAD.svg",
     "url": "https://en.wikipedia.org/wiki/File:Seal_of_UNPAD.svg",
     "fetched": "2026-12-15"
   },
   "unpatti": {
     "file": "unpatti.png",
-    "source": "en.wikipedia: University of Pattimura · Wikimedia Commons: File:Logo Universitas Pattimura Terbaru.png",
+    "source": "en.wikipedia: University of Pattimura \u00b7 Wikimedia Commons: File:Logo Universitas Pattimura Terbaru.png",
     "url": "https://commons.wikimedia.org/wiki/File:Logo_Universitas_Pattimura_Terbaru.png",
     "fetched": "2026-12-15"
   },
@@ -211,7 +199,7 @@
   },
   "usu": {
     "file": "usu.jpg",
-    "source": "Wikidata Q4200341 · Wikimedia Commons: File:University of north sumatera logo.jpg",
+    "source": "Wikidata Q4200341 \u00b7 Wikimedia Commons: File:University of north sumatera logo.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:University_of_north_sumatera_logo.jpg",
     "fetched": "2026-12-15"
   },
