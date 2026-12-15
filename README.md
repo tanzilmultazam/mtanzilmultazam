@@ -262,8 +262,17 @@ bekerja sama dengan Anda. Daftarnya dihitung otomatis dari tautan `inst:` di `ac
 minimal 2 interaksi, diurutkan dari yang paling sering, maksimal 48. UMSIDA dan Silkroad Research Network
 (`own: true`) tidak ditampilkan.
 
-Menambah logo: unggah file ke `src/assets/logos/` dengan nama persis sama dengan id di `institutions.yml`,
-misalnya `ub.svg`, `crossref.png`, `unair.webp`. Utamakan SVG; untuk PNG/WebP gunakan latar transparan,
-lebar ±400 px. Selama logo belum ada, kartu menampilkan nama institusi (`short:` jika diisi).
+Logo diambil otomatis oleh workflow **Fetch institution logos** (`.github/workflows/logos.yml`) dan
+disimpan di `src/assets/logos/auto/`, lengkap dengan asal tiap berkas di `sources.json`. Urutannya:
+logo/lambang di Wikidata dan Wikipedia (judul artikel di `wiki:`), lalu ikon besar situs resmi (`domain:`).
+Workflow berjalan di cabang selain `main` setiap kali `institutions.yml` berubah, atau manual dari tab
+**Actions**. Build situs sendiri tidak mengunduh apa pun.
+
+Mengganti logo yang keliru: unggah file ke `src/assets/logos/` (bukan `auto/`) dengan nama persis sama
+dengan id di `institutions.yml`, misalnya `ub.svg` atau `apjhi.png`. File ini selalu menang atas hasil
+otomatis. Utamakan SVG; PNG/WebP berlatar transparan, lebar ±400 px. Bisa juga menunjuk berkas Wikimedia
+tertentu dengan `logo_file: "Nama berkas.svg"`, lalu hapus berkas lamanya di `auto/`.
+Selama logo belum ada, kartu menampilkan nama institusi (`short:` jika diisi).
+Angka di bawah logo = kegiatan + kunjungan + proyek bersama + peran dari institusi itu.
 Untuk mengeluarkan satu institusi dari carousel, tambahkan `carousel: false` pada entrinya.
 `npm run validate` menolak file logo yang namanya bukan id institusi.
