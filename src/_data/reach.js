@@ -69,14 +69,22 @@ export default function () {
   const trusted = counted.filter((r) => r.trusted);
 
   // Home-page logo carousel: institutions that worked with me at least CAROUSEL_MIN times,
-  // most frequent first. A logo is a file named after the institution id in src/assets/logos/
-  // (svg, png or webp); without one the tile shows the name. carousel: false in
-  // institutions.yml keeps an institution off the carousel.
+  // most frequent first. Logo: src/assets/logos/<id>.* (added by hand) wins over
+  // src/assets/logos/auto/<id>.* (saved by scripts/fetch-logos.mjs); without either the tile shows
+  // the name. carousel: false in institutions.yml keeps an institution off the carousel.
   const logoDir = new URL("../assets/logos/", import.meta.url);
-  const logoFile = (id) => ["svg", "png", "webp"].map((x) => `${id}.${x}`).find((f) => fs.existsSync(new URL(f, logoDir)));
+  const logoFile = (id) => {
+    for (const sub of ["", "auto/"]) for (const x of ["svg", "png", "webp", "jpg"]) {
+      if (fs.existsSync(new URL(`${sub}${id}.${x}`, logoDir))) return `/assets/logos/${sub}${id}.${x}`;
+    }
+    return null;
+  };
   const carousel = sortRows(interacted.filter((r) => r.carousel !== false && r.weight >= CAROUSEL_MIN))
     .slice(0, CAROUSEL_MAX)
-    .map((r) => ({ id: r.id, name: r.name, name_en: r.name_en, short: r.short, type: r.type, country: r.country, weight: r.weight, logo: logoFile(r.id) ? `/assets/logos/${logoFile(r.id)}` : null }));
+    .map((r) => ({
+      id: r.id, name: r.name, name_en: r.name_en, short: r.short, type: r.type, country: r.country,
+      weight: r.weight, events: r.activities + r.visits + r.projects, roles: r.roles.length, logo: logoFile(r.id),
+    }));
 
   return {
     carousel,

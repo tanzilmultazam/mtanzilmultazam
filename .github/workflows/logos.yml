@@ -1,0 +1,46 @@
+# Downloads institution logos for the home-page carousel and commits them to the branch, so they can be
+# reviewed (and replaced by hand) before merging. The site build itself never fetches logos.
+# Runs on branches other than main when the institution list or this tooling changes, or on demand.
+name: Fetch institution logos
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Fetch again even where a logo was already saved"
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main]
+    paths:
+      - src/_data/institutions.yml
+      - scripts/fetch-logos.mjs
+      - .github/workflows/logos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: logos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch logos
+        run: node scripts/fetch-logos.mjs ${{ inputs.force && '--force' || '' }} | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit new logos
+        run: |
+          git add src/assets/logos/auto
+          if git diff --cached --quiet; then echo "No new logos."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Logo institusi: unduh otomatis untuk carousel Beranda"
+          git push
