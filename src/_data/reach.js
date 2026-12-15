@@ -7,6 +7,8 @@ import yaml from "js-yaml";
 
 const read = (f) => yaml.load(fs.readFileSync(new URL(`./${f}`, import.meta.url), "utf8"));
 const TYPES = ["univ", "gov", "assoc", "intl", "corp"];
+const CAROUSEL_MIN = 2;
+const CAROUSEL_MAX = 48;
 
 export default function () {
   const insts = read("institutions.yml");
@@ -65,7 +67,19 @@ export default function () {
 
   const interacted = counted.filter((r) => r.interacted);
   const trusted = counted.filter((r) => r.trusted);
+
+  // Home-page logo carousel: institutions that worked with me at least CAROUSEL_MIN times,
+  // most frequent first. A logo is a file named after the institution id in src/assets/logos/
+  // (svg, png or webp); without one the tile shows the name. carousel: false in
+  // institutions.yml keeps an institution off the carousel.
+  const logoDir = new URL("../assets/logos/", import.meta.url);
+  const logoFile = (id) => ["svg", "png", "webp"].map((x) => `${id}.${x}`).find((f) => fs.existsSync(new URL(f, logoDir)));
+  const carousel = sortRows(interacted.filter((r) => r.carousel !== false && r.weight >= CAROUSEL_MIN))
+    .slice(0, CAROUSEL_MAX)
+    .map((r) => ({ id: r.id, name: r.name, name_en: r.name_en, short: r.short, type: r.type, country: r.country, weight: r.weight, logo: logoFile(r.id) ? `/assets/logos/${logoFile(r.id)}` : null }));
+
   return {
+    carousel,
     interacted: { ...summarise(interacted), groups: group(interacted) },
     trusted: { ...summarise(trusted), groups: group(trusted) },
   };

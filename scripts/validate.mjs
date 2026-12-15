@@ -81,6 +81,14 @@ for (const [id, i] of Object.entries(insts)) {
   if (!INST_TYPES.includes(i.type)) err("institutions.yml", id, `type must be one of ${INST_TYPES.join(", ")}`);
   if (!countries[i.country]) err("institutions.yml", id, `country code ${i.country} is not in countries.yml`);
 }
+// Carousel logos: src/assets/logos/<id>.svg|png|webp, where <id> is a key in institutions.yml.
+const logoDir = new URL("../src/assets/logos/", import.meta.url);
+if (fs.existsSync(logoDir)) for (const f of fs.readdirSync(logoDir)) {
+  if (f.startsWith(".")) continue;
+  const m = f.match(/^(.+)\.(svg|png|webp)$/);
+  if (!m) err("assets/logos", f, "logo must be .svg, .png or .webp, named after the institution id");
+  else if (!insts[m[1]]) err("assets/logos", f, `"${m[1]}" is not an id in institutions.yml`);
+}
 const checkInst = (file, rec) => {
   for (const id of [].concat(rec.inst ?? [])) if (!insts[id]) err(file, rec.id ?? rec.name, `inst "${id}" is not in institutions.yml`);
 };

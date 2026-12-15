@@ -23,6 +23,7 @@ membangun ulang situs dalam 1–2 menit.
 | Tulisan (blog, opini) | satu file per tulisan di `src/posts/` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
 | Foto profil | `src/assets/img/portrait.jpg` |
+| Logo institusi di carousel Beranda | `src/assets/logos/<id>.svg` (atau `.png`, `.webp`) |
 
 ## Contoh: menambah satu talk
 
@@ -252,3 +253,17 @@ Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman 
 - `own: true` (UMSIDA, Silkroad Research Network) tetap tercatat tetapi tidak dihitung.
 - "Dipercaya oleh" = institusi yang muncul di jabatan, peran layanan, mitra bestari, penghargaan, atau hibah. "Telah bekerja sama" = semua institusi yang tertaut ke mana pun.
 - Pemeriksaan data menghentikan build bila ada `inst` yang tidak terdaftar.
+
+## Carousel logo institusi (Beranda)
+
+Tepat di bawah profil utama, Beranda menampilkan carousel horizontal berisi institusi yang paling sering
+bekerja sama dengan Anda. Daftarnya dihitung otomatis dari tautan `inst:` di `activities.yml`, `visits.yml`,
+`positions.yml`, `service.yml`, dan `funding.yml` (sama dengan bagian **Jejaring institusi**): institusi dengan
+minimal 2 interaksi, diurutkan dari yang paling sering, maksimal 48. UMSIDA dan Silkroad Research Network
+(`own: true`) tidak ditampilkan.
+
+Menambah logo: unggah file ke `src/assets/logos/` dengan nama persis sama dengan id di `institutions.yml`,
+misalnya `ub.svg`, `crossref.png`, `unair.webp`. Utamakan SVG; untuk PNG/WebP gunakan latar transparan,
+lebar ±400 px. Selama logo belum ada, kartu menampilkan nama institusi (`short:` jika diisi).
+Untuk mengeluarkan satu institusi dari carousel, tambahkan `carousel: false` pada entrinya.
+`npm run validate` menolak file logo yang namanya bukan id institusi.
