@@ -69,8 +69,8 @@ function kindOf(buf, type = "") {
 
 // Text of an SVG, also when it is saved as UTF-16 (some CorelDRAW exports), as UTF-8.
 function svgText(buf) {
-  if (buf[0] === 0xff && buf[1] === 0xfe) return buf.subarray(2).toString("utf16le");
-  if (buf[0] === 0xfe && buf[1] === 0xff) return Buffer.from(buf.subarray(2)).swap16().toString("utf16le");
+  if (buf[0] === 0xff && buf[1] === 0xfe) return buf.subarray(2, 2 + ((buf.length - 2) & ~1)).toString("utf16le");
+  if (buf[0] === 0xfe && buf[1] === 0xff) return Buffer.from(buf.subarray(2, 2 + ((buf.length - 2) & ~1))).swap16().toString("utf16le");
   return buf.toString("utf8").replace(/^\uFEFF/, "");
 }
 // SVGs are shown with <img>, which runs no scripts, but strip them anyway.
