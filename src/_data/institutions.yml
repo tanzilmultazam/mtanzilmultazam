@@ -16,7 +16,7 @@
 umsida: { name: "Universitas Muhammadiyah Sidoarjo", type: univ, country: ID, own: true }
 ub: { name: "Universitas Brawijaya", type: univ, country: ID, domain: ub.ac.id }
 unair: { name: "Universitas Airlangga", type: univ, country: ID, domain: unair.ac.id }
-ugm: { name: "Universitas Gadjah Mada", type: univ, country: ID, domain: ugm.ac.id, logo_prop: P158 }
+ugm: { name: "Universitas Gadjah Mada", type: univ, country: ID, domain: ugm.ac.id }
 itb: { name: "Institut Teknologi Bandung", type: univ, country: ID, domain: itb.ac.id, wiki: "en:Bandung Institute of Technology" }
 ipb: { name: "IPB University", type: univ, country: ID }
 uns: { name: "Universitas Sebelas Maret", type: univ, country: ID, domain: uns.ac.id }

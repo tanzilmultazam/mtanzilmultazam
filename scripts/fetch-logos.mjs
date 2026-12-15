@@ -5,7 +5,9 @@
 //   1. Wikidata: the "logo image" (P154), else "seal image" (P158), of the Wikipedia article named in
 //      wiki: "lang:Title" (default: the institution name on Indonesian Wikipedia for ID, English otherwise);
 //      the file comes from Wikimedia Commons.
-//   2. The lead image of that Wikipedia article, if its file name says logo, lambang, seal or emblem.
+//   2. The lead image of that Wikipedia article, if its file name says logo, lambang, seal or emblem;
+//      then the first such file anywhere in the article (this also finds logos kept on Wikipedia only).
+//   Files named after a faculty, school or anniversary are skipped.
 //   3. The official site in domain:: its apple-touch-icon or another icon of at least 96 px.
 // logo_file: "Name.svg" (a Commons file) skips the search; logo_prop: P158 prefers the seal.
 // Every saved file is listed in sources.json with where it came from, for review.
@@ -84,12 +86,19 @@ function titles(inst) {
   });
 }
 
+// A file on Wikimedia Commons, or with a "lang:" prefix a file kept on one Wikipedia (often a logo
+// uploaded there under fair use).
 const commons = async (file, source) => {
-  const name = file.replace(/ /g, "_");
+  const m = file.match(/^([a-z]{2,3}):(.+)$/);
+  const host = m ? `${m[1]}.wikipedia.org` : "commons.wikimedia.org";
+  const name = (m ? m[2] : file).replace(/ /g, "_");
   const svg = /\.svg$/i.test(name);
-  const res = await get(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(name)}${svg ? "" : "?width=400"}`);
-  return { buf: Buffer.from(await res.arrayBuffer()), type: res.headers.get("content-type") ?? "", source: `${source} · Wikimedia Commons: File:${file}`, url: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}` };
+  const res = await get(`https://${host}/wiki/Special:FilePath/${encodeURIComponent(name)}${svg ? "" : "?width=400"}`);
+  const where = m ? `${m[1]}.wikipedia` : "Wikimedia Commons";
+  return { buf: Buffer.from(await res.arrayBuffer()), type: res.headers.get("content-type") ?? "", source: `${source} · ${where}: File:${name.replace(/_/g, " ")}`, url: `https://${host}/wiki/File:${encodeURIComponent(name)}` };
 };
+// Logos of a faculty, school or event are not the institution's logo.
+const NOT_MAIN = /fakultas|faculty|\bFEB\b|\bFH\b|school.of|dies.natalis|milad|anniversary|\bHUT\b/i;
 
 // logo_file: a Commons file name chosen by hand.
 async function fromCommonsFile(inst) {
@@ -106,7 +115,7 @@ async function fromWikidata(inst) {
     if (!entity) continue;
     for (const p of props) {
       const file = pickClaim(entity.claims[p]);
-      if (file) return commons(file, `Wikidata ${entity.id} ${p}`);
+      if (file && !NOT_MAIN.test(file)) return commons(file, `Wikidata ${entity.id} ${p}`);
     }
   }
   return null;
@@ -119,7 +128,19 @@ async function fromWikipedia(inst) {
     const api = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=name&titles=${encodeURIComponent(title)}`;
     const data = await (await get(api, "application/json")).json();
     const page = Object.values(data.query?.pages ?? {})[0];
-    if (page?.pageimage && LOGO_NAME.test(page.pageimage)) return commons(page.pageimage.replace(/_/g, " "), `${lang}.wikipedia: ${page.title}`);
+    if (page?.pageimage && LOGO_NAME.test(page.pageimage) && !NOT_MAIN.test(page.pageimage)) return commons(page.pageimage.replace(/_/g, " "), `${lang}.wikipedia: ${page.title}`);
+  }
+  return null;
+}
+
+// Any file used in the article whose name says logo or lambang (also non-free logos, which the
+// lead-image lookup leaves out); the first one, which is usually the infobox logo.
+async function fromArticleImages(inst) {
+  for (const { lang, title } of titles(inst)) {
+    const api = `https://${lang}.wikipedia.org/w/api.php?action=parse&format=json&redirects=1&prop=images&page=${encodeURIComponent(title)}`;
+    const data = await (await get(api, "application/json")).json();
+    const file = (data.parse?.images ?? []).find((f) => LOGO_NAME.test(f) && !NOT_MAIN.test(f) && !/flag|bendera|commons-logo|wiki|symbol_|icon/i.test(f));
+    if (file) return commons(`${lang}:${file}`, `${lang}.wikipedia article: ${data.parse.title}`);
   }
   return null;
 }
@@ -161,7 +182,7 @@ for (const row of reach().carousel) {
   if (has(AUTO, id) && !force) { report.push(`${id}: already fetched`); continue; }
   const inst = insts[id];
   let got = null;
-  for (const step of [fromCommonsFile, fromWikidata, fromWikipedia, fromSite]) {
+  for (const step of [fromCommonsFile, fromWikidata, fromWikipedia, fromArticleImages, fromSite]) {
     try { got = await step(inst); } catch (e) { report.push(`${id}: ${step.name} failed (${e.message})`); }
     if (got) {
       const kind = kindOf(got.buf, got.type);
