@@ -1,0 +1,53 @@
+{#- Home page: institutions that most often worked with me, as a scrolling logo strip.
+    Data: reach.carousel (src/_data/reach.js). Logos: src/assets/logos/<id>.svg|png|webp.
+    The list is drawn twice so the loop is seamless; the copy is hidden from screen readers. -#}
+{%- set items = reach.carousel -%}
+{%- if items.length -%}
+<section class="logos-band" aria-labelledby="logos-heading">
+  <div class="wrap logos-head">
+    <div>
+      <h2 id="logos-heading">{{ i18n.logos_heading[lang] }}</h2>
+      <p class="note">{{ i18n.logos_lede[lang] }}</p>
+    </div>
+    <button type="button" class="logos-toggle" data-logos-toggle aria-pressed="false" data-play="{{ i18n.logos_play[lang] }}" data-pause="{{ i18n.logos_pause[lang] }}">{{ i18n.logos_pause[lang] }}</button>
+  </div>
+  <div class="wrap">
+  <div class="logo-marquee" data-logos style="--logo-count: {{ items.length }}">
+    {%- for copy in [0, 1] %}
+    <ul class="logo-track"{% if copy %} aria-hidden="true"{% endif %}>
+      {%- for i in items %}
+      {%- set full = i.name_en if (lang == "en" and i.name_en) else i.name %}
+      <li class="logo-tile{% if not i.logo %} logo-tile-text{% endif %}">
+        <a href="{{ '/talks/' | lurl(lang) }}#inst-{{ i.id }}" title="{{ full }}"{% if copy %} tabindex="-1"{% endif %}>
+          <span class="logo-img">
+            {%- if i.logo %}<img src="{{ i.logo }}" alt="{{ full }}" loading="lazy" decoding="async">
+            {%- else %}<span class="logo-word">{{ (i.short | L(lang)) or full }}</span>{% endif %}
+            {%- if i.country != "ID" %}<img class="flag" src="/assets/flags/{{ i.country | lower }}.svg" alt="{{ countries[i.country][lang] }}" width="16" height="12">{% endif %}
+          </span>
+          {%- if i.logo %}<span class="logo-name">{{ (i.short | L(lang)) or full }}</span>{% endif %}
+          <span class="logo-count"><b>{{ i.weight }}</b> {{ i18n.logos_times[lang] }}</span>
+          {%- set bits = [] %}
+          {%- if i.events %}{% set bits = (bits.push(i18n.logos_event_one[lang] if i.events == 1 else i18n.logos_events[lang] | fmt({ n: i.events })), bits) %}{% endif %}
+          {%- if i.roles %}{% set bits = (bits.push(i18n.reach_role_one[lang] if i.roles == 1 else i18n.reach_roles[lang] | fmt({ n: i.roles })), bits) %}{% endif %}
+          <span class="logo-detail">{{ bits | join(" · ") }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- endfor %}
+  </div>
+  <a class="reach-link" href="{{ '/talks/' | lurl(lang) }}#institutions">{{ i18n.logos_see_all[lang] }}</a>
+  </div>
+</section>
+<script>
+(() => {
+  const box = document.querySelector("[data-logos]"), btn = document.querySelector("[data-logos-toggle]");
+  if (!box || !btn) return;
+  btn.addEventListener("click", () => {
+    const paused = box.classList.toggle("is-paused");
+    btn.setAttribute("aria-pressed", String(paused));
+    btn.textContent = paused ? btn.dataset.play : btn.dataset.pause;
+  });
+})();
+</script>
+{%- endif %}

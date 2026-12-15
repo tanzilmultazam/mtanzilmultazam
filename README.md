@@ -23,6 +23,7 @@ membangun ulang situs dalam 1–2 menit.
 | Tulisan (blog, opini) | satu file per tulisan di `src/posts/` |
 | Angka (dokumen Scopus, sitasi, h-index) | `src/_data/metrics.yml` |
 | Foto profil | `src/assets/img/portrait.jpg` |
+| Logo institusi di carousel Beranda | `src/assets/logos/<id>.svg` (atau `.png`, `.webp`) |
 
 ## Contoh: menambah satu talk
 
@@ -252,3 +253,26 @@ Angka "Jejaring institusi" di Beranda, daftar *Tuan rumah dan mitra* di halaman 
 - `own: true` (UMSIDA, Silkroad Research Network) tetap tercatat tetapi tidak dihitung.
 - "Dipercaya oleh" = institusi yang muncul di jabatan, peran layanan, mitra bestari, penghargaan, atau hibah. "Telah bekerja sama" = semua institusi yang tertaut ke mana pun.
 - Pemeriksaan data menghentikan build bila ada `inst` yang tidak terdaftar.
+
+## Carousel logo institusi (Beranda)
+
+Tepat di bawah profil utama, Beranda menampilkan carousel horizontal berisi institusi yang paling sering
+bekerja sama dengan Anda. Daftarnya dihitung otomatis dari tautan `inst:` di `activities.yml`, `visits.yml`,
+`positions.yml`, `service.yml`, dan `funding.yml` (sama dengan bagian **Jejaring institusi**): institusi dengan
+minimal 2 interaksi, diurutkan dari yang paling sering, maksimal 48. UMSIDA dan Silkroad Research Network
+(`own: true`) tidak ditampilkan.
+
+Logo diambil otomatis oleh workflow **Fetch institution logos** (`.github/workflows/logos.yml`) dan
+disimpan di `src/assets/logos/auto/`, lengkap dengan asal tiap berkas di `sources.json`. Urutannya:
+logo/lambang di Wikidata dan Wikipedia (judul artikel di `wiki:`), lalu ikon besar situs resmi (`domain:`).
+Workflow berjalan di cabang selain `main` setiap kali `institutions.yml` berubah, atau manual dari tab
+**Actions**. Build situs sendiri tidak mengunduh apa pun.
+
+Mengganti logo yang keliru: unggah file ke `src/assets/logos/` (bukan `auto/`) dengan nama persis sama
+dengan id di `institutions.yml`, misalnya `ub.svg` atau `apjhi.png`. File ini selalu menang atas hasil
+otomatis. Utamakan SVG; PNG/WebP berlatar transparan, lebar ±400 px. Bisa juga menunjuk berkas Wikimedia
+tertentu dengan `logo_file: "Nama berkas.svg"`, lalu hapus berkas lamanya di `auto/`.
+Selama logo belum ada, kartu menampilkan nama institusi (`short:` jika diisi).
+Angka di bawah logo = kegiatan + kunjungan + proyek bersama + peran dari institusi itu.
+Untuk mengeluarkan satu institusi dari carousel, tambahkan `carousel: false` pada entrinya.
+`npm run validate` menolak file logo yang namanya bukan id institusi.

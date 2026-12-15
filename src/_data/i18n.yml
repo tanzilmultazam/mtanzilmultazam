@@ -355,3 +355,11 @@ collab_works: { en: "{n} work(s)", id: "{n} karya" }
 collab_method: { en: "Counted from the {n} works written with co-authors, using the affiliations printed in each work (Scopus, the publisher's page, or the author biographies in a book). My own institutions are not counted; a branch counts as its university.", id: "Dihitung dari {n} karya yang ditulis bersama rekan penulis, berdasarkan afiliasi yang tercetak pada tiap karya (Scopus, laman penerbit, atau biodata penulis dalam buku). Institusi saya sendiri tidak dihitung; kampus cabang dihitung sebagai universitas induknya." }
 collab_unknown: { en: "The source gives no affiliation for {n} co-author(s); they are not counted.", id: "Sumbernya tidak mencantumkan afiliasi {n} rekan penulis; mereka tidak dihitung." }
 collab_item: { en: "Co-authors from", id: "Rekan penulis dari" }
+logos_heading: { en: "Institutions I work with", id: "Institusi yang bekerja sama dengan saya" }
+logos_lede: { en: "Universities, agencies and organisations that have most often invited me, hosted me or given me a role. The number counts talks, visits, joint projects and roles together.", id: "Perguruan tinggi, lembaga, dan organisasi yang paling sering mengundang saya, menjadi tuan rumah, atau memberi saya peran. Angka di bawah logo menjumlahkan kegiatan, kunjungan, proyek bersama, dan peran." }
+logos_times: { en: "times", id: "kali" }
+logos_events: { en: "{n} activities", id: "{n} kegiatan" }
+logos_event_one: { en: "1 activity", id: "1 kegiatan" }
+logos_see_all: { en: "See all institutions", id: "Lihat semua institusi" }
+logos_pause: { en: "Pause", id: "Jeda" }
+logos_play: { en: "Play", id: "Putar" }

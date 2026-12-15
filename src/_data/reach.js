@@ -7,6 +7,8 @@ import yaml from "js-yaml";
 
 const read = (f) => yaml.load(fs.readFileSync(new URL(`./${f}`, import.meta.url), "utf8"));
 const TYPES = ["univ", "gov", "assoc", "intl", "corp"];
+const CAROUSEL_MIN = 2;
+const CAROUSEL_MAX = 48;
 
 export default function () {
   const insts = read("institutions.yml");
@@ -65,7 +67,27 @@ export default function () {
 
   const interacted = counted.filter((r) => r.interacted);
   const trusted = counted.filter((r) => r.trusted);
+
+  // Home-page logo carousel: institutions that worked with me at least CAROUSEL_MIN times,
+  // most frequent first. Logo: src/assets/logos/<id>.* (added by hand) wins over
+  // src/assets/logos/auto/<id>.* (saved by scripts/fetch-logos.mjs); without either the tile shows
+  // the name. carousel: false in institutions.yml keeps an institution off the carousel.
+  const logoDir = new URL("../assets/logos/", import.meta.url);
+  const logoFile = (id) => {
+    for (const sub of ["", "auto/"]) for (const x of ["svg", "png", "webp", "jpg"]) {
+      if (fs.existsSync(new URL(`${sub}${id}.${x}`, logoDir))) return `/assets/logos/${sub}${id}.${x}`;
+    }
+    return null;
+  };
+  const carousel = sortRows(interacted.filter((r) => r.carousel !== false && r.weight >= CAROUSEL_MIN))
+    .slice(0, CAROUSEL_MAX)
+    .map((r) => ({
+      id: r.id, name: r.name, name_en: r.name_en, short: r.short, type: r.type, country: r.country,
+      weight: r.weight, events: r.activities + r.visits + r.projects, roles: r.roles.length, logo: logoFile(r.id),
+    }));
+
   return {
+    carousel,
     interacted: { ...summarise(interacted), groups: group(interacted) },
     trusted: { ...summarise(trusted), groups: group(trusted) },
   };

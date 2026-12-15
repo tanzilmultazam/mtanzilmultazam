@@ -4,32 +4,39 @@
 # institutions, which are listed but never counted.
 # type: univ (universities), gov (government and state bodies), assoc (associations and
 # civil-society organisations), intl (international scholarly organisations), corp (companies and foundations).
+# short: a shorter name for the home-page logo carousel when the institution has no logo file yet.
+# carousel: false keeps an institution off that carousel.
+# Logos: a file you add in src/assets/logos/<id>.svg|png|webp always wins. Otherwise the
+# "Fetch institution logos" workflow saves one to src/assets/logos/auto/ from Wikidata (logo or
+# seal of the Wikipedia article in wiki: "lang:Title" or a list of them, then the name on id/en
+# Wikipedia; logo_file: "Commons file name" picks one by hand; logo_prop: P158 prefers the seal) or,
+# failing that, the large icon of the official site in domain:.
 
 # --- Universities ---
 umsida: { name: "Universitas Muhammadiyah Sidoarjo", type: univ, country: ID, own: true }
-ub: { name: "Universitas Brawijaya", type: univ, country: ID }
-unair: { name: "Universitas Airlangga", type: univ, country: ID }
-ugm: { name: "Universitas Gadjah Mada", type: univ, country: ID }
-itb: { name: "Institut Teknologi Bandung", type: univ, country: ID }
+ub: { name: "Universitas Brawijaya", type: univ, country: ID, domain: ub.ac.id }
+unair: { name: "Universitas Airlangga", type: univ, country: ID, domain: unair.ac.id }
+ugm: { name: "Universitas Gadjah Mada", type: univ, country: ID, domain: ugm.ac.id }
+itb: { name: "Institut Teknologi Bandung", type: univ, country: ID, domain: itb.ac.id, wiki: "en:Bandung Institute of Technology" }
 ipb: { name: "IPB University", type: univ, country: ID }
-uns: { name: "Universitas Sebelas Maret", type: univ, country: ID }
-unnes: { name: "Universitas Negeri Semarang", type: univ, country: ID }
+uns: { name: "Universitas Sebelas Maret", type: univ, country: ID, domain: uns.ac.id }
+unnes: { name: "Universitas Negeri Semarang", type: univ, country: ID, domain: unnes.ac.id }
 um: { name: "Universitas Negeri Malang", type: univ, country: ID }
-unand: { name: "Universitas Andalas", type: univ, country: ID }
-usu: { name: "Universitas Sumatera Utara", type: univ, country: ID }
-unja: { name: "Universitas Jambi", type: univ, country: ID }
+unand: { name: "Universitas Andalas", type: univ, country: ID, domain: unand.ac.id }
+usu: { name: "Universitas Sumatera Utara", type: univ, country: ID, domain: usu.ac.id }
+unja: { name: "Universitas Jambi", type: univ, country: ID, domain: unja.ac.id, wiki: ["en:University of Jambi", "en:Jambi University"] }
 unri: { name: "Universitas Riau", type: univ, country: ID }
-unpad: { name: "Universitas Padjadjaran", type: univ, country: ID }
+unpad: { name: "Universitas Padjadjaran", type: univ, country: ID, domain: unpad.ac.id, wiki: "en:Padjadjaran University" }
 ui: { name: "Universitas Indonesia", type: univ, country: ID }
 unhas: { name: "Universitas Hasanuddin", type: univ, country: ID }
 unram: { name: "Universitas Mataram", type: univ, country: ID }
 uwgm: { name: "Universitas Widya Gama Mahakam", type: univ, country: ID }
 unmul: { name: "Universitas Mulawarman", type: univ, country: ID }
-unpatti: { name: "Universitas Pattimura", type: univ, country: ID }
+unpatti: { name: "Universitas Pattimura", type: univ, country: ID, domain: unpatti.ac.id, wiki: "en:Pattimura University" }
 uncen: { name: "Universitas Cenderawasih", type: univ, country: ID }
 ung: { name: "Universitas Negeri Gorontalo", type: univ, country: ID }
 utm: { name: "Universitas Trunojoyo Madura", type: univ, country: ID }
-ut: { name: "Universitas Terbuka", type: univ, country: ID }
+ut: { name: "Universitas Terbuka", type: univ, country: ID, domain: ut.ac.id }
 unida-gontor: { name: "Universitas Darussalam Gontor", type: univ, country: ID }
 unilak: { name: "Universitas Lancang Kuning", type: univ, country: ID }
 uhn-sugriwa: { name: "Universitas Hindu Negeri I Gusti Bagus Sugriwa Denpasar", name_en: "I Gusti Bagus Sugriwa State Hindu University, Denpasar", type: univ, country: ID }
@@ -48,13 +55,13 @@ iainkediri: { name: "IAIN Kediri", type: univ, country: ID }
 iainpky: { name: "IAIN Palangka Raya", type: univ, country: ID }
 iainmadura: { name: "IAIN Madura", type: univ, country: ID }
 stain-meulaboh: { name: "STAIN Teungku Dirundeng Meulaboh", type: univ, country: ID }
-umi: { name: "Universitas Muslim Indonesia", type: univ, country: ID }
-uad: { name: "Universitas Ahmad Dahlan", type: univ, country: ID }
+umi: { name: "Universitas Muslim Indonesia", type: univ, country: ID, domain: umi.ac.id, wiki: "en:Indonesian Muslim University" }
+uad: { name: "Universitas Ahmad Dahlan", type: univ, country: ID, domain: uad.ac.id, wiki: "en:Ahmad Dahlan University" }
 umy: { name: "Universitas Muhammadiyah Yogyakarta", type: univ, country: ID }
 umpo: { name: "Universitas Muhammadiyah Ponorogo", type: univ, country: ID }
 umgo: { name: "Universitas Muhammadiyah Gorontalo", type: univ, country: ID }
 uhamka: { name: "Universitas Muhammadiyah Prof. Dr. Hamka", type: univ, country: ID }
-unmer: { name: "Universitas Merdeka Malang", type: univ, country: ID }
+unmer: { name: "Universitas Merdeka Malang", type: univ, country: ID, domain: unmer.ac.id, wiki: ["en:University of Merdeka Malang", "en:Merdeka University Malang"] }
 unpas: { name: "Universitas Pasundan", type: univ, country: ID }
 uht: { name: "Universitas Hang Tuah", type: univ, country: ID }
 stikes-hangtuah: { name: "STIKES Hang Tuah Surabaya", type: univ, country: ID }
@@ -71,13 +78,13 @@ unmas: { name: "Universitas Mahasaraswati Denpasar", type: univ, country: ID }
 nitro: { name: "Institut Bisnis dan Keuangan Nitro", type: univ, country: ID }
 uniba: { name: "Universitas Balikpapan", type: univ, country: ID }
 unrika: { name: "Universitas Riau Kepulauan", type: univ, country: ID }
-sampoerna-univ: { name: "Sampoerna University", type: univ, country: ID }
+sampoerna-univ: { name: "Sampoerna University", type: univ, country: ID, domain: sampoernauniversity.ac.id, wiki: ["en:Sampoerna University", "id:Universitas Sampoerna"] }
 stiem-bongaya: { name: "STIEM Bongaya", type: univ, country: ID }
 stmm: { name: "Sekolah Tinggi Multi Media", type: univ, country: ID }
-esil: { name: "Esil University", type: univ, country: KZ }
-eagi: { name: "A.K. Kussayinov Eurasian Humanities Institute", type: univ, country: KZ }
+esil: { name: "Esil University", type: univ, country: KZ, domain: esil.edu.kz, wiki: "en:Kazakh University of Economics, Finance and International Trade" }
+eagi: { name: "A.K. Kussayinov Eurasian Humanities Institute", type: univ, country: KZ, short: "Kussayinov Eurasian Humanities Institute", domain: egi.edu.kz }
 alem: { name: "Alem University", type: univ, country: KZ }
-auezov: { name: "M. Auezov South Kazakhstan University", type: univ, country: KZ }
+auezov: { name: "M. Auezov South Kazakhstan University", type: univ, country: KZ, domain: auezov.edu.kz }
 aiu: { name: "Astana International University", type: univ, country: KZ }
 nazarbayev: { name: "Nazarbayev University", type: univ, country: KZ }
 enu: { name: "L.N. Gumilyov Eurasian National University", type: univ, country: KZ }
@@ -86,17 +93,17 @@ kaznaru: { name: "Kazakh National Agrarian Research University", type: univ, cou
 kadi: { name: "Kazakh Automobile and Road Institute", type: univ, country: KZ }
 kokshetau-abai: { name: "Kokshetau University named after Abai Myrzakhmetov", type: univ, country: KZ }
 ualikhanov: { name: "Sh. Ualikhanov Kokshetau University", type: univ, country: KZ }
-tsue: { name: "Tashkent State University of Economics, including its Samarkand branch", type: univ, country: UZ }
-zarmed: { name: "Zarmed University", type: univ, country: UZ }
+tsue: { name: "Tashkent State University of Economics, including its Samarkand branch", type: univ, country: UZ, short: "Tashkent State University of Economics", domain: tsue.uz, wiki: ["en:Tashkent State University of Economics", "ru:Ташкентский государственный экономический университет", "uz:Toshkent davlat iqtisodiyot universiteti"] }
+zarmed: { name: "Zarmed University", type: univ, country: UZ, domain: zarmeduniver.com, wiki: "en:Zarmed University" }
 isft: { name: "International School of Finance and Technology", type: univ, country: UZ }
 samsu: { name: "Samarkand State University", type: univ, country: UZ }
 silkroad-univ: { name: "Silkroad International University of Tourism and Cultural Heritage", type: univ, country: UZ }
 tuit: { name: "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi, including its Samarkand and Fergana branches", type: univ, country: UZ }
-buxdu: { name: "Bukhara State University", type: univ, country: UZ }
+buxdu: { name: "Bukhara State University", type: univ, country: UZ, domain: buxdu.uz, wiki: "en:Bukhara State University" }
 plekhanov-tashkent: { name: "Plekhanov Russian University of Economics, Tashkent branch", type: univ, country: UZ }
 alfraganus: { name: "Alfraganus University", type: univ, country: UZ }
-tstu: { name: "Tashkent State Transport University", type: univ, country: UZ }
-tsuc: { name: "Tajik State University of Commerce (Institute of Economy and Trade, Khujand)", type: univ, country: TJ }
+tstu: { name: "Tashkent State Transport University", type: univ, country: UZ, domain: tstu.uz, wiki: "en:Tashkent State Transport University" }
+tsuc: { name: "Tajik State University of Commerce (Institute of Economy and Trade, Khujand)", type: univ, country: TJ, short: "Tajik State University of Commerce", domain: iet.tj, wiki: ["en:Tajik State University of Commerce", "ru:Таджикский государственный университет коммерции"] }
 isamidinov: { name: "I. Ch. Isamidinov teacher-training institute", type: univ, country: KG }
 adam-univ: { name: "Adam University", type: univ, country: KG }
 kgafks: { name: "Kyrgyz State Academy of Physical Culture and Sports", type: univ, country: KG }
@@ -107,8 +114,8 @@ urk: { name: "University of Agriculture in Krakow", type: univ, country: PL }
 tus: { name: "Technological University of the Shannon: Midlands Midwest", type: univ, country: IE }
 upi: { name: "Universitas Pendidikan Indonesia", type: univ, country: ID }
 smu: { name: "Singapore Management University", type: univ, country: SG }
-burapha: { name: "Burapha University", type: univ, country: TH }
-uaemex: { name: "Universidad Autónoma del Estado de México", type: univ, country: MX }
+burapha: { name: "Burapha University", type: univ, country: TH, domain: buu.ac.th, wiki: "en:Burapha University" }
+uaemex: { name: "Universidad Autónoma del Estado de México", type: univ, country: MX, domain: uaemex.mx, wiki: ["es:Universidad Autónoma del Estado de México", "en:Autonomous University of the State of Mexico"] }
 
 # --- Co-authors' institutions (publications.yml coauthor_inst), as printed in the published work ---
 umm: { name: "Universitas Muhammadiyah Malang", type: univ, country: ID }
@@ -137,28 +144,28 @@ mamun: { name: "Mamun University", type: univ, country: UZ }
 termez-ues: { name: "Termez University of Economics and Service", type: univ, country: UZ }
 
 # --- Government ---
-kemdikti: { name: "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (dahulu Kemenristekdikti)", name_en: "Ministry of Higher Education, Science and Technology (formerly Ministry of Research, Technology and Higher Education)", type: gov, country: ID }
+kemdikti: { name: "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (dahulu Kemenristekdikti)", name_en: "Ministry of Higher Education, Science and Technology (formerly Ministry of Research, Technology and Higher Education)", type: gov, country: ID, short: { id: "Kemdiktisaintek", en: "Ministry of Higher Education, Science and Technology" }, domain: kemdiktisaintek.go.id, wiki: ["id:Kementerian Pendidikan Tinggi, Sains, dan Teknologi", "en:Ministry of Higher Education, Science, and Technology (Indonesia)", "id:Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia"] }
 kemenag: { name: "Kementerian Agama Republik Indonesia", name_en: "Ministry of Religious Affairs", type: gov, country: ID }
-kemenkum: { name: "Kementerian Hukum Republik Indonesia (dahulu Kementerian Hukum dan HAM)", name_en: "Ministry of Law (formerly Ministry of Law and Human Rights)", type: gov, country: ID }
+kemenkum: { name: "Kementerian Hukum Republik Indonesia (dahulu Kementerian Hukum dan HAM)", name_en: "Ministry of Law (formerly Ministry of Law and Human Rights)", type: gov, country: ID, short: { id: "Kementerian Hukum RI", en: "Ministry of Law of Indonesia" }, domain: kemenkum.go.id, wiki: ["id:Kementerian Hukum", "id:Kementerian Hukum Republik Indonesia", "en:Ministry of Law (Indonesia)"] }
 komdigi: { name: "Kementerian Komunikasi dan Digital (dahulu Kominfo)", name_en: "Ministry of Communication and Digital Affairs", type: gov, country: ID }
 kemlu: { name: "Kementerian Luar Negeri, melalui KBRI Mexico City", name_en: "Ministry of Foreign Affairs, through the Indonesian Embassy in Mexico City", type: gov, country: ID }
-mk: { name: "Mahkamah Konstitusi Republik Indonesia", name_en: "Constitutional Court of the Republic of Indonesia", type: gov, country: ID }
-ky: { name: "Komisi Yudisial Republik Indonesia", name_en: "Judicial Commission of the Republic of Indonesia", type: gov, country: ID }
+mk: { name: "Mahkamah Konstitusi Republik Indonesia", name_en: "Constitutional Court of the Republic of Indonesia", type: gov, country: ID, short: { id: "Mahkamah Konstitusi RI", en: "Constitutional Court of Indonesia" }, domain: mkri.id, wiki: ["id:Mahkamah Konstitusi Republik Indonesia", "en:Constitutional Court of Indonesia"] }
+ky: { name: "Komisi Yudisial Republik Indonesia", name_en: "Judicial Commission of the Republic of Indonesia", type: gov, country: ID, short: { id: "Komisi Yudisial RI", en: "Judicial Commission of Indonesia" }, domain: komisiyudisial.go.id, wiki: ["id:Komisi Yudisial Republik Indonesia", "en:Judicial Commission of Indonesia"] }
 ojk: { name: "Otoritas Jasa Keuangan", name_en: "Financial Services Authority (OJK)", type: gov, country: ID }
-bnpt: { name: "Badan Nasional Penanggulangan Terorisme", name_en: "National Counter Terrorism Agency (BNPT)", type: gov, country: ID }
+bnpt: { name: "Badan Nasional Penanggulangan Terorisme", name_en: "National Counter Terrorism Agency (BNPT)", type: gov, country: ID, short: "BNPT", domain: bnpt.go.id }
 aml-academy: { name: "AML Academy", type: gov, country: KZ }
 history-museum-uz: { name: "State Museum of History of Uzbekistan", type: gov, country: UZ }
 icar-iihr: { name: "ICAR-Indian Institute of Horticultural Research", type: gov, country: IN }
-sph: { name: "Society for Promotion of Horticulture", type: assoc, country: IN }
+sph: { name: "Society for Promotion of Horticulture", type: assoc, country: IN, domain: sph.iihr.res.in }
 
 # --- Associations ---
 silkroad-rn: { name: "Silkroad Research Network", type: assoc, country: ID, own: true }
-rji: { name: "Relawan Jurnal Indonesia", type: assoc, country: ID }
-apjhi: { name: "Asosiasi Pengelola Jurnal Hukum Indonesia", type: assoc, country: ID }
+rji: { name: "Relawan Jurnal Indonesia", type: assoc, country: ID, domain: relawanjurnal.id, wiki: "id:Relawan Jurnal Indonesia" }
+apjhi: { name: "Asosiasi Pengelola Jurnal Hukum Indonesia", type: assoc, country: ID, short: "APJHI" }
 adei: { name: "Asosiasi Dewan Editor Indonesia", type: assoc, country: ID }
 aptisi: { name: "Asosiasi Perguruan Tinggi Swasta Indonesia (APTISI)", type: assoc, country: ID }
 peradi: { name: "Perhimpunan Advokat Indonesia (PERADI)", type: assoc, country: ID }
-muhammadiyah: { name: "Pimpinan Pusat Muhammadiyah (Majelis Tarjih dan Tajdid, PUTM, LBH)", name_en: "Muhammadiyah Central Board (Tarjih Council, PUTM, legal aid)", type: assoc, country: ID }
+muhammadiyah: { name: "Pimpinan Pusat Muhammadiyah (Majelis Tarjih dan Tajdid, PUTM, LBH)", name_en: "Muhammadiyah Central Board (Tarjih Council, PUTM, legal aid)", type: assoc, country: ID, short: { id: "PP Muhammadiyah", en: "Muhammadiyah Central Board" }, domain: muhammadiyah.or.id, wiki: "id:Muhammadiyah" }
 fpptma: { name: "Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah Jawa Timur", type: assoc, country: ID }
 lsp-pustaka: { name: "LSP Pustaka Ilmiah Elektronik", type: assoc, country: ID }
 lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country: ID }
@@ -167,18 +174,18 @@ lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country:
 eu-eacea: { name: "European Union, through the European Education and Culture Executive Agency (EACEA)", type: intl, country: BE }
 science-europe: { name: "Science Europe", type: intl, country: BE }
 coalition-s: { name: "cOAlition S (bernaung di European Science Foundation)", name_en: "cOAlition S (hosted by the European Science Foundation)", type: intl, country: FR }
-crossref: { name: "Crossref", type: intl, country: US }
-doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB }
-orcid: { name: "ORCID", type: intl, country: US }
-pkp: { name: "Public Knowledge Project", type: intl, country: CA }
+crossref: { name: "Crossref", type: intl, country: US, domain: crossref.org, wiki: "en:Crossref" }
+doaj: { name: "Directory of Open Access Journals (DOAJ)", type: intl, country: GB, short: "DOAJ", domain: doaj.org, wiki: "en:Directory of Open Access Journals" }
+orcid: { name: "ORCID", type: intl, country: US, domain: orcid.org, wiki: "en:ORCID" }
+pkp: { name: "Public Knowledge Project", type: intl, country: CA, domain: pkp.sfu.ca, wiki: "en:Public Knowledge Project" }
 case: { name: "Council of Asian Science Editors (CASE)", type: intl, country: KR }
 apame: { name: "Asia Pacific Association of Medical Journal Editors (APAME)", type: intl, country: SG }
-rsc: { name: "Royal Society of Chemistry", type: intl, country: GB }
+rsc: { name: "Royal Society of Chemistry", type: intl, country: GB, domain: rsc.org, wiki: "en:Royal Society of Chemistry" }
 iupac: { name: "International Union of Pure and Applied Chemistry (IUPAC)", type: intl, country: US }
 charleston: { name: "Charleston Hub (Charleston Conference)", type: intl, country: US }
 
 # --- Companies ---
-hsbc: { name: "HSBC Indonesia", type: corp, country: ID }
-psf: { name: "Putera Sampoerna Foundation", type: corp, country: ID }
+hsbc: { name: "HSBC Indonesia", type: corp, country: ID, domain: hsbc.co.id, wiki: "en:HSBC" }
+psf: { name: "Putera Sampoerna Foundation", type: corp, country: ID, domain: sampoernafoundation.org, wiki: "en:Putera Sampoerna Foundation" }
 cc-indonesia: { name: "Creative Commons Indonesia", type: assoc, country: ID }
 brin: { name: "Badan Riset dan Inovasi Nasional (BRIN)", name_en: "National Research and Innovation Agency (BRIN)", type: gov, country: ID }
