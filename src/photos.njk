@@ -60,7 +60,12 @@ eleventyComputed:
         {%- for f in profile.research_focus %}{% set list = videos | inTopic(f.key) %}{% if list.length %}{% set vareas = (vareas.push({ key: f.key, label: f | tr("title", lang), list: list }), vareas) %}{% endif %}{% endfor %}
         {%- set vrest = videos | inTopic(false) %}
         {%- if vrest.length %}{% set vareas = (vareas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: vrest }), vareas) %}{% endif %}
-        <div class="tabs" data-tabs>
+        <div class="vid-search" hidden>
+          <label for="video-q">{{ i18n.video_search_label[lang] }}</label>
+          <input type="search" id="video-q" placeholder="{{ i18n.video_search_ph[lang] }}" autocomplete="off">
+          <p class="vid-search-status" aria-live="polite"></p>
+        </div>
+        <div class="tabs" data-tabs id="video-tabs">
           <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
             {%- for ar in vareas %}
             <button type="button" role="tab" id="tab-videos-{{ ar.key }}" aria-controls="videos-{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
@@ -120,5 +125,44 @@ eleventyComputed:
     bar.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     items.forEach((it) => { it.hidden = b.dataset.kind !== "all" && it.dataset.kind !== b.dataset.kind; });
   });
+})();
+</script>
+<script>
+(() => {
+  // Search in Media > Video. While a query is typed, every area panel is shown and each video
+  // appears once (under its main area); year headings and areas without a match are hidden.
+  const box = document.querySelector(".vid-search");
+  const tabs = document.getElementById("video-tabs");
+  if (!box || !tabs) return;
+  box.hidden = false;
+  const input = box.querySelector("input");
+  const status = box.querySelector(".vid-search-status");
+  const msg = { none: {{ i18n.video_search_none[lang] | dump | safe }}, some: {{ i18n.video_search_some[lang] | dump | safe }} };
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const run = () => {
+    const terms = norm(input.value.trim()).split(/\s+/).filter(Boolean);
+    const on = terms.length > 0;
+    tabs.classList.toggle("searching", on);
+    let n = 0;
+    tabs.querySelectorAll(".tabpanel").forEach((panel) => {
+      let inPanel = 0;
+      panel.querySelectorAll(".vid-grid").forEach((grid) => {
+        let inGrid = 0;
+        grid.querySelectorAll("figure.vid").forEach((f) => {
+          const hit = !on || (f.id && terms.every((t) => norm(f.dataset.q || "").includes(t)));
+          f.classList.toggle("is-hidden", !hit);
+          if (hit) inGrid++;
+        });
+        grid.classList.toggle("is-hidden", !inGrid);
+        const h = grid.previousElementSibling;
+        if (h && h.classList.contains("year")) h.classList.toggle("is-hidden", !inGrid);
+        inPanel += inGrid;
+      });
+      panel.classList.toggle("is-empty", on && !inPanel);
+      n += inPanel;
+    });
+    status.textContent = on ? (n ? msg.some.replace("{n}", n) : msg.none) : "";
+  };
+  input.addEventListener("input", run);
 })();
 </script>

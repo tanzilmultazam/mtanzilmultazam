@@ -363,3 +363,7 @@ logos_event_one: { en: "1 activity", id: "1 kegiatan" }
 logos_see_all: { en: "See all institutions", id: "Lihat semua institusi" }
 logos_pause: { en: "Pause", id: "Jeda" }
 logos_play: { en: "Play", id: "Putar" }
+video_search_label: { en: "Search videos", id: "Cari video" }
+video_search_ph: { en: "Title, channel or year, e.g. DOAJ, ORCID, 2020", id: "Judul, kanal, atau tahun, mis. DOAJ, ORCID, 2020" }
+video_search_some: { en: "{n} video(s) found", id: "{n} video ditemukan" }
+video_search_none: { en: "No video matches.", id: "Tidak ada video yang cocok." }
