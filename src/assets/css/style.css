@@ -705,3 +705,7 @@ a.type-tag { text-decoration: none; }
   .logo-track[aria-hidden="true"], .logos-toggle { display: none; }
   .logo-tile { scroll-snap-align: start; }
 }
+
+/* Year headings between video grids (Media > Video) */
+.tabpanel > .year { margin-top: 1.5rem; }
+.tabpanel > .year + .vid-grid { margin-top: 0.5rem; }

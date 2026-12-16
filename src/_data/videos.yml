@@ -89,3 +89,196 @@
   title: 'Webinar Rilis DIFOSS Framework Digital Repository: Potensi dan Peluang Repositori Institusi dengan Teknologi Blockchain'
   title_en: 'DIFOSS digital repository launch webinar: Institutional repositories and blockchain technology'
   channel: DIFOSS HOLDING
+
+# --- Scholarly communication talks, from the playlist "Scientific Journal Class"
+#     (https://www.youtube.com/playlist?list=PL5w60VmZF8H7cF7FzF1t5-PmBGT8cru-r), added December 2026.
+#     date: the talk date when the video description or live-stream date gives it; otherwise the
+#     YouTube upload month, marked "upload" in a comment.
+
+- youtube: A38JwyMBxhk
+  topics: [scholcomm]
+  activity: act-arsip-18
+  date: '2025-08-07'
+  title: 'Sharing Session Supervisor #10: Etika Publikasi Ilmiah dalam Pengelolaan Jurnal'
+  title_en: 'Supervisors'' sharing session #10: publication ethics in journal management'
+  channel: Channel RJI
+
+- youtube: K7W68-vcN8Q
+  topics: [scholcomm]
+  date: '2025-04-25'
+  title: 'Kuasai Bibliometrik Bareng UMSIDA: Online Literacy Class untuk Dosen dan Mahasiswa'
+  title_en: 'Mastering bibliometrics with UMSIDA: Online Literacy Class for lecturers and students'
+  channel: UMSIDA Library
+
+- youtube: J8jHlG1RDk8
+  topics: [scholcomm]
+  date: '2025-12'   # upload
+  title: 'Exclusive Interview: Dr. Mohammad Tanzil Multazam'
+  channel: EAGI
+
+- youtube: 723DGokbz_Q
+  topics: [scholcomm]
+  activity: act-arsip-23
+  date: '2024-11-21'
+  title: 'Mohammad Tanzil Multazam: Building Academic Networks'
+  channel: EAGI
+
+- youtube: 1MYNovnSUw8
+  topics: [scholcomm]
+  date: '2024-09'   # upload
+  title: Sharing Session Akreditasi RJI Sulsel
+  title_en: Journal accreditation sharing session, RJI South Sulawesi
+  channel: Channel RJI
+
+- youtube: sA4yLHj4rGE
+  topics: [scholcomm]
+  date: '2024-06'   # upload
+  title: Webinar bersama Relawan Jurnal Indonesia, 4th Research Week 2024
+  title_en: Webinar with Relawan Jurnal Indonesia, 4th Research Week 2024
+  channel: LP2M Universitas Pembangunan Jaya
+
+- youtube: Yp3KhGwcjA8
+  topics: [scholcomm]
+  date: '2024-03'   # upload
+  title: 'Sinergi Ilmu dan Teknologi: Seri Webinar Bibliometrik UMSIDA'
+  title_en: 'Science meets technology: UMSIDA bibliometrics webinar series'
+  channel: UMSIDA Library
+
+- youtube: 53bcdRxJ_18
+  topics: [scholcomm]
+  activity: act-arsip-t05
+  date: '2023-10-26'
+  title: Plenary session "Governance and global federation of diamond open access"
+  channel: Redalyc Sistema de Información Científica
+
+- youtube: txnOM9dNwsU
+  topics: [scholcomm]
+  date: '2021-08-21'
+  title: 'Workshop Series Indeksasi DOAJ: Bedah Jurnal Menuju DOAJ'
+  title_en: 'DOAJ indexing workshop series: reviewing journals for DOAJ'
+  channel: Channel RJI
+
+- youtube: kqLblzLrhYk
+  topics: [scholcomm]
+  date: '2021-09-22'   # live stream
+  title: Benchmarking Jurnal IAIN Madura
+  title_en: Journal benchmarking, IAIN Madura
+  channel: Rumah Jurnal IAIN Madura
+
+- youtube: eGCz_snOkeI
+  topics: [scholcomm]
+  date: '2021-06'   # upload
+  title: Mencari Jurnal Nasional dan Internasional Bereputasi dan Gratis
+  title_en: Finding reputable, free national and international journals
+  channel: EduTransjaya
+
+- youtube: htzYDczXMME
+  topics: [scholcomm]
+  date: '2021-02'   # upload
+  title: Penggunaan Crossmark dan Reference Linking
+  title_en: Using Crossmark and reference linking
+  channel: Channel RJI
+
+- youtube: rOfBsjqmrb0
+  topics: [scholcomm]
+  date: '2021-01'   # upload
+  title: Etika Publikasi Pengelola Jurnal II
+  title_en: Publication ethics for journal managers, part 2
+  channel: Channel RJI
+
+- youtube: 9GhmGI8X5sQ
+  topics: [scholcomm]
+  date: '2020-09-19'   # live stream
+  title: '3rd Annual Meeting of RJI Crossref Sponsored Organization, Chapter 2: Journal Metadata and Indexing'
+  channel: Channel RJI
+
+- youtube: aXf9kdchPUk
+  topics: [scholcomm]
+  date: '2020-08-26'   # live stream
+  title: 'Peningkatan Kualitas Jurnal Psikoislamika Menuju Reakreditasi SINTA 2: Peningkatan Manajemen Jurnal'
+  title_en: 'Improving Psikoislamika towards SINTA 2 reaccreditation: journal management'
+  channel: Dema Fakultas Psikologi UIN Maulana Malik Ibrahim Malang
+
+- youtube: X3kmdTJnuSc
+  topics: [scholcomm]
+  date: '2020-08-15'
+  title: 'Workshop RJI-DOAJ Series #5: Digital Archiving Services and Its Relation to DOAJ'
+  channel: Channel RJI
+
+- youtube: y4gOgdVo0sk
+  topics: [scholcomm]
+  date: '2020-08-15'   # re-uploaded May 2025
+  title: 'Workshop RJI-DOAJ Series #5: Digital Archiving Services and Its Relation to DOAJ (Part 1)'
+  channel: Channel RJI
+
+- youtube: unUjwMQRGfw
+  topics: [scholcomm]
+  date: '2020-08-15'   # segment of RJI-DOAJ series #5
+  title: Deposit Policy
+  title_en: Deposit policies
+  channel: Channel RJI
+
+- youtube: pfdpsnzlvd8
+  topics: [scholcomm]
+  date: '2020'   # series #01 came before series #5 (15 Aug 2020); re-uploaded Aug 2025
+  title: 'RJI-DOAJ Workshop Series #01: Basic Criteria for Inclusion'
+  channel: Channel RJI
+
+- youtube: _J6qH505MNk
+  topics: [scholcomm]
+  date: '2020'   # segment of RJI-DOAJ series #01; uploaded March 2021
+  title: Basic Criteria for Inclusion
+  channel: Channel RJI
+
+- youtube: 4zGzIcwQbPQ
+  topics: [scholcomm]
+  date: '2020-06-25'
+  title: 'Webinar International: Conference Management'
+  title_en: 'International webinar: conference management'
+  channel: Channel RJI
+
+- youtube: S5SUtbYJNu8
+  topics: [scholcomm]
+  date: '2020-05'   # upload
+  title: Optimizing ORCID Account
+  channel: Channel RJI
+
+- youtube: M-NWHAseLFM
+  topics: [scholcomm]
+  date: '2020-04'   # upload
+  title: 'Belajar OJS Seri 10 Sesi 1: Setting DOI in OJS 2 & 3, Error Activation DOI and Similarity'
+  title_en: 'Learn OJS series 10, session 1: setting DOIs in OJS 2 and 3, DOI activation errors and Similarity Check'
+  channel: Channel RJI
+
+- youtube: UxUPiT2GL8k
+  topics: [scholcomm]
+  date: '2020-04'   # upload
+  title: 'Belajar OJS Seri 10 Sesi 2: Crossmark Overview, Reference Linking, Cited-by and Introduction to Crossref'
+  title_en: 'Learn OJS series 10, session 2: Crossmark, reference linking, Cited-by and an introduction to Crossref'
+  channel: Channel RJI
+
+- youtube: kNHuC9rKcFg
+  topics: [scholcomm]
+  date: '2020-03'   # upload
+  title: 'Belajar OJS Seri 5: Publication Ethics menurut Standar COPE dan Arjuna'
+  title_en: 'Learn OJS series 5: publication ethics under COPE and Arjuna standards'
+  channel: Channel RJI
+
+- youtube: _oU2TEZUNJ4
+  topics: [scholcomm]
+  date: '2020-03'   # English-titled re-upload (May 2025) of series 5
+  title: 'Learn OJS Series 5: Publication Ethics according to COPE and Arjuna Standards, Part 1'
+  channel: Channel RJI
+
+- youtube: UBrEn7qD2HY
+  topics: [scholcomm]
+  date: '2020-03'   # English-titled re-upload (May 2025) of series 5
+  title: 'Learn OJS Series 5: Publication Ethics according to COPE and Arjuna Standards, Part 3'
+  channel: Channel RJI
+
+- youtube: HCtSaGkblmc
+  topics: [scholcomm]
+  date: '2018-06-07'
+  title: 'Universitas Andalas: Bedah Jurnal untuk Indeks DOAJ'
+  title_en: 'Universitas Andalas: reviewing journals for DOAJ indexing'
+  channel: Prama Wahyudi

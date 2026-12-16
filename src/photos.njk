@@ -69,7 +69,11 @@ eleventyComputed:
           {%- for ar in vareas %}
           <div class="tabpanel" role="tabpanel" id="videos-{{ ar.key }}" aria-labelledby="tab-videos-{{ ar.key }}">
             <h3 class="tab-head">{{ ar.label }} <span class="count">({{ ar.list.length }})</span></h3>
-            <div class="vid-grid">{% set here = (ar.key if ar.key != "interdisciplinary" else null) %}{% for v in ar.list | sortByDate("date") %}{% include "video-card.njk" %}{% endfor %}</div>
+            {%- set here = (ar.key if ar.key != "interdisciplinary" else null) %}
+            {%- for group in ar.list | sortByDate("date") | groupByYear("date") %}
+            <h4 class="year">{{ group[0] }}</h4>
+            <div class="vid-grid">{% for v in group[1] %}{% include "video-card.njk" %}{% endfor %}</div>
+            {%- endfor %}
           </div>
           {%- endfor %}
         </div>
