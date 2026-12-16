@@ -709,3 +709,29 @@ a.type-tag { text-decoration: none; }
 /* Year headings between video grids (Media > Video) */
 .tabpanel > .year { margin-top: 1.5rem; }
 .tabpanel > .year + .vid-grid { margin-top: 0.5rem; }
+
+/* Search in Media > Video */
+.vid-search { margin: 1rem 0 1.25rem; max-width: 34rem; }
+.vid-search label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+.vid-search input { width: 100%; padding: 0.55rem 0.75rem; font: inherit; border: 1px solid var(--line, #c9d2dc); border-radius: 8px; background: #fff; }
+.vid-search input:focus { outline: 2px solid var(--lapis); outline-offset: 1px; }
+.vid-search-status { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--muted); min-height: 1.2em; }
+.searching > .tablist { display: none; }
+.searching > .tabpanel[hidden] { display: block !important; }
+.searching .tab-head { position: static !important; width: auto !important; height: auto !important; clip: auto !important; overflow: visible !important; margin-top: 1.5rem; }
+.searching .tabpanel.is-empty, #video-tabs .is-hidden { display: none !important; }
+.searching .tab-head .count { display: none; }
+.searching .tab-head { font-family: inherit; font-size: 1.15rem; }
+
+/* Site search: navbar form and /search/ page (Pagefind UI) */
+.site-header nav .nav-search { margin-left: auto; }
+.site-header nav .nav-search + .lang-switch { margin-left: 0; }
+.page-inner .site-search .pagefind-ui__result-tags { margin-top: 0.4rem; }
+.nav-search form { display: flex; align-items: center; border: 1px solid var(--rule); border-radius: 999px; background: var(--card); padding: 0 0.25rem 0 0.75rem; }
+.nav-search form:focus-within { border-color: var(--lapis); }
+.nav-search input { border: 0; background: transparent; font: inherit; font-size: 0.9rem; width: 9rem; padding: 0.35rem 0; color: var(--ink); }
+.nav-search input:focus { outline: none; }
+.nav-search button { border: 0; background: transparent; color: var(--lapis); padding: 0.3rem 0.35rem; cursor: pointer; display: flex; }
+@media (max-width: 720px) { .nav-search input { width: 6.5rem; } }
+.site-search { --pagefind-ui-primary: var(--lapis); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--card); --pagefind-ui-border: var(--rule); --pagefind-ui-tag: var(--paper-alt); --pagefind-ui-font: var(--sans); --pagefind-ui-border-radius: 8px; max-width: 48rem; }
+.site-search mark { background: #f6e3a8; color: inherit; padding: 0 0.1em; }

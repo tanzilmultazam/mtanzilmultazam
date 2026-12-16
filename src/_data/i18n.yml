@@ -363,3 +363,16 @@ logos_event_one: { en: "1 activity", id: "1 kegiatan" }
 logos_see_all: { en: "See all institutions", id: "Lihat semua institusi" }
 logos_pause: { en: "Pause", id: "Jeda" }
 logos_play: { en: "Play", id: "Putar" }
+video_search_label: { en: "Search videos", id: "Cari video" }
+video_search_ph: { en: "Title, channel or year, e.g. DOAJ, ORCID, 2020", id: "Judul, kanal, atau tahun, mis. DOAJ, ORCID, 2020" }
+video_search_some: { en: "{n} video(s) found", id: "{n} video ditemukan" }
+video_search_none: { en: "No video matches.", id: "Tidak ada video yang cocok." }
+# Site search (navbar and /search/)
+search_label: { en: "Search this site", id: "Cari di situs ini" }
+search_short: { en: "Search", id: "Cari" }
+search_title: { en: "Search", id: "Pencarian" }
+search_lede: { en: "Search publications, talks, experience, service, media and writing on this site.", id: "Cari publikasi, kegiatan, pengalaman, pengabdian, media, dan tulisan di situs ini." }
+search_nojs: { en: "Search needs JavaScript. Every page is also reachable from the menu above.", id: "Pencarian memerlukan JavaScript. Semua halaman tetap bisa dibuka dari menu di atas." }
+search_ui:
+  en: { placeholder: "Type a title, name, place or year", zero_results: "Nothing found for [SEARCH_TERM]", many_results: "[COUNT] results for [SEARCH_TERM]", one_result: "1 result for [SEARCH_TERM]", load_more: "Show more", clear_search: "Clear" }
+  id: { placeholder: "Ketik judul, nama, tempat, atau tahun", zero_results: "Tidak ada hasil untuk [SEARCH_TERM]", many_results: "[COUNT] hasil untuk [SEARCH_TERM]", one_result: "1 hasil untuk [SEARCH_TERM]", load_more: "Tampilkan lebih banyak", clear_search: "Hapus", filters_label: "Saring", search_label: "Cari di situs ini" }

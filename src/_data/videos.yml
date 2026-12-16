@@ -8,6 +8,7 @@
 #   publication: id from publications.yml (optional), for a video about one of your articles;
 #             the video and the article then link to each other
 #   title stays in its original language; title_en is the English translation (optional).
+#   keywords: extra words for the video search (optional), e.g. when the title leaves out DOAJ or OJS
 # Every video is also listed in Gallery > Videos.
 
 - youtube: Rq4tpK7rS-4
@@ -178,6 +179,7 @@
   title: Penggunaan Crossmark dan Reference Linking
   title_en: Using Crossmark and reference linking
   channel: Channel RJI
+  keywords: Crossref OJS
 
 - youtube: rOfBsjqmrb0
   topics: [scholcomm]
@@ -217,6 +219,7 @@
   title: Deposit Policy
   title_en: Deposit policies
   channel: Channel RJI
+  keywords: 'DOAJ RJI-DOAJ Series #5'
 
 - youtube: pfdpsnzlvd8
   topics: [scholcomm]
@@ -229,6 +232,7 @@
   date: '2020'   # segment of RJI-DOAJ series #01; uploaded March 2021
   title: Basic Criteria for Inclusion
   channel: Channel RJI
+  keywords: DOAJ
 
 - youtube: 4zGzIcwQbPQ
   topics: [scholcomm]
@@ -242,6 +246,7 @@
   date: '2020-05'   # upload
   title: Optimizing ORCID Account
   channel: Channel RJI
+  keywords: ORCID iD peneliti
 
 - youtube: M-NWHAseLFM
   topics: [scholcomm]

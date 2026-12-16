@@ -1,0 +1,46 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/search/"
+layout: base.njk
+noIndex: true
+eleventyComputed:
+  title: "{{ i18n.search_title[lang] }}"
+  description: "{{ i18n.search_lede[lang] }}"
+---
+{#- Site search. The index is built after Eleventy by Pagefind (npm run index) from the <main> of every
+    page in the same language; this page itself is left out. Nothing is sent to an outside service. #}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>{{ i18n.search_title[lang] }}</h1>
+    <p class="lede">{{ i18n.search_lede[lang] }}</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div id="site-search" class="site-search"></div>
+    <noscript><p>{{ i18n.search_nojs[lang] }}</p></noscript>
+  </div>
+</section>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    if (!window.PagefindUI) return;
+    const ui = new PagefindUI({
+      element: "#site-search",
+      baseUrl: "{{ '/' | url }}",
+      showSubResults: true,
+      showImages: false,
+      resetStyles: false,
+      excerptLength: 24,
+      translations: {{ i18n.search_ui[lang] | dump | safe }},
+    });
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) ui.triggerSearch(q);
+    const input = document.querySelector("#site-search input");
+    if (input) input.focus();
+  });
+</script>

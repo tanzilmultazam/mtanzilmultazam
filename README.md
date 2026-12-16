@@ -175,6 +175,14 @@ Ringkasan di atas tab Publikasi (jumlah institusi rekan penulis, negara, dan kar
 - Kampus cabang dihitung sebagai universitas induknya.
 - Afiliasi diambil dari karya yang terbit, bukan afiliasi rekan penulis saat ini.
 
+## Pencarian situs
+
+Kotak "Cari" di navbar membuka halaman `/search/` (dan `/id/search/`). Indeksnya dibuat oleh [Pagefind](https://pagefind.app) sesudah Eleventy, lewat `scripts/search-index.mjs` (`npm run index`, sudah termasuk dalam `npm run build`):
+
+- Teks setiap halaman diambil dari `<main>`; indeks bahasa Indonesia dan Inggris terpisah.
+- Daftar panjang (publikasi, kegiatan, kunjungan, video, berita, penghargaan) diberi `data-pagefind-ignore` di template, lalu diindeks per entri dari berkas YAML, sehingga hasil pencarian langsung membuka entrinya (misalnya `/talks/#act-arsip-t05`).
+- Tidak ada layanan luar; indeks ikut tersimpan di `_site/pagefind/`.
+
 ## Statistik kunjungan
 
 Situs memakai [GoatCounter](https://tanzilmultazam.goatcounter.com) (tanpa cookie, tidak menyimpan alamat IP). Skripnya ada di akhir `src/_includes/base.njk`. Dasbor: https://tanzilmultazam.goatcounter.com. Pratinjau lokal (localhost) tidak dihitung.

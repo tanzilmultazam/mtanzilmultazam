@@ -38,6 +38,15 @@
           <li><a href="{{ href }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ i18n.nav[item.key][lang] }}</a></li>
           {%- endif %}
           {%- endfor %}
+          {%- if page.url != ('/search/' | lurl(lang)) %}
+          <li class="nav-search">
+            <form role="search" action="{{ '/search/' | lurl(lang) }}" method="get">
+              <label for="nav-q" class="sr-only">{{ i18n.search_label[lang] }}</label>
+              <input type="search" id="nav-q" name="q" placeholder="{{ i18n.search_short[lang] }}" autocomplete="off">
+              <button type="submit" aria-label="{{ i18n.search_label[lang] }}"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            </form>
+          </li>
+          {%- endif %}
           <li class="lang-switch">
             <div class="lang-seg" role="group" aria-label="{{ i18n.lang_label[lang] }}">
               {%- set switchTo = altPage or (altIndex | lurl("id" if lang == "en" else "en")) %}
@@ -52,7 +61,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main"{% if not noIndex %} data-pagefind-body{% endif %}>
     {{ content | safe }}
   </main>
 

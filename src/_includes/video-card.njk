@@ -2,7 +2,7 @@
 {%- set rec = (activities | where("id", v.activity))[0] if v.activity else null %}
 {%- set vpub = (publications | where("id", v.publication))[0] if v.publication else null %}
 {%- set vMain = (v.topics or ["interdisciplinary"])[0] %}
-<figure class="vid"{% if not here or here == vMain %} id="v-{{ v.youtube }}"{% endif %}>
+<figure class="vid"{% if not here or here == vMain %} id="v-{{ v.youtube }}"{% endif %} data-q="{{ [v.title, v.title_en, v.channel, v.date, v.keywords] | select | join(" ") | lower }}">
   {% set yt = { id: v.youtube, label: v.title } %}{% include "yt-embed.njk" %}
   <figcaption>
     <span class="g-cap">{{ v.title }}{% if lang == "en" and v.title_en %} <span class="pub-trans">[{{ v.title_en }}]</span>{% endif %}</span>

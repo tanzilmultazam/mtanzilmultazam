@@ -51,7 +51,7 @@ eleventyComputed:
         </div>
       </div>
 
-      <div class="tabpanel" role="tabpanel" id="activities" aria-labelledby="tab-activities">
+      <div class="tabpanel" role="tabpanel" id="activities" aria-labelledby="tab-activities" data-pagefind-ignore>
         <h2 class="tab-head">{{ i18n.talks_tab_activities[lang] }}</h2>
         {%- set areas = [] %}
         {%- for f in profile.research_focus %}{% set list = activities | inTopic(f.key) %}{% if list.length %}{% set areas = (areas.push({ key: f.key, label: f | tr("title", lang), list: list }), areas) %}{% endif %}{% endfor %}
@@ -80,7 +80,7 @@ eleventyComputed:
         </div>
       </div>
 
-      <div class="tabpanel" role="tabpanel" id="visits" aria-labelledby="tab-visits">
+      <div class="tabpanel" role="tabpanel" id="visits" aria-labelledby="tab-visits" data-pagefind-ignore>
         <h2 class="tab-head">{{ i18n.visits_title[lang] }}</h2>
         <p class="lede">{{ i18n.visits_lede[lang] }}</p>
         <ol class="act-list">
