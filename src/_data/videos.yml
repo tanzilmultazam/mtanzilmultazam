@@ -8,7 +8,7 @@
 #   publication: id from publications.yml (optional), for a video about one of your articles;
 #             the video and the article then link to each other
 #   title stays in its original language; title_en is the English translation (optional).
-#   keywords: extra words for the video search (optional), e.g. when the title leaves out DOAJ or OJS
+#   keywords: extra words for the site search (optional), e.g. when the title leaves out DOAJ or OJS
 # Every video is also listed in Gallery > Videos.
 
 - youtube: Rq4tpK7rS-4

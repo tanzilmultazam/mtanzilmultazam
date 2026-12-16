@@ -710,18 +710,6 @@ a.type-tag { text-decoration: none; }
 .tabpanel > .year { margin-top: 1.5rem; }
 .tabpanel > .year + .vid-grid { margin-top: 0.5rem; }
 
-/* Search in Media > Video */
-.vid-search { margin: 1rem 0 1.25rem; max-width: 34rem; }
-.vid-search label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
-.vid-search input { width: 100%; padding: 0.55rem 0.75rem; font: inherit; border: 1px solid var(--line, #c9d2dc); border-radius: 8px; background: #fff; }
-.vid-search input:focus { outline: 2px solid var(--lapis); outline-offset: 1px; }
-.vid-search-status { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--muted); min-height: 1.2em; }
-.searching > .tablist { display: none; }
-.searching > .tabpanel[hidden] { display: block !important; }
-.searching .tab-head { position: static !important; width: auto !important; height: auto !important; clip: auto !important; overflow: visible !important; margin-top: 1.5rem; }
-.searching .tabpanel.is-empty, #video-tabs .is-hidden { display: none !important; }
-.searching .tab-head .count { display: none; }
-.searching .tab-head { font-family: inherit; font-size: 1.15rem; }
 
 /* Site search: navbar form and /search/ page (Pagefind UI) */
 .site-header nav .nav-search { margin-left: auto; }
