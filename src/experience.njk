@@ -34,7 +34,7 @@ eleventyComputed:
 <section class="band">
   <div class="wrap">
     <h2>{{ i18n.honours[lang] }}</h2>
-    <ol class="role-list">
+    <ol class="role-list" data-pagefind-ignore>
       {%- for a in funding.awards %}
       <li class="role" id="{{ a.id }}">
         <p class="role-period">{{ (a.date or a.year) | date(lang) }}</p>

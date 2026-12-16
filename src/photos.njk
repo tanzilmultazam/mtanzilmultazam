@@ -53,7 +53,7 @@ eleventyComputed:
       </div>
 
       {%- if videos.length %}
-      <div class="tabpanel" role="tabpanel" id="videos" aria-labelledby="tab-videos">
+      <div class="tabpanel" role="tabpanel" id="videos" aria-labelledby="tab-videos" data-pagefind-ignore>
         <h2 class="tab-head">{{ i18n.gallery_videos[lang] }}</h2>
         <p class="lede">{{ i18n.videos_lede[lang] }}</p>
         {%- set vareas = [] %}
@@ -85,7 +85,7 @@ eleventyComputed:
       </div>
       {%- endif %}
       {%- if coverage.items.length %}
-      <div class="tabpanel" role="tabpanel" id="press" aria-labelledby="tab-press">
+      <div class="tabpanel" role="tabpanel" id="press" aria-labelledby="tab-press" data-pagefind-ignore>
         <h2 class="tab-head">{{ i18n.press_heading[lang] }}</h2>
         <p class="lede">{{ i18n.press_lede[lang] }}</p>
         <ol class="press-list">

@@ -74,7 +74,7 @@ eleventyComputed:
     {%- for f in profile.research_focus %}{% set list = publications | inTopic(f.key) %}{% if list.length %}{% set pubAreas = (pubAreas.push({ key: f.key, label: f | tr("title", lang), list: list }), pubAreas) %}{% endif %}{% endfor %}
     {%- set prest = publications | inTopic(false) %}
     {%- if prest.length %}{% set pubAreas = (pubAreas.push({ key: "interdisciplinary", label: i18n.topic_other[lang], list: prest }), pubAreas) %}{% endif %}
-    <div class="tabs" data-tabs>
+    <div class="tabs" data-tabs data-pagefind-ignore>
       <div class="tablist" role="tablist" aria-label="{{ i18n.tabs_by_area[lang] }}">
         {%- for ar in pubAreas %}
         <button type="button" role="tab" id="tab-{{ ar.key }}" aria-controls="{{ ar.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ ar.label }} <span class="tab-count">{{ ar.list.length }}</span></button>
