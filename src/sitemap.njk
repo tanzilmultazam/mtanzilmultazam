@@ -1,0 +1,33 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{#- Sitemap for search engines, with the Indonesian and English version of each page linked.
+    Submit https://tanzilmultazam.github.io/mtanzilmultazam/sitemap.xml in Google Search Console.
+    Built from the menu (site.nav) in both languages, the CV pages and the posts; the search page is left out.
+    (Paginated pages are not all in collections.all, so the list is assembled here.)
+    No lastmod on pages: every deploy rebuilds them, and a date that changes on every build tells
+    search engines nothing. Posts carry their own date. -#}
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- set pages = [] %}
+{%- for item in site.nav %}{% if not item.needs or (collections[item.needs] and collections[item.needs].length) %}{% set pages = (pages.push(item.url), pages) %}{% endif %}{% endfor %}
+{%- set pages = (pages.push("/cv/"), pages) %}
+{%- for path in pages %}
+{%- for lang in ["en", "id"] %}
+{%- set here = path | lurl(lang) %}{% set there = path | lurl("id" if lang == "en" else "en") %}
+  <url>
+    <loc>{{ site.url }}{{ here | url }}</loc>
+    <xhtml:link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ here | url }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ 'id' if lang == 'en' else 'en' }}" href="{{ site.url }}{{ there | url }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ (path | lurl('en')) | url }}"/>
+  </url>
+{%- endfor %}
+{%- endfor %}
+{%- for post in collections.posts or [] %}
+  <url>
+    <loc>{{ site.url }}{{ post.url | url }}</loc>
+    <lastmod>{{ post.date | isoDay }}</lastmod>
+  </url>
+{%- endfor %}
+</urlset>

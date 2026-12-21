@@ -43,7 +43,7 @@
     {%- endif %}
   </div>
 </section>
-{% include "testimonial-form.njk" %}
+{#- The form dialog itself is in base.njk, so the navbar and the rail can open it on every page. #}
 {%- if items.length > 1 %}
 <script>
 (() => {
