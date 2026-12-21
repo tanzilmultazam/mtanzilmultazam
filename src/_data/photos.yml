@@ -176,6 +176,66 @@
   city: Samarkand
   caption: In conversation with Vice Rector Prof. Dr. Farhod Ahrorov on the campus of the Samarkand Branch of Tashkent State University of Economics
   caption_id: Berdiskusi dengan Wakil Rektor Prof. Dr. Farhod Ahrorov di kampus Samarkand Branch of Tashkent State University of Economics
+- file: 2026-09-malang-fh-ub-group
+  activity: act-2026-09-fh-ub
+  kind: event
+  date: '2026-09-25'
+  city: Malang
+  caption: With the participants of the writing workshop for the Master of Law programme, Faculty of Law, Universitas Brawijaya
+  caption_id: Bersama peserta Workshop Penulisan Karya Ilmiah, Tesis dan Artikel, Program Studi Magister Ilmu Hukum FH Universitas Brawijaya
+- file: 2026-09-malang-fh-ub-plaque
+  activity: act-2026-09-fh-ub
+  kind: event
+  date: '2026-09-25'
+  city: Malang
+  caption: Receiving a plaque as speaker of the writing workshop, Master of Law programme, Universitas Brawijaya
+  caption_id: Menerima plakat sebagai pembicara Workshop Penulisan Program Studi Magister Ilmu Hukum FH Universitas Brawijaya
+- file: 2026-11-astana-esil-honorary-professor
+  activity: act-2026-11-esil
+  kind: event
+  date: '2026-11-18'
+  city: Astana
+  caption: Receiving the Honorary Professor certificate of Esil University
+  caption_id: Menerima sertifikat Honorary Professor dari Esil University
+- file: 2026-11-astana-eagi-honorary-professor
+  activity: act-2026-11-eagi-readings
+  kind: event
+  date: '2026-11-20'
+  city: Astana
+  caption: Receiving the Honorary Professor certificate of the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Menerima sertifikat Honorary Professor dari A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-11-astana-eagi-luncheon
+  activity: act-2026-11-eagi-readings
+  kind: candid
+  date: '2026-11'
+  city: Astana
+  caption: Luncheon with the rectorate and professors of the A.K. Kussayinov Eurasian Humanities Institute
+  caption_id: Jamuan bersama jajaran rektorat dan profesor A.K. Kussayinov Eurasian Humanities Institute
+- file: 2026-11-astana-qs-eurasia-forum
+  kind: candid
+  date: '2026-11-19'
+  city: Astana
+  caption: At the QS Eurasia Forum 2026, hosted with L.N. Gumilyov Eurasian National University
+  caption_id: Di QS Eurasia Forum 2026 yang diselenggarakan bersama L.N. Gumilyov Eurasian National University
+- file: 2026-11-astana-kbri-ambassador
+  kind: candid
+  date: '2026-11'
+  city: Astana
+  caption: With the Indonesian Ambassador to Kazakhstan and Tajikistan at his invitation in Astana
+  caption_id: Bersama Duta Besar RI untuk Kazakhstan dan Tajikistan, memenuhi undangan beliau di Astana
+- file: 2026-11-astana-kbri-reception
+  kind: candid
+  date: '2026-11'
+  city: Astana
+  caption: Reception at the invitation of the Indonesian Ambassador to Kazakhstan and Tajikistan, Astana
+  caption_id: Memenuhi undangan Duta Besar RI untuk Kazakhstan dan Tajikistan di Astana
+- file: 2024-02-kokshetau-ualikhanov-meeting
+  visit: visit-kokshetau-0
+  kind: event
+  date: '2024-02'
+  city: Kokshetau
+  caption: Official meeting with the Rector of Sh. Ualikhanov Kokshetau University under the Silkroad Research Network programme
+  caption_id: Pertemuan resmi dengan Rektor Sh. Ualikhanov Kokshetau University dalam program Silkroad Research Network
 - file: 2026-11-astana-eagi-lecture
   activity: act-2026-11-eagi-lecture
   kind: event
