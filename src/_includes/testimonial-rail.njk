@@ -23,6 +23,7 @@
     <button type="button" class="rail-btn" data-rail-prev aria-label="{{ i18n.testi_prev[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
     <button type="button" class="rail-btn" data-rail-next aria-label="{{ i18n.testi_next[lang] }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
     <a class="rail-all" href="{{ '/' | lurl(lang) }}#testimonials">{{ i18n.rail_all[lang] }}</a>
+    <a class="rail-write" href="mailto:{{ profile.email }}" data-open-testimonial>{{ i18n.testi_write[lang] }}</a>
   </div>
 </aside>
 <button type="button" class="rail-pill" data-rail-pill hidden aria-label="{{ i18n.rail_label[lang] }}">

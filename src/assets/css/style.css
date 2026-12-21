@@ -485,7 +485,9 @@ p { margin: 0 0 0.9em; }
 .rail-btn { width: 1.9rem; height: 1.9rem; border-radius: 50%; border: 1px solid var(--lapis); background: var(--card); color: var(--lapis); display: grid; place-items: center; padding: 0; cursor: pointer; }
 .rail-btn:hover { background: var(--lapis); color: var(--paper); }
 .rail-btn svg { width: 1rem; height: 1rem; }
-.rail-all { margin-left: auto; font-size: 0.8rem; font-weight: 600; }
+.rail-all { margin-left: auto; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+.rail-write { font-size: 0.8rem; font-weight: 600; padding: 0.3rem 0.6rem; border-radius: 999px; background: var(--lapis); color: var(--paper); text-decoration: none; white-space: nowrap; }
+.rail-write:hover { background: var(--ink); color: var(--paper); }
 .rail-pill {
   position: fixed; z-index: 40; right: 1rem; bottom: 1rem; display: inline-flex; align-items: center; gap: 0.45rem;
   font: 600 0.85rem/1 var(--sans); padding: 0.6rem 0.9rem; border-radius: 999px; cursor: pointer;
@@ -712,12 +714,15 @@ a.type-tag { text-decoration: none; }
 
 
 /* Site search: navbar form and /search/ page (Pagefind UI) */
-.site-header nav .nav-search { margin-left: auto; }
+.site-header nav .nav-testi { margin-left: auto; }
+.site-header nav .nav-testi a { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; font-size: 0.88rem; color: var(--lapis); border: 1px solid var(--lapis); border-radius: 999px; padding: 0.35rem 0.75rem; white-space: nowrap; }
+.site-header nav .nav-testi a:hover { background: var(--lapis); color: var(--paper); border-bottom-color: var(--lapis); }
+.site-header nav .nav-testi + .nav-search { margin-left: 0; }
 .site-header nav .nav-search + .lang-switch { margin-left: 0; }
 .page-inner .site-search .pagefind-ui__result-tags { margin-top: 0.4rem; }
 .nav-search form { display: flex; align-items: center; border: 1px solid var(--rule); border-radius: 999px; background: var(--card); padding: 0 0.25rem 0 0.75rem; }
 .nav-search form:focus-within { border-color: var(--lapis); }
-.nav-search input { border: 0; background: transparent; font: inherit; font-size: 0.9rem; width: 9rem; padding: 0.35rem 0; color: var(--ink); }
+.nav-search input { border: 0; background: transparent; font: inherit; font-size: 0.9rem; width: 6.5rem; padding: 0.35rem 0; color: var(--ink); }
 .nav-search input:focus { outline: none; }
 .nav-search button { border: 0; background: transparent; color: var(--lapis); padding: 0.3rem 0.35rem; cursor: pointer; display: flex; }
 @media (max-width: 720px) { .nav-search input { width: 6.5rem; } }

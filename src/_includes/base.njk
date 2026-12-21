@@ -38,6 +38,8 @@
           <li><a href="{{ href }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ i18n.nav[item.key][lang] }}</a></li>
           {%- endif %}
           {%- endfor %}
+          {%- set testiHref = "mailto:" + profile.email + "?subject=" + (i18n.testi_mail_subject[lang] | urlencode) + "&body=" + i18n.testi_mail_body[lang] %}
+          <li class="nav-testi"><a href="{{ testiHref }}" data-open-testimonial><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M4 20h4L19 9l-4-4L4 16v4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m13.5 6.5 4 4" stroke="currentColor" stroke-width="1.9"/></svg><span>{{ i18n.testi_write[lang] }}</span></a></li>
           {%- if page.url != ('/search/' | lurl(lang)) %}
           <li class="nav-search">
             <form role="search" action="{{ '/search/' | lurl(lang) }}" method="get">
@@ -91,6 +93,7 @@
     </div>
   </footer>
   {% include "testimonial-rail.njk" %}
+  {% include "testimonial-form.njk" %}
   {% include "lightbox.njk" %}
   {% include "copy-email.njk" %}
   {% include "yt-script.njk" %}
