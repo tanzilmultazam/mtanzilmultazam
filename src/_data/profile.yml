@@ -130,6 +130,10 @@ identifiers:
     value: A-2135-2016
     url: http://www.researcherid.com/rid/A-2135-2016
 
+# Google Search Console, "HTML tag" verification: paste only the content="..." value here.
+# The tag is added to the home pages. The sitemap to submit is /mtanzilmultazam/sitemap.xml.
+google_site_verification: ""
+
 # Google Sheet that receives testimonials from the website's own form, through an Apps Script
 # web app (code and steps in tools/testimonial-sheet/Code.gs). Paste the /exec URL below.
 # When set, this is used instead of the Google Form option.

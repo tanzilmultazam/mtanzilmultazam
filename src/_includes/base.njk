@@ -7,6 +7,12 @@
   <title>{% if title %}{{ title }} | {% endif %}{{ profile.name }}</title>
   <meta name="description" content="{{ pageDesc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | url }}">
+  {%- if noIndex %}
+  <meta name="robots" content="noindex, follow">
+  {%- endif %}
+  {%- if profile.google_site_verification and (page.url == "/" or page.url == "/id/") %}
+  <meta name="google-site-verification" content="{{ profile.google_site_verification }}">
+  {%- endif %}
   {%- set altPage = altUrl if altUrl is defined else (page.url | otherLang) %}
   {%- if altPage %}
   <link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ page.url | url }}">
