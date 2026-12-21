@@ -136,6 +136,7 @@ untan: { name: "Universitas Tanjungpura", type: univ, country: ID }
 lipi: { name: "Lembaga Ilmu Pengetahuan Indonesia (kini bagian dari BRIN)", name_en: "Indonesian Institute of Sciences (LIPI, now part of BRIN)", type: gov, country: ID }
 springer-nature-id: { name: "Springer Nature Indonesia", type: corp, country: ID }
 ukm: { name: "Universiti Kebangsaan Malaysia", type: univ, country: MY }
+uum: { name: "Universiti Utara Malaysia", type: univ, country: MY }
 unimap: { name: "Universiti Malaysia Perlis", type: univ, country: MY }
 usyd: { name: "The University of Sydney", type: univ, country: AU }
 fergana-su: { name: "Fergana State University", type: univ, country: UZ }
