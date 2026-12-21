@@ -132,7 +132,7 @@ identifiers:
 
 # Google Search Console, "HTML tag" verification: paste only the content="..." value here.
 # The tag is added to the home pages. The sitemap to submit is /mtanzilmultazam/sitemap.xml.
-google_site_verification: ""
+google_site_verification: "umn5ZAHluWZeiwfc926cOU7iEIazJgXBaxoENzTd96E"
 
 # Google Sheet that receives testimonials from the website's own form, through an Apps Script
 # web app (code and steps in tools/testimonial-sheet/Code.gs). Paste the /exec URL below.
