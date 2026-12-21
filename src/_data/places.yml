@@ -74,6 +74,10 @@
   lat: 1.35
   lon: 103.82
   name_en: Singapore
+- name: Sintok
+  country: MY
+  lat: 6.46
+  lon: 100.50
 - name: Kuala Lumpur
   country: MY
   lat: 3.14

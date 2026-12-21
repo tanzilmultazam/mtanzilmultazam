@@ -208,6 +208,21 @@
   - sprin-ky-76-2026
   - surat-tugas-umsida-1254-2026
   - jadwal-ky-2026-04-07
+- id: act-2024-08-uum-gocerp
+  topics: [cyber, scholcomm]
+  inst: [uum]
+  type: presentation
+  scope: international
+  title: Ethical AI Integration in Legal and Academic Research
+  event: 'Global Conference on Educational Research and Practices 2024 (GOCERP 2024), "Future-Proof Education: Empowering Minds for Tomorrow"'
+  host: School of Education, Universiti Utara Malaysia
+  date: '2024-08-26'   # conference 26–27 August 2024, EDC Hotel, UUM
+  city: Sintok
+  countries: [MY]
+  mode: null
+  doi: 10.5281/zenodo.25499205
+  # Letter of invitation from the Organizing Committee, School of Education UUM, addressed to the Head of Library, UMSIDA.
+  sources: [loi-gocerp-uum-2024, zenodo-25499205]
 - id: act-2026-04-gls
   topics: [scholcomm]
   type: invited-talk

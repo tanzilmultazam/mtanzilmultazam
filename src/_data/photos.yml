@@ -215,20 +215,27 @@
   kind: candid
   date: '2026-11-19'
   city: Astana
-  caption: At the QS Eurasia Forum 2026, hosted with L.N. Gumilyov Eurasian National University
-  caption_id: Di QS Eurasia Forum 2026 yang diselenggarakan bersama L.N. Gumilyov Eurasian National University
+  caption: Representing Universitas Muhammadiyah Sidoarjo as a participant at the QS Eurasia Forum 2026, with L.N. Gumilyov Eurasian National University, Astana
+  caption_id: Mewakili Universitas Muhammadiyah Sidoarjo sebagai peserta QS Eurasia Forum 2026 bersama L.N. Gumilyov Eurasian National University, Astana
 - file: 2026-11-astana-kbri-ambassador
   kind: candid
   date: '2026-11'
   city: Astana
-  caption: With the Indonesian Ambassador to Kazakhstan and Tajikistan at his invitation in Astana
-  caption_id: Bersama Duta Besar RI untuk Kazakhstan dan Tajikistan, memenuhi undangan beliau di Astana
+  caption: With Fadjroel Rachman, Indonesian Ambassador to Kazakhstan and Tajikistan, at his invitation in Astana
+  caption_id: Bersama Fadjroel Rachman, Duta Besar RI untuk Kazakhstan dan Tajikistan, memenuhi undangan beliau di Astana
 - file: 2026-11-astana-kbri-reception
   kind: candid
   date: '2026-11'
   city: Astana
-  caption: Reception at the invitation of the Indonesian Ambassador to Kazakhstan and Tajikistan, Astana
-  caption_id: Memenuhi undangan Duta Besar RI untuk Kazakhstan dan Tajikistan di Astana
+  caption: Reception at the invitation of Fadjroel Rachman, Indonesian Ambassador to Kazakhstan and Tajikistan, Astana
+  caption_id: Memenuhi undangan Fadjroel Rachman, Duta Besar RI untuk Kazakhstan dan Tajikistan, di Astana
+- file: 2024-08-sintok-uum-gocerp
+  activity: act-2024-08-uum-gocerp
+  kind: event
+  date: '2024-08-26'
+  city: Sintok
+  caption: 'Presenting "Ethical AI Integration in Legal and Academic Research" at GOCERP 2024, Universiti Utara Malaysia'
+  caption_id: 'Memaparkan "Ethical AI Integration in Legal and Academic Research" di GOCERP 2024, Universiti Utara Malaysia'
 - file: 2024-02-kokshetau-ualikhanov-meeting
   visit: visit-kokshetau-0
   kind: event
