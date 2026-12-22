@@ -234,6 +234,8 @@ reach_trusted: { en: "institutions have entrusted me with a formal role: board s
 reach_in_countries: { en: "from {n} countries", id: "dari {n} negara" }
 reach_see_hosts: { en: "See the institutions", id: "Lihat daftar institusi" }
 reach_see_trusted: { en: "See the roles", id: "Lihat daftar peran" }
+reach_coauthors: { en: "institutions are home to my co-authors on books, articles and conference papers", id: "institusi asal rekan penulis saya dalam buku, artikel, dan makalah konferensi" }
+reach_see_coauthors: { en: "See the co-authorship map", id: "Lihat peta kolaborasi penulisan" }
 reach_types:
   univ: { en: "Universities", id: "Perguruan tinggi" }
   gov: { en: "Government and state bodies", id: "Kementerian dan lembaga negara" }
@@ -382,3 +384,6 @@ collab_map_title: { en: "Map of co-authors' countries", id: "Peta negara asal re
 collab_map_row: { en: "{i} institution(s), {w} joint work(s)", id: "{i} institusi, {w} karya bersama" }
 collab_key_home: { en: "Indonesia (home)", id: "Indonesia (dalam negeri)" }
 collab_key_works: { en: "joint works", id: "karya bersama" }
+collab_map_cartouche: { en: "Co-authors' countries", id: "Negara rekan penulis" }
+collab_key_seal: { en: "Seal: joint works (larger = more)", id: "Segel: karya bersama (makin besar makin banyak)" }
+collab_key_wash: { en: "Country of a co-author's institution", id: "Negara institusi rekan penulis" }

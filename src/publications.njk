@@ -57,6 +57,28 @@ eleventyComputed:
         <li><a href="#collab-list"><strong>{{ coauthors.countries.length }}</strong> <span>{{ i18n.collab_countries[lang] }} ({{ coauthors.abroad }} {{ i18n.collab_abroad[lang] }})</span></a></li>
         <li><a href="#collab-list"><strong>{{ coauthors.intlPubs }}</strong> <span>{{ i18n.collab_intl[lang] }}</span></a></li>
       </ul>
+      <figure class="collab-map">
+          <div class="vmap" data-current="world">
+            <div class="vmap-frame">
+              <div class="vmap-sheet">
+                <div class="map-view">{% coauthorMap coauthors.byCountry, lang %}</div>
+                {% include "compass.svg.njk" %}
+                <aside class="vmap-cartouche" aria-label="{{ i18n.collab_by_country[lang] }}">
+                  <p class="vmap-cartouche-title">{{ i18n.collab_map_cartouche[lang] }}</p>
+                  <ul class="vmap-flags">
+                    {%- for r in coauthors.byCountry %}
+                    <li><img class="flag" src="/assets/flags/{{ r.code | lower }}.svg" alt="" width="20" height="15"><span class="vf-name">{{ countries[r.code][lang] }}</span><span class="vf-count">{{ i18n.collab_works[lang] | fmt({ n: r.works }) }}</span></li>
+                    {%- endfor %}
+                  </ul>
+                </aside>
+              </div>
+              <ul class="vmap-legend">
+                <li><span class="lg lg-talk" aria-hidden="true"></span>{{ i18n.collab_key_seal[lang] }}</li>
+                <li><span class="lg lg-wash" aria-hidden="true"></span>{{ i18n.collab_key_wash[lang] }}</li>
+              </ul>
+            </div>
+          </div>
+      </figure>
       <div class="collab-grid">
         <div class="collab-top">
           <h3>{{ i18n.collab_top[lang] }}</h3>
@@ -68,6 +90,8 @@ eleventyComputed:
             {%- endfor %}
           </ol>
           {%- if coauthors.top.length > 3 %}<p class="note">{{ i18n.collab_top_tie[lang] }}</p>{% endif %}
+        </div>
+        <div class="collab-top">
           <h3>{{ i18n.collab_by_country[lang] }}</h3>
           <table class="collab-countries">
             <thead><tr><th scope="col">{{ i18n.collab_th_country[lang] }}</th><th scope="col">{{ i18n.collab_th_inst[lang] }}</th><th scope="col">{{ i18n.collab_th_works[lang] }}</th></tr></thead>
@@ -78,14 +102,6 @@ eleventyComputed:
             </tbody>
           </table>
         </div>
-        <figure class="collab-map">
-          {% coauthorMap coauthors.byCountry, lang %}
-          <figcaption>
-            <span class="co-key"><i class="co-home"></i>{{ i18n.collab_key_home[lang] }}</span>
-            <span class="co-key"><i class="co-1"></i>1–2 {{ i18n.collab_key_works[lang] }}</span>
-            <span class="co-key"><i class="co-2"></i>3+ {{ i18n.collab_key_works[lang] }}</span>
-          </figcaption>
-        </figure>
       </div>
       <details id="collab-list" class="collab-list">
         <summary>{{ i18n.collab_show[lang] | fmt({ n: coauthors.institutions }) }}</summary>

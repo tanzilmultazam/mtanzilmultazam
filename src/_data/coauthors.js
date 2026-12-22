@@ -39,7 +39,15 @@ export default function () {
     const works = new Set(items.flatMap((r) => r.pubs.map((w) => w.id)));
     return { code: c, iso_n3: ctry[c]?.iso_n3, home: c === "ID", institutions: items.length, works: works.size };
   }).sort((a, b) => (a.home ? -1 : b.home ? 1 : b.works - a.works || b.institutions - a.institutions));
+  // For the home page card, in the same shape as reach.js: total, byType, countries.
+  const TYPES = ["univ", "gov", "assoc", "intl", "corp"];
+  const card = {
+    total: list.length,
+    byType: TYPES.map((t) => ({ type: t, n: list.filter((r) => insts[r.id].type === t).length })).filter((x) => x.n),
+    countries,
+  };
   return {
+    card,
     top,
     byCountry,
     institutions: list.length,
