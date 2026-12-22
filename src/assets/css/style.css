@@ -728,3 +728,31 @@ a.type-tag { text-decoration: none; }
 @media (max-width: 720px) { .nav-search input { width: 6.5rem; } }
 .site-search { --pagefind-ui-primary: var(--lapis); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--card); --pagefind-ui-border: var(--rule); --pagefind-ui-tag: var(--paper-alt); --pagefind-ui-font: var(--sans); --pagefind-ui-border-radius: 8px; max-width: 48rem; }
 .site-search mark { background: #f6e3a8; color: inherit; padding: 0 0.1em; }
+
+/* Co-authorship: top institutions, country table, map (Publications) */
+.collab-grid { display: grid; grid-template-columns: minmax(16rem, 2fr) 3fr; gap: 1.5rem 2rem; align-items: start; margin: 1.25rem 0 1rem; }
+@media (max-width: 860px) { .collab-grid { grid-template-columns: 1fr; } }
+.collab-top h3 { font-size: 1rem; margin: 0 0 0.6rem; }
+.collab-top h3 + table, .collab-top ol + h3, .collab-top .note + h3 { margin-top: 1.25rem; }
+.collab-top ol { list-style: none; margin: 0; padding: 0; }
+.collab-top li { display: grid; grid-template-columns: 1.8rem 1fr; column-gap: 0.5rem; padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+.collab-rank { grid-row: span 2; align-self: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--lapis); color: var(--paper); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; }
+.collab-top-name { font-weight: 600; }
+.collab-top-n { font-size: 0.85rem; color: var(--muted); }
+.collab-countries { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.collab-countries th, .collab-countries td { padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--rule); text-align: left; }
+.collab-countries td { text-align: right; font-variant-numeric: tabular-nums; }
+.collab-countries thead th { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.collab-countries thead th:not(:first-child) { text-align: right; }
+.collab-countries .flag { vertical-align: -1px; margin-right: 0.3rem; }
+.collab-map { margin: 0; border: 1px solid var(--rule); border-radius: 10px; background: #fbf8f1; padding: 0.5rem 0.5rem 0.75rem; }
+.co-map .c-land { fill: #e6e1d6; stroke: #b8ad98; stroke-width: 0.4; }
+.co-map .graticule { fill: none; stroke: #c9c0ae; stroke-opacity: 0.5; stroke-width: 0.5; stroke-dasharray: 2 3; }
+.co-map .co-home { fill: #9fb8c9; stroke: #46657a; stroke-width: 0.6; }
+.co-map .co-1 { fill: #e7b48a; stroke: #8a5a34; stroke-width: 0.6; }
+.co-map .co-2 { fill: #c0662f; stroke: #6e3612; stroke-width: 0.7; }
+.co-map [tabindex]:focus { outline: none; stroke: var(--ink); stroke-width: 1.4; }
+.co-map .co-label { font-family: var(--serif); font-style: italic; font-size: 19px; font-weight: 600; fill: #2b2a28; paint-order: stroke; stroke: #fbf8f1; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.collab-map figcaption { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.82rem; color: #4a4f5a; padding: 0.25rem 0.5rem 0; }
+.co-key i { display: inline-block; width: 0.9rem; height: 0.65rem; border-radius: 2px; margin-right: 0.35rem; vertical-align: -1px; }
+.co-key .co-home { background: #9fb8c9; } .co-key .co-1 { background: #e7b48a; } .co-key .co-2 { background: #c0662f; }

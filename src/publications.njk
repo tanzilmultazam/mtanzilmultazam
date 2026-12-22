@@ -57,8 +57,38 @@ eleventyComputed:
         <li><a href="#collab-list"><strong>{{ coauthors.countries.length }}</strong> <span>{{ i18n.collab_countries[lang] }} ({{ coauthors.abroad }} {{ i18n.collab_abroad[lang] }})</span></a></li>
         <li><a href="#collab-list"><strong>{{ coauthors.intlPubs }}</strong> <span>{{ i18n.collab_intl[lang] }}</span></a></li>
       </ul>
+      <div class="collab-grid">
+        <div class="collab-top">
+          <h3>{{ i18n.collab_top[lang] }}</h3>
+          <ol>
+            {%- for r in coauthors.top %}
+            <li><span class="collab-rank" aria-hidden="true">{{ r.rank }}</span>
+              <span class="collab-top-name"><img class="flag" src="/assets/flags/{{ r.country | lower }}.svg" alt="{{ countries[r.country][lang] }}" width="16" height="12"> {{ r.name_en if (lang == "en" and r.name_en) else r.name }}</span>
+              <span class="collab-top-n">{{ i18n.collab_works[lang] | fmt({ n: r.pubs.length }) }} · {% for w in r.pubs %}<a href="#{{ w.id }}">{{ w.year }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></li>
+            {%- endfor %}
+          </ol>
+          {%- if coauthors.top.length > 3 %}<p class="note">{{ i18n.collab_top_tie[lang] }}</p>{% endif %}
+          <h3>{{ i18n.collab_by_country[lang] }}</h3>
+          <table class="collab-countries">
+            <thead><tr><th scope="col">{{ i18n.collab_th_country[lang] }}</th><th scope="col">{{ i18n.collab_th_inst[lang] }}</th><th scope="col">{{ i18n.collab_th_works[lang] }}</th></tr></thead>
+            <tbody>
+              {%- for r in coauthors.byCountry %}
+              <tr><th scope="row"><img class="flag" src="/assets/flags/{{ r.code | lower }}.svg" alt="" width="16" height="12"> {{ countries[r.code][lang] }}</th><td>{{ r.institutions }}</td><td>{{ r.works }}</td></tr>
+              {%- endfor %}
+            </tbody>
+          </table>
+        </div>
+        <figure class="collab-map">
+          {% coauthorMap coauthors.byCountry, lang %}
+          <figcaption>
+            <span class="co-key"><i class="co-home"></i>{{ i18n.collab_key_home[lang] }}</span>
+            <span class="co-key"><i class="co-1"></i>1–2 {{ i18n.collab_key_works[lang] }}</span>
+            <span class="co-key"><i class="co-2"></i>3+ {{ i18n.collab_key_works[lang] }}</span>
+          </figcaption>
+        </figure>
+      </div>
       <details id="collab-list" class="collab-list">
-        <summary>{{ i18n.collab_show[lang] }}</summary>
+        <summary>{{ i18n.collab_show[lang] | fmt({ n: coauthors.institutions }) }}</summary>
         {%- for g in coauthors.groups %}
         <h3 class="collab-country"><img class="flag" src="/assets/flags/{{ g.country | lower }}.svg" alt="" width="20" height="15"> {{ countries[g.country][lang] }} <span class="count">({{ g.items.length }})</span></h3>
         <ul class="collab-inst">

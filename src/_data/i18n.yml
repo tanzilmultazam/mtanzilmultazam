@@ -350,7 +350,7 @@ collab_inst: { en: "co-authors' institutions", id: "institusi rekan penulis" }
 collab_countries: { en: "countries", id: "negara" }
 collab_abroad: { en: "outside Indonesia", id: "di luar Indonesia" }
 collab_intl: { en: "works with co-authors abroad", id: "karya dengan rekan penulis luar negeri" }
-collab_show: { en: "Institutions by country", id: "Institusi menurut negara" }
+collab_show: { en: "All {n} institutions by country", id: "Semua {n} institusi menurut negara" }
 collab_works: { en: "{n} work(s)", id: "{n} karya" }
 collab_method: { en: "Counted from the {n} works written with co-authors, using the affiliations printed in each work (Scopus, the publisher's page, or the author biographies in a book). My own institutions are not counted; a branch counts as its university.", id: "Dihitung dari {n} karya yang ditulis bersama rekan penulis, berdasarkan afiliasi yang tercetak pada tiap karya (Scopus, laman penerbit, atau biodata penulis dalam buku). Institusi saya sendiri tidak dihitung; kampus cabang dihitung sebagai universitas induknya." }
 collab_unknown: { en: "The source gives no affiliation for {n} co-author(s); they are not counted.", id: "Sumbernya tidak mencantumkan afiliasi {n} rekan penulis; mereka tidak dihitung." }
@@ -372,3 +372,13 @@ search_nojs: { en: "Search needs JavaScript. Every page is also reachable from t
 search_ui:
   en: { placeholder: "Type a title, name, place or year", zero_results: "Nothing found for [SEARCH_TERM]", many_results: "[COUNT] results for [SEARCH_TERM]", one_result: "1 result for [SEARCH_TERM]", load_more: "Show more", clear_search: "Clear" }
   id: { placeholder: "Ketik judul, nama, tempat, atau tahun", zero_results: "Tidak ada hasil untuk [SEARCH_TERM]", many_results: "[COUNT] hasil untuk [SEARCH_TERM]", one_result: "1 hasil untuk [SEARCH_TERM]", load_more: "Tampilkan lebih banyak", clear_search: "Hapus", filters_label: "Saring", search_label: "Cari di situs ini" }
+collab_top: { en: "Most frequent co-authoring institutions", id: "Institusi yang paling sering menulis bersama" }
+collab_top_tie: { en: "Institutions with the same number of joint works share a rank.", id: "Institusi dengan jumlah karya bersama yang sama berbagi peringkat." }
+collab_by_country: { en: "By country", id: "Menurut negara" }
+collab_th_country: { en: "Country", id: "Negara" }
+collab_th_inst: { en: "Institutions", id: "Institusi" }
+collab_th_works: { en: "Joint works", id: "Karya bersama" }
+collab_map_title: { en: "Map of co-authors' countries", id: "Peta negara asal rekan penulis" }
+collab_map_row: { en: "{i} institution(s), {w} joint work(s)", id: "{i} institusi, {w} karya bersama" }
+collab_key_home: { en: "Indonesia (home)", id: "Indonesia (dalam negeri)" }
+collab_key_works: { en: "joint works", id: "karya bersama" }
