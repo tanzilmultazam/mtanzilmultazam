@@ -27,7 +27,29 @@ export default function () {
     country: c,
     items: list.filter((r) => r.country === c).sort((a, b) => b.pubs.length - a.pubs.length || a.name.localeCompare(b.name)),
   }));
+  // Institutions ranked by number of joint works (ties share a rank); every institution ranked 1–3 is shown.
+  const ranked = [...list].sort((a, b) => b.pubs.length - a.pubs.length || a.name.localeCompare(b.name));
+  let rank = 0;
+  ranked.forEach((r, i) => { if (i === 0 || r.pubs.length < ranked[i - 1].pubs.length) rank = i + 1; r.rank = rank; });
+  const top = ranked.filter((r) => r.rank <= 3 && r.pubs.length > 1);
+  // One row per country: institutions and distinct joint works, for the map and its table.
+  const ctry = read("countries.yml");
+  const byCountry = countries.map((c) => {
+    const items = list.filter((r) => r.country === c);
+    const works = new Set(items.flatMap((r) => r.pubs.map((w) => w.id)));
+    return { code: c, iso_n3: ctry[c]?.iso_n3, home: c === "ID", institutions: items.length, works: works.size };
+  }).sort((a, b) => (a.home ? -1 : b.home ? 1 : b.works - a.works || b.institutions - a.institutions));
+  // For the home page card, in the same shape as reach.js: total, byType, countries.
+  const TYPES = ["univ", "gov", "assoc", "intl", "corp"];
+  const card = {
+    total: list.length,
+    byType: TYPES.map((t) => ({ type: t, n: list.filter((r) => insts[r.id].type === t).length })).filter((x) => x.n),
+    countries,
+  };
   return {
+    card,
+    top,
+    byCountry,
     institutions: list.length,
     countries,
     abroad: countries.filter((c) => c !== "ID").length,

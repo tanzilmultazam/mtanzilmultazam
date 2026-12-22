@@ -4,7 +4,7 @@
   <div class="wrap">
     <h2 id="reach-heading">{{ i18n.reach_heading[lang] }}</h2>
     <div class="reach-grid">
-      {%- for item in [[ri, "reach_interacted", "/talks/#institutions", "reach_see_hosts"], [rt, "reach_trusted", "/service/#trusted", "reach_see_trusted"]] %}
+      {%- for item in [[ri, "reach_interacted", "/talks/#institutions", "reach_see_hosts"], [rt, "reach_trusted", "/service/#trusted", "reach_see_trusted"], [coauthors.card, "reach_coauthors", "/publications/#collab-title", "reach_see_coauthors"]] %}
       {%- set r = item[0] %}
       <article class="reach-card">
         <p class="reach-num"><b>{{ r.total }}</b> <span>{{ i18n[item[1]][lang] }}</span></p>

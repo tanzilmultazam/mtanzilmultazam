@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import yaml from "js-yaml";
 import { HtmlBasePlugin } from "@11ty/eleventy";
-import { renderMap } from "./lib/geo.js";
+import { renderMap, renderCoauthorMap } from "./lib/geo.js";
 
 const ME = /^Multazam,/;
 const i18n = yaml.load(fs.readFileSync(new URL("./src/_data/i18n.yml", import.meta.url), "utf8"));
@@ -52,6 +52,13 @@ export default function (eleventyConfig) {
       visit: i18n.map_visit[lang],
     });
   });
+
+  // {% coauthorMap coauthors.byCountry, lang %} -> static SVG map of co-authors' countries
+  eleventyConfig.addShortcode("coauthorMap", (rows, lang) => renderCoauthorMap(rows, {
+    title: i18n.collab_map_title[lang],
+    country: (code) => countries[code]?.[lang] ?? code,
+    summary: (r) => i18n.collab_map_row[lang].replace("{i}", r.institutions).replace("{w}", r.works),
+  }));
 
   eleventyConfig.addFilter("date", formatDate);
   // Writing dates: "2026-12-03" or a Date -> "3 Dec 2026" / "3 Des 2026"

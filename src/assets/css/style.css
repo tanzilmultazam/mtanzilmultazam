@@ -728,3 +728,26 @@ a.type-tag { text-decoration: none; }
 @media (max-width: 720px) { .nav-search input { width: 6.5rem; } }
 .site-search { --pagefind-ui-primary: var(--lapis); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--card); --pagefind-ui-border: var(--rule); --pagefind-ui-tag: var(--paper-alt); --pagefind-ui-font: var(--sans); --pagefind-ui-border-radius: 8px; max-width: 48rem; }
 .site-search mark { background: #f6e3a8; color: inherit; padding: 0 0.1em; }
+
+/* Co-authorship: top institutions, country table, map (Publications) */
+.collab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; align-items: start; margin: 1.25rem 0 1rem; }
+@media (max-width: 860px) { .collab-grid { grid-template-columns: 1fr; } }
+.collab-top h3 { font-size: 1rem; margin: 0 0 0.6rem; }
+.collab-top h3 + table, .collab-top ol + h3, .collab-top .note + h3 { margin-top: 1.25rem; }
+.collab-top ol { list-style: none; margin: 0; padding: 0; }
+.collab-top li { display: grid; grid-template-columns: 1.8rem 1fr; column-gap: 0.5rem; padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+.collab-rank { grid-row: span 2; align-self: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--lapis); color: var(--paper); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; }
+.collab-top-name { font-weight: 600; }
+.collab-top-n { font-size: 0.85rem; color: var(--muted); }
+.collab-countries { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.collab-countries th, .collab-countries td { padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--rule); text-align: left; }
+.collab-countries td { text-align: right; font-variant-numeric: tabular-nums; }
+.collab-countries thead th { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.collab-countries thead th:not(:first-child) { text-align: right; }
+.collab-countries .flag { vertical-align: -1px; margin-right: 0.3rem; }
+.collab-map { margin: 1.25rem 0 0; }
+.vmap-cartouche-title { margin: 0; font: italic 600 0.98rem/1.2 var(--serif); color: var(--walnut); padding-bottom: 0.3rem; border-bottom: 1px solid var(--coast); }
+.vmap[data-current="world"] .vmap-cartouche-title { font-size: 1.15em; padding-bottom: 0.15rem; }
+.lg-wash { background: var(--wash-spoken); border: 1px solid #5E7A6E; border-radius: 2px; }
+.co-seal { cursor: default; }
+.co-seal:focus .m-talk { stroke: var(--inkb); stroke-width: 2; }
