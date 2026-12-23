@@ -10,6 +10,7 @@ membangun ulang situs dalam 1–2 menit.
 |---|---|
 | Nama, foto, teks pembuka, fokus riset, mata kuliah, ID peneliti | `src/_data/profile.yml` |
 | Publikasi | `src/_data/publications.yml` |
+| Halaman Buku (ringkasan, lisensi, tautan toko cetak) | `src/_data/books.yml` |
 | Talk, keynote, workshop | `src/_data/activities.yml` |
 | Kota di peta (koordinat) | `src/_data/places.yml` |
 | Kunjungan akademik dan kemitraan (MoU, MoA) tanpa ceramah | `src/_data/visits.yml` (Kegiatan → Kunjungan dan kemitraan) |

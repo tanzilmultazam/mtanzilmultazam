@@ -1,0 +1,91 @@
+---
+pagination:
+  data: site.languages
+  size: 1
+  alias: lang
+permalink: "{{ '' if lang == 'en' else '/id' }}/books/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ i18n.books_title[lang] }}"
+  description: "{{ i18n.books_desc[lang] }}"
+---
+{%- set allBooks = publications | where("type", "book") -%}
+{%- set shown = [] -%}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>{{ i18n.books_title[lang] }}</h1>
+    <p class="lede">{{ i18n.books_lede[lang] }}</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ i18n.books_free[lang] }}</h2>
+    <ul class="book-list">
+      {%- for b in books %}
+      {%- set p = allBooks | where("id", b.publication) | first %}
+      {%- set shown = (shown.push(p.id), shown) %}
+      {%- set lic = i18n.licenses[b.license] %}
+      {%- set mailBody = i18n.books_mail_body[lang] | fmt({ title: p.title }) %}
+      <li class="book" id="{{ p.id }}">
+        {%- if b.cover %}
+        <img class="book-cover" src="/assets/books/{{ b.cover }}" alt="{{ i18n.books_cover_alt[lang] | fmt({ title: p.title }) }}" width="240" height="340" loading="lazy">
+        {%- else %}
+        <div class="book-cover book-plate" aria-hidden="true"><span class="book-plate-title">{{ p.title }}</span><span class="book-plate-foot">{{ p.container }}<br>{{ p.year }}</span></div>
+        {%- endif %}
+        <div class="book-body">
+          <h3 lang="id">{{ p.title }}</h3>
+          {%- if lang == "en" and p.title_en %}<p class="book-trans">{{ p.title_en }}</p>{% endif %}
+          <p class="book-by">{{ p.authors | apaAuthors | safe }}<br>{{ p.container }}, {{ p.year }}</p>
+          <p>{{ b.summary[lang] }}</p>
+          {%- if b.topics_covered %}
+          <ul class="tags">{% for t in b.topics_covered[lang] %}<li>{{ t }}</li>{% endfor %}</ul>
+          {%- endif %}
+          <div class="book-actions">
+            <a class="btn" href="https://doi.org/{{ p.doi }}">{{ i18n.books_download[lang] }}</a>
+            {%- if b.print_url %}
+            <a class="btn btn-quiet" href="{{ b.print_url }}">{{ i18n.books_print[lang] }}</a>
+            {%- endif %}
+            <a class="btn btn-quiet" href="mailto:{{ profile.email }}?subject={{ i18n.books_mail_subject[lang] | fmt({ title: p.title }) | urlencode }}&amp;body={{ mailBody | urlencode }}">{{ i18n.books_invite[lang] }}</a>
+          </div>
+          <p class="book-testi"><a href="mailto:{{ profile.email }}?subject={{ (i18n.books_testi_context[lang] | fmt({ title: p.title })) | urlencode }}&amp;body={{ i18n.testi_mail_body[lang] }}" data-open-testimonial data-context="{{ i18n.books_testi_context[lang] | fmt({ title: p.title }) }}">{{ i18n.books_testi[lang] }}</a></p>
+          <p class="pub-meta"><a href="{{ lic.url }}" rel="license">{{ lic.name }}</a> <span>{{ lic.note[lang] }}</span> <a class="pid" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a></p>
+          <p class="book-edition">{{ b.edition[lang] if b.edition else (i18n.books_edition[lang] | fmt({ year: p.year })) }}</p>
+          <span class="Z3988" title="{{ p | coins | safe }}"></span>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{{ i18n.books_invite_title[lang] }}</h2>
+    <p class="lede">{{ i18n.books_invite_text[lang] }}</p>
+    <p><a class="btn" href="mailto:{{ profile.email }}?subject={{ i18n.books_mail_general[lang] | urlencode }}">{{ i18n.books_invite_btn[lang] }}</a></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ i18n.books_other[lang] }}</h2>
+    <ul class="pub-list">
+      {%- for p in allBooks | sortByDate("year") %}{% if p.id not in shown %}
+      <li class="pub">
+        <p class="pub-cite">{{ p.authors | apaAuthors | safe }}{% if p.edited %} (Eds.).{% endif %} ({{ p.year }}). <span class="pub-title">{{ p.title }}</span>{% if lang == "en" and p.title_en %} <span class="pub-trans">[{{ p.title_en }}]</span>{% endif %}. {{ p.container }}.</p>
+        {%- if p.doi or p.url %}
+        <p class="pub-meta">{% if p.doi %}<a class="pid" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% else %}<a href="{{ p.url }}">{{ i18n.publisher_site[lang] }}</a>{% endif %}</p>
+        {%- endif %}
+      </li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </div>
+</section>
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [
+  {%- for b in books %}{% set p = allBooks | where("id", b.publication) | first %}
+  { "@type": "Book", "name": {{ p.title | json | safe }}, "inLanguage": "id", "datePublished": "{{ p.year }}",
+    "url": "https://doi.org/{{ p.doi }}", "license": "{{ i18n.licenses[b.license].url }}", "isAccessibleForFree": true,
+    "publisher": { "@type": "Organization", "name": {{ p.container | json | safe }} },
+    "author": [{% for a in p.authors %}{% if a.startsWith("Multazam,") %}{ "@id": "{{ site.url }}{{ '/' | url }}#person" }{% else %}{ "@type": "Person", "name": {{ a | json | safe }} }{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}] }{% if not loop.last %},{% endif %}
+  {%- endfor %}
+] }
+</script>
