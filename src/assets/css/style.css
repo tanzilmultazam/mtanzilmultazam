@@ -751,3 +751,23 @@ a.type-tag { text-decoration: none; }
 .lg-wash { background: var(--wash-spoken); border: 1px solid #5E7A6E; border-radius: 2px; }
 .co-seal { cursor: default; }
 .co-seal:focus .m-talk { stroke: var(--inkb); stroke-width: 2; }
+
+/* Books */
+.book-list { list-style: none; padding: 0; margin: 0; }
+.book { display: grid; gap: 1.25rem; padding: 2rem 0; border-bottom: 1px solid var(--rule); }
+.book:first-child { padding-top: 0.5rem; }
+.book:last-child { border-bottom: 0; }
+@media (min-width: 40rem) { .book { grid-template-columns: 11rem minmax(0, 1fr); gap: 2.25rem; } }
+.book-cover { width: 11rem; height: auto; aspect-ratio: 12 / 17; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule); }
+.book-plate { display: flex; flex-direction: column; justify-content: space-between; padding: 1.1rem 1rem; background: #1D3461; color: #F6F7F9; }
+.book-plate-title { font: 600 1.35rem/1.2 var(--serif); }
+.book-plate-foot { font-size: 0.8rem; line-height: 1.45; color: #C9D5EA; }
+.book-body { max-width: var(--measure); }
+.book-body h3 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+.book-trans { font-family: var(--serif); font-style: italic; color: var(--muted); margin-bottom: 0.4rem; }
+.book-by { color: var(--muted); font-size: 0.95rem; }
+.book-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0 1rem; }
+.book-testi { margin: 0 0 0.8rem; font-weight: 600; font-size: 0.95rem; }
+.book-edition { font-size: 0.88rem; color: var(--muted); margin: 0.5rem 0 0; }
+/* Eight menu items: keep the Indonesian menu on one line on desktop. */
+@media (min-width: 64rem) { .site-header ul { column-gap: 0.95rem; } .site-header .nav-search input { width: 6.5rem; } }

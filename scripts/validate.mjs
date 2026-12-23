@@ -174,6 +174,18 @@ for (const m of load("metrics.yml")) {
   if (!m.source || !m.retrieved) err("metrics.yml", m.id, "every metric needs source and retrieved");
 }
 
+// Books page: every entry points to a book with a DOI and states its licence.
+const licenses = load("i18n.yml").licenses ?? {};
+for (const b of load("books.yml") ?? []) {
+  const p = pubs.find((x) => x.id === b.publication);
+  if (!p || p.type !== "book") err("books.yml", b.publication, "publication must be the id of a book in publications.yml");
+  else if (!p.doi) err("books.yml", b.publication, "the book needs a doi in publications.yml");
+  if (!licenses[b.license]) err("books.yml", b.publication, `license must be one of ${Object.keys(licenses).join(", ")}`);
+  if (!b.summary?.en || !b.summary?.id) err("books.yml", b.publication, "summary needs en and id");
+  if (b.print_url && !/^https:\/\//.test(b.print_url)) err("books.yml", b.publication, "print_url must start with https://");
+  if (b.cover && !fs.existsSync(new URL(`../src/assets/books/${b.cover}`, import.meta.url))) err("books.yml", b.publication, `missing src/assets/books/${b.cover}`);
+}
+
 const warnings = [];
 const pressIds = new Set();
 for (const pr of load("press.yml") ?? []) {

@@ -83,6 +83,10 @@
 
   document.querySelectorAll("[data-open-testimonial]").forEach((el) => el.addEventListener("click", (e) => {
     e.preventDefault();
+    // A link with data-context (a book) fills in what the testimonial is about; other links clear that fill-in again.
+    const ctx = form.elements.context;
+    if (el.dataset.context) { ctx.value = el.dataset.context; ctx.dataset.auto = el.dataset.context; }
+    else if (ctx.dataset.auto) { if (ctx.value === ctx.dataset.auto) ctx.value = ""; delete ctx.dataset.auto; }
     form.hidden = false; done.hidden = true; err.hidden = true;
     dlg.showModal();
     form.elements.name.focus();

@@ -1,0 +1,30 @@
+# Buku yang tampil di halaman Buku (/books/). Judul, penulis, tahun, dan DOI diambil dari publications.yml.
+# featured: kartu lengkap, urut seperti di sini. Buku lain di publications.yml tampil otomatis di "Buku lain".
+#   publication   id buku di publications.yml (wajib)
+#   license       lisensi yang tercetak di halaman penerbit (wajib): cc-by-4.0 | cc-by-nc-4.0
+#   summary       ringkasan dua bahasa (wajib)
+#   topics_covered  pokok bahasan dua bahasa (opsional)
+#   edition       catatan kebaruan dua bahasa; bila kosong dipakai catatan umum tentang perubahan peraturan (opsional)
+#   print_url     tautan toko versi cetak. Tombol "Beli versi cetak" baru muncul bila ini diisi.
+#   cover         nama berkas sampul di src/assets/books/, misalnya hukum-perusahaan.jpg (opsional)
+- publication: pub-2023-buku-ajar-hukum-perusahaan
+  license: cc-by-4.0
+  summary:
+    en: A guide to Indonesian company law, arranged by type of business entity and following each one from formation to dissolution. For readers who already know the basics of civil and criminal law. In Indonesian.
+    id: Panduan hukum perusahaan Indonesia yang disusun menurut bentuk badan usaha, dari pendirian sampai pembubaran. Untuk pembaca yang sudah mengenal dasar hukum perdata dan pidana.
+  topics_covered:
+    en: [Formation, Organisation and capital, Social responsibility, Dissolution, Corporate crime]
+    id: [Pendirian, Organisasi dan permodalan, Tanggung jawab sosial, Pembubaran, Tindak pidana korporasi]
+- publication: pub-2022-buku-ajar-hukum-lingkungan
+  license: cc-by-4.0
+  summary:
+    en: A textbook that follows the environmental law course at Universitas Muhammadiyah Sidoarjo and draws partly on the authors' own research and community work. Includes practice questions. In Indonesian.
+    id: Buku ajar yang mengikuti mata kuliah Hukum Lingkungan di Universitas Muhammadiyah Sidoarjo dan sebagian bersumber dari penelitian serta pengabdian penulisnya. Dilengkapi soal latihan.
+- publication: pub-2023-manajemen-backlink-konteks-webometrics
+  license: cc-by-4.0
+  summary:
+    en: A training module on improving a university's Webometrics ranking through backlink management, with short cases and exercises. In Indonesian.
+    id: Modul pelatihan untuk meningkatkan peringkat Webometrics perguruan tinggi melalui pengelolaan backlink, dengan contoh kasus dan soal latihan.
+  edition:
+    en: Published in 2023. Check the current Webometrics method and indicators before using it.
+    id: Terbit tahun 2023. Periksa metode dan indikator Webometrics terbaru sebelum memakainya.

@@ -13,6 +13,7 @@ nav_main: { en: "Main", id: "Menu utama" }
 nav:
   home: { en: "Home", id: "Beranda" }
   publications: { en: "Publications", id: "Publikasi" }
+  books: { en: "Books", id: "Buku" }
   writing: { en: "Writing", id: "Tulisan" }
   talks: { en: "Talks", id: "Kegiatan" }
   experience: { en: "Experience", id: "Pengalaman" }
@@ -387,3 +388,42 @@ collab_key_works: { en: "joint works", id: "karya bersama" }
 collab_map_cartouche: { en: "Co-authors' countries", id: "Negara rekan penulis" }
 collab_key_seal: { en: "Seal: joint works (larger = more)", id: "Segel: karya bersama (makin besar makin banyak)" }
 collab_key_wash: { en: "Country of a co-author's institution", id: "Negara institusi rekan penulis" }
+
+# Books page (/books/)
+books_title: { en: "Books", id: "Buku" }
+books_desc:
+  en: Books on company law, environmental law and scholarly publishing by Mochammad Tanzil Multazam, with free downloads.
+  id: Buku hukum perusahaan, hukum lingkungan, dan publikasi ilmiah karya Mochammad Tanzil Multazam, dengan unduhan gratis.
+books_lede:
+  en: These books are free to download, share and use in class, as long as the authors are credited.
+  id: Buku-buku ini bebas diunduh, dibagikan, dan dipakai di kelas, asalkan nama penulisnya dicantumkan.
+books_free: { en: "Free to download", id: "Unduh gratis" }
+books_download: { en: "Download free", id: "Unduh gratis" }
+books_print: { en: "Buy the print edition", id: "Beli versi cetak" }
+books_invite: { en: "Invite the author", id: "Undang penulis" }
+books_cover_alt: { en: "Cover of {title}", id: "Sampul {title}" }
+books_edition:
+  en: Published in {year}. Check for changes in the law since then before relying on it.
+  id: Terbit tahun {year}. Periksa perubahan peraturan sesudahnya sebelum menjadikannya rujukan.
+books_testi: { en: "Write a testimonial about this book", id: "Tulis testimoni buku ini" }
+books_testi_context: { en: "Book: {title}", id: "Buku: {title}" }
+books_invite_title: { en: "Teaching with these books?", id: "Memakai buku ini di kelas atau pelatihan?" }
+books_invite_text:
+  en: I give guest lectures, training and book discussions on business law, cyber law and the responsible use of AI in academic work. Tell me your topic, audience and preferred date.
+  id: Saya mengisi kuliah tamu, pelatihan, dan bedah buku tentang hukum bisnis, hukum siber, serta penggunaan AI yang bertanggung jawab di dunia akademik. Sampaikan topik, peserta, dan tanggal yang diinginkan.
+books_invite_btn: { en: "Send an invitation", id: "Kirim undangan" }
+books_other: { en: "Other books", id: "Buku lain" }
+books_mail_subject: { en: "Invitation: {title}", id: "Undangan: {title}" }
+books_mail_general: { en: "Invitation to speak", id: "Undangan narasumber" }
+books_mail_body:
+  en: "Dear Mr Multazam,\n\nWe would like to invite you to speak on a topic from {title}.\n\nInstitution:\nTopic:\nAudience and number of participants:\nDate:\nOnline or in person:\nBudget:\n"
+  id: "Yth. Bapak Tanzil Multazam,\n\nKami ingin mengundang Bapak sebagai narasumber dengan topik dari {title}.\n\nInstitusi:\nTopik:\nPeserta dan jumlahnya:\nTanggal:\nDaring atau luring:\nAnggaran:\n"
+licenses:
+  cc-by-4.0:
+    name: CC BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+    note: { en: "Reuse allowed with credit", id: "Boleh dipakai ulang dengan atribusi" }
+  cc-by-nc-4.0:
+    name: CC BY-NC 4.0
+    url: https://creativecommons.org/licenses/by-nc/4.0/
+    note: { en: "Non-commercial reuse allowed with credit", id: "Boleh dipakai ulang secara nonkomersial dengan atribusi" }
