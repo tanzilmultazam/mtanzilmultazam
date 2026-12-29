@@ -204,6 +204,18 @@ proceedings:
   - { name: ICSSET 2024, publisher: AIP Publishing, year: 2026, url: "https://doi.org/10.1063/12.0039913" }
 
 advisory:
+  - id: adv-lazismu-jatim-legal-review
+    inst: [lazismu, umsida]
+    role: Legal reviewer, JadiBaik.id crowdfunding platform and Amil Affiliate programme
+    role_id: Pengkaji hukum, platform crowdfunding JadiBaik.id dan program Amil Affiliate
+    org: LAZISMU East Java, assigned by the Law Study Programme, UMSIDA
+    org_id: LAZISMU Wilayah Jawa Timur, atas penugasan Program Studi Hukum UMSIDA
+    start: 2026
+    end: null
+    note: Legal review of the platform's legality, fund collection and distribution, the parties' responsibilities and donor protection, and of the affiliate scheme's legal relationships and incentives under zakat regulation.
+    note_id: Kajian legalitas platform, mekanisme penghimpunan dan penyaluran dana, tanggung jawab para pihak dan perlindungan donatur, serta hubungan hukum dan insentif skema afiliasi menurut regulasi zakat.
+    # Surat tugas Kaprodi Hukum 1913/II.3.AU/07.04/B/TGS/XI/2026; request letter Lazismu Jatim 544.BP/PER/II.19/B/2026 (19 Nov 2026)
+    sources: [surat-tugas-prodi-hukum-1913-2026, permohonan-lazismu-jatim-544-2026]
   - id: adv-hsbc-psf-consultant
     inst: [hsbc, psf, sampoerna-univ]
     role: Program consultant, higher education and SME capacity-building programmes

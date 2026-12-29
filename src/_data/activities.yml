@@ -1981,6 +1981,20 @@
   countries: [ID]
   mode: null
   sources: [undangan-fh-unram-apjhi-2026]
+- id: act-2026-12-mk-bimtek
+  topics: [scholcomm]
+  inst: [mk]
+  type: workshop
+  scope: national
+  title: 'Transformasi Tata Kelola Jurnal Ilmiah di Era Kecerdasan Artifisial: Kesiapan Akreditasi Berdasarkan Pedoman Baru dan Prinsip Etika Publikasi'
+  title_en: 'Journal governance in the age of AI: accreditation readiness under the new guidelines and publication ethics'
+  event: Bimbingan Teknis pengelolaan jurnal ilmiah, Mahkamah Konstitusi
+  host: Centre for Case Research and Library Management, Constitutional Court of Indonesia
+  host_id: Pusat Penelitian dan Pengkajian Perkara dan Pengelolaan Perpustakaan, Mahkamah Konstitusi
+  date: '2026-12-21'
+  countries: [ID]
+  mode: online
+  sources: [undangan-mkri-2026-1929]
 - id: act-2026-11-stmm
   topics: [scholcomm]
   inst: [stmm]

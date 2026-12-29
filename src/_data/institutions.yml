@@ -169,6 +169,7 @@ adei: { name: "Asosiasi Dewan Editor Indonesia", type: assoc, country: ID }
 aptisi: { name: "Asosiasi Perguruan Tinggi Swasta Indonesia (APTISI)", type: assoc, country: ID }
 peradi: { name: "Perhimpunan Advokat Indonesia (PERADI)", type: assoc, country: ID }
 muhammadiyah: { name: "Pimpinan Pusat Muhammadiyah (Majelis Tarjih dan Tajdid, PUTM, LBH)", name_en: "Muhammadiyah Central Board (Tarjih Council, PUTM, legal aid)", type: assoc, country: ID, short: { id: "PP Muhammadiyah", en: "Muhammadiyah Central Board" }, domain: muhammadiyah.or.id, wiki: "id:Muhammadiyah" }
+lazismu: { name: "LAZISMU Wilayah Jawa Timur", name_en: "LAZISMU East Java (zakat, infaq and alms agency of Muhammadiyah)", type: assoc, country: ID, short: { id: "LAZISMU Jatim", en: "LAZISMU East Java" }, domain: lazismujatim.org }
 fpptma: { name: "Forum Perpustakaan Perguruan Tinggi Muhammadiyah-Aisyiyah Jawa Timur", type: assoc, country: ID }
 lsp-pustaka: { name: "LSP Pustaka Ilmiah Elektronik", type: assoc, country: ID }
 lsp-penulis: { name: "LSP Penulis dan Editor Profesional", type: assoc, country: ID }
