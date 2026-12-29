@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import yaml from "js-yaml";
 import { HtmlBasePlugin } from "@11ty/eleventy";
-import { renderMap, renderCoauthorMap } from "./lib/geo.js";
+import { renderMap, renderCoauthorMap, renderReportMap } from "./lib/geo.js";
 
 const ME = /^Multazam,/;
 const i18n = yaml.load(fs.readFileSync(new URL("./src/_data/i18n.yml", import.meta.url), "utf8"));
@@ -58,6 +58,13 @@ export default function (eleventyConfig) {
     title: i18n.collab_map_title[lang],
     country: (code) => countries[code]?.[lang] ?? code,
     summary: (r) => i18n.collab_map_row[lang].replace("{i}", r.institutions).replace("{w}", r.works),
+  }));
+
+  // {% reportMap r.byCountry, lang %} -> map of the countries where the year's talks took place
+  eleventyConfig.addShortcode("reportMap", (rows, lang) => renderReportMap(rows, {
+    title: i18n.report_map[lang],
+    country: (code) => countries[code]?.[lang] ?? code,
+    talks: (n) => (n === 1 ? i18n.map_talk_one[lang] : i18n.map_talks[lang].replace("{n}", n)),
   }));
 
   eleventyConfig.addFilter("date", formatDate);

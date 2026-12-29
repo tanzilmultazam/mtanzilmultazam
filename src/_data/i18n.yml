@@ -474,3 +474,6 @@ report_videos: { en: "recorded talks", id: "rekaman video" }
 report_visits: { en: "academic visits", id: "kunjungan akademik" }
 report_method: { en: "Counted from the records on this site as of {d}: talks, lectures and workshops where I spoke or facilitated (attendance only is not counted), publications by year of publication, and honours by date of conferral.", id: "Dihitung dari catatan di situs ini per {d}: kegiatan sebagai pembicara atau fasilitator (kehadiran sebagai peserta tidak dihitung), publikasi menurut tahun terbit, dan penghargaan menurut tanggal pemberian." }
 report_print: { en: "Print or save as PDF", id: "Cetak atau simpan sebagai PDF" }
+report_map: { en: "where I spoke", id: "tempat kegiatan" }
+report_highlights: { en: "Highlights", id: "Sorotan" }
+report_other: { en: "Also this year", id: "Juga tahun ini" }
