@@ -59,6 +59,8 @@ umi: { name: "Universitas Muslim Indonesia", type: univ, country: ID, domain: um
 uad: { name: "Universitas Ahmad Dahlan", type: univ, country: ID, domain: uad.ac.id, wiki: "en:Ahmad Dahlan University" }
 umy: { name: "Universitas Muhammadiyah Yogyakarta", type: univ, country: ID }
 umpo: { name: "Universitas Muhammadiyah Ponorogo", type: univ, country: ID }
+iain-palopo: { name: "Institut Agama Islam Negeri Palopo", type: univ, country: ID }
+stkip-bangkalan: { name: "STKIP PGRI Bangkalan", type: univ, country: ID }
 umgo: { name: "Universitas Muhammadiyah Gorontalo", type: univ, country: ID }
 uhamka: { name: "Universitas Muhammadiyah Prof. Dr. Hamka", type: univ, country: ID }
 unmer: { name: "Universitas Merdeka Malang", type: univ, country: ID, domain: unmer.ac.id, wiki: ["en:University of Merdeka Malang", "en:Merdeka University Malang"] }
