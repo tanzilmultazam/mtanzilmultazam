@@ -1981,6 +1981,22 @@
   countries: [ID]
   mode: null
   sources: [undangan-fh-unram-apjhi-2026]
+- id: act-2026-12-lazismu-konsultasi
+  topics: [business, cyber]
+  inst: [lazismu, muhammadiyah]
+  type: meeting
+  scope: local
+  title: Tinjauan hukum crowdfunding JadiBaik.id dan program Amil Affiliate (sebagai konsultan hukum)
+  title_en: Legal review of the JadiBaik.id crowdfunding platform and the Amil Affiliate programme (as legal consultant)
+  event: Koordinasi dan konsultasi hukum LAZISMU Wilayah Jawa Timur dengan Program Studi Hukum UMSIDA
+  host: LAZISMU East Java, at the Muhammadiyah East Java Regional Board
+  host_id: LAZISMU Wilayah Jawa Timur, di Pimpinan Wilayah Muhammadiyah Jawa Timur
+  date: '2026-12-11'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  # Invitation addressed to the Head of the Law Study Programme; attendance as legal consultant stated by Tanzil (chat 2026-12-29), assignment by surat tugas 1913/.../XI/2026
+  sources: [undangan-lazismu-jatim-611-2026, surat-tugas-prodi-hukum-1913-2026, chat-2026-12-29]
 - id: act-2026-12-mk-bimtek
   topics: [scholcomm]
   inst: [mk]
