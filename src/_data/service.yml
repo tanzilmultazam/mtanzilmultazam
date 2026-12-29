@@ -31,6 +31,16 @@ governance:
     end: 2022
     url: https://relawanjurnal.id/dewan-pengawas/
     sources: [library, relawanjurnal-dewan-pengawas, berita-ihdn-munas-rji-2019]
+  - id: svc-rji-expert-governance
+    inst: [rji]
+    role: Expert team, coordinator of the Electronic Journal Governance Division
+    role_id: Tim Ahli, Koordinator Divisi Tata Kelola Jurnal Elektronik
+    org: Relawan Jurnal Indonesia (RJI)
+    start: 2017-01
+    end: 2019-01
+    note: Appointed alongside the Supervisory Board seat for the 2016–2019 central board.
+    note_id: Diangkat bersama kursi Dewan Pengawas untuk Koordinator Pusat periode 2016–2019.
+    sources: [sk-rji-01-sk-korpus-i-2017]
   - id: svc-rji-supervisory-secretary
     inst: [rji]
     role: Secretary and Deputy of the Supervisory Board
@@ -110,7 +120,7 @@ community:
     org: ORCID
     start: 2017
     end: 2020
-    sources: [orcid]
+    sources: [orcid, orcid-ambassador-policy-and-list]
 
 editorial:
   - id: ed-yuridika
@@ -163,6 +173,8 @@ editorial:
     sources: [orcid]
 
 reviewer:
+  - { name: "Aristo: Sosial, Politik, Humaniora", since: 2017, inst: umpo }
+  - { name: "Civic-Culture: Jurnal Ilmu Pendidikan PKN dan Sosial Budaya", since: 2017, inst: stkip-bangkalan }
   - { name: Hasanuddin Law Review, since: 2017, inst: unhas }
   - { name: Media Hukum, since: 2018, inst: umy }
   - { name: "Al-Ihkam: Jurnal Hukum dan Pranata Sosial", since: 2018, inst: iainmadura }
@@ -192,6 +204,18 @@ proceedings:
   - { name: ICSSET 2024, publisher: AIP Publishing, year: 2026, url: "https://doi.org/10.1063/12.0039913" }
 
 advisory:
+  - id: adv-lazismu-jatim-legal-review
+    inst: [lazismu, umsida]
+    role: Legal reviewer, JadiBaik.id crowdfunding platform and Amil Affiliate programme
+    role_id: Pengkaji hukum, platform crowdfunding JadiBaik.id dan program Amil Affiliate
+    org: LAZISMU East Java, assigned by the Law Study Programme, UMSIDA
+    org_id: LAZISMU Wilayah Jawa Timur, atas penugasan Program Studi Hukum UMSIDA
+    start: 2026
+    end: null
+    note: Legal review of the platform's legality, fund collection and distribution, the parties' responsibilities and donor protection, and of the affiliate scheme's legal relationships and incentives under zakat regulation.
+    note_id: Kajian legalitas platform, mekanisme penghimpunan dan penyaluran dana, tanggung jawab para pihak dan perlindungan donatur, serta hubungan hukum dan insentif skema afiliasi menurut regulasi zakat.
+    # Surat tugas Kaprodi Hukum 1913/II.3.AU/07.04/B/TGS/XI/2026; request letter Lazismu Jatim 544.BP/PER/II.19/B/2026 (19 Nov 2026)
+    sources: [surat-tugas-prodi-hukum-1913-2026, permohonan-lazismu-jatim-544-2026]
   - id: adv-hsbc-psf-consultant
     inst: [hsbc, psf, sampoerna-univ]
     role: Program consultant, higher education and SME capacity-building programmes
@@ -263,7 +287,8 @@ advisory:
     org: LSP Penulis dan Editor Profesional
     start: 2018
     end: 2026
-    sources: [library]
+    # Assessor training and assessment, BNSP via LSP Penulis dan Editor Profesional, 6–9 March 2018, Politeknik Negeri Media Kreatif Jakarta.
+    sources: [library, sertifikat-asesor-bnsp-2018]
 
 memberships:
   - en: Committee on Publication Ethics (COPE), through the organisational membership of Relawan Jurnal Indonesia

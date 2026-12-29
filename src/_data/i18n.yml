@@ -427,3 +427,50 @@ licenses:
     name: CC BY-NC 4.0
     url: https://creativecommons.org/licenses/by-nc/4.0/
     note: { en: "Non-commercial reuse allowed with credit", id: "Boleh dipakai ulang secara nonkomersial dengan atribusi" }
+# Copyright records on the Publications page
+ip_title: { en: "Registered copyright", id: "Pencatatan hak cipta" }
+ip_lede: { en: "{n} works recorded with the Directorate General of Intellectual Property, Ministry of Law and Human Rights.", id: "{n} ciptaan yang tercatat di Direktorat Jenderal Kekayaan Intelektual, Kementerian Hukum dan HAM." }
+ip_kind_software: { en: "Computer program", id: "Program komputer" }
+ip_kind_written: { en: "Written work", id: "Karya tulis" }
+ip_kind_book: { en: "Book", id: "Buku" }
+ip_kind_leaflet: { en: "Leaflet", id: "Leaflet" }
+ip_holder: { en: "Copyright holder", id: "Pemegang hak cipta" }
+ip_record: { en: "Record no.", id: "Nomor pencatatan" }
+ip_application: { en: "application", id: "permohonan" }
+ip_announced: { en: "first announced", id: "pertama diumumkan" }
+ip_note: { en: "A copyright record confirms registration under Law No. 28 of 2014, Article 72; it does not assess the content of the work.", id: "Pencatatan ciptaan membuktikan pencatatan menurut UU No. 28 Tahun 2014 Pasal 72, bukan penilaian atas isi ciptaan." }
+# Output by year (home) and annual report
+output_title: { en: "Output by year", id: "Kinerja per tahun" }
+output_lede: { en: "First publication in {p}, first recorded talk in {t}. In all: {talks} talks and {pubs} publications.", id: "Publikasi pertama tahun {p}, kegiatan pertama yang tercatat tahun {t}. Seluruhnya: {talks} kegiatan dan {pubs} publikasi." }
+output_talks: { en: "Talks and workshops", id: "Kegiatan narasumber" }
+output_of_which_intl: { en: "of which international", id: "di antaranya internasional" }
+output_intl: { en: "international", id: "internasional" }
+output_pubs: { en: "Publications", id: "Publikasi" }
+output_current: { en: "year in progress, data to {d}", id: "tahun berjalan, data sampai {d}" }
+report_link: { en: "{y} in numbers", id: "Laporan {y}" }
+report_title: { en: "{y} in numbers", id: "Laporan kinerja {y}" }
+report_desc: { en: "Talks, publications, countries and honours in {y}, in one page.", id: "Kegiatan, publikasi, negara, dan penghargaan tahun {y} dalam satu halaman." }
+report_kicker: { en: "Annual report", id: "Laporan tahunan" }
+report_in_numbers: { en: "in numbers", id: "dalam angka" }
+report_talks: { en: "talks, lectures and workshops", id: "kegiatan sebagai narasumber" }
+report_vs: { en: "vs {y} ({n})", id: "dibanding {y} ({n})" }
+report_intl: { en: "international", id: "internasional" }
+report_countries: { en: "countries", id: "negara" }
+report_cities: { en: "cities", id: "kota" }
+report_hosts: { en: "host and partner institutions", id: "institusi tuan rumah dan mitra" }
+report_pubs: { en: "publications", id: "publikasi" }
+report_by_month: { en: "Talks by month", id: "Kegiatan per bulan" }
+report_by_area: { en: "Talks by research area", id: "Kegiatan per bidang riset" }
+report_area_note: { en: "A talk can belong to more than one area.", id: "Satu kegiatan bisa masuk lebih dari satu bidang." }
+report_scope: { en: "Scope", id: "Cakupan" }
+report_scope_intl: { en: "international", id: "internasional" }
+report_scope_nat: { en: "national", id: "nasional" }
+report_scope_local: { en: "local", id: "lokal" }
+report_honours: { en: "Honours", id: "Penghargaan" }
+report_intl_list: { en: "International talks", id: "Kegiatan internasional" }
+report_coauthors: { en: "co-authors' institutions", id: "institusi rekan penulis" }
+report_press: { en: "press reports", id: "pemberitaan media" }
+report_videos: { en: "recorded talks", id: "rekaman video" }
+report_visits: { en: "academic visits", id: "kunjungan akademik" }
+report_method: { en: "Counted from the records on this site as of {d}: talks, lectures and workshops where I spoke or facilitated (attendance only is not counted), publications by year of publication, and honours by date of conferral.", id: "Dihitung dari catatan di situs ini per {d}: kegiatan sebagai pembicara atau fasilitator (kehadiran sebagai peserta tidak dihitung), publikasi menurut tahun terbit, dan penghargaan menurut tanggal pemberian." }
+report_print: { en: "Print or save as PDF", id: "Cetak atau simpan sebagai PDF" }

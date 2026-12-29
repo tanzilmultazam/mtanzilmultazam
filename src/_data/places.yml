@@ -190,6 +190,10 @@
   country: ID
   lat: -2.13
   lon: 106.11
+- name: Palopo
+  country: ID
+  lat: -2.99
+  lon: 120.20
 - name: Ponorogo
   country: ID
   lat: -7.87

@@ -145,6 +145,25 @@ eleventyComputed:
   </div>
 </section>
 
+<section class="band" aria-labelledby="ip-title">
+  <div class="wrap">
+    <h2 id="ip-title">{{ i18n.ip_title[lang] }}</h2>
+    <p class="lede">{{ i18n.ip_lede[lang] | fmt({ n: ip.length }) }}</p>
+    <ol class="ip-list" data-pagefind-ignore>
+      {%- for r in ip %}
+      <li class="ip-item" id="{{ r.id }}">
+        <span class="badge">{{ i18n["ip_kind_" + r.kind][lang] }}</span>
+        <p class="ip-title"><strong>{{ r.title }}</strong>{% if lang == "en" and r.title_en %} <span class="ip-trans">({{ r.title_en }})</span>{% endif %}</p>
+        <p class="ip-meta">{% for c in r.creators %}{% if c == "Mochammad Tanzil Multazam" %}<strong>{{ c }}</strong>{% else %}{{ c }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}.
+          {{ i18n.ip_holder[lang] }}: {{ r.holder }}.</p>
+        <p class="ip-meta">{{ i18n.ip_record[lang] }} {{ r.record }} · {{ i18n.ip_application[lang] }} {{ r.application }}, {{ r.applied | dayDate(lang) }}{% if r.announced != r.applied %} · {{ i18n.ip_announced[lang] }} {{ r.announced | dayDate(lang) }}{% endif %}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+    <p class="note">{{ i18n.ip_note[lang] }}</p>
+  </div>
+</section>
+
 <script>
 (() => {
   const collab = document.getElementById("collab-list");

@@ -55,6 +55,10 @@ for (const lang of ["en", "id"]) {
     await add(lang, "/photos/", pr.id, pr.title,
       join(pr.title, pr.outlet, pick(pr, lang, "summary"), String(pr.date ?? "")), `${nav("photos")} · ${lang === "id" ? "Berita" : "Press"}`);
   }
+  for (const r of load("ip.yml")) {
+    await add(lang, "/publications/", r.id, r.title,
+      join(r.title, r.title_en, r.creators, r.holder, r.application, r.record, "hak cipta copyright HKI"), lang === "id" ? "Pencatatan hak cipta" : "Registered copyright");
+  }
   for (const aw of load("funding.yml").awards ?? []) {
     await add(lang, "/experience/", aw.id, pick(aw, lang, "title"),
       join(aw.title, aw.title_id, aw.org, instNames(aw.inst), pick(aw, lang, "note"), String(aw.date ?? aw.year ?? "")), nav("experience"));

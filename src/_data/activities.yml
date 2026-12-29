@@ -1477,6 +1477,76 @@
   countries: [ID]
   mode: null
   sources: [undangan-rji-maluku-2017]
+- id: act-2016-08-umsida-bimtek
+  topics: [scholcomm]
+  inst: [umsida]
+  type: workshop
+  scope: local
+  title: Bimbingan Teknis Pengelolaan Jurnal Ilmiah Online
+  title_en: Technical guidance on managing online scholarly journals
+  host: Universitas Muhammadiyah Sidoarjo
+  date: '2016-08-24'   # 24–25 August 2016; certificate no. 1/P3I/8/2016/WR, signed by the Vice Rector I
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-bimtek-jurnal-umsida-2016]
+- id: act-2016-11-umsida-fisip
+  topics: [scholcomm]
+  inst: [umsida]
+  type: workshop
+  scope: local
+  title: Etika dan Plagiasi Karya Ilmiah
+  title_en: Ethics and plagiarism in scholarly writing
+  event: Workshop Penulisan Karya Tulis Ilmiah
+  host: Fakultas Ilmu Sosial dan Ilmu Politik, Universitas Muhammadiyah Sidoarjo
+  date: '2016-11-04'   # Aula Lantai 3 Kampus I; invited as Head of the Scientific Publication Centre (P3I)
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [undangan-fisip-umsida-2016, sertifikat-fisip-umsida-2016]
+- id: act-2017-01-imm-darul-arqom
+  inst: [umsida]
+  type: invited-talk
+  scope: local
+  title: Wawasan Akademik
+  title_en: Academic orientation
+  event: Darul Arqom Dasar (DAD) ke-1, "Penanaman Tri Kompetensi Dasar Demi Terwujudnya Kader Ikatan yang Loyal dan Kritis"
+  host: Pimpinan Komisariat Hukum, Ikatan Mahasiswa Muhammadiyah, Universitas Muhammadiyah Sidoarjo
+  date: '2017-01-06'   # 6–8 January 2017, Asrama Mahasiswa Sidokare
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [undangan-darul-arqom-imm-hukum-2017, sertifikat-darul-arqom-2017]
+- id: act-2017-02-umsida-mpi
+  topics: [scholcomm]
+  inst: [umsida]
+  type: workshop
+  scope: local
+  title: Penyusunan Hasil Penelitian dan Recharge Penulisan Tesis
+  title_en: Writing up research results and refreshing thesis writing
+  host: Program Studi Manajemen Pendidikan Islam, Program Pascasarjana Universitas Muhammadiyah Sidoarjo
+  date: '2017-02-04'   # Ruang 202, Jl. Mojopahit 666B
+  city: Sidoarjo
+  countries: [ID]
+  mode: null
+  sources: [undangan-pascasarjana-mpi-umsida-2017, sertifikat-pascasarjana-mpi-umsida-2017]
+- id: act-2017-05-hsbc-jakarta
+  topics: [scholcomm]
+  inst: [hsbc, psf, sampoerna-univ, rji]
+  # Invitation of 1 May 2017: flights and two nights at the venue provided by the organisers.
+  funded_by: [hsbc, psf]
+  type: workshop
+  scope: national
+  title: Indeksasi dan penataan pangkalan data jurnal elektronik
+  title_en: Indexation and database management of e-journals
+  event: 'Lokakarya Riset dan Publikasi Ilmiah "Mengarahkan Keuangan dan Perbankan untuk Pembangunan" (certificate: Scientific Publication and Online Journal Management Workshop), for lecturers and journal managers in finance and banking from Jabodetabek'
+  host: HSBC-PSF Project (Sampoerna University) and Relawan Jurnal Indonesia
+  host_id: HSBC-PSF Project (Sampoerna University) dan Relawan Jurnal Indonesia
+  date: '2017-05-16'   # workshop 15–16 May 2017, Hotel Ibis Menteng; speaker's certificate dated 16 May
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [undangan-hsbc-psf-jakarta-2017, sertifikat-hsbc-psf-jakarta-2017]
 - id: act-2017-08-hsbc-padang
   topics: [scholcomm]
   inst: [hsbc, psf, sampoerna-univ, rji, unand]
@@ -1494,6 +1564,19 @@
   mode: null
   url: https://perma.cc/C3RH-NMKE
   sources: [undangan-hsbc-psf-padang-2017, sertifikat-hsbc-psf-unand-2017, pernyataan-pembiayaan-2026-12]
+- id: act-2017-10-iain-palopo-iceess
+  inst: [iain-palopo]
+  type: presentation
+  scope: international
+  title: Presenter, International Conference on Social Sciences (ICEESS) 2017
+  title_id: Pemakalah, International Conference on Social Sciences (ICEESS) 2017
+  event: 'ICEESS 2017, "Strengthening Knowledge Integration for the World Civilization"'
+  host: Institut Agama Islam Negeri Palopo
+  date: '2017-10-10'   # 10–12 October 2017; certificate no. 019/In.19/EC.ICEESS/10/2017. The paper title is not on the certificate.
+  city: Palopo
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-presenter-iceess-2017]
 - id: act-2017-11-meulaboh
   topics: [scholcomm]
   inst: [stain-meulaboh, rji]
@@ -1508,6 +1591,20 @@
   countries: [ID]
   mode: null
   sources: [sertifikat-stain-meulaboh-2017]
+- id: act-2017-12-comdev-symposium
+  inst: [hsbc, psf, sampoerna-univ, rji]
+  type: presentation
+  scope: national
+  title: Presenter and moderator, Community Development National Symposium 2017
+  title_id: Pemakalah dan moderator, Community Development National Symposium 2017
+  event: 'Community Development National Symposium 2017, "Empowering Society through Financial Literacy and Inclusion for Development"'
+  host: HSBC Indonesia, Sampoerna University and Putera Sampoerna Foundation, with Relawan Jurnal Indonesia
+  host_id: HSBC Indonesia, Sampoerna University, dan Putera Sampoerna Foundation, bersama Relawan Jurnal Indonesia
+  date: '2017-12-08'   # two certificates of 8 December 2017: presenter, and moderator. The paper title is not on them.
+  city: Jakarta
+  countries: [ID]
+  mode: null
+  sources: [sertifikat-presenter-comdev-2017, sertifikat-moderator-comdev-2017]
 - id: act-2018-01-stikes-soetomo
   topics: [scholcomm]
   inst: [stikes-soetomo]
@@ -1884,6 +1981,36 @@
   countries: [ID]
   mode: null
   sources: [undangan-fh-unram-apjhi-2026]
+- id: act-2026-12-lazismu-konsultasi
+  topics: [business, cyber]
+  inst: [lazismu, muhammadiyah]
+  type: meeting
+  scope: local
+  title: Tinjauan hukum crowdfunding JadiBaik.id dan program Amil Affiliate (sebagai konsultan hukum)
+  title_en: Legal review of the JadiBaik.id crowdfunding platform and the Amil Affiliate programme (as legal consultant)
+  event: Koordinasi dan konsultasi hukum LAZISMU Wilayah Jawa Timur dengan Program Studi Hukum UMSIDA
+  host: LAZISMU East Java, at the Muhammadiyah East Java Regional Board
+  host_id: LAZISMU Wilayah Jawa Timur, di Pimpinan Wilayah Muhammadiyah Jawa Timur
+  date: '2026-12-11'
+  city: Surabaya
+  countries: [ID]
+  mode: null
+  # Invitation addressed to the Head of the Law Study Programme; attendance as legal consultant stated by Tanzil (chat 2026-12-29), assignment by surat tugas 1913/.../XI/2026
+  sources: [undangan-lazismu-jatim-611-2026, surat-tugas-prodi-hukum-1913-2026, chat-2026-12-29]
+- id: act-2026-12-mk-bimtek
+  topics: [scholcomm]
+  inst: [mk]
+  type: workshop
+  scope: national
+  title: 'Transformasi Tata Kelola Jurnal Ilmiah di Era Kecerdasan Artifisial: Kesiapan Akreditasi Berdasarkan Pedoman Baru dan Prinsip Etika Publikasi'
+  title_en: 'Journal governance in the age of AI: accreditation readiness under the new guidelines and publication ethics'
+  event: Bimbingan Teknis pengelolaan jurnal ilmiah, Mahkamah Konstitusi
+  host: Centre for Case Research and Library Management, Constitutional Court of Indonesia
+  host_id: Pusat Penelitian dan Pengkajian Perkara dan Pengelolaan Perpustakaan, Mahkamah Konstitusi
+  date: '2026-12-21'
+  countries: [ID]
+  mode: online
+  sources: [undangan-mkri-2026-1929]
 - id: act-2026-11-stmm
   topics: [scholcomm]
   inst: [stmm]

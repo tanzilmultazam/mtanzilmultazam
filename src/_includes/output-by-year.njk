@@ -1,0 +1,39 @@
+{#- Talks and publications per year (home). Static SVG from annual.js; no script. -#}
+{%- set W = 760 %}{% set H = 230 %}{% set L = 34 %}{% set B = 196 %}{% set T = 18 %}
+{%- set n = annual.years.length %}{% set slot = (W - L - 8) / n %}{% set bw = slot * 0.34 %}
+{%- set scale = (B - T) / annual.max %}
+<section class="band" aria-labelledby="output-title">
+  <div class="wrap">
+    <h2 id="output-title">{{ i18n.output_title[lang] }}</h2>
+    <p class="lede">{{ i18n.output_lede[lang] | fmt({ p: annual.firstPub, t: annual.firstTalk, talks: annual.totals.talks, pubs: annual.totals.pubs }) }}</p>
+    <figure class="output-chart">
+      <svg viewBox="0 0 {{ W }} {{ H }}" role="img" aria-labelledby="output-title output-desc">
+        <desc id="output-desc">{% for y in annual.years %}{{ y.year }}: {{ y.talks }} {{ i18n.output_talks[lang] | lower }}, {{ y.pubs }} {{ i18n.output_pubs[lang] | lower }}. {% endfor %}</desc>
+        {%- for g in [0, 5, 10, 15, 20, 25, 30] %}{% if g <= annual.max %}
+        <line class="oc-grid" x1="{{ L }}" x2="{{ W - 4 }}" y1="{{ B - g * scale }}" y2="{{ B - g * scale }}"/>
+        <text class="oc-axis" x="{{ L - 6 }}" y="{{ B - g * scale + 4 }}" text-anchor="end">{{ g }}</text>
+        {%- endif %}{% endfor %}
+        {%- for y in annual.years %}
+        {%- set x0 = L + loop.index0 * slot + slot * 0.13 %}
+        <g class="oc-year{% if y.year == annual.last %} oc-current{% endif %}">
+          <title>{{ y.year }}: {{ y.talks }} {{ i18n.output_talks[lang] | lower }} ({{ y.intl }} {{ i18n.output_intl[lang] }}), {{ y.pubs }} {{ i18n.output_pubs[lang] | lower }}</title>
+          <rect class="oc-talks" x="{{ x0 }}" y="{{ B - y.talks * scale }}" width="{{ bw }}" height="{{ y.talks * scale }}" rx="2"/>
+          <rect class="oc-intl" x="{{ x0 }}" y="{{ B - y.intl * scale }}" width="{{ bw }}" height="{{ y.intl * scale }}" rx="2"/>
+          <rect class="oc-pubs" x="{{ x0 + bw + 2 }}" y="{{ B - y.pubs * scale }}" width="{{ bw }}" height="{{ y.pubs * scale }}" rx="2"/>
+          {%- if y.talks %}<text class="oc-val" x="{{ x0 + bw / 2 }}" y="{{ B - y.talks * scale - 4 }}" text-anchor="middle">{{ y.talks }}</text>{% endif %}
+          {%- if y.pubs %}<text class="oc-val oc-val-p" x="{{ x0 + bw * 1.5 + 2 }}" y="{{ B - y.pubs * scale - 4 }}" text-anchor="middle">{{ y.pubs }}</text>{% endif %}
+          <text class="oc-year-label" x="{{ x0 + bw + 1 }}" y="{{ B + 17 }}" text-anchor="middle">{{ y.year }}{% if y.year == annual.last %}*{% endif %}</text>
+        </g>
+        {%- endfor %}
+        <line class="oc-base" x1="{{ L }}" x2="{{ W - 4 }}" y1="{{ B }}" y2="{{ B }}"/>
+      </svg>
+      <figcaption>
+        <span class="oc-key"><i class="oc-talks"></i>{{ i18n.output_talks[lang] }}</span>
+        <span class="oc-key"><i class="oc-intl"></i>{{ i18n.output_of_which_intl[lang] }}</span>
+        <span class="oc-key"><i class="oc-pubs"></i>{{ i18n.output_pubs[lang] }}</span>
+        <span class="oc-note">* {{ i18n.output_current[lang] | fmt({ d: site.built | dayDate(lang) }) }}</span>
+      </figcaption>
+    </figure>
+    <p class="more">{% for r in annual.reportYears %}<a class="btn" href="{{ ('/report/' + r + '/') | lurl(lang) }}">{{ i18n.report_link[lang] | fmt({ y: r }) }} →</a>{% endfor %}</p>
+  </div>
+</section>
