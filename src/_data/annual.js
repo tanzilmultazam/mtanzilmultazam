@@ -17,6 +17,7 @@ export default function () {
   const funding = read("funding.yml");
   const ip = read("ip.yml");
   const insts = read("institutions.yml");
+  const countryList = read("countries.yml");
 
   const firstPub = Math.min(...pubs.map((p) => Number(p.year)).filter(Boolean));
   const firstTalk = Math.min(...acts.map((a) => yearOf(a.date)).filter(Boolean));
@@ -54,6 +55,9 @@ export default function () {
       byScope: { international: a.filter((x) => x.scope === "international").length, national: a.filter((x) => x.scope === "national").length, local: a.filter((x) => x.scope === "local").length },
       online: a.filter((x) => x.mode === "online").length,
       countries,
+      byCountry: countries
+        .map((code) => ({ code, iso_n3: countryList[code]?.iso_n3, n: a.filter((x) => (x.countries ?? []).includes(code)).length }))
+        .sort((p, q) => q.n - p.n),
       cities: cities.length,
       hosts: hosts.length,
       months,
