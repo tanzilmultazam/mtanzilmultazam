@@ -1,0 +1,104 @@
+---
+pagination:
+  data: annual.pages
+  size: 1
+  alias: rp
+permalink: "{{ '' if rp.lang == 'en' else '/id' }}/report/{{ rp.year }}/"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ rp.lang }}"
+  title: "{{ i18n.report_title[rp.lang] | replace('{y}', rp.year) }}"
+  description: "{{ i18n.report_desc[rp.lang] | replace('{y}', rp.year) }}"
+---
+{#- Annual report as one infographic, computed from the site data by src/_data/annual.js. -#}
+{%- set r = (annual.reports | where("year", rp.year))[0] %}
+{%- set pct = ((r.talks - r.talksPrev) / r.talksPrev * 100) | round if r.talksPrev else false %}
+<section class="band">
+  <div class="wrap">
+    <article class="ar" aria-labelledby="ar-title">
+      <header class="ar-head">
+        <p class="ar-kicker">{{ profile.name }} · {{ i18n.report_kicker[lang] }}</p>
+        <h1 id="ar-title"><span class="ar-year">{{ r.year }}</span> {{ i18n.report_in_numbers[lang] }}</h1>
+        <p class="ar-sub">{{ profile.affiliation | L(lang) }}</p>
+      </header>
+
+      <ul class="ar-kpis">
+        <li class="ar-kpi ar-kpi-big"><strong>{{ r.talks }}</strong><span>{{ i18n.report_talks[lang] }}</span>
+          {%- if r.talksPrev %}<em>{{ "+" if pct > 0 }}{{ pct }}% {{ i18n.report_vs[lang] | fmt({ y: r.year - 1, n: r.talksPrev }) }}</em>{% endif %}</li>
+        <li class="ar-kpi"><strong>{{ r.byScope.international }}</strong><span>{{ i18n.report_intl[lang] }}</span></li>
+        <li class="ar-kpi"><strong>{{ r.countries.length }}</strong><span>{{ i18n.report_countries[lang] }}</span>
+          <span class="ar-flags">{% for c in r.countries | sort %}<img class="flag" src="/assets/flags/{{ c | lower }}.svg" alt="{{ countries[c][lang] }}" title="{{ countries[c][lang] }}" width="20" height="15">{% endfor %}</span></li>
+        <li class="ar-kpi"><strong>{{ r.cities }}</strong><span>{{ i18n.report_cities[lang] }}</span></li>
+        <li class="ar-kpi"><strong>{{ r.hosts }}</strong><span>{{ i18n.report_hosts[lang] }}</span></li>
+        <li class="ar-kpi ar-kpi-pub"><strong>{{ r.pubs }}</strong><span>{{ i18n.report_pubs[lang] }}</span>
+          <em>{{ i18n.report_vs[lang] | fmt({ y: r.year - 1, n: r.pubsPrev }) }}</em></li>
+      </ul>
+
+      <div class="ar-grid">
+        <section class="ar-card">
+          <h2>{{ i18n.report_by_month[lang] }}</h2>
+          <svg class="ar-months" viewBox="0 0 360 150" role="img" aria-label="{{ i18n.report_by_month[lang] }}">
+            {%- for m in r.months %}
+            {%- set h = (m / r.monthMax) * 100 %}
+            <g><title>{{ i18n.months[lang][loop.index0] }}: {{ m }}</title>
+            <rect x="{{ 6 + loop.index0 * 29.5 }}" y="{{ 118 - h }}" width="21" height="{{ h if h else 1.5 }}" rx="2" class="{{ 'ar-bar' if m else 'ar-bar-zero' }}"/>
+            {%- if m %}<text x="{{ 16.5 + loop.index0 * 29.5 }}" y="{{ 113 - h }}" text-anchor="middle" class="ar-val">{{ m }}</text>{% endif %}
+            <text x="{{ 16.5 + loop.index0 * 29.5 }}" y="136" text-anchor="middle" class="ar-tick">{{ i18n.months[lang][loop.index0] | truncate(3, true, "") }}</text></g>
+            {%- endfor %}
+          </svg>
+        </section>
+        <section class="ar-card">
+          <h2>{{ i18n.report_by_area[lang] }}</h2>
+          <ul class="ar-areas">
+            {%- for f in profile.research_focus %}
+            {%- set n = r.topics[f.key] %}
+            <li><span class="ar-area-name">{{ f.title_id if lang == "id" else f.title }}</span>
+              <span class="ar-area-bar"><i style="width: {{ (n / r.talks * 100) | round }}%"></i></span>
+              <span class="ar-area-n">{{ n }}</span></li>
+            {%- endfor %}
+          </ul>
+          <p class="ar-small">{{ i18n.report_area_note[lang] }}</p>
+          <h2 class="ar-h2-gap">{{ i18n.report_scope[lang] }}</h2>
+          <p class="ar-scope">
+            <span><b>{{ r.byScope.international }}</b> {{ i18n.report_scope_intl[lang] }}</span>
+            <span><b>{{ r.byScope.national }}</b> {{ i18n.report_scope_nat[lang] }}</span>
+            <span><b>{{ r.byScope.local }}</b> {{ i18n.report_scope_local[lang] }}</span>
+          </p>
+        </section>
+      </div>
+
+      {%- if r.awards.length %}
+      <section class="ar-card ar-honours">
+        <h2>{{ i18n.report_honours[lang] }}</h2>
+        <ul>
+          {%- for a in r.awards %}<li><strong>{{ a.title_id if (lang == "id" and a.title_id) else a.title }}</strong>{% if a.org %} · {{ a.org_id if (lang == "id" and a.org_id) else a.org }}{% endif %}</li>{% endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+
+      <section class="ar-card">
+        <h2>{{ i18n.report_intl_list[lang] }}</h2>
+        <ol class="ar-intl">
+          {%- for a in r.intlTalks %}
+          <li><span class="ar-date">{{ a.date | dayDate(lang) }}</span>
+            <a href="{{ ('/talks/#' + a.id) | lurl(lang) }}">{{ (a.title_en if lang == "en" and a.title_en else a.title) }}</a>
+            <span class="ar-where">{% for c in a.countries %}<img class="flag" src="/assets/flags/{{ c | lower }}.svg" alt="" width="16" height="12"> {% endfor %}{{ a.city or i18n.online[lang] }}</span></li>
+          {%- endfor %}
+        </ol>
+      </section>
+
+      <ul class="ar-mini">
+        <li><strong>{{ r.coauthorInst }}</strong> {{ i18n.report_coauthors[lang] }}{% if r.coauthorCountries.length %} ({% for c in r.coauthorCountries %}{{ countries[c][lang] }}{% if not loop.last %}, {% endif %}{% endfor %}){% endif %}</li>
+        <li><strong>{{ r.press }}</strong> {{ i18n.report_press[lang] }}</li>
+        <li><strong>{{ r.videos }}</strong> {{ i18n.report_videos[lang] }}</li>
+        <li><strong>{{ r.visits }}</strong> {{ i18n.report_visits[lang] }}</li>
+      </ul>
+
+      <footer class="ar-foot">
+        <p>{{ i18n.report_method[lang] | fmt({ d: site.built | dayDate(lang) }) }}</p>
+        <p class="ar-url">{{ site.url }}{{ page.url | url }}</p>
+      </footer>
+    </article>
+    <p class="more"><a href="{{ '/' | lurl(lang) }}#output-title">← {{ i18n.output_title[lang] }}</a> · <a href="javascript:window.print()">{{ i18n.report_print[lang] }}</a></p>
+  </div>
+</section>
