@@ -1,0 +1,81 @@
+# Copyright records (Surat Pencatatan Ciptaan, DJKI, Ministry of Law and Human Rights), newest first.
+# Copy each record as printed: type, title, creators (names only, never addresses), holder,
+# application number and date, record number. Name variants on a certificate are noted in a comment.
+# The record proves registration, not quality or originality (UU 28/2014 Art. 72).
+
+- id: ip-2024-rji-academy
+  topics: [scholcomm]
+  kind: written      # Karya Tulis
+  title: Kurikulum Pembelajaran RJI Academy
+  title_en: Learning curriculum of RJI Academy
+  creators: [Mochammad Tanzil Multazam, Yulingga Nanda Hanief, Zulidyana Dwi Rusnalasari, Jamiludin Usman]
+  holder: Relawan Jurnal Indonesia
+  application: EC00202462316
+  applied: '2024-07-09'
+  announced: '2024-07-09'
+  record: '000637671'
+- id: ip-2023-pubeazy
+  topics: [scholcomm]
+  kind: software     # Program Komputer
+  title: Sistem Aplikasi Pubeazy Conference
+  title_en: Pubeazy Conference application system
+  creators: [Mochammad Tanzil Multazam, Dwi Fajar Saputra, Muhammad Jerry Permana]
+  holder: Relawan Jurnal Indonesia
+  application: EC00202313908
+  applied: '2023-02-15'
+  announced: '2019-11-08'
+  record: '000446830'
+- id: ip-2022-journalstories-emblem
+  topics: [scholcomm]
+  kind: written
+  title: Klasifikasi Emblem Jurnal dan Artikel Journalstories.ai
+  title_en: Classification of journal and article emblems for Journalstories.ai
+  creators: [Mochammad Tanzil Multazam]
+  holder: Relawan Jurnal Indonesia
+  application: EC00202252866
+  applied: '2022-08-11'
+  announced: '2021-05-15'
+  record: '000368599'
+- id: ip-2022-journalstories
+  topics: [scholcomm]
+  kind: software
+  title: Platform Journalstories.ai
+  title_en: Journalstories.ai platform
+  # Certificate spells the name "Mochammad Tanzil M."
+  creators: [Andri Putra Kesmawan, Mochammad Tanzil Multazam, Miftahul, Indaka Barody, Zulidyana Dwi Rusnalasari, Arbain, Asep Erlan Maulana, Dwi Fajar Saputra, Muhammad Iqbal, Canggih Puspo Wibowo, Febi Fidhiyanti Putri, Helmi Suyanto]
+  holder: Relawan Jurnal Indonesia
+  application: EC00202252818
+  applied: '2022-08-11'
+  announced: '2021-07-07'
+  record: '000368551'
+- id: ip-2022-sampah-sidoarjo
+  kind: leaflet
+  title: Gambaran Pengelolaan Sampah di Kabupaten Sidoarjo Saat Ini
+  title_en: The current state of waste management in Sidoarjo Regency
+  creators: [Emy Rosnawati, Mochammad Tanzil Multazam, Lely Ika Mariyati]
+  holder: Universitas Muhammadiyah Sidoarjo
+  application: EC00202247566
+  applied: '2022-07-26'
+  announced: '2022-07-26'
+  record: '000363295'
+- id: ip-2017-pengantar-logika
+  kind: book         # Buku
+  title: Pengantar Logika untuk Pemula
+  title_en: An introduction to logic for beginners
+  creators: [Mochammad Tanzil Multazam]
+  holder: Mochammad Tanzil Multazam
+  application: EC00201706242
+  applied: '2017-12-06'
+  announced: '2017-12-06'
+  record: '06178'
+- id: ip-2017-verlijden
+  topics: [business]
+  kind: written
+  title: Verlijden pada Jabatan Notaris di Indonesia
+  title_en: Verlijden in the office of the notary in Indonesia
+  creators: [Mochammad Tanzil Multazam]
+  holder: Mochammad Tanzil Multazam
+  application: EC00201706239
+  applied: '2017-12-06'
+  announced: '2017-12-06'
+  record: '06177'

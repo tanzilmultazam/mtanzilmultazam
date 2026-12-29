@@ -427,3 +427,15 @@ licenses:
     name: CC BY-NC 4.0
     url: https://creativecommons.org/licenses/by-nc/4.0/
     note: { en: "Non-commercial reuse allowed with credit", id: "Boleh dipakai ulang secara nonkomersial dengan atribusi" }
+# Copyright records on the Publications page
+ip_title: { en: "Registered copyright", id: "Pencatatan hak cipta" }
+ip_lede: { en: "{n} works recorded with the Directorate General of Intellectual Property, Ministry of Law and Human Rights.", id: "{n} ciptaan yang tercatat di Direktorat Jenderal Kekayaan Intelektual, Kementerian Hukum dan HAM." }
+ip_kind_software: { en: "Computer program", id: "Program komputer" }
+ip_kind_written: { en: "Written work", id: "Karya tulis" }
+ip_kind_book: { en: "Book", id: "Buku" }
+ip_kind_leaflet: { en: "Leaflet", id: "Leaflet" }
+ip_holder: { en: "Copyright holder", id: "Pemegang hak cipta" }
+ip_record: { en: "Record no.", id: "Nomor pencatatan" }
+ip_application: { en: "application", id: "permohonan" }
+ip_announced: { en: "first announced", id: "pertama diumumkan" }
+ip_note: { en: "A copyright record confirms registration under Law No. 28 of 2014, Article 72; it does not assess the content of the work.", id: "Pencatatan ciptaan membuktikan pencatatan menurut UU No. 28 Tahun 2014 Pasal 72, bukan penilaian atas isi ciptaan." }
